@@ -1,0 +1,354 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Simandou",
+  "title": "Simandou Technical Report Summary - 31 December 2023",
+  "standard": "S-K 1300",
+  "study_level": "FS",
+  "effective_date": "2023-12-31",
+  "effective_date_quote": "Effective Date: 31 December 2023",
+  "primary_commodity": "Fe",
+  "by_products": [],
+  "country": "Guinea",
+  "region": "Simandou",
+  "mine_type": "open_pit",
+  "project_status": "construction",
+  "currency": "USD",
+  "cost_base_year": 2023,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "secondary_crush"
+  ],
+  "quote": "Primary and secondary crushing is intended to be performed by mineral sizers and generates a nominal <125 mm product.",
+  "page": 83
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 60,
+   "unit": "Mt/a",
+   "quote": "Annual ROM feed to the plant is 60 Mtpa (dry) from the Ouéléba mine.",
+   "page": 83,
+   "statistic": "design"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 4400,
+   "unit": "MUSD",
+   "quote": "Simfer SA post-tax NPV of $4.4 billion based on a real discount rate of 8.0 percent",
+   "page": 108,
+   "derived": true,
+   "context": {
+    "discount_rate_pct": 8,
+    "derived_note": "$4.4 billion stated; converted to MUSD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Bulk and early earthworks",
+   "value": 0.7,
+   "quote": "Bulk and early earthworks 0.7",
+   "page": 105,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "review_note": "USD Bn nominal, 100% basis; rounded to 0.1 Bn",
+   "l1": "onsite_infra",
+   "l2": "roads"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Major process plant equipment",
+   "value": 0.4,
+   "quote": "Major process plant equipment 0.4",
+   "page": 105,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "review_note": "USD Bn nominal, 100% basis; rounded to 0.1 Bn",
+   "l1": "process",
+   "l2": "comminution"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining equipment",
+   "value": 0.3,
+   "quote": "Mining equipment 0.3",
+   "page": 105,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "review_note": "USD Bn nominal, 100% basis; rounded to 0.1 Bn",
+   "l1": "mining",
+   "l2": "equipment"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction",
+   "value": 0.4,
+   "quote": "Construction 0.4",
+   "page": 105,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "review_note": "USD Bn nominal, 100% basis; rounded to 0.1 Bn",
+   "l1": "indirects",
+   "l2": "construction"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Non process infrastructure",
+   "value": 0.4,
+   "quote": "Non process infrastructure 0.4",
+   "page": 105,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "review_note": "USD Bn nominal, 100% basis; rounded to 0.1 Bn",
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total - Direct costs",
+   "value": 2.2,
+   "quote": "Total ‑ Direct costs 2.2",
+   "page": 105,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "review_note": "USD Bn nominal, 100% basis; rounded to 0.1 Bn",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Logistics",
+   "value": 0.2,
+   "quote": "Logistics 0.2",
+   "page": 105,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "review_note": "USD Bn nominal, 100% basis; rounded to 0.1 Bn",
+   "l1": "indirects",
+   "l2": "construction"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Camp operations",
+   "value": 0.1,
+   "quote": "Camp operations 0.1",
+   "page": 105,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "review_note": "USD Bn nominal, 100% basis; rounded to 0.1 Bn",
+   "l1": "indirects",
+   "l2": "construction"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Fuel & Magazine",
+   "value": 0.2,
+   "quote": "Fuel & Magazine 0.2",
+   "page": 105,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "review_note": "USD Bn nominal, 100% basis; rounded to 0.1 Bn",
+   "l1": "indirects",
+   "l2": "construction"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners cost allocation",
+   "value": 0.2,
+   "quote": "Owners cost allocation 0.2",
+   "page": 105,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "review_note": "USD Bn nominal, 100% basis; rounded to 0.1 Bn",
+   "l1": "owners"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total - Common distributables",
+   "value": 0.8,
+   "quote": "Total ‑ Common distributables 0.8",
+   "page": 105,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "review_note": "USD Bn nominal, 100% basis; rounded to 0.1 Bn",
+   "is_subtotal": true,
+   "tolerance_pct": 15
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "IS&T",
+   "value": 0.1,
+   "quote": "IS&T 0.1",
+   "page": 105,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "review_note": "USD Bn nominal, 100% basis; rounded to 0.1 Bn",
+   "l1": "other"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Overall - direct cost",
+   "value": 3.1,
+   "quote": "Overall ‑ direct cost 3.1",
+   "page": 105,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "review_note": "USD Bn nominal, 100% basis; rounded to 0.1 Bn",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project management team",
+   "value": 0.5,
+   "quote": "Project management team 0.5",
+   "page": 105,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "review_note": "USD Bn nominal, 100% basis; rounded to 0.1 Bn",
+   "l1": "owners"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners cost (vendor & recharges)",
+   "value": 0.3,
+   "quote": "Owners cost (vendor & recharges) 0.3",
+   "page": 105,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "review_note": "USD Bn nominal, 100% basis; rounded to 0.1 Bn",
+   "l1": "owners"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total - Owners costs",
+   "value": 0.9,
+   "quote": "Total ‑ Owners costs 0.9",
+   "page": 105,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "review_note": "USD Bn nominal, 100% basis; rounded to 0.1 Bn",
+   "is_subtotal": true,
+   "tolerance_pct": 15
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Escalation",
+   "value": 0.1,
+   "quote": "Escalation 0.1",
+   "page": 105,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "review_note": "USD Bn nominal, 100% basis; rounded to 0.1 Bn",
+   "l1": "other"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 0.5,
+   "quote": "Contingency 0.5",
+   "page": 105,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "review_note": "USD Bn nominal, 100% basis; rounded to 0.1 Bn"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Overall - Project cost",
+   "value": 4.6,
+   "quote": "Overall ‑ Project cost 4.6",
+   "page": 105,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "review_note": "USD Bn nominal, 100% basis; rounded to 0.1 Bn",
+   "is_total": true,
+   "tolerance_pct": 8
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Consumables",
+   "value": 1.6,
+   "quote": "Consumables 1.6 0.2 1.9",
+   "page": 107,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Labour",
+   "value": 2.1,
+   "quote": "Labour 2.1 1.1 3.1",
+   "page": 107,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Maintenance",
+   "value": 1.2,
+   "quote": "Maintenance 1.2 2.9 4.1",
+   "page": 107,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Fuel",
+   "value": 1.8,
+   "quote": "Fuel 1.8 5.3 7.0",
+   "page": 107,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Services",
+   "value": 2.9,
+   "quote": "Services 2.9 3.1 6.0",
+   "page": 107,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Contingency",
+   "value": 0.7,
+   "quote": "Contingency 0.7 1.1 1.8",
+   "page": 107,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine total",
+   "value": 10.3,
+   "quote": "Total / Product 10.3 14.2 24.5",
+   "page": 107,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "l1": "other",
+   "review_note": "Mine column only, $ per wet tonne of product"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Port & Rail (CTG infrastructure)",
+   "value": 14.2,
+   "quote": "Total / Product 10.3 14.2 24.5",
+   "page": 107,
+   "l1": "offsite",
+   "l2": "transport",
+   "outside_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "review_note": "Port $6.7/t plus rail $7.5/t, paid to CTG"
+  }
+ ]
+}

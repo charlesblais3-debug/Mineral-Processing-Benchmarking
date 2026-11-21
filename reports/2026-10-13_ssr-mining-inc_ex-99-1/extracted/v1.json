@@ -1,0 +1,252 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Marigold",
+  "title": "Marigold Complex, Nevada, USA S-K 1300 Technical Report Summary",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2026-05-01",
+  "effective_date_quote": "Effective Date: May 1, 2026",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "United States",
+  "region": "Nevada",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2026,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "heap_leach"
+  ],
+  "page": 7,
+  "quote": "The open pit heap leach gold mine has been in production since 1989"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 58000,
+   "unit": "t/d",
+   "quote": "Approximately 58,000 tonnes ore per day stacked (approximately 21 Mt per year)",
+   "page": 150,
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.44,
+   "unit": "g/t",
+   "quote": "at an average stacked grade of 0.44 g/t Au",
+   "page": 150,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 72.0,
+   "unit": "%",
+   "quote": "LOM stacked ore recovery averages 72.0%",
+   "page": 150,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3710,
+   "unit": "USD/oz",
+   "quote": "US$3,710 per ounce gold long term price (2031+)",
+   "page": 150,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 3334,
+   "unit": "MUSD",
+   "quote": "after-tax Net Present Value (NPV) at a 5% discount rate (midpoint with May 1, 2026, as time zero) is $3,334 million",
+   "page": 151,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Subtotal Growth CAPEX",
+   "value": 542.2,
+   "quote": "Subtotal Growth CAPEX 542.2",
+   "page": 148,
+   "is_total": true,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining Equipment Replacement",
+   "value": 98.1,
+   "quote": "Mining Equipment Replacement 98.1",
+   "page": 148,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Equipment/Building Maintenance",
+   "value": 436.4,
+   "quote": "Equipment/Building Maintenance 436.4",
+   "page": 148,
+   "l1": "mining",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Administration",
+   "value": 2.8,
+   "quote": "Administration 2.8",
+   "page": 148,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Processing/Lab",
+   "value": 40.1,
+   "quote": "Processing/Lab 40.1",
+   "page": 148,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Permitting/Geotech",
+   "value": 34.1,
+   "quote": "Permitting/Geotech 34.1",
+   "page": 148,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Exploration",
+   "value": 57.2,
+   "quote": "Exploration 57.2",
+   "page": 148,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Subtotal Sustaining Capital",
+   "value": 668.6,
+   "quote": "Subtotal Sustaining Capital 668.6",
+   "page": 148,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Reclamation",
+   "value": 174.6,
+   "quote": "Reclamation 174.6",
+   "page": 148,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining and Maintenance (LOM)",
+   "value": 3741,
+   "quote": "Mining and Maintenance 3,741 12.57",
+   "page": 149,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (LOM)",
+   "value": 804,
+   "quote": "Processing 804 2.70",
+   "page": 149,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site Support (LOM)",
+   "value": 451,
+   "quote": "Site Support 451 1.51",
+   "page": 149,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total (LOM)",
+   "value": 4996,
+   "quote": "Total 4,996 16.78",
+   "page": 149,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining and Maintenance",
+   "value": 12.57,
+   "quote": "Mining and Maintenance 3,741 12.57",
+   "page": 149,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 2.7,
+   "quote": "Processing 804 2.70",
+   "page": 149,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site Support",
+   "value": 1.51,
+   "quote": "Site Support 451 1.51",
+   "page": 149,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 16.78,
+   "quote": "Total 4,996 16.78",
+   "page": 149,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

@@ -1,0 +1,347 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Vazante",
+  "title": "Technical Report Summary on the Vazante Polymetallic Operations, Minas Gerais, Brazil",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2020-12-31",
+  "effective_date_quote": "Effective Date – December 31, 2020",
+  "primary_commodity": "Zn",
+  "by_products": [
+   "Pb",
+   "Ag"
+  ],
+  "country": "Brazil",
+  "region": "Minas Gerais",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2020,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ball_mill",
+   "flotation"
+  ],
+  "quote": "ball mill in closed circuit with three hydrocyclones. The target grind size is approximately 88% passing 150 μm. Grinding circuit product is pumped to Plant W for sulphide flotation",
+  "page": 131
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.62,
+   "unit": "Mt/a",
+   "quote": "In 2020 the Vazante Operation processed 1.62 Mt",
+   "page": 130,
+   "statistic": "single",
+   "context": {
+    "phase": "2020 actual (Plant W 1.2 Mtpa + Plant C 0.4 Mtpa nominal)"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 8.61,
+   "unit": "%",
+   "quote": "Total 16,684 8.61 0.23 13.74 83.89",
+   "page": 124,
+   "metal": "Zn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.23,
+   "unit": "%",
+   "quote": "Total 16,684 8.61 0.23 13.74 83.89",
+   "page": 124,
+   "metal": "Pb",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 13.74,
+   "unit": "g/t",
+   "quote": "Total 16,684 8.61 0.23 13.74 83.89",
+   "page": 124,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 83.89,
+   "unit": "%",
+   "quote": "Total 16,684 8.61 0.23 13.74 83.89",
+   "page": 124,
+   "metal": "Zn",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Zn concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 23.9,
+   "unit": "%",
+   "quote": "83.89 23.9 42.0 1,205",
+   "page": 124,
+   "metal": "Pb",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Pb concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 42.0,
+   "unit": "%",
+   "quote": "83.89 23.9 42.0 1,205",
+   "page": 124,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Pb concentrate"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 125,
+   "unit": "µm",
+   "quote": "(P 80 of approximately 125 μm)",
+   "page": 131,
+   "statistic": "design",
+   "context": {
+    "note": "Plant W"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2491,
+   "unit": "USD/t",
+   "quote": "Zinc price: US$2,491/t Zn",
+   "page": 16,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1960,
+   "unit": "USD/t",
+   "quote": "Lead price: US$1,960/t Pb",
+   "page": 16,
+   "metal": "Pb"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 17.01,
+   "unit": "USD/oz",
+   "quote": "Silver price: US$17.01/oz Ag",
+   "page": 16,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 652,
+   "unit": "MUSD",
+   "quote": "After-Tax NPV at 9% discount 9 | % US$ million 652",
+   "page": 169,
+   "context": {
+    "discount_rate_pct": 9
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Safety, Health & Environmental",
+   "value": 4.8,
+   "quote": "Safety, Health & Environmental 4.8",
+   "page": 164,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Heavy Mobile Equipment",
+   "value": 53.9,
+   "quote": "Heavy Mobile Equipment 53.9",
+   "page": 164,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "equipment"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Expansion",
+   "value": 18.5,
+   "quote": "Expansion 18.5",
+   "page": 164,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Modernization",
+   "value": 6.0,
+   "quote": "Modernization 6.0",
+   "page": 164,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Horizontal Development",
+   "value": 94.7,
+   "quote": "Horizontal Development 94.7",
+   "page": 164,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "ug_development"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Vertical Development",
+   "value": 23.6,
+   "quote": "Vertical Development 23.6",
+   "page": 164,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "ug_development"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining",
+   "value": 27.4,
+   "quote": "Sustaining 27.4",
+   "page": 164,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "LOM sustaining capital",
+   "value": 228.9,
+   "quote": "LOM sustaining capital costs of US$228.9 million",
+   "page": 165,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true,
+   "review_note": "Table 18-1 total of 259.9 also includes closure 38.5 and operational working capital -7.6; those are excluded here"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure",
+   "value": 38.5,
+   "quote": "Closure 38.5",
+   "page": 164,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 447.7,
+   "quote": "Mining 447.7 40.7 26.83",
+   "page": 164,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 222.8,
+   "quote": "Processing 222.8 20.3 13.36",
+   "page": 164,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 84.5,
+   "quote": "G&A 84.5 7.7 5.06",
+   "page": 164,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 755.0,
+   "quote": "Total 755.0 68.6 45.25",
+   "page": 164,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 26.83,
+   "quote": "Mining 447.7 40.7 26.83",
+   "page": 164,
+   "l1": "mining",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 13.36,
+   "quote": "Processing 222.8 20.3 13.36",
+   "page": 164,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 5.06,
+   "quote": "G&A 84.5 7.7 5.06",
+   "page": 164,
+   "l1": "ga",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 45.25,
+   "quote": "Total 755.0 68.6 45.25",
+   "page": 164,
+   "is_total": true,
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

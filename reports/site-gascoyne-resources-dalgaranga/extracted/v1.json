@@ -1,0 +1,228 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Dalgaranga",
+  "title": "Dalgaranga Gold Project Feasibility Study (ASX announcement)",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2016-11-25",
+  "effective_date_quote": "November 25th, 2016",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2016,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "gravity",
+   "cil"
+  ],
+  "quote": "a new conventional SAG milling circuit, gravity and carbon in leach processing plant with a throughput capacity of 2.5Mtpa",
+  "page": 7
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 2.5,
+   "unit": "Mtpa",
+   "quote": "Processing Rate 2.5 Mtpa",
+   "page": 2,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.31,
+   "unit": "g/t",
+   "quote": "Total (totals vary due to rounding) 14.1Mt 1.31g/t",
+   "page": 2,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "note": "Material in mine plan"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 91.3,
+   "unit": "%",
+   "quote": "Average LOM Metallurgical Recovery 91.3%",
+   "page": 2,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 90,
+   "unit": "um",
+   "quote": "aims to achieve a design grind of 80% passing 90 µm",
+   "page": 30,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1200,
+   "unit": "USD/oz",
+   "quote": "Base Case gold price (US$) $1,200/oz",
+   "page": 2,
+   "metal": "Au"
+  },
+  {
+   "parameter": "payback_years",
+   "value": 1.5,
+   "unit": "years",
+   "quote": "Payback (using A$1,600 gold price) 18 months",
+   "page": 2,
+   "derived": true,
+   "context": {
+    "derived_note": "18 months stated; converted to years; pre-tax basis not stated"
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 869,
+   "unit": "AUD/oz",
+   "quote": "C1 Cash Costs (A$) 2 $869/oz",
+   "page": 2,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "aisc",
+   "value": 931,
+   "unit": "AUD/oz",
+   "quote": "All In Sustaining Costs (A$) 3 $931/oz",
+   "page": 2,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.75,
+   "unit": "USD/AUD",
+   "quote": "Exchange Rate (US$:A$) 75c",
+   "page": 2,
+   "derived": true,
+   "context": {
+    "pair": "USD per AUD",
+    "derived_note": "stated as 75c, i.e. US$0.75 per A$1"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "New 2.5 Mtpa Processing Plant",
+   "value": 60.0,
+   "quote": "New 2.5 Mtpa Processing Plant $60.0M",
+   "page": 2,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure Capital (Offices, TSF, Camp Installation and Ancillary Infrastructure)",
+   "value": 14.8,
+   "quote": "$14.8M",
+   "page": 2,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Costs, Construction Facilities, First Fills and Capital Spares",
+   "value": 5.3,
+   "quote": "$5.3M",
+   "page": 2,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 6.1,
+   "quote": "Contingency $ 6.1M",
+   "page": 2,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Capital Cost",
+   "value": 86.2,
+   "quote": "Total Capital Cost $86.2M",
+   "page": 2,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital",
+   "value": 13,
+   "quote": "Sustaining Capital $13 $0.79 $21",
+   "page": 39,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 19.03,
+   "quote": "Mining $268 $19.03 $496",
+   "page": 39,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing and Maintenance",
+   "value": 11.96,
+   "quote": "Processing and Maintenance $168 $11.96 $312",
+   "page": 39,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administration",
+   "value": 2.36,
+   "quote": "$33 $2.36 $61",
+   "page": 39,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "State Royalties and Refining Charges",
+   "value": 1.58,
+   "quote": "$22 $1.58 $41",
+   "page": 39,
+   "l1": "royalties_taxes",
+   "outside_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  }
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Nevada Gold Mines Nevada Operations",
+  "title": "S-K 1300 Technical Report Summary on the NGM Complex, Nevada, USA",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2025-12-31",
+  "effective_date_quote": "Effective Date: December 31, 2025",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Cu",
+   "Ag"
+  ],
+  "country": "United States",
+  "region": "Nevada",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "roasting",
+   "pox",
+   "heap_leach",
+   "flotation"
+  ],
+  "page": 188,
+  "quote": "Processing methods employed include roasting, pressure oxidation (POX), heap leaching, cyanide leaching, and flotation"
+ },
+ "facts": [
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.69,
+   "unit": "g/t",
+   "quote": "Gold grade g/t 2.69 2.50",
+   "page": 238,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "note": "gold ore only; total LOM column of Table 19-1"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1500,
+   "unit": "USD/oz",
+   "quote": "Reserve gold price ($1,500/oz)",
+   "page": 237,
+   "metal": "Au",
+   "context": {
+    "note": "Mineral Reserve price; long-term consensus case is 3,603 USD/oz"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 3800,
+   "unit": "MUSD",
+   "quote": "positive after-tax net present value (NPV) of $3.8B at a discount rate of 5% (NPV5)",
+   "page": 237,
+   "context": {
+    "discount_rate_pct": 5
+   },
+   "review_note": "Report does not say whether the 3.8B is at the 1,500 reserve price or the 3,603 consensus price"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "General & Administration",
+   "value": 237,
+   "quote": "General & Administration 237",
+   "page": 234,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Capitalized Drilling",
+   "value": 112,
+   "quote": "Capitalized Drilling 112",
+   "page": 234,
+   "l1": "mining",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Capitalized Stripping",
+   "value": 1692,
+   "quote": "Mine Capitalized Stripping 1,692",
+   "page": 234,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Capitalized Development",
+   "value": 1243,
+   "quote": "Underground Capitalized Development 1,243",
+   "page": 234,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining Sustaining",
+   "value": 2620,
+   "quote": "Mining Sustaining 2,620",
+   "page": 234,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Processing Sustaining",
+   "value": 1620,
+   "quote": "Processing Sustaining 1,620",
+   "page": 234,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Goldrush Underground",
+   "value": 506,
+   "quote": "Goldrush Underground 506",
+   "page": 235,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Robertson Open Pit",
+   "value": 170,
+   "quote": "Robertson Open Pit 170",
+   "page": 235,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Cortez to Carlin Rail",
+   "value": 319,
+   "quote": "Cortez to Carlin Rail 319",
+   "page": 235,
+   "l1": "offsite_infra",
+   "l2": "port_rail",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Turquoise Ridge Paste Plant",
+   "value": 64,
+   "quote": "Turquoise Ridge Paste Plant 64",
+   "page": 235,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Turquoise Ridge Open Pit",
+   "value": 477,
+   "quote": "Turquoise Ridge Open Pit 477",
+   "page": 235,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Other (Meikle & Cortez Autonomous Haulage)",
+   "value": 27,
+   "quote": "Other (Meikle & Cortez Autonomous Haulage) 27",
+   "page": 235,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Growth Capital",
+   "value": 1564,
+   "quote": "Total 1,564",
+   "page": 235,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (Open pit and Underground incl. stockpile movement)",
+   "value": 31.48,
+   "quote": "Stockpile movement) 31.48",
+   "page": 235,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 23.42,
+   "quote": "Processing 23.42",
+   "page": 235,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administration",
+   "value": 6.39,
+   "quote": "General & Administration 6.39",
+   "page": 235,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Production Taxes",
+   "value": 1.01,
+   "quote": "Production Taxes 1.01",
+   "page": 235,
+   "l1": "royalties_taxes",
+   "l2": "taxes",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Other Operating Costs / Credits",
+   "value": 4.16,
+   "quote": "Other Operating Costs / Credits 4.16",
+   "page": 235,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Direct Operating Costs",
+   "value": 66.47,
+   "quote": "Total Direct Operating Costs 66.47",
+   "page": 235,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Freight & Refining Costs",
+   "value": 0.11,
+   "quote": "Freight & Refining Costs 0.11",
+   "page": 235,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalty",
+   "value": 1.85,
+   "quote": "Royalty 1.85",
+   "page": 235,
+   "l1": "royalties_taxes",
+   "l2": "royalties",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs (without by-product credits)",
+   "value": 68.41,
+   "quote": "Total Operating Costs (without by-product credits) 68.41",
+   "page": 235,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

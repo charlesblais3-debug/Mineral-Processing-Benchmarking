@@ -1,0 +1,118 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Prominent Hill",
+  "title": "Green Light for Prominent Hill Wira Shaft Mine Expansion (Study Update)",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2021-08-18",
+  "effective_date_quote": "18 AUGUST 2021",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Au"
+  ],
+  "country": "Australia",
+  "region": "South Australia",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "AUD",
+  "cost_base_year": 2021,
+  "effective_date_page": 1
+ },
+ "flowsheet": null,
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 6,
+   "unit": "Mt/a",
+   "quote": "will extend the mine life to 2036 at 6 million tonnes per annum",
+   "page": 1,
+   "statistic": "design",
+   "context": {
+    "phase": "Wira shaft from 2025"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 15,
+   "unit": "years",
+   "quote": "Life of Mine (LOM) Years 9 15",
+   "page": 2,
+   "statistic": "single",
+   "context": {
+    "scenario": "PHOX 2021"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Mining",
+   "value": 58,
+   "quote": "Mining 70 58",
+   "page": 14,
+   "currency": "AUD",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Shaft Sinking",
+   "value": 115,
+   "quote": "Shaft Sinking 80 115",
+   "page": 14,
+   "l1": "mining",
+   "l2": "ug_development",
+   "currency": "AUD",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Process Plant",
+   "value": 18,
+   "quote": "Process Plant 10 18",
+   "page": 14,
+   "l1": "process",
+   "l2": "general",
+   "currency": "AUD",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Infrastructure",
+   "value": 283,
+   "quote": "Infrastructure 210 283",
+   "page": 14,
+   "currency": "AUD",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Owner’s Costs",
+   "value": 57,
+   "quote": "Owner’s Costs 15 57",
+   "page": 14,
+   "currency": "AUD",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency",
+   "value": 66,
+   "quote": "Contingency 65 66",
+   "page": 14,
+   "currency": "AUD",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "PRE-PRODUCTION CAPITAL",
+   "value": 597,
+   "quote": "PRE-PRODUCTION CAPITAL 450 597",
+   "page": 14,
+   "is_total": true,
+   "review_note": "Expansion of an operating mine (Wira shaft), so recorded as growth; PHOX 2021 column (previous PHOX 2020 estimate was 450)",
+   "currency": "AUD",
+   "multiplier": "M"
+  }
+ ]
+}

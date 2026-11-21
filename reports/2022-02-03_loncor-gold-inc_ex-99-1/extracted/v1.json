@@ -1,0 +1,343 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Imbo",
+  "title": "NI 43-101 Preliminary Economic Assessment of the Adumbi Deposit in the Democratic Republic of the Congo",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2021-12-15",
+  "effective_date_page": 63,
+  "effective_date_quote": "The effective date of this report is December 15, 2021.",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Democratic Republic of the Congo",
+  "region": "Ituri / Haut-Uele",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2021
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "pebble_crush",
+   "gravity",
+   "ilr",
+   "cil",
+   "cyanide_detox",
+   "elution_ew"
+  ],
+  "page": 45,
+  "quote": "Two-stage SAG and ball mill combination, operating in closed circuit with the cyclone cluster to produce the required size Additional pebble crushing system to crush pebbles from the SAG mill when treating transition and sulphide ores, i.e. the SABC circuit Gravity concentration and removal of coarse gold from the milling circuit recirculating load and the treatment of gravity concentrate by intensive cyanidation and electrowinning to recover gold to bullion CIL circuit incorporating 1 pre-leach tank and 11 CIL tanks containing carbon for gold adsorption INCO air/SO 2 cyanide detoxification, arsenic precipitation and pumping of the detoxified tailings to the dam TSF and the return water pumping system 12 t acid wash, pressure Zadra elution circuit, electrowinning, carbon regeneration and gold smelting"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 5.0,
+   "unit": "Mt/a",
+   "quote": "Plant Throughput Mt/a 5.0 5.0 5.0",
+   "page": 46,
+   "statistic": "design",
+   "context": {
+    "phase": "design, Adumbi PEA"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 89.8,
+   "unit": "%",
+   "quote": "LOM Gold Recovery % 89.8 89.8 89.8 89.8",
+   "page": 54,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.17,
+   "unit": "g/t",
+   "quote": "LOM Feed Grade Processed g/t 2.17 2.17 2.17 2.17",
+   "page": 54,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 75,
+   "unit": "µm",
+   "quote": "Grind Size, P 80 µm 75 75 75",
+   "page": 46,
+   "statistic": "design"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 11.8,
+   "unit": "kWh/t",
+   "quote": "Bond Ball Work Index kWh/t 11.8 13.7 14.2",
+   "page": 39,
+   "statistic": "mean",
+   "context": {
+    "test": "Bond ball mill",
+    "ore_type": "Oxide"
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 13.7,
+   "unit": "kWh/t",
+   "quote": "Bond Ball Work Index kWh/t 11.8 13.7 14.2",
+   "page": 39,
+   "statistic": "mean",
+   "context": {
+    "test": "Bond ball mill",
+    "ore_type": "Transition"
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 14.2,
+   "unit": "kWh/t",
+   "quote": "Bond Ball Work Index kWh/t 11.8 13.7 14.2",
+   "page": 39,
+   "statistic": "mean",
+   "context": {
+    "test": "Bond ball mill",
+    "ore_type": "Fresh"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1600,
+   "unit": "USD/oz",
+   "quote": "Gold Price US$/oz 1,600",
+   "page": 53,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 600,
+   "unit": "MUSD",
+   "quote": "NPV (5 % Discount) US$ million 895 624 843 600",
+   "page": 54,
+   "context": {
+    "discount_rate_pct": 5,
+    "phase": "Diesel-only option (base case)"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 25.2,
+   "unit": "%",
+   "quote": "Internal Rate of Return (IRR) % 25.2 20.7 30.3 25.2",
+   "page": 54,
+   "context": {
+    "phase": "Diesel-only option"
+   }
+  },
+  {
+   "parameter": "payback_years",
+   "value": 4.06,
+   "unit": "years",
+   "quote": "Payback Period (from start of production) Years 4.16 4.98 3.16 4.06",
+   "page": 54,
+   "context": {
+    "phase": "Diesel-only option"
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 908,
+   "unit": "USD/oz",
+   "quote": "Total Cash Costs US$/oz 852 852 908 908",
+   "page": 54,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "phase": "Diesel-only option"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 1040,
+   "unit": "USD/oz",
+   "quote": "All-In Sustaining Costs (AISC) US$/oz 950 950 1,040 1,040",
+   "page": 54,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "phase": "Diesel-only option"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining Development Costs",
+   "value": 59986,
+   "quote": "Mining Development Costs 59,986 59,986",
+   "page": 52,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant",
+   "value": 171369,
+   "quote": "Process Plant 171,369 171,369",
+   "page": 52,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Power Plant",
+   "value": 14405,
+   "quote": "Power Plant 14,405 152,452",
+   "page": 52,
+   "l1": "onsite_infra",
+   "l2": "power",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TSF",
+   "value": 65880,
+   "quote": "TSF 65,880 65,880",
+   "page": 52,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure",
+   "value": 27461,
+   "quote": "Infrastructure 27,461 27,461",
+   "page": 52,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Access Road",
+   "value": 7800,
+   "quote": "Access Road 7,800 7,800",
+   "page": 52,
+   "l1": "offsite_infra",
+   "l2": "access",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Costs",
+   "value": 45110,
+   "quote": "Owner's Costs 45,110 45,110",
+   "page": 52,
+   "l1": "owners",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "INITIAL CAPITAL (diesel option)",
+   "value": 392010,
+   "quote": "INITIAL CAPITAL 392,010 530,058",
+   "page": 52,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Diesel-only power option (base case in sensitivity tables); HEP hybrid option is 530,058k; contingency and EPCM are included in the lines"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining capital (diesel-only option)",
+   "value": 410.55,
+   "quote": "Sustaining capital for the diesel-only option is estimated at US$410.55 million",
+   "page": 59,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 31.33,
+   "quote": "Mining 31.33 499.56 55.01",
+   "page": 53,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 17.95,
+   "quote": "Processing 17.95 286.21 31.52",
+   "page": 53,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TSF",
+   "value": 0.55,
+   "quote": "TSF 0.55 8.75 0.96",
+   "page": 53,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 3.4,
+   "quote": "G&A 3.40 54.19 5.97",
+   "page": 53,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Refining and Transport",
+   "value": 0.22,
+   "quote": "Refining and Transport 0.22 3.50 0.39",
+   "page": 53,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 3.51,
+   "quote": "Royalties 3.51 55.96 6.16",
+   "page": 53,
+   "l1": "royalties_taxes",
+   "l2": "royalties",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total (diesel option)",
+   "value": 56.95,
+   "quote": "Total 56.95 908.17 100",
+   "page": 53,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

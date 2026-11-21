@@ -1,0 +1,473 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Rocklands",
+  "title": "Rocklands Feasibility Study (Stage-1, 10-year mine plan)",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2016-03-03",
+  "effective_date_quote": "3rd March 2016",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Co",
+   "Au"
+  ],
+  "country": "Australia",
+  "region": "Queensland",
+  "mine_type": "open_pit",
+  "project_status": "construction",
+  "currency": "AUD",
+  "cost_base_year": 2016,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation",
+   "regrind"
+  ],
+  "quote": "Copper flotation, consisting of roughing, regrinding, cleaning, scavenging and re-cleaning",
+  "page": 19
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 2.74,
+   "unit": "Mt/a",
+   "quote": "Average LOM Mill feed Mtpa 2.74",
+   "page": 2,
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.71,
+   "unit": "%",
+   "quote": "Average LOM head Grade Cu % 0.71",
+   "page": 2,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 10,
+   "unit": "years",
+   "quote": "Mine Life Years 10",
+   "page": 2,
+   "statistic": "single"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2.63,
+   "unit": "USD/lb",
+   "quote": "Cu/lb US$ $2.19 $2.30 $2.46 $2.42 $2.52 $2.79 $2.84 $2.90 $2.95 $3.01 $2.63",
+   "page": 5,
+   "metal": "Cu",
+   "context": {
+    "period": "LOM weighted average"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 14.6,
+   "unit": "USD/lb",
+   "quote": "Co/lb US$ $11.90 $12.22 $14.05 $14.66 $14.71 $14.98 $15.27 $15.52 $15.79 $16.01 $14.60",
+   "page": 5,
+   "metal": "Co",
+   "context": {
+    "period": "LOM weighted average"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1054,
+   "unit": "USD/oz",
+   "quote": "Au/oz US$ $1,138 $1,138 $1,066 $1,058 $1,049 $1,041 $1,033 $1,024 $1,016 $1,008 $1,054",
+   "page": 5,
+   "metal": "Au",
+   "context": {
+    "period": "LOM weighted average"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.711,
+   "unit": "USD/AUD",
+   "quote": "LOM Exchange rate (average) AUD/USD 0.711",
+   "page": 2,
+   "context": {
+    "pair": "USD/AUD",
+    "period": "LOM average"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 405,
+   "unit": "MAUD",
+   "quote": "NPV after Tax @ 8 %*** A$M 405",
+   "page": 2,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 1.13,
+   "unit": "AUD/lb",
+   "quote": "C1 LOM Cash Costs Cu eq A$/lb of CuEq 1.13",
+   "page": 2,
+   "metal": "Cu",
+   "context": {
+    "basis": "CuEq"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Pre-Development Costs",
+   "value": 83764,
+   "quote": "(Including Exploration up to granting of Mining Leases) 83,764",
+   "page": 3,
+   "l1": "other",
+   "currency": "AUD",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant",
+   "value": 276901,
+   "quote": "Process Plant 276,901",
+   "page": 3,
+   "l1": "process",
+   "l2": "general",
+   "currency": "AUD",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Land & Buildings",
+   "value": 16962,
+   "quote": "Land & Buildings 16,962",
+   "page": 3,
+   "l1": "onsite_infra",
+   "l2": "buildings",
+   "currency": "AUD",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Other Plant & Equipment and Mining Assets",
+   "value": 46268,
+   "quote": "Other Plant & Equipment and Mining Assets 46,268",
+   "page": 3,
+   "l1": "mining",
+   "l2": "equipment",
+   "currency": "AUD",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Mine Development Expenditure",
+   "value": 149774,
+   "quote": "Total Mine Development Expenditure 149,774",
+   "page": 3,
+   "l1": "mining",
+   "l2": "pre_production",
+   "currency": "AUD",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Project Capital Costs to December 2015",
+   "value": 489905,
+   "quote": "Total Project Capital Costs to December 2015 489,905",
+   "page": 3,
+   "is_subtotal": true,
+   "currency": "AUD",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Estimated Capital and Operating Costs to surplus cash flow",
+   "value": 63726,
+   "quote": "Estimated Capital and Operating Costs to surplus cash flow 63,726",
+   "page": 3,
+   "l1": "other",
+   "currency": "AUD",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Estimated Costs (Commencement of Exploration to Completion of the Project)",
+   "value": 637396,
+   "quote": "637,396",
+   "page": 3,
+   "is_total": true,
+   "review_note": "Project ~90% complete at Dec 2015; spent-to-date plus remaining costs (which include working capital/operating costs); Table 1 gives Initial Capital Invested A$637.4M",
+   "currency": "AUD",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "LOM Sustaining Capital",
+   "value": 42.2,
+   "quote": "LOM Sustaining Capital A$M 42.2",
+   "page": 2,
+   "is_total": true,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Mining",
+   "value": 15.72,
+   "quote": "Total Mining 435,845 $3.06 $15.72",
+   "page": 5,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Grade Control and Assay",
+   "value": 0.76,
+   "quote": "Grade Control and Assay 21,054 $0.15 $0.76",
+   "page": 5,
+   "l1": "mining",
+   "part_of": "Total Mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Overheads/Administration (inc Survey)",
+   "value": 2.41,
+   "quote": "Mining Overheads/Administration (inc Survey) 66,781 $0.47 $2.41",
+   "page": 5,
+   "l1": "mining",
+   "part_of": "Total Mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Maintenance (mining)",
+   "value": 3.58,
+   "quote": "Maintenance 99,258 $0.70 $3.58",
+   "page": 5,
+   "l1": "mining",
+   "part_of": "Total Mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Dig and Load",
+   "value": 1.4,
+   "quote": "Dig and Load 38,706 $0.27 $1.40",
+   "page": 5,
+   "l1": "mining",
+   "part_of": "Total Mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Stockpile to ROM",
+   "value": 0.2,
+   "quote": "Stockpile to ROM 5,543 $0.04 $0.20",
+   "page": 5,
+   "l1": "mining",
+   "part_of": "Total Mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Drill and Blast",
+   "value": 3.57,
+   "quote": "Drill and Blast 99,040 $0.70 $3.57",
+   "page": 5,
+   "l1": "mining",
+   "part_of": "Total Mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Haulage",
+   "value": 3.8,
+   "quote": "Haulage 105,463 $0.74 $3.80",
+   "page": 5,
+   "l1": "mining",
+   "part_of": "Total Mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Processing",
+   "value": 13.3,
+   "quote": "Total Processing 368,888 $13.30",
+   "page": 5,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Power",
+   "value": 6.28,
+   "quote": "Power 174,076 $6.28",
+   "page": 5,
+   "l1": "processing",
+   "l2": "power",
+   "part_of": "Total Processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Op Labour",
+   "value": 3.25,
+   "quote": "Op Labour 90,056 $3.25",
+   "page": 5,
+   "l1": "processing",
+   "l2": "labour",
+   "part_of": "Total Processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Maintenance (Capital replacement)",
+   "value": 0.78,
+   "quote": "Maintenance (Capital replacement) 21,586 $0.78",
+   "page": 5,
+   "l1": "processing",
+   "l2": "maintenance",
+   "part_of": "Total Processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Maint Labour",
+   "value": 0.86,
+   "quote": "Maint Labour 23,750 $0.86",
+   "page": 5,
+   "l1": "processing",
+   "l2": "labour",
+   "part_of": "Total Processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Consumables",
+   "value": 2.04,
+   "quote": "Consumables 56,496 $2.04",
+   "page": 5,
+   "l1": "processing",
+   "l2": "maintenance",
+   "part_of": "Total Processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Lab Assays",
+   "value": 0.11,
+   "quote": "Lab Assays 2,924 $0.11",
+   "page": 5,
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Total Processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administration",
+   "value": 2.4,
+   "quote": "General & Administration 66,438 $2.40",
+   "page": 5,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transportation",
+   "value": 4.19,
+   "quote": "Transportation 116,305 $4.19",
+   "page": 5,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 2.89,
+   "quote": "Royalties 80,046 $2.89",
+   "page": 5,
+   "l1": "royalties_taxes",
+   "l2": "royalties",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TC/RC",
+   "value": 8.36,
+   "quote": "TC/RC 231,747 $8.36",
+   "page": 5,
+   "l1": "offsite",
+   "l2": "tc_rc",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 46.85,
+   "quote": "Total Operating Costs 1,299,268 $46.85",
+   "page": 5,
+   "is_total": true,
+   "review_note": "Stated total includes transport, royalties and TC/RC",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  }
+ ]
+}

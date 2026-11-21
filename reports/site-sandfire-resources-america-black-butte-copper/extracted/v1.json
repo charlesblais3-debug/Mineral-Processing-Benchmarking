@@ -1,0 +1,382 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Black Butte Copper",
+  "title": "Black Butte Copper Project Preliminary Feasibility Study Update (Johnny Lee and Lowry Deposits)",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2026-07-28",
+  "effective_date_quote": "July 28, 2026",
+  "primary_commodity": "Cu",
+  "by_products": [],
+  "country": "United States",
+  "region": "Montana",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2026,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation",
+   "regrind",
+   "conc_filter"
+  ],
+  "quote": "Crushing, Grinding to 38 µm P80, Rougher Flotation Circuit, Regrind of Rougher Concentrate to 10-15 µm P80, Three stage Cleaner Flotation Circuit and Filtering of the Cleaner",
+  "page": 58
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.2,
+   "unit": "Mt/a",
+   "quote": "process plant feed tonnage of 1.2 million tonnes per annum",
+   "page": 54,
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 38,
+   "unit": "um",
+   "quote": "Grinding to 38 µm P80",
+   "page": 58,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.6,
+   "unit": "%",
+   "quote": "Probable Mineral Reserves of 14.3 Mt averaging 2.6% Cu used in the financial model",
+   "page": 54,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 88,
+   "unit": "%",
+   "quote": "and 88% combined was used in the financial model",
+   "page": 54,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.7,
+   "unit": "USD/lb",
+   "quote": "Copper price of US$4.70/lb",
+   "page": 54,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 125.7,
+   "unit": "MUSD",
+   "quote": "post-tax NPV of $125.7 million using an 8% discount rate",
+   "page": 604,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 13.3,
+   "unit": "%",
+   "quote": "post-tax IRR of 13.3%",
+   "page": 55
+  },
+  {
+   "parameter": "payback_years",
+   "value": 4,
+   "unit": "years",
+   "quote": "paid back in approximately four years from process plant commissioning",
+   "page": 604,
+   "derived": true,
+   "context": {
+    "derived_note": "stated in words (four)"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 155,
+   "quote": "Mining US$155",
+   "page": 53,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process and Infrastructure",
+   "value": 293,
+   "quote": "Process and Infrastructure US$293",
+   "page": 53,
+   "l1": "process",
+   "l2": "general",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner Costs",
+   "value": 26,
+   "quote": "Owner Costs US$26",
+   "page": 53,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Project",
+   "value": 474,
+   "quote": "Total Project US$474",
+   "page": 53,
+   "is_total": true,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining capital",
+   "value": 180,
+   "quote": "Sustaining capital USD m 180",
+   "page": 603,
+   "is_total": true,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure",
+   "value": 35,
+   "quote": "Closure USD m 35",
+   "page": 603,
+   "is_total": true,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Costs – Mining Sub-Total",
+   "value": 63.51,
+   "quote": "Sub-Total 75.5 63.51",
+   "page": 582,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Variable Costs",
+   "value": 25.53,
+   "quote": "Variable Costs 30.4 25.53",
+   "page": 582,
+   "l1": "mining",
+   "part_of": "Operating Costs – Mining Sub-Total",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Equipment Fixed Costs",
+   "value": 6.42,
+   "quote": "Equipment Fixed Costs 7.6 6.42",
+   "page": 582,
+   "l1": "mining",
+   "part_of": "Operating Costs – Mining Sub-Total",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Labor Fixed Costs",
+   "value": 21.38,
+   "quote": "Labor Fixed Costs 25.4 21.38",
+   "page": 582,
+   "l1": "mining",
+   "part_of": "Operating Costs – Mining Sub-Total",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Fuel",
+   "value": 2.53,
+   "quote": "Fuel 3.0 2.53",
+   "page": 582,
+   "l1": "mining",
+   "part_of": "Operating Costs – Mining Sub-Total",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Power",
+   "value": 2.7,
+   "quote": "Power 3.2 2.70",
+   "page": 582,
+   "l1": "mining",
+   "part_of": "Operating Costs – Mining Sub-Total",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Other",
+   "value": 4.96,
+   "quote": "Other 5.9 4.96",
+   "page": 582,
+   "l1": "mining",
+   "part_of": "Operating Costs – Mining Sub-Total",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Salaries/Labor",
+   "value": 7.52,
+   "quote": "Salaries/Labor 8.9 7.52",
+   "page": 582,
+   "l1": "processing",
+   "l2": "labour",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Power",
+   "value": 5.21,
+   "quote": "Power 6.2 5.21",
+   "page": 582,
+   "l1": "processing",
+   "l2": "power",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Reagents",
+   "value": 4.42,
+   "quote": "Reagents 5.3 4.42",
+   "page": 582,
+   "l1": "processing",
+   "l2": "reagents",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Grinding Media",
+   "value": 4.05,
+   "quote": "Grinding Media 4.8 4.05",
+   "page": 582,
+   "l1": "processing",
+   "l2": "media_liners",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Paste Consumables",
+   "value": 1.69,
+   "quote": "Paste Consumables 2.0 1.69",
+   "page": 582,
+   "l1": "processing",
+   "l2": "maintenance",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Other Consumables",
+   "value": 0.98,
+   "quote": "Other Consumables 1.2 0.98",
+   "page": 582,
+   "l1": "processing",
+   "l2": "maintenance",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Maintenance",
+   "value": 3.64,
+   "quote": "Maintenance 4.3 3.64",
+   "page": 582,
+   "l1": "processing",
+   "l2": "maintenance",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing General",
+   "value": 1.44,
+   "quote": "General 1.7 1.44",
+   "page": 582,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Laboratory",
+   "value": 0.6,
+   "quote": "Laboratory 0.7 0.60",
+   "page": 582,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 7.9,
+   "quote": "G&A 9.4 7.90",
+   "page": 582,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TOTAL",
+   "value": 100.41,
+   "quote": "TOTAL 119.4 100.41",
+   "page": 582,
+   "is_total": true,
+   "review_note": "Excludes concentrate transport. Stated sub-totals (63.51 + 37.45) sum to 100.96, slightly above the stated 100.41",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  }
+ ]
+}

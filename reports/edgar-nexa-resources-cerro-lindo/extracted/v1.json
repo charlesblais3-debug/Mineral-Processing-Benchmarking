@@ -1,0 +1,397 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Cerro Lindo",
+  "title": "Technical Report Summary on the Cerro Lindo Mine, Department of Ica, Peru",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2020-12-31",
+  "effective_date_quote": "Effective Date – December 31, 2020",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Zn",
+   "Pb",
+   "Ag"
+  ],
+  "country": "Peru",
+  "region": "Ica",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2020,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "secondary_crush",
+   "tertiary_crush",
+   "ball_mill",
+   "flotation",
+   "conc_thickener",
+   "conc_filter"
+  ],
+  "quote": "Crushing is carried out in three stages with the first stage occurring underground, where a primary jaw crusher",
+  "page": 3
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 20600,
+   "unit": "t/d",
+   "quote": "production rate of 20,600 tpd according to the current mine plan",
+   "page": 3,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.61,
+   "unit": "%",
+   "quote": "Cu grade: 0.61%",
+   "page": 3,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.44,
+   "unit": "%",
+   "quote": "Zn grade: 1.44%",
+   "page": 3,
+   "metal": "Zn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.2,
+   "unit": "%",
+   "quote": "Pb grade: 0.20%",
+   "page": 3,
+   "metal": "Pb",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 21.2,
+   "unit": "g/t",
+   "quote": "Ag grade: 21.2 g/t",
+   "page": 3,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 86.9,
+   "unit": "%",
+   "quote": "Cu recovery 86.9%",
+   "page": 3,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 88.3,
+   "unit": "%",
+   "quote": "Zn recovery 88.3%",
+   "page": 3,
+   "metal": "Zn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 70.0,
+   "unit": "%",
+   "quote": "Pb recovery 70.0%",
+   "page": 3,
+   "metal": "Pb",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 39.9,
+   "unit": "%",
+   "quote": "Ag in Cu recovery 39.9%",
+   "page": 3,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Cu concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 6.0,
+   "unit": "%",
+   "quote": "Ag in Zn recovery 6.0%",
+   "page": 3,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Zn concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 28.9,
+   "unit": "%",
+   "quote": "Ag in Pb recovery 28.9%",
+   "page": 3,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Pb concentrate"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 17.05,
+   "unit": "USD/oz",
+   "quote": "LOM average - Ag US$/oz 17.05",
+   "page": 3,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 6458,
+   "unit": "USD/t",
+   "quote": "LOM average - Cu US$/tonne 6,458",
+   "page": 3,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1987,
+   "unit": "USD/t",
+   "quote": "LOM average - Pb US$/tonne 1,987",
+   "page": 3,
+   "metal": "Pb"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2487,
+   "unit": "USD/t",
+   "quote": "LOM average - Zn US$/tonne 2,487",
+   "page": 3,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 304,
+   "unit": "MUSD",
+   "quote": "the after-tax NPV at a 9% discount is US$304 million",
+   "page": 3,
+   "context": {
+    "discount_rate_pct": 9
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 11.6,
+   "unit": "kWh/t",
+   "quote": "Average 0.237 11.6",
+   "page": 3,
+   "statistic": "mean",
+   "context": {
+    "test": "Bond ball mill work index",
+    "n_samples": 42,
+    "lab": "Certimin Lima (Transmin 2019 geometallurgical samples)"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Development",
+   "value": 66275,
+   "quote": "Mine Development 66,275",
+   "page": 3,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "ug_development"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Equipment Replacement",
+   "value": 32410,
+   "quote": "Equipment Replacement 32,410",
+   "page": 3,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "equipment"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Other Sustaining",
+   "value": 37547,
+   "quote": "Other Sustaining 37,547",
+   "page": 3,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings / Dumps",
+   "value": 9246,
+   "quote": "Tailings / Dumps 9,246",
+   "page": 3,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "tailings_water",
+   "l2": "tailings"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Modernization",
+   "value": 9364,
+   "quote": "Modernization 9,364",
+   "page": 3,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sub-Total sustaining",
+   "value": 154842,
+   "quote": "Sub-Total 154,842",
+   "page": 3,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure",
+   "value": 57157,
+   "quote": "Closure 57,157",
+   "page": 3,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "UG Mining",
+   "value": 791,
+   "quote": "UG Mining 791 88 15.18",
+   "page": 3,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine Development",
+   "value": 231,
+   "quote": "Mine Development 231 26 4.44",
+   "page": 3,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 623,
+   "quote": "Processing 623 69 11.95",
+   "page": 3,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 157,
+   "quote": "G&A 157 17 3.01",
+   "page": 3,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 1802,
+   "quote": "Total 1,802 200 34.58",
+   "page": 3,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "UG Mining",
+   "value": 15.18,
+   "quote": "Underground Mining: US$15.18/t mined",
+   "page": 3,
+   "basis_unit": "per_t_mined",
+   "l1": "mining",
+   "multiplier": "",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine Development",
+   "value": 4.44,
+   "quote": "Mine Development: US$4.44/t mined",
+   "page": 3,
+   "basis_unit": "per_t_mined",
+   "l1": "mining",
+   "multiplier": "",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 11.95,
+   "quote": "Processing: US$11.95/t milled",
+   "page": 3,
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 3.01,
+   "quote": "G&A: US$3.01/t milled",
+   "page": 3,
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "multiplier": "",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total unit operating costs",
+   "value": 34.58,
+   "quote": "Total unit operating costs of US$34.58/t milled",
+   "page": 3,
+   "basis_unit": "per_t_milled",
+   "is_total": true,
+   "partial_breakdown": true,
+   "review_note": "Mining lines are per t mined, processing and G&A per t milled; report totals them as 34.58 US$/t milled",
+   "multiplier": "",
+   "currency": "USD"
+  }
+ ]
+}

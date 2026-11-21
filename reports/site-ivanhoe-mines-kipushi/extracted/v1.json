@@ -1,0 +1,469 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Kipushi",
+  "title": "Kipushi 2022 Feasibility Study",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2022-02-14",
+  "effective_date_quote": "Effective Date of Technical Report: 14 February 2022",
+  "primary_commodity": "Zn",
+  "by_products": [],
+  "country": "Democratic Republic of the Congo",
+  "region": "Haut-Katanga",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 3
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ball_mill",
+   "flotation"
+  ],
+  "quote": "ball mill grinding circuit, sulfide flotation",
+  "page": 49
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 0.8,
+   "unit": "Mt/a",
+   "quote": "The mine production is expected to be 0.8 Mtpa",
+   "page": 30,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 31.85,
+   "unit": "%",
+   "quote": "Zinc Feed grade % 31.85 36.43 31.85",
+   "page": 59,
+   "metal": "Zn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 95.63,
+   "unit": "%",
+   "quote": "Zinc Concentrate Recovery % 95.63 95.87 95.63",
+   "page": 59,
+   "metal": "Zn",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Zn concentrate"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 106,
+   "unit": "µm",
+   "quote": "The milling circuit is designed to achieve a P80 of 106 µm",
+   "page": 51,
+   "statistic": "design"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 8.02,
+   "unit": "kWh/t",
+   "quote": "an average value of 8.02 kWh/t",
+   "page": 38,
+   "statistic": "mean",
+   "context": {
+    "test": "Bond ball mill (standard)"
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 8.73,
+   "unit": "kWh/t",
+   "quote": "The 75th percentile value for the Bond ball work index was 8.73 kWh/t",
+   "page": 38,
+   "statistic": "p75",
+   "context": {
+    "test": "Bond ball mill (standard)"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.2,
+   "unit": "USD/lb",
+   "quote": "Zinc Price $/lb 1.20",
+   "page": 62,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 941,
+   "unit": "MUSD",
+   "quote": "After-tax NPV at an 8% real discount rate is $941M",
+   "page": 61,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 41,
+   "unit": "%",
+   "quote": "After-tax internal rate of return (IRR) is 41%",
+   "page": 61
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.33,
+   "unit": "years",
+   "quote": "After-tax project payback period is 2.33 years",
+   "page": 61
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 0.72,
+   "unit": "USD/lb",
+   "quote": "Total Cash Costs 0.70 0.72",
+   "page": 65,
+   "metal": "Zn",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable Zn, LOM average, incl. royalties"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Underground Mining",
+   "value": 154,
+   "quote": "Underground Mining 154 118 272",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "ug_development"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Capitalised Mining Operating Costs",
+   "value": 17,
+   "quote": "Capitalised Mining Operating Costs 17",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "pre_production"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process and Infrastructure",
+   "value": 82,
+   "quote": "Process and Infrastructure 82 36 117",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Road Rehabilitation",
+   "value": 1,
+   "quote": "Road Rehabilitation 1 5 6",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "offsite_infra",
+   "l2": "access"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings Storage Facility",
+   "value": 7,
+   "quote": "Tailings Storage Facility 7 9 15",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "tailings_water",
+   "l2": "tailings"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Capitalised Processing",
+   "value": 5,
+   "quote": "Capitalised Processing 5",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM",
+   "value": 13,
+   "quote": "EPCM 13",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects",
+   "l2": "epcm"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Owners Costs",
+   "value": 47,
+   "quote": "Total Owners Costs 47",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "owners"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Capitalised General and Administration",
+   "value": 9,
+   "quote": "Capitalised General and Administration 9",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "owners"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Customs Duties",
+   "value": 2,
+   "quote": "Customs Duties 2 3 6",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "VAT",
+   "value": 21,
+   "quote": "VAT 21 -37 -16",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 24,
+   "quote": "Contingency 24",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Capital Cost After Contingency",
+   "value": 382,
+   "quote": "Capital Cost After Contingency 382 159 540",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true,
+   "review_note": "Pre-production column of Table 1.13; the table's 'before contingency' row is garbled in the parse (57 / 159 / 516)"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Mining (production period)",
+   "value": 118,
+   "quote": "Underground Mining 154 118 272",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "ug_development"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process and Infrastructure (production period)",
+   "value": 36,
+   "quote": "Process and Infrastructure 82 36 117",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Road Rehabilitation (production period)",
+   "value": 5,
+   "quote": "Road Rehabilitation 1 5 6",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "offsite_infra",
+   "l2": "access"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings Storage Facility (production period)",
+   "value": 9,
+   "quote": "Tailings Storage Facility 7 9 15",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "tailings_water",
+   "l2": "tailings"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Customs Duties (production period)",
+   "value": 3,
+   "quote": "Customs Duties 2 3 6",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "VAT (production period)",
+   "value": -37,
+   "quote": "VAT 21 -37 -16",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Capital Cost After Contingency (production period)",
+   "value": 159,
+   "quote": "Capital Cost After Contingency 382 159 540",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true,
+   "partial_breakdown": true,
+   "review_note": "Production-period column; the 159 total includes closure of 25 (listed separately under closure) and nets VAT of -37"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure",
+   "value": 22,
+   "quote": "Closure – 22 22",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "TSF Closure and Rehabilitation",
+   "value": 3,
+   "quote": "TSF Closure and Rehabilitation – 3 3",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure subtotal",
+   "value": 25,
+   "quote": "Subtotal – 25 25",
+   "page": 64,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Mining",
+   "value": 59,
+   "quote": "Total Mining 634 61 59",
+   "page": 65,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Zn",
+   "value": 23,
+   "quote": "Processing Zn 248 23 23",
+   "page": 65,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administration",
+   "value": 19,
+   "quote": "General and Administration 201 20 19",
+   "page": 65,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Tailings Storage Facility",
+   "value": 1,
+   "quote": "Tailings Storage Facility 9 1 1",
+   "page": 65,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Customs Duties",
+   "value": 2,
+   "quote": "Customs Duties 19 2 2",
+   "page": 65,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total site operating costs",
+   "value": 103,
+   "quote": "Total 1,111 107 103",
+   "page": 65,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "is_total": true
+  }
+ ]
+}

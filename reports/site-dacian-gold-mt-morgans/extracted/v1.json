@@ -1,0 +1,310 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Mt Morgans",
+  "title": "Mt Morgans Gold Project Feasibility Study (ASX announcement)",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2016-11-21",
+  "effective_date_quote": "21 November 2016",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2016,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "gravity",
+   "cil"
+  ],
+  "quote": "crushing circuit (SABC) with gravity and carbon-in-leach (CIL) gold recovery has been found to be the optimal treatment process",
+  "page": 46
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 2.5,
+   "unit": "Mtpa",
+   "quote": "A design and costing for a process plant of this configuration with a throughput rate of 2.5 Mtpa",
+   "page": 46,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.0,
+   "unit": "g/t",
+   "quote": "initial Ore Reserve of 18.6Mt @ 2.0 g/t Au for 1.2Moz",
+   "page": 2,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "note": "Ore Reserve grade, open pit and underground combined"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 106,
+   "unit": "um",
+   "quote": "the milled product from the comminution circuit is designed to be P80 passing 106 microns",
+   "page": 46,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1600,
+   "unit": "AUD/oz",
+   "quote": "The gold price used in the Feasibility Study is A$1,600/oz",
+   "page": 6,
+   "metal": "Au"
+  },
+  {
+   "parameter": "aisc",
+   "value": 1039,
+   "unit": "AUD/oz",
+   "quote": "AISC of A$1,039/oz (US$779/oz)",
+   "page": 2,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.75,
+   "unit": "USD/AUD",
+   "quote": "a $0.75 exchange rate has been assumed",
+   "page": 6,
+   "context": {
+    "pair": "USD per AUD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Crushing & Ore Storage",
+   "value": 13.2,
+   "quote": "Crushing & Ore Storage $13.2",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Grinding & Gravity",
+   "value": 24.1,
+   "quote": "Grinding & Gravity $24.1",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Leaching & Adsorption",
+   "value": 12.4,
+   "quote": "Leaching & Adsorption $12.4",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Goldroom & Reagents",
+   "value": 4.9,
+   "quote": "Goldroom & Reagents $4.9",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings disposal & storage",
+   "value": 7.2,
+   "quote": "Tailings disposal & storage $7.2",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Plant power reticulation",
+   "value": 13.7,
+   "quote": "Plant power reticulation $13.7",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Plant piping & water services",
+   "value": 11.7,
+   "quote": "Plant piping & water services $11.7",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Plant building & laboratory",
+   "value": 3.3,
+   "quote": "Plant building & laboratory $3.3",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Engineering & Construction costs",
+   "value": 34.0,
+   "quote": "Engineering & Construction costs $34.0",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Fuel Storage & Distribution",
+   "value": 2.0,
+   "quote": "Fuel Storage & Distribution $2.0",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mobile equipment",
+   "value": 4.3,
+   "quote": "Mobile equipment $4.3",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "First Fill & Spares",
+   "value": 3.4,
+   "quote": "First Fill & Spares $3.4",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal (Processing Plant)",
+   "value": 134.2,
+   "quote": "Subtotal $134.2",
+   "page": 55,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Accommodation village",
+   "value": 20.8,
+   "quote": "Accommodation village $20.8",
+   "page": 55,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine service areas",
+   "value": 7.3,
+   "quote": "Mine service areas $7.3",
+   "page": 55,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Power distribution",
+   "value": 1.5,
+   "quote": "Power distribution $1.5",
+   "page": 55,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Communications",
+   "value": 4.4,
+   "quote": "Communications $4.4",
+   "page": 55,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Earthworks, roads, fencing",
+   "value": 4.0,
+   "quote": "Earthworks, roads, fencing $4.0",
+   "page": 55,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal (Site Infrastructure)",
+   "value": 38.0,
+   "quote": "Subtotal $38.0",
+   "page": 55,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total",
+   "value": 172.3,
+   "quote": "Total $172.3",
+   "page": 55,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine-establishment capital costs",
+   "value": 48,
+   "quote": "Mine-establishment capital costs of A$48M",
+   "page": 2,
+   "l1": "mining",
+   "outside_total": true,
+   "review_note": "Stated separately from the A$172M infrastructure capital (Beresford, Allanson UG and Jupiter OP)",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  }
+ ]
+}

@@ -1,0 +1,477 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Chinchillas",
+  "title": "Pre-feasibility Study of the Chinchillas Silver-Lead-Zinc Project",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2016-12-31",
+  "effective_date_quote": "Effective Date: December 31, 2016",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Pb",
+   "Zn"
+  ],
+  "country": "Argentina",
+  "region": "Jujuy",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2017,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation"
+  ],
+  "quote": "a two-product sequential flotation process is suitable for Chinchillas material",
+  "page": 25
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 4000,
+   "unit": "t/d",
+   "quote": "The Chinchillas material will be processed at a rate of up to 4,000 tpd through the existing Pirquitas Operation process plant.",
+   "page": 172,
+   "statistic": "design",
+   "context": {
+    "phase": "existing Pirquitas plant"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 154,
+   "unit": "g/t",
+   "quote": "Proven and Probable 11.71 154 1.20 0.49",
+   "page": 25,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "note": "reserve grade"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.2,
+   "unit": "%",
+   "quote": "Proven and Probable 11.71 154 1.20 0.49",
+   "page": 25,
+   "metal": "Pb",
+   "statistic": "lom_average",
+   "context": {
+    "note": "reserve grade"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.49,
+   "unit": "%",
+   "quote": "Proven and Probable 11.71 154 1.20 0.49",
+   "page": 25,
+   "metal": "Zn",
+   "statistic": "lom_average",
+   "context": {
+    "note": "reserve grade"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 85,
+   "unit": "%",
+   "quote": "93% to 97% for lead and 85% for zinc",
+   "page": 25,
+   "metal": "Zn",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Zn concentrate"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 19.5,
+   "unit": "USD/oz",
+   "quote": "$19.50/oz silver",
+   "page": 27,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 0.95,
+   "unit": "USD/lb",
+   "quote": "$0.95/lb lead",
+   "page": 27,
+   "metal": "Pb"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.0,
+   "unit": "USD/lb",
+   "quote": "and $1.00/lb zinc. The economic results",
+   "page": 27,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 178.0,
+   "unit": "MUSD",
+   "quote": "post-tax net present value (“NPV”) of $178.0 million at a 5% discount rate",
+   "page": 27,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 29.1,
+   "unit": "%",
+   "quote": "internal rate of return (“IRR”) of 29.1%",
+   "page": 27
+  },
+  {
+   "parameter": "payback_years",
+   "value": 3.5,
+   "unit": "years",
+   "quote": "a 3.5 year payback",
+   "page": 27
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 7.4,
+   "unit": "USD/oz",
+   "quote": "total $7.40 per payable ounce of silver sold net of by-product revenues",
+   "page": 27,
+   "metal": "Ag",
+   "context": {
+    "basis": "net of by-product revenue"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 9.75,
+   "unit": "USD/oz",
+   "quote": "total $9.75 per payable ounce of silver sold net of by-product revenues",
+   "page": 27,
+   "metal": "Ag",
+   "context": {
+    "basis": "net of by-product revenue"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Road modifications and improvements",
+   "value": 2888.8,
+   "quote": "Road modifications and improvements 2,888.8 0.0 2,888.8",
+   "page": 210,
+   "l1": "offsite_infra",
+   "l2": "access",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Satellite pit feeding the existing Pirquitas plant; new-mine capital treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Site construction and infrastructures",
+   "value": 9363.0,
+   "quote": "Site construction and infrastructures 9,363.0 0.0 9,363.0",
+   "page": 210,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Satellite pit feeding the existing Pirquitas plant; new-mine capital treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Mining production equipment",
+   "value": 7790.7,
+   "quote": "Mining production equipment 7,790.7 22,647.3 30,438.0",
+   "page": 210,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Satellite pit feeding the existing Pirquitas plant; new-mine capital treated as growth"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining production equipment",
+   "value": 22647.3,
+   "quote": "Mining production equipment 7,790.7 22,647.3 30,438.0",
+   "page": 210,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Satellite pit feeding the existing Pirquitas plant; new-mine capital treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Mining support equipment",
+   "value": 3192.4,
+   "quote": "Mining support equipment 3,192.4 3,473.7 6,666.1",
+   "page": 210,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Satellite pit feeding the existing Pirquitas plant; new-mine capital treated as growth"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining support equipment",
+   "value": 3473.7,
+   "quote": "Mining support equipment 3,192.4 3,473.7 6,666.1",
+   "page": 210,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Satellite pit feeding the existing Pirquitas plant; new-mine capital treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Freight, commissioning and spares",
+   "value": 973.8,
+   "quote": "Freight, commissioning and spares 973.8 2,608.4 3,582.2",
+   "page": 210,
+   "l1": "indirects",
+   "l2": "first_fills_spares",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Satellite pit feeding the existing Pirquitas plant; new-mine capital treated as growth"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Freight, commissioning and spares",
+   "value": 2608.4,
+   "quote": "Freight, commissioning and spares 973.8 2,608.4 3,582.2",
+   "page": 210,
+   "l1": "indirects",
+   "l2": "first_fills_spares",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Satellite pit feeding the existing Pirquitas plant; new-mine capital treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Pre stripping, road pioneering",
+   "value": 11442.8,
+   "quote": "Pre stripping, road pioneering 11,442.8 0.0 11,442.8",
+   "page": 210,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Satellite pit feeding the existing Pirquitas plant; new-mine capital treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Pit dewatering and water diversion systems",
+   "value": 2035.4,
+   "quote": "Pit dewatering and water diversion systems 2,035.4 1,468.7 3,504.1",
+   "page": 210,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Satellite pit feeding the existing Pirquitas plant; new-mine capital treated as growth"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Pit dewatering and water diversion systems",
+   "value": 1468.7,
+   "quote": "Pit dewatering and water diversion systems 2,035.4 1,468.7 3,504.1",
+   "page": 210,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Satellite pit feeding the existing Pirquitas plant; new-mine capital treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Processing plant improvements",
+   "value": 4424.0,
+   "quote": "Processing plant improvements 4,424.0 0.0 4,424.0",
+   "page": 210,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Satellite pit feeding the existing Pirquitas plant; new-mine capital treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Tailings facility construction",
+   "value": 11978.0,
+   "quote": "Tailings facility construction 11,978.0 0.0 11,978.0",
+   "page": 210,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Satellite pit feeding the existing Pirquitas plant; new-mine capital treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Engineering and procurement",
+   "value": 943.6,
+   "quote": "Engineering and procurement 943.6 0.0 943.6",
+   "page": 210,
+   "l1": "indirects",
+   "l2": "epcm",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Satellite pit feeding the existing Pirquitas plant; new-mine capital treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency (average 29%)",
+   "value": 16217.0,
+   "quote": "Contingency (average 29%) 16,217.0 8,704.1 24,921.1",
+   "page": 210,
+   "l1": "contingency",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Satellite pit feeding the existing Pirquitas plant; new-mine capital treated as growth"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency (average 29%)",
+   "value": 8704.1,
+   "quote": "Contingency (average 29%) 16,217.0 8,704.1 24,921.1",
+   "page": 210,
+   "l1": "contingency",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Satellite pit feeding the existing Pirquitas plant; new-mine capital treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Owner’s cost",
+   "value": 9971.7,
+   "quote": "Owner’s cost 9,971.7 0.0 9,971.7",
+   "page": 210,
+   "l1": "owners",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Satellite pit feeding the existing Pirquitas plant; new-mine capital treated as growth"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Other sustaining capital cost",
+   "value": 5250.0,
+   "quote": "Other sustaining capital cost 0.0 5,250.0 5,250.0",
+   "page": 210,
+   "l1": "other",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Satellite pit feeding the existing Pirquitas plant; new-mine capital treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total capital",
+   "value": 81221.2,
+   "quote": "Total capital 81,221.2 44,152.2 125,373.4",
+   "page": 210,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Satellite pit feeding the existing Pirquitas plant; new-mine capital treated as growth"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total capital",
+   "value": 44152.2,
+   "quote": "Total capital 81,221.2 44,152.2 125,373.4",
+   "page": 210,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Satellite pit feeding the existing Pirquitas plant; new-mine capital treated as growth"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure costs",
+   "value": 3.6,
+   "quote": "Closure costs are estimated at $3.6 million",
+   "page": 26,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (ore and waste)",
+   "value": 2.88,
+   "quote": "Mining (ore and waste) $/t mined 2.88",
+   "page": 26,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_mined"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (ore and waste)",
+   "value": 15.34,
+   "quote": "$/t milled 15.34",
+   "page": 26,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 14.72,
+   "quote": "Processing (including $0.07/t in incremental power) $/t milled 14.72",
+   "page": 26,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administrative",
+   "value": 7.0,
+   "quote": "General and Administrative LOM $/t milled 7.00",
+   "page": 26,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Ore Transport to Pirquitas",
+   "value": 7.86,
+   "quote": "Ore Transport to Pirquitas $/t milled 7.86",
+   "page": 26,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Tailings Management",
+   "value": 0.43,
+   "quote": "Tailings Management $/t milled 0.43",
+   "page": 26,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 45.34,
+   "quote": "Total Operating Costs $/t milled 45.34",
+   "page": 26,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

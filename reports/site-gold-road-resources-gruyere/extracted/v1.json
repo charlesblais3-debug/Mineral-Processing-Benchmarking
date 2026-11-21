@@ -1,0 +1,384 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Gruyere",
+  "title": "Gruyere Feasibility Study (ASX announcement)",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2016-10-19",
+  "effective_date_quote": "19 October 2016",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2016,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_gyratory",
+   "sag_mill",
+   "ball_mill",
+   "gravity",
+   "cil",
+   "elution_ew"
+  ],
+  "quote": "Primary crushing by a gyratory crusher to product size P80 of 135 millimetres",
+  "page": 23
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 7.5,
+   "unit": "Mtpa",
+   "quote": "7.5 Mtpa of fresh ore, 8.0 Mtpa of transitional ore",
+   "page": 21,
+   "statistic": "design",
+   "context": {
+    "note": "fresh ore; up to 8.8 Mtpa oxide"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.2,
+   "unit": "g/t",
+   "quote": "nominal head grade of 1.20 g/t Au",
+   "page": 21,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 91,
+   "unit": "%",
+   "quote": "is estimated to average approximately 91% over the LOM",
+   "page": 21,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 125,
+   "unit": "um",
+   "quote": "Grinding in a SABC to an average product size P80 of 125 µm",
+   "page": 23,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1500,
+   "unit": "AUD/oz",
+   "quote": "Reference Gold Price A$/oz 1,500",
+   "page": 16,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 305,
+   "unit": "MAUD",
+   "quote": "NPV8% (Post-Tax)1 $M 305",
+   "page": 2,
+   "currency": "AUD",
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 19.5,
+   "unit": "%",
+   "quote": "IRR (Post-Tax) % 19.5",
+   "page": 2
+  },
+  {
+   "parameter": "payback_years",
+   "value": 4,
+   "unit": "years",
+   "quote": "Total Project Payback Months 48",
+   "page": 2,
+   "derived": true,
+   "context": {
+    "derived_note": "48 months stated; converted to years"
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 858,
+   "unit": "AUD/oz",
+   "quote": "C1 Cash Costs2 $/oz 858",
+   "page": 2,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "aisc",
+   "value": 945,
+   "unit": "AUD/oz",
+   "quote": "AISC5 $/oz 945",
+   "page": 2,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.73,
+   "unit": "USD/AUD",
+   "quote": "A$:US$ exchange rate A$1:US$0.73",
+   "page": 1,
+   "context": {
+    "pair": "USD per AUD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant & Infrastructure and TSF",
+   "value": 178,
+   "quote": "Process Plant & Infrastructure and TSF 178 130 186",
+   "page": 29,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure and Utilities – Site General",
+   "value": 79,
+   "quote": "Infrastructure and Utilities – Site General 79 58 59",
+   "page": 29,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine Development",
+   "value": 36,
+   "quote": "Mine Development 36 26 33",
+   "page": 29,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Power Supply and Distribution",
+   "value": 20,
+   "quote": "Power Supply and Distribution 20 15 19",
+   "page": 29,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site Development and Site Drainage",
+   "value": 8,
+   "quote": "Site Development and Site Drainage 8 6 6",
+   "page": 29,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal Direct",
+   "value": 321,
+   "quote": "Subtotal Direct 321 235 303",
+   "page": 29,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Engineering and Contractors (Indirect)",
+   "value": 86,
+   "quote": "Engineering and Contractors (Indirect) 86 63 81",
+   "page": 29,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Owner's Team& Pre-Production Operations",
+   "value": 50,
+   "quote": "Project Owner's Team& Pre-Production Operations 50 37 35",
+   "page": 29,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Capital, Operating and Commissioning Spares",
+   "value": 7,
+   "quote": "Capital, Operating and Commissioning Spares 7 5 4",
+   "page": 29,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal Indirect",
+   "value": 143,
+   "quote": "Subtotal Indirect 143 104 120",
+   "page": 29,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 43,
+   "quote": "Contingency 43 31 35",
+   "page": 29,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total (Real) Capital Cost",
+   "value": 507,
+   "quote": "Total (Real) Capital Cost 507 370 456",
+   "page": 29,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Development (sustaining)",
+   "value": 31,
+   "quote": "Mine Development 31 80 -49",
+   "page": 31,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Processing and Infrastructure (sustaining)",
+   "value": 16,
+   "quote": "Processing and Infrastructure 16 30 -14",
+   "page": 31,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TSF (sustaining)",
+   "value": 23,
+   "quote": "TSF 23 18 5",
+   "page": 31,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency (sustaining)",
+   "value": 7,
+   "quote": "Contingency 7 13 -6",
+   "page": 31,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total sustaining capital",
+   "value": 77,
+   "quote": "Total 77 141 -64",
+   "page": 31,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Mine site closure costs",
+   "value": 54,
+   "quote": "Excludes mine site closure costs of $54 million",
+   "page": 2,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 1229,
+   "quote": "Mining 1,229 383 44.1",
+   "page": 32,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 1433,
+   "quote": "Processing 1,433 446 51.4",
+   "page": 32,
+   "l1": "processing",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transport and Refining",
+   "value": 5,
+   "quote": "Transport and Refining 5 2 0.2",
+   "page": 32,
+   "l1": "offsite",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administration",
+   "value": 121,
+   "quote": "General and Administration 121* 38 4.3",
+   "page": 32,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 2788,
+   "quote": "Total Operating Costs 2,788 868 100.0",
+   "page": 32,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  }
+ ]
+}

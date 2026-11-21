@@ -1,0 +1,221 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Empire State Mines",
+  "title": "Empire State Mines 2025 NI 43-101 Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2025-12-01",
+  "effective_date_quote": "This technical report is effective as of the 1 st day of December 2025",
+  "primary_commodity": "Zn",
+  "by_products": [],
+  "country": "USA",
+  "region": "New York",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation"
+  ],
+  "quote": "The concentrator flowsheet includes crushing, grinding, sequential lead and zinc flotation circuits, concentrate dewatering circuits, and loadout facilities.",
+  "page": 35
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 5000,
+   "unit": "st/d",
+   "quote": "the concentrator’s design capacity of 5,000 tons per day",
+   "page": 35,
+   "statistic": "design",
+   "context": {
+    "note": "short tons; mill runs below design (one shift, 4 days/week)"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 8.7,
+   "unit": "%",
+   "quote": "2024 410,869 8.7 96.3 60.0 57,334",
+   "page": 102,
+   "metal": "Zn",
+   "statistic": "mean",
+   "basis": "actual",
+   "context": {
+    "note": "2024 mill actual"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 96.3,
+   "unit": "%",
+   "quote": "2024 410,869 8.7 96.3 60.0 57,334",
+   "page": 102,
+   "metal": "Zn",
+   "statistic": "mean",
+   "basis": "actual",
+   "context": {
+    "to_product": "Zn concentrate",
+    "note": "2024 mill actual"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 60.0,
+   "unit": "%",
+   "quote": "2024 410,869 8.7 96.3 60.0 57,334",
+   "page": 102,
+   "metal": "Zn",
+   "statistic": "mean",
+   "basis": "actual",
+   "context": {
+    "concentrate": "Zn concentrate"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "#4 Infrastructure & Process Capital",
+   "value": 5.4,
+   "quote": "#4 Infrastructure & Process Capital 5.4",
+   "page": 43,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "#4 Mining Capital Equipment",
+   "value": 8.0,
+   "quote": "#4 Mining Capital Equipment 8.0",
+   "page": 43,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "#4 Mining Capital Development",
+   "value": 9.6,
+   "quote": "#4 Mining Capital Development 9.6",
+   "page": 43,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "#4 Mine capital",
+   "value": 23,
+   "quote": "Capital costs for the #4 Mine are estimated to be $23M",
+   "page": 43,
+   "is_total": true,
+   "review_note": "Stated in text; table lines sum to 23.0",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "N2D and Expansionary Capital",
+   "value": 35.5,
+   "quote": "N2D and Expansionary Capital 35.5",
+   "page": 43,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure Costs",
+   "value": 15.2,
+   "quote": "Closure Costs 15.2",
+   "page": 43,
+   "is_total": true,
+   "review_note": "Text states $15.4M; table shows 15.2; salvage value (5.1) not netted",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining - Mineralized Material (#4 Mine)",
+   "value": 165.25,
+   "quote": "Mining – Mineralized Material 351.00 53.00 165.25",
+   "page": 43,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining - Waste (#4 Mine)",
+   "value": 6.88,
+   "quote": "Mining – Waste - 17.00 6.88",
+   "page": 43,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (#4 Mine)",
+   "value": 38.25,
+   "quote": "Processing 854.00 10.00 38.25",
+   "page": 43,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A (#4 Mine)",
+   "value": 64.66,
+   "quote": "G&A 9,256.00 - 64.66",
+   "page": 43,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Concentrate Transportation (#4 Mine)",
+   "value": 31.01,
+   "quote": "Concentrate Transportation 8.23 8.00 31.01",
+   "page": 43,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties (#4 Mine)",
+   "value": 0.17,
+   "quote": "Royalties 0.09 0.18 0.17",
+   "page": 43,
+   "l1": "royalties_taxes",
+   "l2": "royalties",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Subtotal (#4 Mine)",
+   "value": 306.22,
+   "quote": "Subtotal 10,469.32 88.18 306.22",
+   "page": 43,
+   "is_total": true,
+   "review_note": "#4 Mine only; report total including #2 Mine is 361.82",
+   "multiplier": "M",
+   "basis_unit": "total"
+  }
+ ]
+}

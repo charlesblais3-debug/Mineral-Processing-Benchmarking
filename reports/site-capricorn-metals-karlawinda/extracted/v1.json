@@ -1,0 +1,216 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Karlawinda",
+  "title": "Karlawinda Feasibility Study (ASX announcement)",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2017-10-23",
+  "effective_date_quote": "23 October 2017",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2017,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "gravity",
+   "cil"
+  ],
+  "quote": "single stage crushing, SAG/SABC grinding and gravity recovery along with conventional cyanide leaching and recovery (carbon in leach)",
+  "page": 4
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 3.0,
+   "unit": "Mtpa",
+   "quote": "Processing Rate - primary Mtpa 3.0",
+   "page": 3,
+   "statistic": "design",
+   "context": {
+    "note": "primary ore; oxide 3.75 Mtpa"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.06,
+   "unit": "g/t",
+   "quote": "Probable Reserve 21.0Mt 1.06 g/t",
+   "page": 3,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "note": "Ore Reserve grade"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 92.6,
+   "unit": "%",
+   "quote": "LOM Average Gold Recovery % 92.6",
+   "page": 3,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1650,
+   "unit": "AUD/oz",
+   "quote": "gold price of A$1,650/oz",
+   "page": 32,
+   "metal": "Au"
+  },
+  {
+   "parameter": "payback_years",
+   "value": 3.1,
+   "unit": "years",
+   "quote": "Payback (Post-Tax) Years 3.1",
+   "page": 3
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 991,
+   "unit": "AUD/oz",
+   "quote": "C1 Costs6 A$/oz 991",
+   "page": 3,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "aisc",
+   "value": 1025,
+   "unit": "AUD/oz",
+   "quote": "AISC7 A$/oz 1025",
+   "page": 3,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.78,
+   "unit": "USD/AUD",
+   "quote": "AUD:USD exchange rate of 0.78",
+   "page": 32,
+   "context": {
+    "pair": "USD per AUD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "3.0 Mtpa Process Plant",
+   "value": 90.7,
+   "quote": "3.0 Mtpa Process Plant A$M 90.7",
+   "page": 3,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Plant Infrastructure",
+   "value": 8.7,
+   "quote": "Plant Infrastructure A$M 8.7",
+   "page": 3,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Other Infrastructure",
+   "value": 20.5,
+   "quote": "Other Infrastructure A$M 20.5",
+   "page": 3,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners Costs",
+   "value": 13.4,
+   "quote": "Owners Costs A$M 13.4",
+   "page": 3,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 13.1,
+   "quote": "Contingency A$M 13.1",
+   "page": 3,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total",
+   "value": 146.33,
+   "quote": "Total A$M 146.33",
+   "page": 3,
+   "is_total": true,
+   "review_note": "Excludes mining fleet (footnote 2); may include rounding adjustments",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "LOM Sustaining Capital Costs",
+   "value": 22.8,
+   "quote": "LOM Sustaining Capital Costs4 A$M 22.8",
+   "page": 3,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "is_total": true,
+   "review_note": "Includes mine rehabilitation and closure costs"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 13.8,
+   "quote": "Mining A$/t milled 13.8",
+   "page": 3,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (average LOM)",
+   "value": 12.0,
+   "quote": "Processing (average LOM) A$/t milled 12.0",
+   "page": 3,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Administration",
+   "value": 2.6,
+   "quote": "Administration A$/t milled 2.6",
+   "page": 3,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  }
+ ]
+}

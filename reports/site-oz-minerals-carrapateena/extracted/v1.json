@@ -1,0 +1,285 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Carrapateena",
+  "title": "Carrapateena Sub-Level Cave Pre-Feasibility Study",
+  "standard": "JORC",
+  "study_level": "PFS",
+  "effective_date": "2016-11-01",
+  "effective_date_quote": "November 2016",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Au",
+   "Ag"
+  ],
+  "country": "Australia",
+  "region": "South Australia",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2016,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "pebble_crush",
+   "flotation",
+   "regrind",
+   "conc_thickener",
+   "conc_filter"
+  ],
+  "quote": "Grinding in an SABC (SAG Mill, Ball Mill and Pebble Crusher) in closed circuit with cyclones",
+  "page": 38
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 4.0,
+   "unit": "Mt/a",
+   "quote": "Annual mill throughput Mtpa 4.00",
+   "page": 39,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.78,
+   "unit": "%",
+   "quote": "Copper feed grade – LOM % 1.78",
+   "page": 39,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.71,
+   "unit": "g/t",
+   "quote": "Gold feed grade – LOM g/t 0.71",
+   "page": 39,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 91.3,
+   "unit": "%",
+   "quote": "Copper LOM recovery1 % 91.3",
+   "page": 39,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 73.0,
+   "unit": "%",
+   "quote": "Gold LOM recovery1 % 73.0",
+   "page": 39,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 35.0,
+   "unit": "% Cu",
+   "quote": "Concentrate design grade1 % Cu 35.0",
+   "page": 39,
+   "metal": "Cu",
+   "statistic": "design"
+  },
+  {
+   "parameter": "axb",
+   "value": 35.63,
+   "unit": "",
+   "quote": "Axb 35.63",
+   "page": 39,
+   "statistic": "design"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 18.0,
+   "unit": "kWh/t",
+   "quote": "Ball mill work index kWh/t 18.0",
+   "page": 39,
+   "statistic": "design"
+  },
+  {
+   "parameter": "bwi_rod",
+   "value": 19.2,
+   "unit": "kWh/t",
+   "quote": "Rod mill work index kWh/t 19.2",
+   "page": 39,
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 75,
+   "unit": "um",
+   "quote": "producing a grind size P80 of 75 µm",
+   "page": 38,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2.87,
+   "unit": "USD/lb",
+   "quote": "Copper, US$/lb 2.14 2.17 2.36 2.53 2.85 2.87",
+   "page": 63,
+   "metal": "Cu",
+   "context": {
+    "period": "LOM"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1226,
+   "unit": "USD/oz",
+   "quote": "Gold, US$/oz 1,273 1,364 1,336 1,339 1,353 1,226",
+   "page": 63,
+   "metal": "Au",
+   "context": {
+    "period": "LOM"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.75,
+   "unit": "USD/AUD",
+   "quote": "AUD:USD 0.73 0.72 0.72 0.73 0.74 0.75",
+   "page": 63,
+   "context": {
+    "pair": "USD/AUD",
+    "period": "LOM"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 184,
+   "quote": "Mining 184 22",
+   "page": 56,
+   "currency": "AUD",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Processing",
+   "value": 153,
+   "quote": "Processing 153 18",
+   "page": 56,
+   "l1": "process",
+   "l2": "general",
+   "currency": "AUD",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure",
+   "value": 184,
+   "quote": "Infrastructure 184 22",
+   "page": 56,
+   "currency": "AUD",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Costs and Services",
+   "value": 114,
+   "quote": "Project Costs and Services 114 14",
+   "page": 56,
+   "l1": "indirects",
+   "currency": "AUD",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner’s Costs",
+   "value": 195,
+   "quote": "Owner’s Costs 195 24",
+   "page": 56,
+   "currency": "AUD",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total (including Contingency, excluding CTP)",
+   "value": 830,
+   "quote": "Total (including Contingency, excluding CTP) 830",
+   "page": 56,
+   "is_total": true,
+   "currency": "AUD",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining and Material Handling",
+   "value": 23.8,
+   "quote": "Mining and Material Handling 23.80",
+   "page": 58,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 16.1,
+   "quote": "Processing 16.10",
+   "page": 58,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administration",
+   "value": 4.1,
+   "quote": "General and Administration 4.10",
+   "page": 58,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Logistics",
+   "value": 4.3,
+   "quote": "Logistics 4.30",
+   "page": 58,
+   "l1": "offsite",
+   "l2": "transport",
+   "review_note": "Logistics includes concentrate treatment costs; included in the stated 48.30 total",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Costs",
+   "value": 48.3,
+   "quote": "Operating Costs 48.30",
+   "page": 58,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital",
+   "value": 7.5,
+   "quote": "Sustaining Capital 7.50",
+   "page": 58,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  }
+ ]
+}

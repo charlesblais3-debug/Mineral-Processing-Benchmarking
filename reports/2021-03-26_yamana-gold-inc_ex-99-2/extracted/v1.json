@@ -1,0 +1,227 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Canadian Malartic",
+  "title": "NI 43-101 Technical Report, Canadian Malartic Mine, Québec, Canada",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2020-12-31",
+  "effective_date_page": 1,
+  "effective_date_quote": "Effective Date: December 31, 2020",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Canada",
+  "region": "Quebec",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "CAD",
+  "cost_base_year": 2021
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_gyratory",
+   "secondary_crush",
+   "sag_mill",
+   "pebble_crush",
+   "ball_mill",
+   "cip",
+   "elution_ew",
+   "cyanide_detox",
+   "tails_thickener"
+  ],
+  "page": 24,
+  "quote": "ore is crushed using a gyratory crusher and two cone crushers. The crushed ore feed is transported by a conveyor belt to the covered stockpile. On-site pre-crushed material also feeds the stockpile. The ore is fed to the grinding circuit using conveyors in an underground reclaim tunnel. The grinding circuit mainly consists of a SAG mill in closed circuit with two pebble crushers, two secondary ball mills, one tertiary ball mill and several hydrocyclone clusters in a closed circuit. The slurry is then thickened in a pre-leach thickener before being transferred to the leach circuit where oxygen and cyanide are added to dissolve the gold. The slurry flows by gravity into a CIP carousel system where gold is adsorbed onto carbon. Gold is stripped using the Zadra elution process and is recovered using conventional electrowinning processes. The resulting gold sludge is filtered, dried and melted in an induction furnace to produce doré bars. The slurry exiting the CIP circuit undergoes another thickening step in a tailing thickener before being processed at the detoxification circuit where cyanide is destroyed."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 55000,
+   "unit": "t/d",
+   "quote": "daily throughput tpcd 55,000 55,000",
+   "page": 172,
+   "statistic": "design",
+   "context": {
+    "phase": "mill nominal (tonnes per calendar day)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 86,
+   "unit": "%",
+   "quote": "a head grade of 1.2 g/t Au and a gold recovery of 86%",
+   "page": 172,
+   "metal": "Au",
+   "statistic": "design",
+   "context": {
+    "note": "original plant design basis"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.2,
+   "unit": "g/t",
+   "quote": "a head grade of 1.2 g/t Au and a gold recovery of 86%",
+   "page": 172,
+   "metal": "Au",
+   "statistic": "design",
+   "context": {
+    "note": "original plant design basis"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining cost (2021)",
+   "value": 83.1,
+   "quote": "Sustaining cost $ | 83.1",
+   "page": 208,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "per_year",
+   "review_note": "2021 forecast year only (three-year forecast table)"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Development cost (2021)",
+   "value": 33.3,
+   "quote": "Development cost $ | 33.3",
+   "page": 208,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "per_year"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Deferred stripping (2021)",
+   "value": 77.9,
+   "quote": "Deferred stripping $ | 77.9",
+   "page": 208,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "M",
+   "basis_unit": "per_year"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TOTAL CAPITAL COST (2021)",
+   "value": 194.3,
+   "quote": "TOTAL CAPITAL COST $ | 194.3",
+   "page": 208,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "per_year"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining cost (2021)",
+   "value": 177.1,
+   "quote": "Mining cost (C$M) $ | 177.1",
+   "page": 208,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "per_year",
+   "review_note": "2021 forecast year only"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing cost (2021)",
+   "value": 245.2,
+   "quote": "Processing cost (C$M) $ | 245.2",
+   "page": 208,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "per_year"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A (2021)",
+   "value": 80.2,
+   "quote": "G&A (C$M) $ | 80.2",
+   "page": 208,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "per_year"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transport and refining (2021)",
+   "value": 1.1,
+   "quote": "Transport and refining (C$M) $ | 1.1",
+   "page": 208,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "M",
+   "basis_unit": "per_year"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TOTAL OPERATING COSTS (2021)",
+   "value": 503.6,
+   "quote": "TOTAL OPERATING COSTS (C$M) $ | 503.6",
+   "page": 208,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "per_year"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TOTAL OPERATING COSTS PER TONNE (2021)",
+   "value": 24.07,
+   "quote": "TOTAL OPERATING COSTS PER TONNE (Note 1) $ | 24.07",
+   "page": 208,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "review_note": "2021 forecast year; excludes royalties"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Shaft & surface (Odyssey)",
+   "value": 622,
+   "quote": "Shaft & surface 622",
+   "page": 236,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Mining equipment (Odyssey)",
+   "value": 212,
+   "quote": "Mining equipment 212",
+   "page": 236,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "U/G development & construction (Odyssey)",
+   "value": 653,
+   "quote": "U/G development & construction 653",
+   "page": 236,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Initial capital expenditure, Odyssey Project (2021-2028)",
+   "value": 1487,
+   "quote": "Initial capital expenditure 1,487",
+   "page": 236,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Underground Odyssey expansion of the operating open-pit mine (Section 24), treated as growth capital"
+  }
+ ]
+}

@@ -1,0 +1,264 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Jervois",
+  "title": "Jervois Pre-Feasibility Study",
+  "standard": "JORC",
+  "study_level": "PFS",
+  "effective_date": "2015-10-01",
+  "effective_date_quote": "October 2015",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Ag",
+   "Pb",
+   "Zn"
+  ],
+  "country": "Australia",
+  "region": "Northern Territory",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2015,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation"
+  ],
+  "quote": "A series of open pit and underground mines will feed a 2.2 Mtpa flotation concentrator to produce a copper concentrate.",
+  "page": 5
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 2.2,
+   "unit": "Mt/a",
+   "quote": "feed a 2.2 Mtpa flotation concentrator",
+   "page": 5,
+   "statistic": "design"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 8.25,
+   "unit": "years",
+   "quote": "Mine Life 8.25 years",
+   "page": 7,
+   "statistic": "single"
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 0.88,
+   "unit": "USD/lb",
+   "quote": "LOM C1 – Cash Costs US$0.88/lb",
+   "page": 7,
+   "metal": "Cu",
+   "context": {
+    "basis": "C1, net of by-product credits"
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 1.26,
+   "unit": "AUD/lb",
+   "quote": "A$1.26/lb",
+   "page": 7,
+   "metal": "Cu",
+   "context": {
+    "basis": "C1, net of by-product credits"
+   },
+   "currency": "AUD"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.7,
+   "unit": "USD/AUD",
+   "quote": "Assuming an A$/US$ exchange rate of 0.70",
+   "page": 9,
+   "context": {
+    "pair": "USD/AUD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Treatment plant",
+   "value": 89.6,
+   "quote": "Treatment plant $89.6m",
+   "page": 8,
+   "l1": "process",
+   "l2": "general",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure",
+   "value": 23.0,
+   "quote": "Infrastructure $23.0m",
+   "page": 8,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 1.4,
+   "quote": "Mining $1.4m",
+   "page": 8,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction",
+   "value": 22.2,
+   "quote": "Construction $22.2m",
+   "page": 8,
+   "l1": "indirects",
+   "l2": "construction",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM",
+   "value": 19.8,
+   "quote": "EPCM $19.8m",
+   "page": 8,
+   "l1": "indirects",
+   "l2": "epcm",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner’s costs",
+   "value": 10.2,
+   "quote": "Owner’s costs $10.2m",
+   "page": 8,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Sub-total",
+   "value": 166.2,
+   "quote": "Sub-total $166.2m",
+   "page": 8,
+   "is_subtotal": true,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency (14.0%)",
+   "value": 23.2,
+   "quote": "Contingency (14.0%) $23.2m",
+   "page": 8,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Total",
+   "value": 189.5,
+   "quote": "Project Total $189.5m",
+   "page": 8,
+   "is_total": true,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Deferred Capital Costs",
+   "value": 26.7,
+   "quote": "Deferred Capital Costs A$26.7m",
+   "page": 7,
+   "is_total": true,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Labelled deferred capital costs in the key metrics; treated as sustaining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 0.85,
+   "quote": "Mining $0.60 $0.85",
+   "page": 9,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 0.82,
+   "quote": "Processing $0.58 $0.82",
+   "page": 9,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Admin",
+   "value": 0.16,
+   "quote": "General & Admin $0.11 $0.16",
+   "page": 9,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Marketing & Transport",
+   "value": 0.97,
+   "quote": "Marketing & Transport $0.68 $0.97",
+   "page": 9,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "By-products credits",
+   "value": -1.55,
+   "quote": "By-products credits ($1.09) ($1.55)",
+   "page": 9,
+   "l1": "other",
+   "l2": "unallocated",
+   "review_note": "By-product credit (negative); included in stated C1 cash cost",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "C1 – Cash Costs",
+   "value": 1.26,
+   "quote": "C1 – Cash Costs $0.88 $1.26",
+   "page": 9,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "currency": "AUD"
+  }
+ ]
+}

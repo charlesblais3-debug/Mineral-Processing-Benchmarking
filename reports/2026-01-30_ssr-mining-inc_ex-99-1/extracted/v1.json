@@ -1,0 +1,378 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Hod Maden",
+  "title": "Hod Maden Project, Türkiye Technical Report Summary (Feasibility Study Update)",
+  "standard": "S-K 1300",
+  "study_level": "FS",
+  "effective_date": "2025-08-31",
+  "effective_date_quote": "effective as of August 31, 2025",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Cu"
+  ],
+  "country": "Türkiye",
+  "region": "Artvin",
+  "mine_type": "underground",
+  "project_status": "construction",
+  "currency": "USD",
+  "cost_base_year": 2025,
+  "effective_date_page": 11
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation",
+   "vertical_mill",
+   "regrind",
+   "conc_thickener",
+   "conc_filter",
+   "tails_thickener"
+  ],
+  "page": 166,
+  "quote": "Rougher flotation of the primary ground material to generate a rougher concentrate. The rougher concentrate is directed to the Regrind Circuit. The rougher flotation tailings are directed to the Secondary Grinding Circuit. · | Secondary grinding of the rougher flotation tail in a variable speed stirred mill in closed circuit with hydrocyclones to produce an 80% passing 38 µm grind size. Secondary grinding of the rougher tail improves the liberation and recovery of gold. · | Scavenger and scavenger cleaner flotation of the secondary ground material to the scavenger concentrate. The cleaned scavenger concentrate is directed to the cleaner flotation circuit. The scavenger tailings, which are low in sulfidic material, are directed to the low sulfide tailings thickener. · | A concentrate regrind mill in closed circuit with hydrocyclones to produce an 80% passing 30 µm grind size. · | A cleaner flotation circuit, comprising a cleaner conditioning tank with two stages of cleaning and a cleaner scavenger stage. The rougher and scavenger concentrates are directed to the cleaner flotation circuit. The cleaner scavenger concentrate is recirculated to the cleaner conditioning tank. · | Concentrate thickening, filtration and loadout. · | Sulfide tailings thickening and disposal to the tailings storage facility. · | Low sulfide tailings thickening, filtration and paste backfill"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 2182,
+   "unit": "t/d",
+   "quote": "2,182 tonnes per day mining from underground (nominal 800 ktpa)",
+   "page": 23,
+   "statistic": "design"
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 0.8,
+   "unit": "Mt/a",
+   "quote": "The processing plant will have the capability of treating 800,000 dry tonnes per year of ROM ore",
+   "page": 16,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 7.63,
+   "unit": "g/t",
+   "quote": "7.73 million tonnes averaging 7.63 g/t gold,1.31% copper mined from underground only",
+   "page": 23,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.31,
+   "unit": "%",
+   "quote": "7.73 million tonnes averaging 7.63 g/t gold,1.31% copper mined from underground only",
+   "page": 23,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 87.1,
+   "unit": "%",
+   "quote": "Mill recovery, as indicated by test work, averaging 87.1% gold and 96.8% copper",
+   "page": 23,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Cu-Au concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 96.8,
+   "unit": "%",
+   "quote": "Mill recovery, as indicated by test work, averaging 87.1% gold and 96.8% copper",
+   "page": 23,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Cu-Au concentrate"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 106,
+   "unit": "µm",
+   "quote": "Primary milling in closed circuit with hydrocyclones to produce an 80% passing 106 µm grind size",
+   "page": 166,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3167,
+   "unit": "USD/oz",
+   "quote": "Life of mine average metal price: US$3,167 per ounce gold, US$4.52 per pound copper",
+   "page": 23,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.52,
+   "unit": "USD/lb",
+   "quote": "Life of mine average metal price: US$3,167 per ounce gold, US$4.52 per pound copper",
+   "page": 23,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1657,
+   "unit": "MUSD",
+   "quote": "The after-tax NPV at 5% is $1,657 million",
+   "page": 24,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 39.0,
+   "unit": "%",
+   "quote": "The after-tax Internal Rate of Return (IRR) is 39.0%",
+   "page": 24
+  },
+  {
+   "parameter": "aisc",
+   "value": 590,
+   "unit": "USD/oz",
+   "quote": "the All in Sustaining Cost (AISC) is US$590 per ounce of gold",
+   "page": 24,
+   "metal": "Au",
+   "statistic": "lom_average"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "UG Mine Development",
+   "value": 75,
+   "quote": "UG Mine Development 75",
+   "page": 232,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "UG Mining & Mine Management",
+   "value": 2,
+   "quote": "UG Mining & Mine Management 2",
+   "page": 232,
+   "l1": "mining",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Process Plant",
+   "value": 84,
+   "quote": "Process Plant 84",
+   "page": 232,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Site Infrastructure",
+   "value": 209,
+   "quote": "Site Infrastructure 209",
+   "page": 232,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Regional Infrastructure",
+   "value": 95,
+   "quote": "Regional Infrastructure 95",
+   "page": 232,
+   "l1": "offsite_infra",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Direct Cost",
+   "value": 465,
+   "quote": "Total Direct Cost 465",
+   "page": 232,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Site Support Services",
+   "value": 55,
+   "quote": "Site Support Services 55",
+   "page": 232,
+   "l1": "indirects",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Project Delivery Mgmt (EPCM/Owner's Costs)",
+   "value": 97,
+   "quote": "Project Delivery Mgmt (EPCM/Owner's Costs) 97",
+   "page": 232,
+   "l1": "indirects",
+   "l2": "epcm",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Other Costs",
+   "value": 37,
+   "quote": "Other Costs 37",
+   "page": 232,
+   "l1": "indirects",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Subtotal Indirects",
+   "value": 189,
+   "quote": "Subtotal Indirects 189",
+   "page": 232,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Subtotal Directs and Indirects",
+   "value": 654,
+   "quote": "Subtotal Directs and Indirects 654",
+   "page": 232,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency",
+   "value": 106,
+   "quote": "Contingency 106",
+   "page": 232,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Escalation",
+   "value": 150,
+   "quote": "Escalation 150",
+   "page": 232,
+   "l1": "contingency",
+   "l2": "contingency",
+   "review_note": "Escalation allowance",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Subtotal Escalation and Contingency",
+   "value": 256,
+   "quote": "Subtotal Escalation and Contingency 256",
+   "page": 232,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Initial Capital Cost",
+   "value": 910,
+   "quote": "Initial Capital Cost 910",
+   "page": 232,
+   "is_total": true,
+   "review_note": "Net of US$149 million sunk costs; total development capital before sunk costs is US$1,060 million Reclassified as growth: the figure excludes US$149M already spent on a project under construction (cost to complete), so it is not a full new-build CAPEX.",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining",
+   "value": 75,
+   "quote": "Sustaining 75 Subtotal 985",
+   "page": 232,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Reclamation and Closure",
+   "value": 14,
+   "quote": "Reclamation and Closure 14 Total Project Costs 999",
+   "page": 232,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "UG Mining (contract)",
+   "value": 50.35,
+   "quote": "UG Mining (contract) $/t ore processed 50.35",
+   "page": 233,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 29.82,
+   "quote": "Processing $/t ore processed 29.82",
+   "page": 233,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Exploration/Development",
+   "value": 5.66,
+   "quote": "Exploration/Development $/t ore processed 5.66",
+   "page": 233,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administrative",
+   "value": 26.07,
+   "quote": "General and Administrative $/t ore processed 26.07",
+   "page": 233,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 111.9,
+   "quote": "Total Operating Costs $/t ore processed 111.90",
+   "page": 233,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

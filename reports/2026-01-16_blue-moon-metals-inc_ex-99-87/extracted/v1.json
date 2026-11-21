@@ -1,0 +1,562 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Blue Moon",
+  "title": "Blue Moon Mine NI 43-101 Technical Report - Preliminary Economic Assessment",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2025-03-03",
+  "effective_date_quote": "Effective Date of Preliminary Economic Assessment: March 03, 2025",
+  "primary_commodity": "Zn",
+  "by_products": [
+   "Cu",
+   "Au",
+   "Ag"
+  ],
+  "country": "USA",
+  "region": "California",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "flotation",
+   "conc_thickener",
+   "conc_filter"
+  ],
+  "quote": "SAG and Ball Mill Grinding Circuit.",
+  "page": 22
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 1800,
+   "unit": "t/d",
+   "quote": "Nominal Processing Capacity tonnes per day 1,800",
+   "page": 28,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.56,
+   "unit": "%",
+   "quote": "Head Grade, Copper – nominal Cu % 0.56",
+   "page": 124,
+   "metal": "Cu",
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 5.65,
+   "unit": "%",
+   "quote": "Head Grade, Zinc – nominal Zn % 5.65",
+   "page": 124,
+   "metal": "Zn",
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.27,
+   "unit": "%",
+   "quote": "Head Grade, Lead – nominal Pb % 0.27",
+   "page": 124,
+   "metal": "Pb",
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.33,
+   "unit": "g/t",
+   "quote": "Head Grade, Gold – nominal Au ppm 1.33",
+   "page": 124,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 44.6,
+   "unit": "g/t",
+   "quote": "Head Grade, Silver - nominal Ag ppm 44.6",
+   "page": 124,
+   "metal": "Ag",
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 93.1,
+   "unit": "%",
+   "quote": "Copper Concentrate – Copper Recovery Cu % 93.1",
+   "page": 124,
+   "metal": "Cu",
+   "statistic": "design",
+   "context": {
+    "to_product": "Cu concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 95.3,
+   "unit": "%",
+   "quote": "Zinc Concentrate – Zinc Recovery Zn % 95.30",
+   "page": 124,
+   "metal": "Zn",
+   "statistic": "design",
+   "context": {
+    "to_product": "Zn concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 93.2,
+   "unit": "%",
+   "quote": "Copper Concentrate – Lead Recovery Pb % 93.2",
+   "page": 124,
+   "metal": "Pb",
+   "statistic": "design",
+   "context": {
+    "to_product": "Cu concentrate"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.2,
+   "unit": "USD/lb",
+   "quote": "constant metal prices of US$4.20/lb copper",
+   "page": 26,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.25,
+   "unit": "USD/lb",
+   "quote": "US$1.25/lb zinc",
+   "page": 26,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2200,
+   "unit": "USD/oz",
+   "quote": "US$2,200/oz Au",
+   "page": 26,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 27,
+   "unit": "USD/oz",
+   "quote": "US$27/oz Ag",
+   "page": 26,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 244,
+   "unit": "MUSD",
+   "quote": "After-tax base-case cash flows provide an IRR of 38% and evaluate to NPV 8 of US$244 million",
+   "page": 28,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 38,
+   "unit": "%",
+   "quote": "After-tax base-case cash flows provide an IRR of 38%",
+   "page": 28
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.8,
+   "unit": "years",
+   "quote": "After-tax undiscounted payback is achieved in approximately 2.8 years",
+   "page": 175
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 0.6,
+   "unit": "USD/lb",
+   "quote": "The average C1 cash cost over the LOM is estimated at US$0.60/lb zinc equivalent",
+   "page": 28,
+   "metal": "Zn",
+   "context": {
+    "basis": "ZnEq"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 0.66,
+   "unit": "USD/lb",
+   "quote": "the average All-in Sustaining Cost (AISC) over the LOM is estimated at US$0.66/lb zinc equivalent",
+   "page": 28,
+   "metal": "Zn",
+   "context": {
+    "basis": "ZnEq"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Capitalized Pre-Production Opex, etc.",
+   "value": 18.4,
+   "quote": "Capitalized Pre-Production Opex, etc. 18.4 10.0 28.4",
+   "page": 174,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Capitalized Pre-Production Opex, etc.",
+   "value": 10.0,
+   "quote": "Capitalized Pre-Production Opex, etc. 18.4 10.0 28.4",
+   "page": 174,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant",
+   "value": 39.1,
+   "quote": "Process Plant 39.1 17.2 56.3",
+   "page": 174,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Plant",
+   "value": 17.2,
+   "quote": "Process Plant 39.1 17.2 56.3",
+   "page": 174,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Backfill Plant",
+   "value": 8.9,
+   "quote": "Backfill Plant 8.9 3.9 12.8",
+   "page": 174,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Backfill Plant",
+   "value": 3.9,
+   "quote": "Backfill Plant 8.9 3.9 12.8",
+   "page": 174,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings Disposal",
+   "value": 7.0,
+   "quote": "Tailings Disposal 7.0 21.7 28.6",
+   "page": 174,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings Disposal",
+   "value": 21.7,
+   "quote": "Tailings Disposal 7.0 21.7 28.6",
+   "page": 174,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "On-Site Infrastructure",
+   "value": 8.8,
+   "quote": "On-Site Infrastructure 8.8 3.9 12.7",
+   "page": 174,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "On-Site Infrastructure",
+   "value": 3.9,
+   "quote": "On-Site Infrastructure 8.8 3.9 12.7",
+   "page": 174,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Off-Site Infrastructure",
+   "value": 1.9,
+   "quote": "Off-Site Infrastructure 1.9 0.8 2.7",
+   "page": 174,
+   "l1": "offsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Off-Site Infrastructure",
+   "value": 0.8,
+   "quote": "Off-Site Infrastructure 1.9 0.8 2.7",
+   "page": 174,
+   "l1": "offsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Common Services",
+   "value": 16.0,
+   "quote": "Common Services 16.0 7.0 23.0",
+   "page": 174,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Common Services",
+   "value": 7.0,
+   "quote": "Common Services 16.0 7.0 23.0",
+   "page": 174,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirect - Site Costs",
+   "value": 2.9,
+   "quote": "Indirect - Site Costs 2.9 - 2.9",
+   "page": 174,
+   "l1": "indirects",
+   "l2": "construction",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirect - Spares & First Fills",
+   "value": 3.1,
+   "quote": "Indirect - Spares & First Fills 3.1 - 3.1",
+   "page": 174,
+   "l1": "indirects",
+   "l2": "first_fills_spares",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM",
+   "value": 7.7,
+   "quote": "EPCM 7.7 - 7.7",
+   "page": 174,
+   "l1": "indirects",
+   "l2": "epcm",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners Cost",
+   "value": 2.2,
+   "quote": "Owners Cost 2.2 - 2.2",
+   "page": 174,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 28.5,
+   "quote": "Contingency 28.5 - 28.5",
+   "page": 174,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Capital Expenditure excl. Closure",
+   "value": 144.5,
+   "quote": "Total Capital Expenditure excl. Closure 144.5 64.5 209.0",
+   "page": 174,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Capital Expenditure excl. Closure",
+   "value": 64.5,
+   "quote": "Total Capital Expenditure excl. Closure 144.5 64.5 209.0",
+   "page": 174,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure & Reclamation provision",
+   "value": 15.0,
+   "quote": "Closure & Reclamation provision - 15.0 15.0",
+   "page": 174,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 75.02,
+   "quote": "Mining 503.7 75.02 0.33",
+   "page": 176,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 36.11,
+   "quote": "Processing 242.5 36.11 0.16",
+   "page": 176,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 5.1,
+   "quote": "G&A 34.2 5.10 0.02",
+   "page": 176,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Selling Costs",
+   "value": 22.3,
+   "quote": "Selling Costs 149.7 22.30 0.10",
+   "page": 176,
+   "l1": "offsite",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties & Production Taxes",
+   "value": 0.35,
+   "quote": "Royalties & Production Taxes 2.3 0.35 0.00",
+   "page": 176,
+   "l1": "royalties_taxes",
+   "l2": "royalties",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "C1 Cash Operating Costs",
+   "value": 138.89,
+   "quote": "C1 Cash Operating Costs 932.5 138.89 0.60",
+   "page": 176,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 503.7,
+   "quote": "Mining 503.7 75.02 0.33",
+   "page": 176,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 242.5,
+   "quote": "Processing 242.5 36.11 0.16",
+   "page": 176,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 34.2,
+   "quote": "G&A 34.2 5.10 0.02",
+   "page": 176,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Selling Costs",
+   "value": 149.7,
+   "quote": "Selling Costs 149.7 22.30 0.10",
+   "page": 176,
+   "l1": "offsite",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties & Production Taxes",
+   "value": 2.3,
+   "quote": "Royalties & Production Taxes 2.3 0.35 0.00",
+   "page": 176,
+   "l1": "royalties_taxes",
+   "l2": "royalties",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "C1 Cash Operating Costs",
+   "value": 932.5,
+   "quote": "C1 Cash Operating Costs 932.5 138.89 0.60",
+   "page": 176,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Mt Gibson",
+  "title": "Mt Gibson Gold Project Prefeasibility Study (ASX announcement)",
+  "standard": "JORC",
+  "study_level": "PFS",
+  "effective_date": "2023-04-19",
+  "effective_date_quote": "19 April 2023",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2022,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "gravity",
+   "cil"
+  ],
+  "quote": "A gravity circuit is included in the design to recover approximately 15-20% of the feed gold and the gold in the gravity tail will then be leached using oxygen and cyanide and adsorbed onto activated carbon using conventional Carbon in Leach ('CIL') technology.",
+  "page": 14
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 5.0,
+   "unit": "Mtpa",
+   "quote": "throughput capacity (fresh rock) of 5 million tonnes per annum",
+   "page": 1,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.9,
+   "unit": "g/t",
+   "quote": "48.7 million tonnes at 0.9g/t Au for 1.45 million ounces",
+   "page": 1,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "note": "Ore Reserve grade"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 92.6,
+   "unit": "%",
+   "quote": "test work supports a life of mine gold recovery of 92.6%",
+   "page": 13,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 125,
+   "unit": "um",
+   "quote": "The grinding circuit will reduce the crushed material to a P80 of 125 microns",
+   "page": 14,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2750,
+   "unit": "AUD/oz",
+   "quote": "A$2,750/oz gold price for the life on mine",
+   "page": 20,
+   "metal": "Au"
+  },
+  {
+   "parameter": "aisc",
+   "value": 1529,
+   "unit": "AUD/oz",
+   "quote": "AISC per ounce $1,529/oz",
+   "page": 20,
+   "metal": "Au",
+   "statistic": "lom_average"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process plant",
+   "value": 140,
+   "quote": "Process plant 140",
+   "page": 18,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Water exploration and borefield",
+   "value": 15,
+   "quote": "Water exploration and borefield 15",
+   "page": 18,
+   "l1": "offsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site infrastructure (earthworks, village, airstrip, power supply etc)",
+   "value": 65,
+   "quote": "Site infrastructure (earthworks, village, airstrip, power supply etc) 65",
+   "page": 18,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners costs (first fills, spares, engineering)",
+   "value": 40,
+   "quote": "Owners costs (first fills, spares, engineering) 40",
+   "page": 18,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total plant capital cost",
+   "value": 260,
+   "quote": "Total plant capital cost 260",
+   "page": 18,
+   "is_total": true,
+   "review_note": "No contingency included in estimate (stated)",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-production mining",
+   "value": 79,
+   "quote": "A further $79 million is estimated for pre-production mining cost",
+   "page": 18,
+   "l1": "mining",
+   "outside_total": true,
+   "review_note": "Stated as a separate item from the A$260M plant capital",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 21.6,
+   "quote": "Mining 1,033 21.6 786",
+   "page": 19,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing and Laboratory",
+   "value": 16.3,
+   "quote": "Processing and Laboratory 782 16.3 595",
+   "page": 19,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Administration",
+   "value": 1.7,
+   "quote": "Administration 83 1.7 63",
+   "page": 19,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 39.6,
+   "quote": "Total 1,898 39.6 1,444",
+   "page": 19,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 1033,
+   "quote": "Mining 1,033 21.6 786",
+   "page": 19,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing and Laboratory",
+   "value": 782,
+   "quote": "Processing and Laboratory 782 16.3 595",
+   "page": 19,
+   "l1": "processing",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Administration",
+   "value": 83,
+   "quote": "Administration 83 1.7 63",
+   "page": 19,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 1898,
+   "quote": "Total 1,898 39.6 1,444",
+   "page": 19,
+   "is_total": true,
+   "review_note": "Excludes pre-production costs of $79 million",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  }
+ ]
+}

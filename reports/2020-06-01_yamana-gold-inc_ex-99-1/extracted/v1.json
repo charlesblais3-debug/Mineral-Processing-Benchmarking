@@ -1,0 +1,231 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Jacobina",
+  "title": "NI 43-101 Technical Report Jacobina Gold Mine, Bahia State, Brazil",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2019-12-31",
+  "effective_date_page": 1,
+  "effective_date_quote": "Effective Date: December 31, 2019",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Brazil",
+  "region": "Bahia",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2019
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "gravity",
+   "cip",
+   "elution_ew"
+  ],
+  "page": 86,
+  "quote": "gravity concentration of gold is performed on a bleed stream of classification cyclone underflow. Rejects from the gravity circuit are returned to the grinding circuit. The cyclone overflow is sent to leaching in a conventional cyanide leaching process, and gold extraction from the leach solution is performed by carbon adsorption in the carbon-in-pulp (CIP) tanks. Gold is stripped in an elution circuit and final gold recovery is performed in an electrowinning circuit."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 6500,
+   "unit": "t/d",
+   "quote": "stabilize throughput at a sustainable 6,500 tpd (Phase 1 Optimization)",
+   "page": 21,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 1 Optimization (base case)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 96,
+   "unit": "%",
+   "quote": "Plant Recovery % Au 96",
+   "page": 115,
+   "metal": "Au",
+   "statistic": "design",
+   "context": {
+    "note": "cut-off grade calculation plant recovery"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1250,
+   "unit": "USD/oz",
+   "quote": "Gold Price US$/oz 1,250",
+   "page": 115,
+   "metal": "Au"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Development",
+   "value": 142164.0,
+   "quote": "Mine Development 142,164,000",
+   "page": 164,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "ug_development"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Infrastructure",
+   "value": 70981.0,
+   "quote": "Infrastructure 70,981,000",
+   "page": 164,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Vehicles & Machinery",
+   "value": 52140.0,
+   "quote": "Vehicles & Machinery 52,140,000",
+   "page": 164,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "equipment"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings Dam",
+   "value": 30144.0,
+   "quote": "Tailings Dam 30,144,000",
+   "page": 164,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "tailings_water",
+   "l2": "tailings"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Hardware & Software",
+   "value": 13016.0,
+   "quote": "Hardware & Software 13,016,000",
+   "page": 164,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Other Sustaining CAPEX",
+   "value": 18373.0,
+   "quote": "Other Sustaining CAPEX 18,373,000",
+   "page": 164,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital Cost",
+   "value": 326818.0,
+   "quote": "Sustaining Capital Cost 326,818,000",
+   "page": 164,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Capacity Increase",
+   "value": 8587.0,
+   "quote": "Capacity Increase 8,587,000",
+   "page": 164,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Tailings Dam Expansions",
+   "value": 11895.0,
+   "quote": "Tailings Dam Expansions 11,895,000",
+   "page": 164,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "tailings_water",
+   "l2": "tailings"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Expansion Mine Development",
+   "value": 7306.0,
+   "quote": "Expansion Mine Development 7,306,000",
+   "page": 164,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "ug_development"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Other Expansionary CAPEX",
+   "value": 2471.0,
+   "quote": "Other Expansionary CAPEX 2,471,000",
+   "page": 164,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "other"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Expansionary Capital Costs",
+   "value": 30259.0,
+   "quote": "Expansionary Capital Costs 30,259,000",
+   "page": 164,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 23.33,
+   "quote": "Mining 23.33",
+   "page": 166,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process",
+   "value": 12.28,
+   "quote": "Process 12.28",
+   "page": 166,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 5.43,
+   "quote": "G&A 5.43",
+   "page": 166,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 41.04,
+   "quote": "Total 41.04",
+   "page": 166,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

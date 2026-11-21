@@ -1,0 +1,243 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Macassa",
+  "title": "Macassa Property NI 43-101 Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2018-12-31",
+  "effective_date_page": 11,
+  "effective_date_quote": "Mineral Reserves at Macassa Mine (as of Dec 31, 2018)",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Canada",
+  "region": "Ontario",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "CAD",
+  "cost_base_year": 2019
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "tank_leach",
+   "cip"
+  ],
+  "page": 77,
+  "quote": "Leaching takes place in seven tanks during a retention time of 100 hours. The carbon-in-pulp circuit (CIP) consists of six tanks."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 2000,
+   "unit": "t/d",
+   "quote": "The capacity of the plant is 2,000 tpd.",
+   "page": 77,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 97.6,
+   "unit": "%",
+   "quote": "The average milling recovery over the Life of Mine is 97.6%",
+   "page": 98,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 19.0,
+   "unit": "g/t",
+   "quote": "Grade (g/t) 19.0 19.0",
+   "page": 98,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1230,
+   "unit": "USD/oz",
+   "quote": "Price of gold of US$1,230",
+   "page": 99,
+   "metal": "Au"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 1.33,
+   "unit": "CAD/USD",
+   "quote": "Currency exchange rate of US$1.00=CAD$1.33",
+   "page": 99,
+   "context": {
+    "pair": "CAD per USD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1171,
+   "unit": "MCAD",
+   "quote": "Base Case $1,562 $1,171 $897",
+   "page": 101,
+   "currency": "CAD",
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 392,
+   "unit": "USD/oz",
+   "quote": "Cash Cost (per ounce sold) $ 392",
+   "page": 100,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "currency": "USD"
+  },
+  {
+   "parameter": "aisc",
+   "value": 537,
+   "unit": "USD/oz",
+   "quote": "AISC $ 537",
+   "page": 100,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "currency": "USD"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "LOM sustaining capital",
+   "value": 379,
+   "quote": "LOM sustaining capital costs total $379M",
+   "page": 94,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Growth",
+   "value": 97,
+   "quote": "Growth $ 97 $ 14",
+   "page": 94,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Growth - #4 Shaft",
+   "value": 341,
+   "quote": "Growth - #4 Shaft $ 341 $ 68",
+   "page": 94,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Table 22-3 shows #4 Shaft growth capital of 359,673k; Table 21-1 value used"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "LOM growth capital",
+   "value": 438,
+   "quote": "LOM growth capital costs total $438M",
+   "page": 94,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 1110,
+   "quote": "Mine $ 1,110 $ 123",
+   "page": 95,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mill",
+   "value": 196,
+   "quote": "Mill $ 196 $ 22",
+   "page": 95,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site Administration",
+   "value": 130,
+   "quote": "Site Administration $ 130 $ 14",
+   "page": 95,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Expenditures",
+   "value": 1489,
+   "quote": "Operating Expenditures $ 1,489 $ 165",
+   "page": 95,
+   "is_total": true,
+   "partial_breakdown": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Total in Table 22-3 also includes 53 M allocation of capital (last 2 years) not shown in Table 21-3"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 187,
+   "quote": "Royalties $ 187 $ 21",
+   "page": 95,
+   "l1": "royalties_taxes",
+   "outside_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine (per tonne drawn)",
+   "value": 235,
+   "quote": "Mine (per tonne drawn) $ 235",
+   "page": 100,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mill (per tonne milled)",
+   "value": 41,
+   "quote": "Mill (per tonne milled) $ 41",
+   "page": 100,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site Admin (avg mine and milled tonne)",
+   "value": 28,
+   "quote": "Site Admin (avg mine and milled tonne) $ 28",
+   "page": 100,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Cost (avg mine and milled tonne)",
+   "value": 313,
+   "quote": "Operating Cost (avg mine and milled tonne) $ 313",
+   "page": 100,
+   "is_total": true,
+   "partial_breakdown": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

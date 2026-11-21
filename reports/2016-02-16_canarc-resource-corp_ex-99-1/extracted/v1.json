@@ -1,0 +1,274 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "El Compas",
+  "title": "NI 43-101 Technical Report for the El Compas Project, Zacatecas State, Mexico",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2016-01-19",
+  "effective_date_page": 2,
+  "effective_date_quote": "Effective Date: January 19 th , 2016",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Mexico",
+  "region": "Zacatecas",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2016
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ball_mill",
+   "gravity",
+   "flotation",
+   "tank_leach",
+   "merrill_crowe"
+  ],
+  "page": 17,
+  "quote": "The two ball mills will operate in parallel and grind the mill feed material to a targeted particle size of P 80 of 65 microns. The ball mill cyclone underflow is split and one third fed to a semi-continuous centrifugal concentrator, with the balance incorporated as part of the mill recirculating load. The resulting rougher gravity concentrate is sent to a table for batch cleaning, and the tabled concentrate smelted in an electric furnace. The cyclone overflows are discharged to rougher float cells."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 483,
+   "unit": "t/d",
+   "quote": "to ensure a mill feed of 483 tonnes a day",
+   "page": 17,
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 65,
+   "unit": "µm",
+   "quote": "grind the mill feed material to a targeted particle size of P 80 of 65 microns",
+   "page": 17,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 83.3,
+   "unit": "%",
+   "quote": "metallurgical recoveries of 83.3% for gold and 55.3% for silver",
+   "page": 20,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 55.3,
+   "unit": "%",
+   "quote": "metallurgical recoveries of 83.3% for gold and 55.3% for silver",
+   "page": 20,
+   "metal": "Ag",
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1100,
+   "unit": "USD/oz",
+   "quote": "Base Case of $1,100/Oz Gold, $14/Oz Silver",
+   "page": 20,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 14,
+   "unit": "USD/oz",
+   "quote": "Base Case of $1,100/Oz Gold, $14/Oz Silver",
+   "page": 20,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 32.9,
+   "unit": "MUSD",
+   "quote": "Net Present Value (After Tax 5% Discount Rate) US$M 32.9",
+   "page": 20,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 84,
+   "unit": "%",
+   "quote": "Internal Rate of Return IRR 84%",
+   "page": 20
+  },
+  {
+   "parameter": "payback_years",
+   "value": 1.75,
+   "unit": "years",
+   "quote": "estimated at 1.75 years (7 Quarters)",
+   "page": 20,
+   "context": {
+    "note": "pre-steady state up-front capital payback"
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 522.8,
+   "unit": "USD/oz",
+   "quote": "Cash operating costs of $522.8/Oz AuEq",
+   "page": 20,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "AuEq"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 614.3,
+   "unit": "USD/oz",
+   "quote": "All-In Costs of $614.3/oz AuEq",
+   "page": 20,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "AuEq",
+    "note": "reported as All-In Costs"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 1.97,
+   "quote": "Mining 1.97 Processing 3.88",
+   "page": 19,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Processing",
+   "value": 3.88,
+   "quote": "Processing 3.88 Pre-Steady State Capital Development",
+   "page": 19,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-Steady State Capital Development",
+   "value": 1.8,
+   "quote": "Pre-Steady State Capital Development 1.80 Total 7.65",
+   "page": 19,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total",
+   "value": 7.65,
+   "quote": "Total 7.65 Table 1-9",
+   "page": 19,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining",
+   "value": 0.85,
+   "quote": "Mining 0.85 Capital Development 2.21",
+   "page": 19,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Capital Development",
+   "value": 2.21,
+   "quote": "Capital Development 2.21 Processing 0.50",
+   "page": 19,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Processing",
+   "value": 0.5,
+   "quote": "Processing 0.50 General 0.32",
+   "page": 19,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "General",
+   "value": 0.32,
+   "quote": "General 0.32 Total 3.88",
+   "page": 19,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total",
+   "value": 3.88,
+   "quote": "Total 3.88 Operating costs for life of mine",
+   "page": 19,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 32.0,
+   "quote": "Mining 32.0 Milling 18.4",
+   "page": 19,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Milling",
+   "value": 18.4,
+   "quote": "Milling 18.4 G&A 9.7",
+   "page": 19,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 9.7,
+   "quote": "G&A 9.7 Total 60.0",
+   "page": 19,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 60.0,
+   "quote": "Total 60.0 Note: Minor summation",
+   "page": 19,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

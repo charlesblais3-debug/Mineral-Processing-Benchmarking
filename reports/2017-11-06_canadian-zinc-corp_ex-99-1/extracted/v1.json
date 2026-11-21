@@ -1,0 +1,372 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Prairie Creek",
+  "title": "Prairie Creek Property Feasibility Study NI 43-101 Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2017-09-28",
+  "effective_date_quote": "Effective date: 28 September 2017",
+  "primary_commodity": "Zn",
+  "by_products": [
+   "Pb",
+   "Ag"
+  ],
+  "country": "Canada",
+  "region": "Northwest Territories",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "CAD",
+  "cost_base_year": 2017,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "dms",
+   "flotation"
+  ],
+  "quote": "17.2.2 DMS plant 211 17.2.3 Grinding and classification 211 17.2.4 Flotation concentration 212",
+  "page": 21
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 1200,
+   "unit": "t/d",
+   "quote": "Milling rate (tonnes / day) post-DMS 1,200",
+   "page": 13,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 8.7,
+   "unit": "%",
+   "quote": "Zinc 8.50% 8.70% 83% 95M lbs",
+   "page": 13,
+   "metal": "Zn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 8.1,
+   "unit": "%",
+   "quote": "Lead 9.30% 8.10% 88% 105M lbs",
+   "page": 13,
+   "metal": "Pb",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 124,
+   "unit": "g/t",
+   "quote": "Silver 139 g/t 124 g/t 87% 2.1M oz",
+   "page": 13,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 83,
+   "unit": "%",
+   "quote": "Zinc 8.50% 8.70% 83% 95M lbs",
+   "page": 13,
+   "metal": "Zn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 88,
+   "unit": "%",
+   "quote": "Lead 9.30% 8.10% 88% 105M lbs",
+   "page": 13,
+   "metal": "Pb",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 87,
+   "unit": "%",
+   "quote": "Silver 139 g/t 124 g/t 87% 2.1M oz",
+   "page": 13,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.1,
+   "unit": "USD/lb",
+   "quote": "Zinc price US$1.10/lb",
+   "page": 13,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.0,
+   "unit": "USD/lb",
+   "quote": "Lead price US$1.00/lb",
+   "page": 13,
+   "metal": "Pb"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 19.0,
+   "unit": "USD/oz",
+   "quote": "Silver price US$19.00/oz",
+   "page": 13,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 1.25,
+   "unit": "CAD/USD",
+   "quote": "an exchange rate of C$1.25:US$1.00",
+   "page": 15,
+   "context": {
+    "pair": "CAD/USD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 188,
+   "unit": "MCAD",
+   "quote": "Post-Tax NPV @ 8% discount ($M) 74 188 301",
+   "page": 16,
+   "currency": "CAD",
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 18.4,
+   "unit": "%",
+   "quote": "Post-Tax IRR 12.4% 18.4 23.7%",
+   "page": 16
+  },
+  {
+   "parameter": "payback_years",
+   "value": 4.6,
+   "unit": "years",
+   "quote": "Post-Tax Payback Period (years from first revenue) 5.7 4.6 4.0",
+   "page": 16
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine development",
+   "value": 37.7,
+   "quote": "Mine development 2.6 13.6 21.5 37.7",
+   "page": 14,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site preparation",
+   "value": 19.4,
+   "quote": "Site preparation 4.3 12.5 2.6 19.4",
+   "page": 14,
+   "l1": "onsite_infra",
+   "l2": "roads",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mill process plant",
+   "value": 31.1,
+   "quote": "Mill process plant 9.0 18.9 3.2 31.1",
+   "page": 14,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Paste tailings plant and process",
+   "value": 22.9,
+   "quote": "Paste tailings plant and process 2.9 16.6 3.4 22.9",
+   "page": 14,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirects including EPCM",
+   "value": 23.8,
+   "quote": "Indirects including EPCM 10.9 7.8 5.1 23.8",
+   "page": 14,
+   "l1": "indirects",
+   "l2": "epcm",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Other site infrastructure",
+   "value": 15.9,
+   "quote": "Other site infrastructure 6.7 7.7 1.5 15.9",
+   "page": 14,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "All season road",
+   "value": 68.5,
+   "quote": "All season road 13.0 41.6 13.9 68.5",
+   "page": 14,
+   "l1": "offsite_infra",
+   "l2": "access",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner’s costs",
+   "value": 33.6,
+   "quote": "Owner’s costs 6.8 15.3 11.5 33.6",
+   "page": 14,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total (excluding contingency)",
+   "value": 252.9,
+   "quote": "Total (excluding contingency) 56.2 134.0 62.7 252.9",
+   "page": 14,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 26.0,
+   "quote": "Contingency 5.5 12.3 8.2 26.0",
+   "page": 14,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total pre-production capital",
+   "value": 278.9,
+   "quote": "Total pre-production capital 61.7 146.3 70.9 278.9",
+   "page": 14,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining capital",
+   "value": 117,
+   "quote": "Sustaining capital over the life of the mine has been estimated at $117M",
+   "page": 14,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 58.23,
+   "quote": "Mining 58.23",
+   "page": 15,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Milling / processing",
+   "value": 46.76,
+   "quote": "Milling / processing 46.76",
+   "page": 15,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and administrative",
+   "value": 30.32,
+   "quote": "General and administrative 30.32",
+   "page": 15,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site services",
+   "value": 18.55,
+   "quote": "Site services 18.55",
+   "page": 15,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sub-total",
+   "value": 153.86,
+   "quote": "Sub-total 153.86",
+   "page": 15,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transportation",
+   "value": 68.73,
+   "quote": "Transportation 1 68.73",
+   "page": 15,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 222.59,
+   "quote": "Total 222.59",
+   "page": 15,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "currency": "CAD"
+  }
+ ]
+}

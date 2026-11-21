@@ -1,0 +1,202 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Serra Grande",
+  "title": "Mineração Serra Grande Mineral Resource and Mineral Reserve S-K 1300 Technical Report Summary",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2025-11-30",
+  "effective_date_quote": "The effective date of the Mineral Resource estimate is November 30 , 2025",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Brazil",
+  "region": "Goiás",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2026,
+  "effective_date_page": 15
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "secondary_crush",
+   "tertiary_crush",
+   "gravity",
+   "ilr",
+   "cil",
+   "elution_ew"
+  ],
+  "page": 22,
+  "quote": "Crushing circuit o Primary o Secondary o Tertiary  Grinding with cyclone classification  Gravity recovery of coarse free gold from the cyclone underflow stream using a batch centrifugal gravity equipment  Intensive cyanide leach reactor  Cyanidation and adsorption circuit (CIL)  Elution (or desorption) circuit for gold removal  Electrowinning tank and gold removed using electro - winning cells"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.5,
+   "unit": "Mt/a",
+   "quote": "reached its current capacity of 1 . 5 Mtpa in 2009",
+   "page": 26,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2600,
+   "unit": "USD/oz",
+   "quote": "Gold price US$ 2600/oz",
+   "page": 22,
+   "metal": "Au",
+   "context": {
+    "note": "Mineral Reserve price; the cash-flow price deck is 3,515-4,648 USD/oz"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 5.15,
+   "unit": "BRL/USD",
+   "quote": "Exchange rate of R$ 5.15: US$ 1",
+   "page": 22,
+   "context": {
+    "pair": "BRL per USD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 588.09,
+   "unit": "MUSD",
+   "quote": "588.09 Net Present Value Discounted at 5% (million US$)",
+   "page": 94,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 95,
+   "unit": "%",
+   "quote": "Metallurgical recovery of 95%",
+   "page": 22,
+   "metal": "Au",
+   "statistic": "design",
+   "context": {
+    "note": "open pit reserve parameter; underground resource parameter 99.22%"
+   },
+   "review_note": "Used in the open pit Mineral Reserve parameters; not a stated plant LOM average"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining OP",
+   "value": 21.3,
+   "quote": "Operation Cost 21.30 Mining OP",
+   "page": 91,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining UG",
+   "value": 67.12,
+   "quote": "67.12 Mining UG",
+   "page": 91,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 20.39,
+   "quote": "20.39 Processing",
+   "page": 91,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 3.65,
+   "quote": "3.65 G&A",
+   "page": 91,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Opex Mine (LOM)",
+   "value": 809.33,
+   "quote": "809.33 M US$ Opex Mine",
+   "page": 93,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Opex Plant (LOM)",
+   "value": 242.02,
+   "quote": "242.02 M US$ Opex Plant",
+   "page": 93,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties (LOM)",
+   "value": 28.7,
+   "quote": "28.70 M US$ Royalties",
+   "page": 93,
+   "l1": "royalties_taxes",
+   "l2": "royalties",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "SG&A (other cash cost) (LOM)",
+   "value": 156.0,
+   "quote": "156.00 M US$ SG&A",
+   "page": 93,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "OPEX Total (LOM)",
+   "value": 1236.05,
+   "quote": "1,236.05 M US$ OPEX Total",
+   "page": 93,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining capital (LOM)",
+   "value": 388.56,
+   "quote": "388.56 M US$ ( - ) Sustaining",
+   "page": 93,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "l1": "other"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure project costs",
+   "value": 36.7,
+   "quote": "The closure project costs are estimated at US $ 36 . 7 million",
+   "page": 92,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  }
+ ]
+}

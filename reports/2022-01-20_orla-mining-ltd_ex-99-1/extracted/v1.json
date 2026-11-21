@@ -1,0 +1,295 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Cerro Quema",
+  "title": "Updated Cerro Quema Pre-Feasibility Study NI 43-101 Technical Report, Province of Los Santos, Panama",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2022-01-18",
+  "effective_date_page": 1,
+  "effective_date_quote": "Report Effective Date: 18 January 2022",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Panama",
+  "region": "Los Santos",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2021
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "heap_leach",
+   "adr"
+  ],
+  "page": 137,
+  "quote": "in a single stage jaw crusher. The crushing circuit will operate 7 days/week, 24 hours/day, 365 days/year with an overall estimated availability of 75%. The crushed product will be conveyed from the crushing circuit and stockpiled using a fixed stacker near the heap. Stockpiled material will be reclaimed by belt feeders and conveyed to the conveyor stacking system. Pebble lime will be added to the reclaim conveyor for pH control before being stacked onto the heap; cement agglomeration is not required. Barren process solution will be added to the ore once it is over the lined leach pad. Stacked ore will be leached using a drip and/or sprinkler irrigation system for solution application depending on water balance requirements. After percolating through the ore, the gold and silver-bearing solution will drain by gravity to a pregnant solution pond where it will be collected and pumped to a carbon in column (CIC) adsorption circuit."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 10000,
+   "unit": "t/d",
+   "quote": "Design Production Throughput per day 10,000 Tonnes Ore /day",
+   "page": 30,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 87,
+   "unit": "%",
+   "quote": "Metallurgical Recovery Au (Overall) 87%",
+   "page": 30,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 26,
+   "unit": "%",
+   "quote": "Metallurgical Recovery Ag (Overall) 26%",
+   "page": 30,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.8,
+   "unit": "g/t",
+   "quote": "Grade Au (Avg.) 0.80 g/t",
+   "page": 30,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.18,
+   "unit": "g/t",
+   "quote": "Grade Ag (Avg.) 2.18 g/t",
+   "page": 30,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1600,
+   "unit": "USD/oz",
+   "quote": "Gold Price Assumption $1,600 /Ounce",
+   "page": 30,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 20,
+   "unit": "USD/oz",
+   "quote": "Silver Price Assumption $20 /Ounce",
+   "page": 30,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 176,
+   "unit": "MUSD",
+   "quote": "NPV @ 5% (After-Tax) $176 million",
+   "page": 30,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 37.8,
+   "unit": "%",
+   "quote": "Internal Rate of Return (IRR), After-Tax 37.8%",
+   "page": 30
+  },
+  {
+   "parameter": "payback_years",
+   "value": 1.7,
+   "unit": "years",
+   "quote": "Pay-Back Period (Years based on After-Tax) 1.7 Years",
+   "page": 30
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 511,
+   "unit": "USD/oz",
+   "quote": "Total By-Product Cash Cost $511 /Ounce Au",
+   "page": 30,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "aisc",
+   "value": 626,
+   "unit": "USD/oz",
+   "quote": "All-in Sustaining Cost $626 /Ounce Au",
+   "page": 30,
+   "metal": "Au",
+   "statistic": "lom_average"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Direct Costs with Contingency",
+   "value": 114553,
+   "quote": "Total Direct Costs with Contingency $114,553,000",
+   "page": 202,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining Costs",
+   "value": 16193,
+   "quote": "Mining Costs $16,193,000",
+   "page": 202,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirect Costs",
+   "value": 7354,
+   "quote": "Indirect Costs $7,354,000",
+   "page": 202,
+   "l1": "indirects",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Other Owner's Costs",
+   "value": 14120,
+   "quote": "Other Owner's Costs $14,120,000",
+   "page": 202,
+   "l1": "owners",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Initial Fills",
+   "value": 1014,
+   "quote": "Initial Fills $1,014,000",
+   "page": 202,
+   "l1": "indirects",
+   "l2": "first_fills_spares",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM",
+   "value": 11455,
+   "quote": "EPCM $11,455,000",
+   "page": 202,
+   "l1": "indirects",
+   "l2": "epcm",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-Production Capital",
+   "value": 163671,
+   "quote": "Pre-Production Capital $163,671,000",
+   "page": 201,
+   "is_total": true,
+   "partial_breakdown": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Table 21-3 area build-up sums to 164,689,000 before working capital, differing slightly from Table 21-1 pre-production capital"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Working Capital & Initial Fills",
+   "value": 7216,
+   "quote": "Working Capital & Initial Fills $7,216,000",
+   "page": 201,
+   "outside_total": true,
+   "l1": "other",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital - Mine & Process",
+   "value": 40797,
+   "quote": "Sustaining Capital - Mine & Process $40,797,000",
+   "page": 201,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure Costs",
+   "value": 15,
+   "quote": "Closure Costs $15 million",
+   "page": 30,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 3.5,
+   "quote": "Mine $ 3.50",
+   "page": 201,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process & Support Services",
+   "value": 4.44,
+   "quote": "Process & Support Services $ 4.44",
+   "page": 201,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site G&A",
+   "value": 2.4,
+   "quote": "Site G & A $ 2.40",
+   "page": 201,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 10.34,
+   "quote": "Total $ 10.34",
+   "page": 201,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (incl. preproduction tonnes & costs)",
+   "value": 2.26,
+   "quote": "Mining (including preproduction tonnes & costs) $2.26 /Tonne mined",
+   "page": 30,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_mined"
+  }
+ ]
+}
