@@ -1,0 +1,200 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Turquoise Ridge Complex",
+  "title": "NI 43-101 Technical Report on the Turquoise Ridge Complex, Humboldt County, Nevada, USA",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2023-12-31",
+  "effective_date_quote": "Effective Date: December 31, 2023",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "United States",
+  "region": "Nevada",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2023,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "cil",
+   "elution_ew"
+  ],
+  "page": 249,
+  "quote": "The mill consists of a variable speed 671kW semi-autogenous grind (SAG) mill operating in closed circuit with a discharge screen. The SAG mill product is fed to a 846 kW mill operating in closed circuit with cyclones. The final product grind size is 85% passing -200 mesh. Cyclone overflow product is fed to the neutralization circuit, where the carbonate in the oxide ore is used to neutralize the acidic autoclave discharge slurry. The combined oxide slurry and autoclave discharge slurry are further neutralized with lime before treatment in the CIL circuit. The CIL circuit is used to concurrently leach gold from the ore and adsorb it onto activated carbon. The final tailings slurry is pumped to the tailings storage facility (TSF). The gold loaded carbon is stripped, acid washed, kiln reactivated, and recycled back to the CIL circuit. The gold stripped from the carbon is electrowon and refined into doré"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 12000,
+   "unit": "t/d",
+   "quote": "The combined Sage/Juniper capacity is 12,000 tpd",
+   "page": 247,
+   "statistic": "design",
+   "context": {
+    "plants": "Sage autoclave + Juniper oxide mill"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1300,
+   "unit": "USD/oz",
+   "quote": "Mineral Reserves are reported at a gold price of US$1,300/oz",
+   "page": 24,
+   "metal": "Au"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital",
+   "value": 586,
+   "quote": "Sustaining Capital 586",
+   "page": 272,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Open Pit Stripping",
+   "value": 102,
+   "quote": "Open Pit Stripping 102",
+   "page": 272,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Development",
+   "value": 241,
+   "quote": "Underground Development 241",
+   "page": 272,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Capital Drilling",
+   "value": 153,
+   "quote": "Capital Drilling 153",
+   "page": 272,
+   "l1": "mining",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Expansion Capital",
+   "value": 1,
+   "quote": "Expansion Capital 1 Total",
+   "page": 272,
+   "l1": "other",
+   "review_note": "Table 21-1 total of 1,083 includes 1 of expansion capital (completion of #3 Shaft); kept with the lines so the total sums",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total",
+   "value": 1083,
+   "quote": "Total 1,083",
+   "page": 272,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining – UG",
+   "value": 6036,
+   "quote": "Mining – UG 6,036",
+   "page": 273,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining – OP",
+   "value": 328,
+   "quote": "Mining – OP 328",
+   "page": 273,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 2555,
+   "quote": "Processing 2,555",
+   "page": 273,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administration",
+   "value": 981,
+   "quote": "General & Administration 981",
+   "page": 273,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Production Taxes",
+   "value": 146,
+   "quote": "Production Taxes 146",
+   "page": 273,
+   "l1": "royalties_taxes",
+   "l2": "taxes",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Freight & Refining Costs",
+   "value": 95,
+   "quote": "Freight & Refining Costs 95",
+   "page": 273,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 10149,
+   "quote": "Total Operating Costs 10,149",
+   "page": 273,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open pit mining average LOM cost",
+   "value": 2.24,
+   "quote": "with an average LOM cost of $2.24/t",
+   "page": 273,
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "l1": "mining"
+  }
+ ]
+}

@@ -65,6 +65,8 @@ def parse(cands: list[dict], only_missing: bool = True) -> list[tuple[str, str]]
             continue
         if "sec.gov" not in c["url"]:
             r["report_id"] = r.get("report_id") or _rid(c)
+        elif not r.get("filed"):            # EDGAR exhibit found via a search, no filing date: name by issuer + project
+            r["report_id"] = r.get("report_id") or _rid(c).replace("site-", "edgar-", 1)
         try:
             folder = document.process(r, client)
             r["report_id"] = folder.name

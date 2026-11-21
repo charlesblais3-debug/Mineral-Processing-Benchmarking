@@ -1,0 +1,172 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Escondida",
+  "title": "SEC Technical Report Summary - Minera Escondida Limitada (calendar year ended 31 December 2022)",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2022-12-31",
+  "effective_date_quote": "The effective date of this Technical Report Summary is 31 December 2022",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Au",
+   "Ag"
+  ],
+  "country": "Chile",
+  "region": "Antofagasta",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 15
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation",
+   "heap_leach",
+   "sx_ew"
+  ],
+  "quote": "three concentrator plants (comprising milling, grinding, flotation and thickening), an acid heap leach pad facility (on/off heap leach - oxides), a ROM bioleach pad facility (permeant dump leach - sulphides) and a solvent-extraction and electro-winning plant",
+  "page": 83
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 413700,
+   "unit": "t/d",
+   "quote": "which collectively have a total nominal capacity of 413,700 tpd of ore",
+   "page": 84,
+   "statistic": "design",
+   "context": {
+    "phase": "three concentrators combined"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2.79,
+   "unit": "USD/lb",
+   "quote": "Copper Price USD / lb 2.79",
+   "page": 104,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1536,
+   "unit": "USD/oz",
+   "quote": "Gold Price USD / troy oz 1,536",
+   "page": 104,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 17.2,
+   "unit": "USD/oz",
+   "quote": "Silver Price USD / troy oz 17.2",
+   "page": 104,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 730.5,
+   "unit": "CLP/USD",
+   "quote": "730.5 CLP/USD",
+   "page": 104,
+   "context": {
+    "pair": "CLP/USD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine",
+   "value": 9450,
+   "quote": "Mine 9,450",
+   "page": 102,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "LOM capital, 100% MEL basis, real US$; no initial capital (operating mine)"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Concentrators",
+   "value": 7058,
+   "quote": "Concentrators 7,058",
+   "page": 102,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "LOM capital, 100% MEL basis, real US$; no initial capital (operating mine)"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Leaching",
+   "value": 1636,
+   "quote": "Leaching 1,636",
+   "page": 102,
+   "l1": "process",
+   "l2": "recovery",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "LOM capital, 100% MEL basis, real US$; no initial capital (operating mine)"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "NPI",
+   "value": 1941,
+   "quote": "NPI 1,941",
+   "page": 102,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "LOM capital, 100% MEL basis, real US$; no initial capital (operating mine)"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total",
+   "value": 20085,
+   "quote": "Total 20,085",
+   "page": 102,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "LOM capital, 100% MEL basis, real US$; no initial capital (operating mine)"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure & Rehabilitation",
+   "value": 2653,
+   "quote": "Closure & Rehabilitation Closure & Rehabilitation Real US$ M Total 2,653",
+   "page": 103,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "100% basis"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Fixed Mining Cost",
+   "value": 0.87,
+   "quote": "Fixed Mining Cost Real US$ /t material moved 0.87",
+   "page": 103,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_moved",
+   "review_note": "Drilling, blasting, loading fixed rate; haulage cost is variable and not given"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Concentrator Processing Costs",
+   "value": 7.1,
+   "quote": "Processing Costs Real US$ /t ore processed 7.10",
+   "page": 103,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "review_note": "Concentrator costs include crushing, plant, port filters and TC/RC per text"
+  }
+ ]
+}

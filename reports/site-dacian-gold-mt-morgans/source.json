@@ -1,0 +1,19 @@
+{
+  "url": "https://announcements.asx.com.au/asxpdf/20161121/pdf/43d1mvn06j1q5m.pdf",
+  "source": "agent_search",
+  "issuer": "Dacian Gold",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "JORC",
+  "study_level": "FS",
+  "project": "Mt Morgans",
+  "commodity": "Au",
+  "report_id": "site-dacian-gold-mt-morgans",
+  "sha256": "d5078ac2dd46ccd74323b25dac3d587e4d09197f08665772e7cb725e6a3d1aa6",
+  "bytes": 18707019,
+  "format": "pdf",
+  "pages": 100,
+  "parsed_on": "2026-11-20"
+}
