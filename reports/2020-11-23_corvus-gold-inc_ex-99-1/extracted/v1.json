@@ -1,0 +1,390 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "North Bullfrog",
+  "title": "Technical Report and Preliminary Economic Assessment for BIOX Mill and Heap Leach Processing at the Mother Lode Project, Bullfrog Mining District, Nye County, Nevada",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2020-10-07",
+  "effective_date_page": 1,
+  "effective_date_quote": "Effective Date: October 7, 2020",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "USA",
+  "region": "Nevada",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2020
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "biox",
+   "heap_leach",
+   "adr"
+  ],
+  "page": 21,
+  "quote": "biological oxidation of whole mineralization in stirred tanks to oxidize the sulphides, followed by CN leaching of the oxidized material. Heap leach processing of Run-of-Mine (ROM) oxide gold and silver mineralization would be used to process the ROM oxide mineralization. Pregnant solutions bearing the dissolved gold and silver metal would be recovered on activated carbon processed through an ADR"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 8200,
+   "unit": "t/d",
+   "quote": "Plant Throughput dmtpd dmtph 8200 341.7",
+   "page": 163,
+   "statistic": "design",
+   "context": {
+    "phase": "BIOX mill (dry tonnes)"
+   }
+  },
+  {
+   "parameter": "throughput_tpd",
+   "value": 13200,
+   "unit": "t/d",
+   "quote": "Total Mineralized Material to Leach Pad 13.2k tonnes per day",
+   "page": 168,
+   "statistic": "design",
+   "context": {
+    "phase": "heap leach"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 91,
+   "unit": "%",
+   "quote": "Average Gold Recovery - mill 91% 91%",
+   "page": 23,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "mill"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 74,
+   "unit": "%",
+   "quote": "Average Gold Recovery- heap leach 74% 74%",
+   "page": 23,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "heap leach"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 60,
+   "unit": "%",
+   "quote": "Average Silver Recovery-mill 60% 60%",
+   "page": 23,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "mill"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 7,
+   "unit": "%",
+   "quote": "Average Silver Recovery – heap leach 7% 7%",
+   "page": 23,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "heap leach"
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 15.24,
+   "unit": "kWh/t",
+   "quote": "Bond’s Work Index kWh/mt 15.24",
+   "page": 163,
+   "statistic": "design",
+   "context": {
+    "test": "Bond work index (grinding circuit design)"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1500,
+   "unit": "USD/oz",
+   "quote": "Constant $1,500 per Ounce Gold Price",
+   "page": 23,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 303,
+   "unit": "MUSD",
+   "quote": "Post-Tax and Royalty NPV at 5% - $303M",
+   "page": 23,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 23,
+   "unit": "%",
+   "quote": "Post-Tax and Royalty IRR - 23 %",
+   "page": 23
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 720,
+   "unit": "USD/oz",
+   "quote": "Average Cash Cost (1) $613/Au Oz $720/Au Oz",
+   "page": 23,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "aisc",
+   "value": 787,
+   "unit": "USD/oz",
+   "quote": "All-in Sustaining Cost (AISC) (2) $677/Au Oz $787/Au Oz",
+   "page": 23,
+   "metal": "Au",
+   "statistic": "lom_average"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mill",
+   "value": 174.5,
+   "quote": "Mill $174.5",
+   "page": 196,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Heap Leach",
+   "value": 50.6,
+   "quote": "Heap Leach $50.6",
+   "page": 196,
+   "l1": "process",
+   "l2": "recovery",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mobile Equipment",
+   "value": 11.1,
+   "quote": "Mobile Equipment $11.1",
+   "page": 196,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure & Facilities",
+   "value": 37.7,
+   "quote": "Infrastructure & Facilities $37.7",
+   "page": 196,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Capitalized Mining",
+   "value": 36.5,
+   "quote": "Capitalized Mining $36.5",
+   "page": 196,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Initial Direct Capital",
+   "value": 310.4,
+   "quote": "Total Initial Direct Capital $310.4",
+   "page": 196,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM",
+   "value": 34.2,
+   "quote": "EPCM $34.2",
+   "page": 196,
+   "l1": "indirects",
+   "l2": "epcm",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 60.2,
+   "quote": "Contingency $60.2",
+   "page": 196,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner’s Cost",
+   "value": 1.5,
+   "quote": "Owner’s Cost $1.5",
+   "page": 196,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Initial Capital",
+   "value": 406.3,
+   "quote": "Total Initial Capital $406.3",
+   "page": 196,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital",
+   "value": 40.2,
+   "quote": "Sustaining Capital $40.2",
+   "page": 197,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Mainly incremental mining equipment lease costs and TSF expansion"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "EPCM",
+   "value": 1.6,
+   "quote": "EPCM $1.6",
+   "page": 197,
+   "l1": "indirects",
+   "l2": "epcm",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency",
+   "value": 2.4,
+   "quote": "Contingency $2.4",
+   "page": 197,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Sustaining Capital",
+   "value": 44.2,
+   "quote": "Total Initial Indirect Capital $44.2",
+   "page": 197,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Table row mislabelled 'Total Initial Indirect Capital' in a sustaining capital table"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 7.45,
+   "quote": "Mining $463.8 $7.45",
+   "page": 201,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 8.06,
+   "quote": "Processing $502.0 $8.06",
+   "page": 201,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 0.91,
+   "quote": "G&A $56.5 $0.91",
+   "page": 201,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating",
+   "value": 16.4,
+   "quote": "Total Operating $1,022.3 $16.40",
+   "page": 201,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 463.8,
+   "quote": "Mining $463.8 $7.45",
+   "page": 201,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 502.0,
+   "quote": "Processing $502.0 $8.06",
+   "page": 201,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 56.5,
+   "quote": "G&A $56.5 $0.91",
+   "page": 201,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating",
+   "value": 1022.3,
+   "quote": "Total Operating $1,022.3 $16.40",
+   "page": 201,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  }
+ ]
+}

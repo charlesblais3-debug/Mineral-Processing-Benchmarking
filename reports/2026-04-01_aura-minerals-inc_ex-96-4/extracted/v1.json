@@ -1,0 +1,222 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Almas",
+  "title": "Almas Project S-K 1300 Technical Report Summary",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2025-12-31",
+  "effective_date_quote": "all information presented herein is effective as of December 31, 2025",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Brazil",
+  "region": "Tocantins",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2025,
+  "effective_date_page": 12
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "gravity",
+   "cil",
+   "cyanide_detox",
+   "elution_ew"
+  ],
+  "page": 121,
+  "quote": "Part of the cyclone underflow will be processed in a gravity circuit and the cyclone overflow will feed a pre - leach thickener; thickener underflow is processed through a leach - CIL circuit. CIL tailings will be treated for cyanide destruction. The carbon from CIL will go to elution, and the eluate solution will go to electrowinning"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 2.0,
+   "unit": "Mt/a",
+   "quote": "Nominal throughput of 5,479 tpd or 2.0 Mtpa",
+   "page": 121,
+   "statistic": "design",
+   "context": {
+    "note": "original design basis; Phase 3 expansion to 3 Mtpa planned"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 75,
+   "unit": "µm",
+   "quote": "grinding to achieve a particle size distribution of 80% passing 75 µm",
+   "page": 121,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 89.7,
+   "unit": "%",
+   "quote": "Weighted average LOM process gold recovery: 89.7%",
+   "page": 18,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3515,
+   "unit": "USD/oz",
+   "quote": "a long - term price of US$3,515/oz gold",
+   "page": 19,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1190,
+   "unit": "MUSD",
+   "quote": "the after - tax NPV at a 5% discount rate is approximately US$1,190 million",
+   "page": 19,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 1250,
+   "unit": "USD/oz",
+   "quote": "The Almas Cash Costs are US $ 1 , 250 /oz Au produced",
+   "page": 20,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "aisc",
+   "value": 1451,
+   "unit": "USD/oz",
+   "quote": "for an All - in Sustaining Costs (AISC) of US $ 1 , 451 /oz Au produced",
+   "page": 20,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 5.5,
+   "unit": "BRL/USD",
+   "quote": "Exchange rate US$1.00 = BRL$5.50",
+   "page": 18,
+   "context": {
+    "pair": "BRL per USD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Expansion capital costs",
+   "value": 95,
+   "quote": "Expansion capital costs: US$95 million",
+   "page": 18,
+   "is_total": true,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine life sustaining capital",
+   "value": 136,
+   "quote": "Mine life sustaining capital totals US$136 million",
+   "page": 18,
+   "is_total": true,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Mine closure and reclamation costs",
+   "value": 24.3,
+   "quote": "total US$24.3 million",
+   "page": 18,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open pit mining costs",
+   "value": 12.91,
+   "quote": "Open pit mining costs: US$12.91/t milled",
+   "page": 18,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground mining costs",
+   "value": 3.89,
+   "quote": "Underground mining costs: US$3.89/t milled",
+   "page": 19,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine capitalized stripping costs",
+   "value": -1.83,
+   "quote": "Mine capitalized stripping costs: - US$1.83/t milled",
+   "page": 19,
+   "l1": "mining",
+   "review_note": "Negative: capitalised stripping credit",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine stockpile reclaiming costs",
+   "value": 0.49,
+   "quote": "Mine stockpile reclaiming costs: US$0.49/t milled",
+   "page": 19,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Stockpile Change in Inventory Cost",
+   "value": 1.05,
+   "quote": "Stockpile Change in Inventory Cost: US$1.05/t milled",
+   "page": 19,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing costs",
+   "value": 9.75,
+   "quote": "Processing costs: US$9.75/t milled",
+   "page": 19,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site support, G&A and other cash costs",
+   "value": 2.25,
+   "quote": "US$2.25/t milled or US$7.3 million per year",
+   "page": 19,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Average operating cost over the mine life",
+   "value": 28.5,
+   "quote": "Average operating cost over the mine life is US$28.50/t milled",
+   "page": 18,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}
