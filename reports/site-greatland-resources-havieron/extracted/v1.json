@@ -1,0 +1,173 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Havieron",
+  "title": "Havieron Project Feasibility Study Presentation",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2025-12-01",
+  "effective_date_quote": "1 December 2025",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Cu"
+  ],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "magnetic_sep",
+   "flotation",
+   "cip",
+   "cyanide_detox"
+  ],
+  "quote": "A new rougher concentrate magnetic separation, cleaner flotation and final concentrate magnetic separation facility ▪A new flotation tails leach, Carbon-in-pulp adsorption and cyanide destruction facility",
+  "page": 17
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 3.9,
+   "unit": "Mtpa",
+   "quote": "Avg. ore mined: 3.9Mtpa",
+   "page": 18,
+   "statistic": "design",
+   "context": {
+    "note": "Steady state average ore mined; ore is processed at the existing Telfer mill"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 86.6,
+   "unit": "%",
+   "quote": "reporting approximately 86.6% for Au and 84.4% for Cu",
+   "page": 5,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "note": "Recovery used for AuEq conversion"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 84.4,
+   "unit": "%",
+   "quote": "reporting approximately 86.6% for Au and 84.4% for Cu",
+   "page": 5,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "note": "Recovery used for AuEq conversion"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4500,
+   "unit": "AUD/oz",
+   "quote": "A$4,500/oz long-term gold price in FY32 and subsequent years",
+   "page": 8,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 15747,
+   "unit": "AUD/t",
+   "quote": "equal to A$15,747/t long-term copper",
+   "page": 8,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 2.9,
+   "unit": "BAUD",
+   "quote": "$2.9 billion 22.5% 4.2yrs",
+   "page": 8,
+   "currency": "AUD",
+   "context": {
+    "discount_rate_pct": 5
+   },
+   "review_note": "Slide text extraction order: base case (A$4,500/oz) NPV 5% post-tax unlevered A$2.9bn, IRR 22.5%, payback 4.2 yrs"
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 22.5,
+   "unit": "%",
+   "quote": "$2.9 billion 22.5% 4.2yrs",
+   "page": 8
+  },
+  {
+   "parameter": "payback_years",
+   "value": 4.2,
+   "unit": "years",
+   "quote": "$2.9 billion 22.5% 4.2yrs",
+   "page": 8
+  },
+  {
+   "parameter": "aisc",
+   "value": 1610,
+   "unit": "AUD/oz",
+   "quote": "Steady state avg. AISC of A$1,610/oz",
+   "page": 5,
+   "metal": "Au",
+   "statistic": "steady_state",
+   "context": {
+    "basis": "per oz gold net of copper credits; Havieron standalone"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.648,
+   "unit": "USD/AUD",
+   "quote": "A$:US$ exchange rate of 0.648",
+   "page": 11,
+   "context": {
+    "pair": "USD per AUD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Pre-Production CAPEX",
+   "value": 1065,
+   "quote": "Pre-Production CAPEX: A$1,065m",
+   "page": 20,
+   "is_total": true,
+   "review_note": "Ore is processed through the existing Telfer mill; the presentation labels this pre-production growth capex",
+   "partial_breakdown": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Telfer processing modifications (included in pre-production capex)",
+   "value": 200,
+   "quote": "Only ~$200m in pre-production capex for the above modifications",
+   "page": 17,
+   "l1": "process",
+   "part_of": "Pre-Production CAPEX",
+   "review_note": "Approximate (~)",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Expansion CAPEX",
+   "value": 673,
+   "quote": "Expansion CAPEX: A$673m",
+   "page": 20,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "outside_total": true,
+   "review_note": "Second decline with conveyor haulage; stated separately from the pre-production capex"
+  }
+ ]
+}

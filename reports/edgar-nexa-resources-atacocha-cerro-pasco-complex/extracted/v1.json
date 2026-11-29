@@ -1,0 +1,496 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Cerro Pasco Complex",
+  "title": "Technical Report Summary on Cerro Pasco Complex Integration, Pasco Province, Peru",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2023-12-31",
+  "effective_date_quote": "Effective Date - December 31, 2023",
+  "primary_commodity": "Zn",
+  "by_products": [
+   "Pb",
+   "Cu",
+   "Ag",
+   "Au"
+  ],
+  "country": "Peru",
+  "region": "Pasco",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2023,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation"
+  ],
+  "quote": "Processing consists of conventional crushing, grinding, and flotation to produce separate copper, lead, and zinc concentrates",
+  "page": 36
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 2.37,
+   "unit": "Mt/a",
+   "quote": "The concentrator has an ore processing capacity of approximately 2.37 Mtpa",
+   "page": 36,
+   "statistic": "design",
+   "context": {
+    "phase": "El Porvenir plant nominal capacity (receives all underground ore after integration)"
+   }
+  },
+  {
+   "parameter": "throughput_tpd",
+   "value": 4200,
+   "unit": "t/d",
+   "quote": "The average daily processing rate is approximately 4,200 tonnes",
+   "page": 36,
+   "statistic": "single",
+   "context": {
+    "phase": "Atacocha plant (San Gerardo open pit feed, to 2027)"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 3.61,
+   "unit": "%",
+   "quote": "LOM processing of 24.70 Mt, grading 3.61% Zn",
+   "page": 24,
+   "metal": "Zn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.22,
+   "unit": "%",
+   "quote": "1.22% Pb",
+   "page": 24,
+   "metal": "Pb",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.23,
+   "unit": "%",
+   "quote": "0.23% Cu",
+   "page": 13,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 67.76,
+   "unit": "g/t",
+   "quote": "67.76 g/t Ag",
+   "page": 24,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.06,
+   "unit": "g/t",
+   "quote": "0.06 g/t Au",
+   "page": 24,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 89.0,
+   "unit": "%",
+   "quote": "El Porvenir Plant: 89.0% Zn",
+   "page": 24,
+   "metal": "Zn",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "El Porvenir plant (underground material)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 79.5,
+   "unit": "%",
+   "quote": "79.5% Pb, 14.3% Cu",
+   "page": 24,
+   "metal": "Pb",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "El Porvenir plant (underground material)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 14.3,
+   "unit": "%",
+   "quote": "79.5% Pb, 14.3% Cu",
+   "page": 24,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "El Porvenir plant (underground material)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 66.4,
+   "unit": "%",
+   "quote": "66.4% Ag in Pb",
+   "page": 24,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "El Porvenir plant (underground material)",
+    "to_product": "Pb concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 15.2,
+   "unit": "%",
+   "quote": "15.2% Ag in Zn",
+   "page": 24,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "El Porvenir plant (underground material)",
+    "to_product": "Zn concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 78.5,
+   "unit": "%",
+   "quote": "Atacocha Plant: 78.5% Zn",
+   "page": 24,
+   "metal": "Zn",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "Atacocha plant (open pit material)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 83.0,
+   "unit": "%",
+   "quote": "83.0% Pb",
+   "page": 24,
+   "metal": "Pb",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "Atacocha plant (open pit material)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 76.7,
+   "unit": "%",
+   "quote": "76.7% Ag in Pb",
+   "page": 24,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "Atacocha plant (open pit material)",
+    "to_product": "Pb concentrate"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.24,
+   "unit": "USD/lb",
+   "quote": "US$1.24/lb Zn (US$2,741/t Zn)",
+   "page": 18,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 0.92,
+   "unit": "USD/lb",
+   "quote": "US$0.92/lb Pb (US$2,032/t Pb)",
+   "page": 18,
+   "metal": "Pb"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3.54,
+   "unit": "USD/lb",
+   "quote": "US$3.54/lb Cu (US$7,809/t Cu)",
+   "page": 18,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 21.72,
+   "unit": "USD/oz",
+   "quote": "US$21.72/oz Ag",
+   "page": 18,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1798,
+   "unit": "USD/oz",
+   "quote": "US$1,798/oz Au",
+   "page": 18,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 162,
+   "unit": "MUSD",
+   "quote": "the after-tax NPV at a 7.22% discount is US$162 million",
+   "page": 18,
+   "context": {
+    "discount_rate_pct": 7.22
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "El Porvenir Mine Development",
+   "value": 166,
+   "quote": "El Porvenir Mine Development 166",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "ug_development"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "El Porvenir Processing Plant Improvements",
+   "value": 19,
+   "quote": "El Porvenir Processing Plant Improvements 19",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "El Porvenir Mining Equipment",
+   "value": 17,
+   "quote": "El Porvenir Mining Equipment 17",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "equipment"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "El Porvenir Infrastructure",
+   "value": 48,
+   "quote": "El Porvenir Infrastructure 48",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "El Porvenir Tailings Storage Facilities",
+   "value": 132,
+   "quote": "El Porvenir Tailings Storage Facilities 132",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "tailings_water",
+   "l2": "tailings"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "El Porvenir Other Projects / Assets Sustaining Capital",
+   "value": 18,
+   "quote": "El Porvenir Other Projects / Assets Sustaining Capital 18",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Atacocha Mine Development",
+   "value": 137,
+   "quote": "Atacocha Mine Development 137",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "ug_development"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Atacocha Processing Plant Improvements",
+   "value": 3,
+   "quote": "Atacocha Processing Plant Improvements 3",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Atacocha Mining Equipment",
+   "value": 6,
+   "quote": "Atacocha Mining Equipment 6",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "equipment"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Atacocha Infrastructure",
+   "value": 22,
+   "quote": "Atacocha Infrastructure 22",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Atacocha Tailings Storage Facilities",
+   "value": 35,
+   "quote": "Atacocha Tailings Storage Facilities 35",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "tailings_water",
+   "l2": "tailings"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Atacocha Other Projects / Assets Sustaining Capital",
+   "value": 20,
+   "quote": "Atacocha Other Projects / Assets Sustaining Capital 20",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Sustaining Capital Costs",
+   "value": 622,
+   "quote": "Total Sustaining Capital Costs 622",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true,
+   "review_note": "Report notes sum of individual values may not match total due to rounding; excludes closure"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open Pit Mining (Atacocha Open Pit)",
+   "value": 85,
+   "quote": "Open Pit Mining (Atacocha Open Pit) 85 21 19.52",
+   "page": 267,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing – Atacocha Plant",
+   "value": 58,
+   "quote": "Processing – Atacocha Plant 58 15 13.29",
+   "page": 267,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A – Open Pit",
+   "value": 52,
+   "quote": "G&A – Open Pit 52 13 11.85",
+   "page": 267,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining (El Porvenir & Atacocha)",
+   "value": 797,
+   "quote": "Underground Mining (El Porvenir & Atacocha) 797 86 39.25",
+   "page": 267,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing – El Porvenir Plant",
+   "value": 266,
+   "quote": "Processing – El Porvenir Plant 266 28 13.07",
+   "page": 267,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A – Underground",
+   "value": 154,
+   "quote": "G&A – Underground 154 16 7.56",
+   "page": 267,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Combined Site Operating Costs",
+   "value": 1412,
+   "quote": "Combined Site Operating Costs 1,412 152 57.18",
+   "page": 267,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Combined Site Operating Costs",
+   "value": 57.18,
+   "quote": "Combined Site Operating Costs 1,412 152 57.18",
+   "page": 267,
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "is_total": true,
+   "partial_breakdown": true,
+   "review_note": "Complex-level average over all ore (24.70 Mt); per-plant unit costs in the table are on each plant's own tonnage and are not repeated"
+  }
+ ]
+}

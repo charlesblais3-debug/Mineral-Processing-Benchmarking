@@ -1,0 +1,411 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "San Rafael",
+  "title": "Technical Report and Preliminary Feasibility Study for the San Rafael Property, Sinaloa, Mexico",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2016-03-18",
+  "effective_date_quote": "Effective Date: March 18, 2016",
+  "primary_commodity": "Zn",
+  "by_products": [
+   "Pb",
+   "Ag"
+  ],
+  "country": "Mexico",
+  "region": "Sinaloa",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2016,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation",
+   "ball_mill"
+  ],
+  "quote": "Metallurgical testing has demonstrated that the Main Zone can yield zinc and lead concentrates using conventional flotation.",
+  "page": 147
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 1800,
+   "unit": "t/d",
+   "quote": "only lead and zinc concentrates will be produced with a design nominal daily throughput of 1,800 tonnes per day",
+   "page": 147,
+   "statistic": "design",
+   "context": {
+    "phase": "existing Los Braceros plant"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 4.26,
+   "unit": "%",
+   "quote": "Zn % 4.32 4.22 4.26",
+   "page": 16,
+   "metal": "Zn",
+   "statistic": "lom_average",
+   "context": {
+    "note": "reserve grade"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.79,
+   "unit": "%",
+   "quote": "Pb % 1.94 1.69 1.79",
+   "page": 16,
+   "metal": "Pb",
+   "statistic": "lom_average",
+   "context": {
+    "note": "reserve grade"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 110.28,
+   "unit": "g/t",
+   "quote": "g Ag/t 122.57 102.15 110.28",
+   "page": 16,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "note": "reserve grade"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 76.3,
+   "unit": "%",
+   "quote": "Recovery to lead concentrate: 76.3% Pb and 29.7% Ag",
+   "page": 95,
+   "metal": "Pb",
+   "statistic": "design",
+   "context": {
+    "to_product": "Pb concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 83.8,
+   "unit": "%",
+   "quote": "Recovery to zinc concentrate: 83.8% Zn and 17.9% Ag",
+   "page": 95,
+   "metal": "Zn",
+   "statistic": "design",
+   "context": {
+    "to_product": "Zn concentrate"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 16.0,
+   "unit": "USD/oz",
+   "quote": "The reserves are based on $16.00 per ounce of silver",
+   "page": 15,
+   "metal": "Ag",
+   "context": {
+    "note": "reserve price"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 0.85,
+   "unit": "USD/lb",
+   "quote": "$0.85 per lb of zinc",
+   "page": 15,
+   "metal": "Zn",
+   "context": {
+    "note": "reserve price"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 0.85,
+   "unit": "USD/lb",
+   "quote": "and $0.85 per lb of lead",
+   "page": 15,
+   "metal": "Pb",
+   "context": {
+    "note": "reserve price"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 17.0,
+   "unit": "MXN/USD",
+   "quote": "exchange rate of 17.0 Mexican Pesos to 1.0 US Dollar",
+   "page": 156,
+   "context": {
+    "pair": "MXN/USD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Mine Development",
+   "value": 6072,
+   "quote": "Mine Development KUSD $ 6,072 $ 20,704 $ 26,776",
+   "page": 18,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Ore treated at existing Los Braceros plant; new-mine capital treated as growth. Working capital line (4,154 initial / -4,154 sustaining) not extracted"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Development",
+   "value": 20704,
+   "quote": "Mine Development KUSD $ 6,072 $ 20,704 $ 26,776",
+   "page": 18,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Ore treated at existing Los Braceros plant; new-mine capital treated as growth. Working capital line (4,154 initial / -4,154 sustaining) not extracted"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "UG Mining Capital",
+   "value": 7855,
+   "quote": "UG Mining Capital KUSD $ 7,855 $ 14,678 $ 22,533",
+   "page": 18,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Ore treated at existing Los Braceros plant; new-mine capital treated as growth. Working capital line (4,154 initial / -4,154 sustaining) not extracted"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "UG Mining Capital",
+   "value": 14678,
+   "quote": "UG Mining Capital KUSD $ 7,855 $ 14,678 $ 22,533",
+   "page": 18,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Ore treated at existing Los Braceros plant; new-mine capital treated as growth. Working capital line (4,154 initial / -4,154 sustaining) not extracted"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Process Capital",
+   "value": 2011,
+   "quote": "Process Capital KUSD $ 2,011 $ 1,777 $ 3,788",
+   "page": 18,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Ore treated at existing Los Braceros plant; new-mine capital treated as growth. Working capital line (4,154 initial / -4,154 sustaining) not extracted"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Capital",
+   "value": 1777,
+   "quote": "Process Capital KUSD $ 2,011 $ 1,777 $ 3,788",
+   "page": 18,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Ore treated at existing Los Braceros plant; new-mine capital treated as growth. Working capital line (4,154 initial / -4,154 sustaining) not extracted"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Other",
+   "value": 340,
+   "quote": "Other KUSD $ 340 $ 1,883 $ 2,223",
+   "page": 18,
+   "l1": "other",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Ore treated at existing Los Braceros plant; new-mine capital treated as growth. Working capital line (4,154 initial / -4,154 sustaining) not extracted"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Other",
+   "value": 1883,
+   "quote": "Other KUSD $ 340 $ 1,883 $ 2,223",
+   "page": 18,
+   "l1": "other",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Ore treated at existing Los Braceros plant; new-mine capital treated as growth. Working capital line (4,154 initial / -4,154 sustaining) not extracted"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency 10%",
+   "value": 1021,
+   "quote": "Contingency 10% KUSD $ 1,021 $ 370 $ 1,391",
+   "page": 18,
+   "l1": "contingency",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Ore treated at existing Los Braceros plant; new-mine capital treated as growth. Working capital line (4,154 initial / -4,154 sustaining) not extracted"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency 10%",
+   "value": 370,
+   "quote": "Contingency 10% KUSD $ 1,021 $ 370 $ 1,391",
+   "page": 18,
+   "l1": "contingency",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Ore treated at existing Los Braceros plant; new-mine capital treated as growth. Working capital line (4,154 initial / -4,154 sustaining) not extracted"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Capital",
+   "value": 21452,
+   "quote": "Total Capital KUSD $ 21,452 $ 35,259 $ 56,711",
+   "page": 18,
+   "is_total": true,
+   "partial_breakdown": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Ore treated at existing Los Braceros plant; new-mine capital treated as growth. Working capital line (4,154 initial / -4,154 sustaining) not extracted"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Capital",
+   "value": 35259,
+   "quote": "Total Capital KUSD $ 21,452 $ 35,259 $ 56,711",
+   "page": 18,
+   "is_total": true,
+   "partial_breakdown": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Ore treated at existing Los Braceros plant; new-mine capital treated as growth. Working capital line (4,154 initial / -4,154 sustaining) not extracted"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "UG Mine Operations",
+   "value": 21.15,
+   "quote": "UG Mine Operations $ 68,295 $ 21.15",
+   "page": 17,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "UG Mine Operations",
+   "value": 68295,
+   "quote": "UG Mine Operations $ 68,295 $ 21.15",
+   "page": 17,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Plant Operations",
+   "value": 13.67,
+   "quote": "Plant Operations $ 44,125 $ 13.67",
+   "page": 17,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Plant Operations",
+   "value": 44125,
+   "quote": "Plant Operations $ 44,125 $ 13.67",
+   "page": 17,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Technical Services",
+   "value": 1.8,
+   "quote": "Technical Services $ 5,819 $ 1.80",
+   "page": 17,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Technical Services",
+   "value": 5819,
+   "quote": "Technical Services $ 5,819 $ 1.80",
+   "page": 17,
+   "l1": "ga",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Safety & Environmental",
+   "value": 1.42,
+   "quote": "Safety & Environmental $ 4,572 $ 1.42",
+   "page": 17,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Safety & Environmental",
+   "value": 4572,
+   "quote": "Safety & Environmental $ 4,572 $ 1.42",
+   "page": 17,
+   "l1": "ga",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Administration",
+   "value": 4.65,
+   "quote": "Administration $ 15,021 $ 4.65",
+   "page": 17,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Administration",
+   "value": 15021,
+   "quote": "Administration $ 15,021 $ 4.65",
+   "page": 17,
+   "l1": "ga",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 42.69,
+   "quote": "Total Operating Cost $ 137,833 $ 42.69",
+   "page": 17,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 137833,
+   "quote": "Total Operating Cost $ 137,833 $ 42.69",
+   "page": 17,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total"
+  }
+ ]
+}
