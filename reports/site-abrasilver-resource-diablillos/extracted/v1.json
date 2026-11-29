@@ -1,0 +1,687 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Diablillos",
+  "title": "NI 43-101 Technical Report, Feasibility Study for the Diablillos Ag-Au Project",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2026-06-19",
+  "effective_date_quote": "Effective Date: 19 June 2026",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Au"
+  ],
+  "country": "Argentina",
+  "region": "Salta",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2026,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "gravity",
+   "ilr",
+   "tank_leach",
+   "merrill_crowe"
+  ],
+  "quote": "followed by Semi-Autogenous Grinding (SAG) and ball milling in closed circuit to achieve the required grind size, with a portion of the cyclone underflow directed to gravity concentration and intensive leaching to recover coarse liberated precious metals. The primary extraction of gold and silver will be achieved through cyanide leaching in agitated tanks under controlled pH and dissolved oxygen conditions, with subsequent recovery of dissolved metals via a multi-stage counter current decantation (CCD) circuit. Precious metals will then be recovered from solution using the Merrill–Crowe process",
+  "page": 51
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 9000,
+   "unit": "t/d",
+   "quote": "designed to treat 9,000 tpd of ore",
+   "page": 51,
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 150,
+   "unit": "µm",
+   "quote": "final grinding product (P80 of 150 µm)",
+   "page": 524,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 73.27,
+   "unit": "g/t",
+   "quote": "Head Grade - Ag (LOM) g/t 73.27",
+   "page": 59,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.7,
+   "unit": "g/t",
+   "quote": "Head Grade - Au (LOM) g/t 0.70",
+   "page": 59,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 80.3,
+   "unit": "%",
+   "quote": "Recovery Ag (LOM) % 80.3%",
+   "page": 59,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 87.2,
+   "unit": "%",
+   "quote": "Recovery Au (LOM) % 87.2%",
+   "page": 59,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 50,
+   "unit": "USD/oz",
+   "quote": "Silver Price US$/Oz 50",
+   "page": 59,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3650,
+   "unit": "USD/oz",
+   "quote": "Gold Price US$/Oz 3650",
+   "page": 59,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 3003,
+   "unit": "MUSD",
+   "quote": "After-Tax NPV @5% US$ M 3,003",
+   "page": 59,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 42,
+   "unit": "%",
+   "quote": "After-Tax IRR % 42%",
+   "page": 59
+  },
+  {
+   "parameter": "payback_years",
+   "value": 1.7,
+   "unit": "years",
+   "quote": "Payback (Years) 1.7 1.4 1.4 2.2",
+   "page": 61
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 18.3,
+   "unit": "USD/oz",
+   "quote": "Cash Cost (LOM) US$/oz AgEq 18.3",
+   "page": 59,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "AgEq"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 20.0,
+   "unit": "USD/oz",
+   "quote": "LOM All-In Sustaining Cash Cost (LOM) US$/oz AgEq 20.0",
+   "page": 59,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "AgEq"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "General",
+   "value": 4.4,
+   "quote": "General 1.8 2.6 - 4.4",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 7.7,
+   "quote": "Mining 0.1 7.6 - 7.7",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant",
+   "value": 232.9,
+   "quote": "Process Plant 3.6 229.3 - 232.9",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Surface Infrastructure",
+   "value": 123.7,
+   "quote": "Surface Infrastructure 16.3 93.2 14.2 123.7",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "onsite_infra",
+   "l2": "other"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Offsite Infrastructure",
+   "value": 9.5,
+   "quote": "Offsite Infrastructure 1.1 8.4 - 9.5",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "offsite_infra",
+   "l2": "other"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contractor Indirect Costs",
+   "value": 1.1,
+   "quote": "Contractor Indirect Costs 1.1 - - 1.1",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Engineering & Procurement, Construction Management and Services",
+   "value": 99.0,
+   "quote": "Services 18.1 77.6 3.3 99.0",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Temporary Construction Facilities",
+   "value": 11.8,
+   "quote": "Temporary Construction Facilities 1.3 9.9 0.7 11.8",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction Camps",
+   "value": 7.7,
+   "quote": "Construction Camps 0.2 7.0 0.5 7.7",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Catering & Lodging Services",
+   "value": 25.2,
+   "quote": "Catering & Lodging Services 0.8 22.9 1.5 25.2",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Freight",
+   "value": 11.9,
+   "quote": "Freight 0.4 10.9 0.7 11.9",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Spares",
+   "value": 9.4,
+   "quote": "Spares 0.3 8.6 0.6 9.4",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Chemical First Fill",
+   "value": 4.1,
+   "quote": "Chemical First Fill - 2.8 2.1 4.1",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "3rd Party Engineering/Consulting Services",
+   "value": 4.2,
+   "quote": "3rd Party Engineering/Consulting Services - 3.0 1.0 4.2",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site Services",
+   "value": 21.3,
+   "quote": "Site Services 0.6 19.3 1.3 21.3",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Vendor Reps as part of Field Indirect",
+   "value": 3.0,
+   "quote": "Vendor Reps as part of Field Indirect - 2.0 1.1 3.0",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-commissioning",
+   "value": 1.3,
+   "quote": "Pre-commissioning - 0.2 1.1 1.3",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Start-Up & Commissioning Activities",
+   "value": 1.0,
+   "quote": "Start-Up & Commissioning Activities - - 1.0 1.0",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Cost",
+   "value": 53.5,
+   "quote": "Owner's Cost 14.7 33.6 5.2 53.5",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "owners"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine Pre-stripping",
+   "value": 91.1,
+   "quote": "6.4 91.1",
+   "page": 55,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "pre_production"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "CAPEX Contingency (P70)",
+   "value": 95.2,
+   "quote": "CAPEX Contingency (P70) 9.8 82.4 3.0 95.2",
+   "page": 56,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Schedule Contingency (P70)",
+   "value": 17.7,
+   "quote": "Schedule Contingency (P70) - 15.7 2.0 17.7",
+   "page": 56,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Installed Cost",
+   "value": 836.3,
+   "quote": "Total Installed Cost 70.2 720.6 45.4 836.3",
+   "page": 56,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true,
+   "review_note": "Total Installed Cost column; includes US$45.4M of early sustaining capital (and pre-FID spend). Excl. contingency initial capital is 723.4"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "LOM Sustaining Capital",
+   "value": 519.8,
+   "quote": "LOM Sustaining Capital 519.8",
+   "page": 56,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true,
+   "review_note": "Additional to 45.4M early sustaining capital already inside the Total Installed Cost"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure Costs",
+   "value": 74.1,
+   "quote": "Closure Costs 74.1",
+   "page": 56,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Plant Maintenance",
+   "value": 72.49,
+   "quote": "1010 Process Plant Maintenance $72.49 $0.93",
+   "page": 57,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "maintenance"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Plant Maintenance",
+   "value": 0.93,
+   "quote": "1010 Process Plant Maintenance $72.49 $0.93",
+   "page": 57,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "maintenance"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Plant Reagents",
+   "value": 935.82,
+   "quote": "Process Plant Reagents $935.82 $12.01",
+   "page": 57,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "reagents"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Plant Reagents",
+   "value": 12.01,
+   "quote": "Process Plant Reagents $935.82 $12.01",
+   "page": 57,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "reagents"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Plant Consumables",
+   "value": 216.2,
+   "quote": "Process Plant Consumables $216.20 $2.77",
+   "page": 57,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "media_liners"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Plant Consumables",
+   "value": 2.77,
+   "quote": "Process Plant Consumables $216.20 $2.77",
+   "page": 57,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "media_liners"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site Services & Consumables",
+   "value": 229.39,
+   "quote": "Site Services & Consumables $229.39 $2.94",
+   "page": 57,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site Services & Consumables",
+   "value": 2.94,
+   "quote": "Site Services & Consumables $229.39 $2.94",
+   "page": 57,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Electrical Power Supply",
+   "value": 638.38,
+   "quote": "Electrical Power Supply $638.38 $8.19",
+   "page": 57,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "power"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Electrical Power Supply",
+   "value": 8.19,
+   "quote": "Electrical Power Supply $638.38 $8.19",
+   "page": 57,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "power"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Labour - Process Plant",
+   "value": 134.28,
+   "quote": "Process Plant $134.28 $1.72",
+   "page": 57,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "labour"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Labour - Process Plant",
+   "value": 1.72,
+   "quote": "Process Plant $134.28 $1.72",
+   "page": 57,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "labour"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Labour - AbraSilver Administration",
+   "value": 486.02,
+   "quote": "AbraSilver Administration $486.02 $6.24",
+   "page": 57,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Labour - AbraSilver Administration",
+   "value": 6.24,
+   "quote": "AbraSilver Administration $486.02 $6.24",
+   "page": 57,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Labour - Mine",
+   "value": 229.51,
+   "quote": "Mine $229.51 $2.95",
+   "page": 57,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Labour - Mine",
+   "value": 2.95,
+   "quote": "Mine $229.51 $2.95",
+   "page": 57,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Labour - Tailings",
+   "value": 33.74,
+   "quote": "Tailings $33.74 $0.43",
+   "page": 57,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Labour - Tailings",
+   "value": 0.43,
+   "quote": "Tailings $33.74 $0.43",
+   "page": 57,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine Costs",
+   "value": 1110.51,
+   "quote": "Mine $1,110.51 $14.25",
+   "page": 57,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine Costs",
+   "value": 14.25,
+   "quote": "Mine $1,110.51 $14.25",
+   "page": 57,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TOTAL",
+   "value": 4086.92,
+   "quote": "TOTAL $4,086.92 $52.44",
+   "page": 57,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TOTAL",
+   "value": 52.44,
+   "quote": "TOTAL $4,086.92 $52.44",
+   "page": 57,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "is_total": true
+  }
+ ]
+}
