@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1319009/000091228215000050/ex99_2.htm",
+  "source": "edgar",
+  "issuer": "Midway Gold Corp",
+  "cik": "1319009",
+  "form": "8-K",
+  "exhibit": "EX-99.2",
+  "filed": "2015-01-28",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2015-01-28_midway-gold-corp_ex-99-2",
+  "sha256": "42fb33569bda1ba2d04dae9a0d26daef2a5a92b7b0c7ce9158bb0b396ce2e4fa",
+  "bytes": 3179692,
+  "format": "html",
+  "pages": 127,
+  "parsed_on": "2026-11-29"
+}

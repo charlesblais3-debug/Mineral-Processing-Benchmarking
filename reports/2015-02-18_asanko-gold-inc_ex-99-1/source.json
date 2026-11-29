@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1377757/000127351115000021/ex99-1.htm",
+  "source": "edgar",
+  "issuer": "Asanko Gold Inc.  (GAU)",
+  "cik": "1377757",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2015-02-18",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2015-02-18_asanko-gold-inc_ex-99-1",
+  "sha256": "a51606e9394ac4c259c34692f5e3f8f4a2b3e614dc2e99768a714475ac175cc1",
+  "bytes": 8272424,
+  "format": "html",
+  "pages": 582,
+  "parsed_on": "2026-11-29"
+}

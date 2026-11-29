@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/913955/000113717112000297/techreport.htm",
+  "source": "edgar",
+  "issuer": "AURIZON MINES LTD",
+  "cik": "913955",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2012-07-24",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-07-24_aurizon-mines-ltd_ex-99-1",
+  "sha256": "1d97c2a5ba89ca6f4a377592b46ea96c23df1e56a5bc6f46a201350d4b0f6b83",
+  "bytes": 4064543,
+  "format": "html",
+  "pages": 414,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1230992/000119907314000292/ex99_1.htm",
+  "source": "edgar",
+  "issuer": "MAG SILVER CORP  (MAG)",
+  "cik": "1230992",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2014-07-07",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "",
+  "commodity": "",
+  "report_id": "2014-07-07_mag-silver-corp_ex-99-1",
+  "sha256": "af73d3d85255268b999890da36a4abf71dafb08ab20758d30cca4216e4ab2392",
+  "bytes": 3115226,
+  "format": "html",
+  "pages": 508,
+  "parsed_on": "2026-11-29"
+}

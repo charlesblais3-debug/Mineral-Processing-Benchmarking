@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1286798/000091228212000811/ex99_2.htm",
+  "source": "edgar",
+  "issuer": "MERCATOR MINERALS LTD",
+  "cik": "1286798",
+  "form": "6-K",
+  "exhibit": "EX-99.2",
+  "filed": "2012-10-19",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-10-19_mercator-minerals-ltd_ex-99-2",
+  "sha256": "cfa467f0d5b57a749ec692be3cda163e5ffc45d57b1e7944928b5e642aee6466",
+  "bytes": 9414676,
+  "format": "html",
+  "pages": 624,
+  "parsed_on": "2026-11-29"
+}

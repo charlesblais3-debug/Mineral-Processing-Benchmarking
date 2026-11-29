@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1508844/000119983514000355/exhibit_99-1.htm",
+  "source": "edgar",
+  "issuer": "Pretium Resources Inc.",
+  "cik": "1508844",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2014-07-10",
+  "standard": "",
+  "study_level": "FS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2014-07-10_pretium-resources-inc_ex-99-1",
+  "sha256": "f9751a2dd27c53cf9b40ae27d77db742dd406e0472c475b6f65ca03af4f0c72a",
+  "bytes": 7942958,
+  "format": "html",
+  "pages": 917,
+  "parsed_on": "2026-11-29"
+}

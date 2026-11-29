@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/316888/000147793212002496/avino_ex991.htm",
+  "source": "edgar",
+  "issuer": "AVINO SILVER & GOLD MINES LTD  (ASM)",
+  "cik": "316888",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2012-07-30",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-07-30_avino-silver-gold-mines-ltd_ex-99-1",
+  "sha256": "2298f2f0b188ad695146c1d80c2cd72da04c5c6ba87be930991125921abcdd55",
+  "bytes": 9086371,
+  "format": "html",
+  "pages": 295,
+  "parsed_on": "2026-11-29"
+}

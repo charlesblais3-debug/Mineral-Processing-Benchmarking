@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1429937/000119312515264018/d26837dex991.htm",
+  "source": "edgar",
+  "issuer": "B2GOLD CORP  (BTG)",
+  "cik": "1429937",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2015-07-27",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2015-07-27_b2gold-corp_ex-99-1",
+  "sha256": "9f26b0af8654a56b3359e578be09f79e05c2230a720bd15a64e2a2bd0096aeb1",
+  "bytes": 5042336,
+  "format": "html",
+  "pages": 459,
+  "parsed_on": "2026-11-29"
+}

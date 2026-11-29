@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1364128/000106299313006295/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "ALEXCO RESOURCE CORP",
+  "cik": "1364128",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2013-12-12",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "",
+  "commodity": "",
+  "report_id": "2013-12-12_alexco-resource-corp_ex-99-1",
+  "sha256": "4e0bd9bc7dcc1eb38792212282376b79718b1e72dbff3d798fb4f5660441cb97",
+  "bytes": 1739242,
+  "format": "html",
+  "pages": 296,
+  "parsed_on": "2026-11-29"
+}

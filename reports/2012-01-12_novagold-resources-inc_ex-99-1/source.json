@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1173420/000120445912000056/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "NOVAGOLD RESOURCES INC  (NG)",
+  "cik": "1173420",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2012-01-12",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-01-12_novagold-resources-inc_ex-99-1",
+  "sha256": "60a4ea3fb0051a6757e7c8d00379de36ddc0a01646161db90de38846cfbd3458",
+  "bytes": 2423082,
+  "format": "html",
+  "pages": 363,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1543418/000106299312001418/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "NovaCopper Inc.  (TMQ)",
+  "cik": "1543418",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2012-04-25",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-04-25_novacopper-inc_ex-99-1",
+  "sha256": "64ae9925bafeb531b1139c954e2f1b2d5693151cf2e6a2f7941ffb4c923798a2",
+  "bytes": 2206038,
+  "format": "html",
+  "pages": 172,
+  "parsed_on": "2026-11-29"
+}

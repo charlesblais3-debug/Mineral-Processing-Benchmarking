@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/314203/000110465913019631/a13-7214_1ex99d1.htm",
+  "source": "edgar",
+  "issuer": "McEwen Mining Inc.  (MUX, MQMNW)",
+  "cik": "314203",
+  "form": "8-K",
+  "exhibit": "EX-99.1",
+  "filed": "2013-03-12",
+  "standard": "",
+  "study_level": "FS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2013-03-12_mcewen-mining-inc_ex-99-1",
+  "sha256": "3e9f7fce2b3fc99195dee61c5f1e6ea8d22cceb0d8842b309f21e12a17f7dbbc",
+  "bytes": 112902,
+  "format": "html",
+  "pages": 8,
+  "parsed_on": "2026-11-29"
+}

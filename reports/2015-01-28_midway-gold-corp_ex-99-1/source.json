@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1319009/000091228215000050/springvalley_techreport.htm",
+  "source": "edgar",
+  "issuer": "Midway Gold Corp",
+  "cik": "1319009",
+  "form": "8-K",
+  "exhibit": "EX-99.1",
+  "filed": "2015-01-28",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2015-01-28_midway-gold-corp_ex-99-1",
+  "sha256": "a31b7b54ece7356df170a2469286232386e0cd73a26a1c184a820f5f6a3bcdab",
+  "bytes": 2414507,
+  "format": "html",
+  "pages": 139,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1066130/000113717114000170/technicalreport.htm",
+  "source": "edgar",
+  "issuer": "AGAVE SILVER CORP.  (FEMFF)",
+  "cik": "1066130",
+  "form": "6-K",
+  "exhibit": "EX-99.3",
+  "filed": "2014-07-28",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2014-07-28_agave-silver-corp_ex-99-3",
+  "sha256": "dbcfd62feaf9c88a2aa5f87277f18e532878adb206d69ad2317749029a240926",
+  "bytes": 438919,
+  "format": "html",
+  "pages": 79,
+  "parsed_on": "2026-11-29"
+}

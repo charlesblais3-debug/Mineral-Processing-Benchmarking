@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/866028/000106299313001723/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "POLYMET MINING CORP",
+  "cik": "866028",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2013-04-05",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2013-04-05_polymet-mining-corp_ex-99-1",
+  "sha256": "cea309fb1f1d8eeddeae8f155f6daedb360d95debe258ca78ee10af2aea9f090",
+  "bytes": 1568515,
+  "format": "html",
+  "pages": 277,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1041548/000114420412032746/v314897_ex99-1.htm",
+  "source": "edgar",
+  "issuer": "ATNA RESOURCES LTD",
+  "cik": "1041548",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2012-05-31",
+  "standard": "NI 43-101",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-05-31_atna-resources-ltd_ex-99-1",
+  "sha256": "f3eac0bca04671183d5d3dbbc44eddc737fb81dd998943d419cb51d7051e9182",
+  "bytes": 3739397,
+  "format": "html",
+  "pages": 267,
+  "parsed_on": "2026-11-29"
+}

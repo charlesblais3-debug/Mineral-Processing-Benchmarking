@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/800166/000080016614000022/mesquite_tech-2014.htm",
+  "source": "edgar",
+  "issuer": "New Gold Inc. /FI  (NGD)",
+  "cik": "800166",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2014-03-18",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2014-03-18_new-gold-inc_ex-99-1",
+  "sha256": "2962e8dda1c0c1bf900a088c01462774b812b395eab69e035ebf558222bb6681",
+  "bytes": 1401864,
+  "format": "html",
+  "pages": 297,
+  "parsed_on": "2026-11-29"
+}

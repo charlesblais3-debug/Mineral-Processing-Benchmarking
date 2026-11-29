@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1353123/000106299312003366/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "Augusta Resource CORP",
+  "cik": "1353123",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2012-08-31",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-08-31_augusta-resource-corp_ex-99-1",
+  "sha256": "aecdc16c78ea22556fb8f9ae065262f1fbe7b80346b26268205028e60ad3dd55",
+  "bytes": 1872586,
+  "format": "html",
+  "pages": 344,
+  "parsed_on": "2026-11-29"
+}

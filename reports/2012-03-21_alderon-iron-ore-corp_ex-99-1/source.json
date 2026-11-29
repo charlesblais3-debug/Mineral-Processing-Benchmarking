@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1484457/000128712112000042/ex99-1.htm",
+  "source": "edgar",
+  "issuer": "Alderon Iron Ore Corp.",
+  "cik": "1484457",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2012-03-21",
+  "standard": "",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-03-21_alderon-iron-ore-corp_ex-99-1",
+  "sha256": "ecab0de99c03f31117a0132bcecfa7054fa4df6653e7279d79d1f1091110da12",
+  "bytes": 4245203,
+  "format": "html",
+  "pages": 644,
+  "parsed_on": "2026-11-29"
+}

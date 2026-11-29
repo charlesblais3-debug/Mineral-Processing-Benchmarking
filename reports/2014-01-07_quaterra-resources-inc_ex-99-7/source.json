@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1339688/000106299314000048/exhibit99-7.htm",
+  "source": "edgar",
+  "issuer": "QUATERRA RESOURCES INC  (LCGMF)",
+  "cik": "1339688",
+  "form": "6-K",
+  "exhibit": "EX-99.7",
+  "filed": "2014-01-07",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "",
+  "commodity": "",
+  "report_id": "2014-01-07_quaterra-resources-inc_ex-99-7",
+  "sha256": "4d838b6262e104e8e17cc3b1bc2da4744c4b9b1b39ed8a1bb83ef1f4237ae792",
+  "bytes": 906353,
+  "format": "html",
+  "pages": 220,
+  "parsed_on": "2026-11-29"
+}

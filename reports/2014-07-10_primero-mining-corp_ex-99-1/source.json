@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1455886/000106299314004132/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "PRIMERO MINING CORP",
+  "cik": "1455886",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2014-07-10",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2014-07-10_primero-mining-corp_ex-99-1",
+  "sha256": "6439472b48fb8f19e4b0aa348db9d7b36f3eac6d7c25c378c698f8ff350bee30",
+  "bytes": 1862400,
+  "format": "html",
+  "pages": 214,
+  "parsed_on": "2026-11-29"
+}

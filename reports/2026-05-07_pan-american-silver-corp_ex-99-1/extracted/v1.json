@@ -254,7 +254,9 @@
    "quote": "Dewatering 19",
    "page": 158,
    "multiplier": "M",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "general"
   },
   {
    "cost_type": "initial_capex",

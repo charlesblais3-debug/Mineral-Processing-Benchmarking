@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1015647/000119907315000139/exh99_1.htm",
+  "source": "edgar",
+  "issuer": "ALMADEN MINERALS LTD  (AAUAF)",
+  "cik": "1015647",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2015-11-10",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "",
+  "commodity": "",
+  "report_id": "2015-11-10_almaden-minerals-ltd_ex-99-1",
+  "sha256": "b6a6fd30d6499121b785257a19e39b2cdb3391d9c35ddd1d97c3d6f22f3d9bc3",
+  "bytes": 3454172,
+  "format": "html",
+  "pages": 217,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/947121/000117625613000599/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "PETAQUILLA MINERALS LTD",
+  "cik": "947121",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2013-11-25",
+  "standard": "NI 43-101",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2013-11-25_petaquilla-minerals-ltd_ex-99-1",
+  "sha256": "1632e30fbc057b8efe958a7fc228bc2cc970848325202f9924c4989be8861af3",
+  "bytes": 481856,
+  "format": "html",
+  "pages": 98,
+  "parsed_on": "2026-11-29"
+}

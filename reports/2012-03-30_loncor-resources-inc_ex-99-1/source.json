@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1472619/000114420412018934/v308008_ex99-1.htm",
+  "source": "edgar",
+  "issuer": "Loncor Resources Inc.  (LONCF)",
+  "cik": "1472619",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2012-03-30",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-03-30_loncor-resources-inc_ex-99-1",
+  "sha256": "ce9b2836969c98582c67e55f7401df3ff81bd6c741e1edc0e157ebd420caeb15",
+  "bytes": 696465,
+  "format": "html",
+  "pages": 77,
+  "parsed_on": "2026-11-29"
+}

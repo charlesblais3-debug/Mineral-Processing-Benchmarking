@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1073238/000147237512000126/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "PACIFIC NORTH WEST CAPITAL CORP /CN",
+  "cik": "1073238",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2012-07-05",
+  "standard": "NI 43-101",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-07-05_pacific-north-west-capital-cor_ex-99-1",
+  "sha256": "bbf434bb70b56d4e43948249b6c02e289c2a65f8764368c500a0cd0f7e3512b9",
+  "bytes": 660128,
+  "format": "html",
+  "pages": 129,
+  "parsed_on": "2026-11-29"
+}

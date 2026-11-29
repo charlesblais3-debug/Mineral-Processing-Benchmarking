@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1178819/000119312513013057/d452783dex99120.htm",
+  "source": "edgar",
+  "issuer": "ALAMOS GOLD INC  (AGI)",
+  "cik": "1178819",
+  "form": "40FR12B",
+  "exhibit": "EX-99.120",
+  "filed": "2013-01-15",
+  "standard": "NI 43-101",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2013-01-15_alamos-gold-inc_ex-99-120",
+  "sha256": "3bc24ad50d3543b77bb40a6e8d97ce723a9f9c9096059de6cd8cccf3859e2ef3",
+  "bytes": 4415594,
+  "format": "html",
+  "pages": 302,
+  "parsed_on": "2026-11-29"
+}
