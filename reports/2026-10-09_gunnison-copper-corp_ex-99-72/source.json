@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1514860/000149315226046558/ex99-72.htm",
+  "source": "edgar",
+  "issuer": "Gunnison Copper Corp.  (GCUMF)",
+  "cik": "1514860",
+  "form": "40FR12B",
+  "exhibit": "EX-99.72",
+  "filed": "2026-10-09",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2026-10-09_gunnison-copper-corp_ex-99-72",
+  "sha256": "914a4113e8563c592cbc851dd30fd27b1dba5a2ca86c89db54783e7378544041",
+  "bytes": 5410475,
+  "format": "html",
+  "pages": 129,
+  "parsed_on": "2026-11-29"
+}

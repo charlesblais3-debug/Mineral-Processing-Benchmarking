@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1178819/000117881917000021/ex991fourthquarterandyea.htm",
+  "source": "edgar",
+  "issuer": "ALAMOS GOLD INC  (AGI)",
+  "cik": "1178819",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2017-02-24",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2017-02-24_alamos-gold-inc_ex-99-1",
+  "sha256": "eace51932aa52018f79794f8c3f072c4b6c6b80579ca718af7aea7fb705192fd",
+  "bytes": 102429,
+  "format": "html",
+  "pages": 23,
+  "parsed_on": "2026-11-29"
+}

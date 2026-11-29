@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/719413/000143774925003775/ex_778097.htm",
+  "source": "edgar",
+  "issuer": "HECLA MINING CO/DE/  (HL, HL-PB)",
+  "cik": "719413",
+  "form": "8-K",
+  "exhibit": "EX-99.1",
+  "filed": "2025-02-13",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2025-02-13_hecla-mining-co-de_ex-99-1",
+  "sha256": "0fd50ae7972e6d129bb9df4546a4334180c134a4fafe230b29ef1bd74253a1c2",
+  "bytes": 3923968,
+  "format": "html",
+  "pages": 50,
+  "parsed_on": "2026-11-29"
+}
