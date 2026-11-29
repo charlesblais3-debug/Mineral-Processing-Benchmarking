@@ -30,6 +30,14 @@ edgar:
     trs_iron_ore:        '"technical report summary" "iron ore" concentrate'
     trs_taconite:        '"technical report summary" taconite pellets'
     ni43101_iron_ore:    '"NI 43-101" "technical report" "iron ore" concentrate'
+    trs_silver_flot:     '"technical report summary" silver flotation concentrate'
+    trs_silver_mc:       '"technical report summary" silver "merrill-crowe"'
+    ni43101_silver:      '"NI 43-101" "technical report" silver "lead concentrate"'
+    trs_zinc:            '"technical report summary" zinc "lead concentrate"'
+    ni43101_zinc:        '"NI 43-101" "technical report" "zinc concentrate" "lead concentrate"'
+    trs_gold_heap:       '"technical report summary" gold "heap leach"'
+    ni43101_gold_heap:   '"NI 43-101" "technical report" gold "heap leach"'
+    trs_copper_sxew:     '"technical report summary" copper "SX-EW"'
 
 company_sites:
   enabled: true
