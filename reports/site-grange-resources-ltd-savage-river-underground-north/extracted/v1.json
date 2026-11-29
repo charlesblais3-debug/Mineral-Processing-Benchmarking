@@ -1,0 +1,124 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Savage River",
+  "title": "Savage River North Pit Underground Definitive Feasibility Study (integrated with opencut)",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2024-02-28",
+  "effective_date_quote": "28 February 2024",
+  "primary_commodity": "Fe",
+  "by_products": [],
+  "country": "Australia",
+  "region": "Tasmania",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "operating",
+  "currency": "AUD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": null,
+ "facts": [
+  {
+   "parameter": "lom_years",
+   "value": 15,
+   "unit": "years",
+   "quote": "sustains a mine life of 15 years",
+   "page": 1,
+   "statistic": "single"
+  },
+  {
+   "parameter": "dtr_wt_pct",
+   "value": 44.9,
+   "unit": "%",
+   "quote": "Ore Grade %DTR 44.9",
+   "page": 7,
+   "context": {},
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 775,
+   "unit": "MAUD",
+   "quote": "NPV (post-tax) (A$M) 775",
+   "page": 7,
+   "context": {
+    "discount_rate_pct": 8.29
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 34,
+   "unit": "%",
+   "quote": "IRR % 34",
+   "page": 7
+  },
+  {
+   "parameter": "payback_years",
+   "value": 6.4,
+   "unit": "years",
+   "quote": "Payback Years 6.4",
+   "page": 7
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.7,
+   "unit": "USD/AUD",
+   "quote": "Average FX A$/US$ 0.70",
+   "page": 7,
+   "context": {
+    "pair": "USD/AUD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Underground Capital Cost",
+   "value": 891,
+   "quote": "Underground Capital Cost A$M 891",
+   "page": 7,
+   "is_total": true,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Underground block cave capital for an operating mine (growth); pre-production portion ~A$416M stated on page 2. Table 1 also gives Total Capital Costs A$1,181M incl. sustaining opencut and downstream capital (not loaded)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Cost (LOM cash operating costs)",
+   "value": 3813,
+   "quote": "Operating Cost (2) A$M 3,813",
+   "page": 7,
+   "is_total": true,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Includes opencut mining, underground mining, concentrating, pelletising and shared services; excludes corporate overheads"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "C1",
+   "value": 93.8,
+   "quote": "C1 $/t Conc 93.8",
+   "page": 7,
+   "is_total": true,
+   "currency": "AUD",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (opencut & underground)",
+   "value": 16.74,
+   "quote": "Mining (opencut & underground) $/t Ore 16.74",
+   "page": 7,
+   "l1": "mining",
+   "currency": "AUD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "review_note": "Per tonne of ore; line of the unit cost table, no per-tonne total given",
+   "partial_breakdown": true
+  }
+ ]
+}

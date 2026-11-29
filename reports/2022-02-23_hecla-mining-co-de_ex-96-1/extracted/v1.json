@@ -1,0 +1,455 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Greens Creek",
+  "title": "Technical Report Summary on the Greens Creek Mine, Alaska, USA",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2021-12-31",
+  "effective_date_quote": "Effective Date – December 31, 2021",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Zn",
+   "Pb",
+   "Au"
+  ],
+  "country": "USA",
+  "region": "Alaska",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "flotation",
+   "gravity"
+  ],
+  "quote": "The plant is a conventional SAG mill-ball mill grinding and flotation concentrator producing three saleable flotation concentrates and a gravity concentrate.",
+  "page": 282
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 2300,
+   "unit": "st/d",
+   "quote": "Average processing rate: 2,300 stpd",
+   "page": 21,
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 11.3,
+   "unit": "oz/ton",
+   "quote": "Silver 11.3 oz/ton 76.5",
+   "page": 21,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 6.6,
+   "unit": "%",
+   "quote": "Zinc 6.6% 86.1",
+   "page": 21,
+   "metal": "Zn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.5,
+   "unit": "%",
+   "quote": "Lead 2.5% 78.4",
+   "page": 21,
+   "metal": "Pb",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.09,
+   "unit": "oz/ton",
+   "quote": "Gold 0.09 oz/ton 72.8",
+   "page": 21,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 76.5,
+   "unit": "%",
+   "quote": "Silver 11.3 oz/ton 76.5",
+   "page": 21,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 86.1,
+   "unit": "%",
+   "quote": "Zinc 6.6% 86.1",
+   "page": 21,
+   "metal": "Zn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 78.4,
+   "unit": "%",
+   "quote": "Lead 2.5% 78.4",
+   "page": 21,
+   "metal": "Pb",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 72.8,
+   "unit": "%",
+   "quote": "Gold 0.09 oz/ton 72.8",
+   "page": 21,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 21,
+   "unit": "USD/oz",
+   "quote": "US$21/oz Ag",
+   "page": 21,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1650,
+   "unit": "USD/oz",
+   "quote": "constant US$1,650/oz Au",
+   "page": 21,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 0.95,
+   "unit": "USD/lb",
+   "quote": "US$0.95/lb Pb",
+   "page": 21,
+   "metal": "Pb"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.25,
+   "unit": "USD/lb",
+   "quote": "US$1.25/lb Zn",
+   "page": 21,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 747,
+   "unit": "MUSD",
+   "quote": "After-tax NPV at 5% 747",
+   "page": 23,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Capitalized Mine Development",
+   "value": 100929,
+   "quote": "Capitalized Mine Development 100,929",
+   "page": 322,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "ug_development"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Capitalized Definition Drilling",
+   "value": 36411,
+   "quote": "Capitalized Definition Drilling 36,411",
+   "page": 322,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Other Capital Expenditures",
+   "value": 173430,
+   "quote": "Other Capital Expenditures 173,430",
+   "page": 322,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Capital Lease Financing",
+   "value": -16553,
+   "quote": "Capital Lease Financing (16,553)",
+   "page": 322,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total sustaining capital",
+   "value": 294216,
+   "quote": "Total 294,216",
+   "page": 322,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Mobile Equipment",
+   "value": 56277,
+   "quote": "Mine Mobile Equipment 56,277",
+   "page": 323,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "part_of": "Other Capital Expenditures",
+   "l1": "mining",
+   "l2": "equipment"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Other Mine Equipment",
+   "value": 6537,
+   "quote": "Other Mine Equipment 6,537",
+   "page": 323,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "part_of": "Other Capital Expenditures",
+   "l1": "mining",
+   "l2": "equipment"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Plant",
+   "value": 14685,
+   "quote": "Process Plant 14,685",
+   "page": 323,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "part_of": "Other Capital Expenditures",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Surface Infrastructure (Amortizable Assets)",
+   "value": 51636,
+   "quote": "Surface Infrastructure (Amortizable Assets) 51,636",
+   "page": 323,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "part_of": "Other Capital Expenditures",
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Surface Infrastructure (Other)",
+   "value": 25560,
+   "quote": "Surface Infrastructure (Other) 25,560",
+   "page": 323,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "part_of": "Other Capital Expenditures",
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Surface Mobile Equipment",
+   "value": 15865,
+   "quote": "Surface Mobile Equipment 15,865",
+   "page": 323,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "part_of": "Other Capital Expenditures",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Environmental",
+   "value": 2870,
+   "quote": "Environmental 2,870",
+   "page": 323,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "part_of": "Other Capital Expenditures",
+   "l1": "other"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure/Reclamation Costs",
+   "value": 93,
+   "quote": "Closure/Reclamation Costs (93)",
+   "page": 23,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 1035118,
+   "quote": "Mine 1,035,118 93.47",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mill",
+   "value": 402327,
+   "quote": "Mill 402,327 36.33",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface Operations",
+   "value": 297838,
+   "quote": "Surface Operations 297,838 26.90",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Environmental",
+   "value": 44297,
+   "quote": "Environmental 44,297 4.00",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Administration",
+   "value": 376456,
+   "quote": "Administration 376,456 34.00",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 2156037,
+   "quote": "Total 2,156,037 194.70",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 93.47,
+   "quote": "Mine 1,035,118 93.47",
+   "page": 32,
+   "l1": "mining",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mill",
+   "value": 36.33,
+   "quote": "Mill 402,327 36.33",
+   "page": 32,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface Operations",
+   "value": 26.9,
+   "quote": "Surface Operations 297,838 26.90",
+   "page": 32,
+   "l1": "other",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Environmental",
+   "value": 4.0,
+   "quote": "Environmental 44,297 4.00",
+   "page": 32,
+   "l1": "other",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Administration",
+   "value": 34.0,
+   "quote": "Administration 376,456 34.00",
+   "page": 32,
+   "l1": "ga",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 194.7,
+   "quote": "Total 2,156,037 194.70",
+   "page": 32,
+   "is_total": true,
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  }
+ ]
+}

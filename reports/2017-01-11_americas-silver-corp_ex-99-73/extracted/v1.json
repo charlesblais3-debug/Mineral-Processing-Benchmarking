@@ -1,0 +1,223 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Galena Complex",
+  "title": "Technical Report on the Galena Complex, Shoshone County, Idaho, USA",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2015-12-31",
+  "effective_date_quote": "The effective date is December 31, 2015.",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Pb",
+   "Cu"
+  ],
+  "country": "USA",
+  "region": "Idaho",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2016,
+  "effective_date_page": 12
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation"
+  ],
+  "quote": "Crushing and Screening • Grinding and Cycloning • Flotation Concentration • Concentrate Dewatering",
+  "page": 16
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 700,
+   "unit": "st/d",
+   "quote": "The Galena processing plant has a nameplate capacity of 250,000 stpa or 700 stpd.",
+   "page": 16,
+   "statistic": "design",
+   "context": {
+    "note": "short tons"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 95,
+   "unit": "%",
+   "quote": "approximately 95% for silver, 90% for lead and 96% for copper",
+   "page": 16,
+   "metal": "Ag",
+   "statistic": "mean",
+   "basis": "actual",
+   "context": {
+    "note": "2015 production"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 90,
+   "unit": "%",
+   "quote": "approximately 95% for silver, 90% for lead and 96% for copper",
+   "page": 16,
+   "metal": "Pb",
+   "statistic": "mean",
+   "basis": "actual",
+   "context": {
+    "note": "2015 production"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 96,
+   "unit": "%",
+   "quote": "approximately 95% for silver, 90% for lead and 96% for copper",
+   "page": 16,
+   "metal": "Cu",
+   "statistic": "mean",
+   "basis": "actual",
+   "context": {
+    "note": "2015 production"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 16.0,
+   "unit": "USD/oz",
+   "quote": "price of US$16.00 per ounce",
+   "page": 14,
+   "metal": "Ag",
+   "context": {
+    "note": "reserve price"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Development",
+   "value": 29.0,
+   "quote": "Development $29.0",
+   "page": 99,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process/Tailings",
+   "value": 2.5,
+   "quote": "Process/Tailings $2.5",
+   "page": 99,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Exploration",
+   "value": 1.1,
+   "quote": "Exploration $1.1",
+   "page": 99,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Fixed Assets",
+   "value": 3.6,
+   "quote": "Fixed Assets $3.6",
+   "page": 99,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Other",
+   "value": 0.1,
+   "quote": "Other $0.1",
+   "page": 99,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Capital Expenditure",
+   "value": 36.4,
+   "quote": "Total Capital Expenditure $36.4",
+   "page": 99,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Reclamation and closure",
+   "value": 2.84,
+   "quote": "reclamation and closure costs are estimated at $2.84 million",
+   "page": 18,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 80.0,
+   "quote": "Mining $/ton milled 80.00",
+   "page": 99,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 12.0,
+   "quote": "Processing $/ton milled 12.00",
+   "page": 99,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Exploration",
+   "value": 2.0,
+   "quote": "Exploration $/ton milled 2.00",
+   "page": 99,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 53.0,
+   "quote": "G&A $/ton milled 53.00",
+   "page": 99,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 147.0,
+   "quote": "Total $/ton milled 147.00",
+   "page": 99,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  }
+ ]
+}

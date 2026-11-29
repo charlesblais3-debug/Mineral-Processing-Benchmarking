@@ -1,0 +1,381 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Marimaca Oxide",
+  "title": "Marimaca Oxide Deposit Project NI 43-101 Technical Report & Feasibility Study",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2025-08-25",
+  "effective_date_quote": "Effective Date: August 25, 2025",
+  "primary_commodity": "Cu",
+  "by_products": [],
+  "country": "Chile",
+  "region": "Antofagasta",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "heap_leach",
+   "sx_ew"
+  ],
+  "quote": "followed by dynamic heap leaching, solvent extraction and electrowinning obtaining Grade A copper cathodes",
+  "page": 48
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 32877,
+   "unit": "t/d",
+   "quote": "Plant throughput - nominal t/d 32,877 43,836",
+   "page": 241,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 1"
+   }
+  },
+  {
+   "parameter": "throughput_tpd",
+   "value": 43836,
+   "unit": "t/d",
+   "quote": "Plant throughput - nominal t/d 32,877 43,836",
+   "page": 241,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 2"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.42,
+   "unit": "%",
+   "quote": "Leach Head Grade Cu % 0.42%",
+   "page": 55,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 72.2,
+   "unit": "%",
+   "quote": "Leach Recovery Rate % 72.2%",
+   "page": 55,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 12.7,
+   "unit": "years",
+   "quote": "Mine Life year 12.7",
+   "page": 55,
+   "statistic": "single"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.3,
+   "unit": "USD/lb",
+   "quote": "Copper Price (US$/lb) 4.30",
+   "page": 55,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 709,
+   "unit": "MUSD",
+   "quote": "On a post-tax basis, the NPV8% is US$709 million",
+   "page": 55,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 30.9,
+   "unit": "%",
+   "quote": "the IRR is 30.9%",
+   "page": 55
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.5,
+   "unit": "years",
+   "quote": "the payback period remains 2.5 years",
+   "page": 55
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 1.84,
+   "unit": "USD/lb",
+   "quote": "Cash Costs* US$/lb Cu $1.84",
+   "page": 55,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "aisc",
+   "value": 2.29,
+   "unit": "USD/lb",
+   "quote": "All-in Sustaining Cost (AISC)** US$/lb Cu $2.29",
+   "page": 55,
+   "metal": "Cu"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine",
+   "value": 24,
+   "quote": "Mine 24 - 240 - 264",
+   "page": 53,
+   "l1": "mining",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Crushing",
+   "value": 141,
+   "quote": "Crushing 141 17 - - 158",
+   "page": 53,
+   "l1": "process",
+   "l2": "comminution",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Agglomeration",
+   "value": 13,
+   "quote": "Agglomeration 13 8 - - 21",
+   "page": 53,
+   "l1": "process",
+   "l2": "recovery",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Leaching",
+   "value": 90,
+   "quote": "Leaching 90 26 91 - 206",
+   "page": 53,
+   "l1": "process",
+   "l2": "recovery",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "SX/TF/EW",
+   "value": 121,
+   "quote": "SX/TF/EW 121 - - - 121",
+   "page": 53,
+   "l1": "process",
+   "l2": "recovery",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Power Supply",
+   "value": 10,
+   "quote": "Power Supply 10 - 44 - 54",
+   "page": 53,
+   "l1": "offsite_infra",
+   "l2": "power",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Water Supply and Reagents",
+   "value": 35,
+   "quote": "Water Supply and Reagents 35 8 95 - 139",
+   "page": 53,
+   "l1": "tailings_water",
+   "l2": "water",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure, buildings and roads",
+   "value": 4,
+   "quote": "Infrastructure, buildings and roads 4 1 1 - 6",
+   "page": 53,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Direct Costs",
+   "value": 437,
+   "quote": "Total Direct Costs 437 61 501 30 1,028",
+   "page": 53,
+   "is_subtotal": true,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners Costs",
+   "value": 17,
+   "quote": "Owners Costs 17 1 5 1 24",
+   "page": 53,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirect Costs",
+   "value": 80,
+   "quote": "Indirect Costs 80 6 10 4 100",
+   "page": 53,
+   "l1": "indirects",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Indirect Costs",
+   "value": 97,
+   "quote": "Total Indirect Costs 97 7 15 6 124",
+   "page": 53,
+   "is_subtotal": true,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Direct + Indirect Costs",
+   "value": 533,
+   "quote": "Total Direct + Indirect Costs 533 68 516 35 1,152",
+   "page": 53,
+   "is_subtotal": true,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 53,
+   "quote": "Contingency 53 9 13 12 88",
+   "page": 53,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Capital Cost (Phase 1)",
+   "value": 587,
+   "quote": "Total Capital Cost 587 77 529 47 1,240",
+   "page": 53,
+   "is_total": true,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Phase 2 Total Capital Cost",
+   "value": 77,
+   "quote": "Total Capital Cost 587 77 529 47 1,240",
+   "page": 53,
+   "is_total": true,
+   "review_note": "Phase 2 expansion column; area lines not itemised",
+   "partial_breakdown": true,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Total Capital Cost",
+   "value": 529,
+   "quote": "Total Capital Cost 587 77 529 47 1,240",
+   "page": 53,
+   "is_total": true,
+   "partial_breakdown": true,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure Total Cost",
+   "value": 47,
+   "quote": "Total Capital Cost 587 77 529 47 1,240",
+   "page": 53,
+   "is_total": true,
+   "partial_breakdown": true,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Cost",
+   "value": 2.8,
+   "quote": "Mining Cost US$/t Leached $2.8",
+   "page": 55,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Cost",
+   "value": 8.8,
+   "quote": "Processing Cost US$/t Leached $8.8",
+   "page": 55,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A Cost",
+   "value": 0.3,
+   "quote": "G&A Cost US$/t Leached $0.3",
+   "page": 55,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 11.9,
+   "quote": "Total Operating Costs US$/t Leached $11.9",
+   "page": 55,
+   "is_total": true,
+   "review_note": "LOM average per tonne leached (heap leach feed)",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Iron Bridge",
+  "title": "Iron Bridge Magnetite Project Stage 2 approval announcement and presentation",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2019-04-02",
+  "effective_date_quote": "2 April 2019",
+  "primary_commodity": "Fe",
+  "by_products": [],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "open_pit",
+  "project_status": "construction",
+  "currency": "USD",
+  "cost_base_year": 2019,
+  "effective_date_page": 3
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "hpgr"
+  ],
+  "quote": "1 million tonnes of ore processed through full scale HPGR and air classifier",
+  "page": 20
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 67,
+   "unit": "Mt/a",
+   "quote": "67dmt ore",
+   "page": 21,
+   "statistic": "lom_average",
+   "context": {
+    "note": "dry Mt of ore, LOM average per OPF process flow"
+   },
+   "review_note": "Per-year basis inferred from 'Tonnage numbers refer to LOM average' diagram"
+  },
+  {
+   "parameter": "mass_yield_pct",
+   "value": 30,
+   "unit": "%",
+   "quote": "Mass recovery 30%",
+   "page": 19,
+   "statistic": "lom_average",
+   "context": {
+    "product": "magnetite concentrate"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 67.0,
+   "unit": "%",
+   "quote": "Iron content (Fe) 67.0 65.0",
+   "page": 2,
+   "metal": "Fe",
+   "statistic": "design",
+   "context": {
+    "concentrate": "Iron Bridge product"
+   }
+  },
+  {
+   "parameter": "conc_silica_pct",
+   "value": 5.6,
+   "unit": "%",
+   "quote": "Silica (SiO2) 5.6 3.5",
+   "page": 2,
+   "statistic": "design",
+   "context": {
+    "product": "Iron Bridge product"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 20,
+   "unit": "years",
+   "quote": "20+ year mine life",
+   "page": 19,
+   "statistic": "min"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Stage 2 capital costs",
+   "value": 2.6,
+   "quote": "Total Stage 2 capital costs of US$2.6 billion",
+   "page": 2,
+   "is_total": true,
+   "currency": "USD",
+   "multiplier": "B",
+   "basis_unit": "total",
+   "review_note": "100% project basis (UJV); includes mine, ore processing facility, pipeline and port facilities; no area breakdown given"
+  }
+ ]
+}

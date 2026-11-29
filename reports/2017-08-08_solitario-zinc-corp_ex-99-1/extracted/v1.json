@@ -1,0 +1,437 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Florida Canyon Zinc",
+  "title": "NI 43-101 Technical Report Preliminary Economic Assessment Florida Canyon Zinc Project",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2017-07-13",
+  "effective_date_quote": "Effective Date: July 13, 2017",
+  "primary_commodity": "Zn",
+  "by_products": [
+   "Pb",
+   "Ag"
+  ],
+  "country": "Peru",
+  "region": "Amazonas",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2017,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation"
+  ],
+  "quote": "comminution and flotation of zinc and lead concentrates at a nominal production rate of 2,500 mill throughput tonnes per day",
+  "page": 13
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 2500,
+   "unit": "t/d",
+   "quote": "a nominal production rate of 2,500 mill throughput tonnes per day",
+   "page": 13,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 79.8,
+   "unit": "%",
+   "quote": "Mine Plan Resource 51.7 74.3 79.8 0.26 34%",
+   "page": 22,
+   "metal": "Zn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 74.3,
+   "unit": "%",
+   "quote": "Mine Plan Resource 51.7 74.3 79.8 0.26 34%",
+   "page": 22,
+   "metal": "Pb",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 51.7,
+   "unit": "%",
+   "quote": "Mine Plan Resource 51.7 74.3 79.8 0.26 34%",
+   "page": 22,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 16.5,
+   "unit": "USD/oz",
+   "quote": "Silver 16.50 US$/oz",
+   "page": 14,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.0,
+   "unit": "USD/lb",
+   "quote": "Lead 1.00 US$/lb",
+   "page": 14,
+   "metal": "Pb"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.2,
+   "unit": "USD/lb",
+   "quote": "Zinc $1.20 US$/lb",
+   "page": 14,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 197.521,
+   "unit": "MUSD",
+   "quote": "NPV @: 8% $197,521",
+   "page": 14,
+   "derived": true,
+   "context": {
+    "discount_rate_pct": 8,
+    "derived_note": "$197,521 thousand converted to MUSD"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 24.7,
+   "unit": "%",
+   "quote": "After-Tax IRR 24.7%",
+   "page": 14
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.59,
+   "unit": "years",
+   "quote": "Payback 2.59 years",
+   "page": 14
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Development",
+   "value": 12293,
+   "quote": "Development 12,293 35,741 48,033",
+   "page": 15,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Development",
+   "value": 35741,
+   "quote": "Development 12,293 35,741 48,033",
+   "page": 15,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Vent Raises",
+   "value": 686,
+   "quote": "Vent Raises 686 672 1,358",
+   "page": 15,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Vent Raises",
+   "value": 672,
+   "quote": "Vent Raises 686 672 1,358",
+   "page": 15,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Underground Mining Equipment",
+   "value": 24625,
+   "quote": "Underground Mining Equipment 24,625 2,474 27,099",
+   "page": 15,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Mining Equipment",
+   "value": 2474,
+   "quote": "Underground Mining Equipment 24,625 2,474 27,099",
+   "page": 15,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Surface Crushing & Conveying",
+   "value": 1430,
+   "quote": "Surface Crushing & Conveying 1,430 0 1,430",
+   "page": 15,
+   "l1": "process",
+   "l2": "comminution",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Offsite Infrastructure",
+   "value": 16227,
+   "quote": "Offsite Infrastructure 16,227 0 16,227",
+   "page": 15,
+   "l1": "offsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site Facilities",
+   "value": 14697,
+   "quote": "Site Facilities 14,697 0 14,697",
+   "page": 15,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant",
+   "value": 60000,
+   "quote": "Process Plant 60,000 0 60,000",
+   "page": 15,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Power Supply",
+   "value": 2472,
+   "quote": "Power Supply 2,472 0 2,472",
+   "page": 15,
+   "l1": "onsite_infra",
+   "l2": "power",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Water Supply",
+   "value": 250,
+   "quote": "Water Supply 250 0 250",
+   "page": 15,
+   "l1": "tailings_water",
+   "l2": "water",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "BackFill Infrastructure",
+   "value": 13200,
+   "quote": "BackFill Infrastructure 13,200 0 13,200",
+   "page": 15,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Cement Rockfill Infrastructure",
+   "value": 200,
+   "quote": "Cement Rockfill Infrastructure 200 0 200",
+   "page": 15,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings Storage Facility",
+   "value": 12854,
+   "quote": "Tailings Storage Facility 12,854 11,814 24,668",
+   "page": 15,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings Storage Facility",
+   "value": 11814,
+   "quote": "Tailings Storage Facility 12,854 11,814 24,668",
+   "page": 15,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's",
+   "value": 14595,
+   "quote": "Owner's 14,595 0 14,595",
+   "page": 15,
+   "l1": "owners",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingencies",
+   "value": 40138,
+   "quote": "Contingencies 40,138 0 40,138",
+   "page": 15,
+   "l1": "contingency",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital",
+   "value": 26272,
+   "quote": "Sustaining Capital 0 26,272 26,272",
+   "page": 15,
+   "l1": "other",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Capital",
+   "value": 213667,
+   "quote": "Total Capital $213,667 $81,893 $295,559",
+   "page": 15,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Capital (incl. closure)",
+   "value": 81893,
+   "quote": "Total Capital $213,667 $81,893 $295,559",
+   "page": 15,
+   "is_total": true,
+   "tolerance_pct": 7,
+   "review_note": "Printed total includes closure 4,920",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure",
+   "value": 4920,
+   "quote": "Closure 0 4,920 4,920",
+   "page": 15,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining",
+   "value": 20.43,
+   "quote": "Underground Mining 228,547 20.43 0.16",
+   "page": 15,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining",
+   "value": 228547,
+   "quote": "Underground Mining 228,547 20.43 0.16",
+   "page": 15,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process",
+   "value": 12.88,
+   "quote": "Process 144,063 12.88 0.10",
+   "page": 15,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process",
+   "value": 144063,
+   "quote": "Process 144,063 12.88 0.10",
+   "page": 15,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 3.5,
+   "quote": "G&A 39,153 3.50 0.03",
+   "page": 15,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 39153,
+   "quote": "G&A 39,153 3.50 0.03",
+   "page": 15,
+   "l1": "ga",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating",
+   "value": 36.81,
+   "quote": "Total Operating $411,764 $36.81 $0.29",
+   "page": 15,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating",
+   "value": 411764,
+   "quote": "Total Operating $411,764 $36.81 $0.29",
+   "page": 15,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total"
+  }
+ ]
+}

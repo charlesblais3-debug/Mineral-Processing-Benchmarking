@@ -1,0 +1,358 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Bomboré Phase II",
+  "title": "Bomboré Phase II Expansion Definitive Feasibility Study, Burkina Faso",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2023-03-28",
+  "effective_date_quote": "Effective Date: 28 March 2023",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Burkina Faso",
+  "region": "Boulkiemdé",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2023,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "sag_mill"
+  ],
+  "quote": "The hard rock will be delivered to a jaw crusher via an inclined apron feeder where it will be crushed to minus 314mm and conveyed to a 24h live capacity crushed ore stockpile.  Ore will be reclaimed via two apron feeders and then fed by conveyor into a single stage 18 MW SAG mill",
+  "page": 47
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 4.4,
+   "unit": "Mtpa",
+   "quote": "A new 4.4 Mtpa hard rock plant will process the lower transition and fresh ores",
+   "page": 46,
+   "statistic": "design",
+   "context": {
+    "plant": "new hard rock plant (Phase II)"
+   }
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 5.9,
+   "unit": "Mtpa",
+   "quote": "continue to process the oxide and upper transition ores at a nominal rate of 5.9 Mtpa",
+   "page": 46,
+   "statistic": "design",
+   "context": {
+    "plant": "existing oxide plant"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 75,
+   "unit": "um",
+   "quote": "A SAG mill and classification circuit with throughput capacity of 4.4 Mtpa of ore at design grind of P80 75 µm",
+   "page": 51,
+   "statistic": "design",
+   "context": {
+    "plant": "hard rock plant"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 125,
+   "unit": "um",
+   "quote": "to produce a P80 grind size of 125 µm",
+   "page": 47,
+   "statistic": "design",
+   "context": {
+    "plant": "existing oxide plant"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1750,
+   "unit": "USD/oz",
+   "quote": "base case gold price of $1,750/oz",
+   "page": 54,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 636,
+   "unit": "MUSD",
+   "quote": "After-tax NPV5% of $636M",
+   "page": 605,
+   "currency": "USD",
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 1122,
+   "unit": "USD/oz",
+   "quote": "at an AISC of $1,122/oz",
+   "page": 605,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 600,
+   "unit": "XOF/USD",
+   "quote": "a USD to XOF exchange rate of 600",
+   "page": 54,
+   "context": {
+    "pair": "XOF per USD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Process Plant",
+   "value": 81.0,
+   "quote": "Process Plant 81.0",
+   "page": 53,
+   "review_note": "Phase II is an expansion of an operating mine, so capital is classed as growth",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Infrastructure",
+   "value": 13.2,
+   "quote": "Infrastructure 13.2",
+   "page": 53,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Construction Indirects",
+   "value": 14.5,
+   "quote": "Construction Indirects 14.5",
+   "page": 53,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Owner's Cost (including EPCM)",
+   "value": 47.7,
+   "quote": "Owner’s Cost (including EPCM) 47.7",
+   "page": 53,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Subtotal",
+   "value": 156.5,
+   "quote": "Subtotal 156.5",
+   "page": 53,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency",
+   "value": 11.0,
+   "quote": "Contingency 11.0",
+   "page": 53,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Expansion Capital Costs",
+   "value": 167.5,
+   "quote": "Total Expansion Capital Costs 167.5",
+   "page": 53,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Growth Capital total (grid power, RAP Phases 2-4)",
+   "value": 57.7,
+   "quote": "Growth Capital total 57.7",
+   "page": 54,
+   "outside_total": true,
+   "review_note": "Separate from Phase II expansion capital; grid power and resettlement (RAP) projects",
+   "partial_breakdown": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital total",
+   "value": 101.0,
+   "quote": "Sustaining Capital total 101.0",
+   "page": 54,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Reclamation and Closure",
+   "value": 19.1,
+   "quote": "Reclamation and Closure 19.1",
+   "page": 54,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true,
+   "review_note": "Salvage value (9.9) gives a stated Total Closure Cost of 9.3"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 8.12,
+   "quote": "Mining 840.2 8.12 398",
+   "page": 55,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 840.2,
+   "quote": "Mining 840.2 8.12 398",
+   "page": 55,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 9.13,
+   "quote": "Processing 945.6 9.13 448",
+   "page": 55,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 945.6,
+   "quote": "Processing 945.6 9.13 448",
+   "page": 55,
+   "l1": "processing",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site G&A",
+   "value": 2.35,
+   "quote": "Site G&A 242.9 2.35 115",
+   "page": 55,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site G&A",
+   "value": 242.9,
+   "quote": "Site G&A 242.9 2.35 115",
+   "page": 55,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Refining and Bullion Transport",
+   "value": 0.06,
+   "quote": "Refining and Bullion Transport 5.8 0.06 3",
+   "page": 591,
+   "l1": "offsite",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Refining and Bullion Transport",
+   "value": 5.8,
+   "quote": "Refining and Bullion Transport 5.8 0.06 3",
+   "page": 591,
+   "l1": "offsite",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Government Royalties and Dev Tax",
+   "value": 2.15,
+   "quote": "Government Royalties and Dev Tax 222.3 2.15 105",
+   "page": 591,
+   "l1": "royalties_taxes",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Government Royalties and Dev Tax",
+   "value": 222.3,
+   "quote": "Government Royalties and Dev Tax 222.3 2.15 105",
+   "page": 591,
+   "l1": "royalties_taxes",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Cash Cost",
+   "value": 21.8,
+   "quote": "Total Cash Cost 2,256.7 21.80 1,070",
+   "page": 591,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Cash Cost",
+   "value": 2256.7,
+   "quote": "Total Cash Cost 2,256.7 21.80 1,070",
+   "page": 591,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  }
+ ]
+}
