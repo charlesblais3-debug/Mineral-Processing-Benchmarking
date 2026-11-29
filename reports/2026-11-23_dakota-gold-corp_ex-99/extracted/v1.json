@@ -1,0 +1,353 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Richmond Hill",
+  "title": "Richmond Hill Project S-K 1300 Pre-Feasibility Study",
+  "standard": "S-K 1300",
+  "study_level": "PFS",
+  "effective_date": "2026-11-23",
+  "effective_date_quote": "This report, with an effective date of November 23, 2026",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "USA",
+  "region": "South Dakota",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2026,
+  "effective_date_page": 23
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "heap_leach",
+   "merrill_crowe"
+  ],
+  "quote": "three-stage crushing of the ROM ore, trucking stacking onto the heap leach pad, application of cyanide-bearing solution onto the ore on the pad, recovery of pregnant leach liquors from the heap leach pad, and soluble metal recovery via Merrill-Crowe and refinery facilities",
+  "page": 20
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 45000,
+   "unit": "st/d",
+   "quote": "45,000 tons per day or 16.42 million tons per year for Year 3 and after",
+   "page": 19,
+   "statistic": "design",
+   "context": {
+    "phase": "Year 3 and after"
+   }
+  },
+  {
+   "parameter": "throughput_tpd",
+   "value": 30000,
+   "unit": "st/d",
+   "quote": "30,000 tons per day or 10.95 million tons during Year 1",
+   "page": 19,
+   "statistic": "design",
+   "context": {
+    "phase": "Year 1"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 72.4,
+   "unit": "%",
+   "quote": "average recoveries are 72.4% for gold and 18.0% for silver",
+   "page": 18,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 18.0,
+   "unit": "%",
+   "quote": "average recoveries are 72.4% for gold and 18.0% for silver",
+   "page": 18,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3500,
+   "unit": "USD/oz",
+   "quote": "The base case metal prices are $3,500 per ounce of gold and $50 per ounce of silver.",
+   "page": 21,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 50,
+   "unit": "USD/oz",
+   "quote": "The base case metal prices are $3,500 per ounce of gold and $50 per ounce of silver.",
+   "page": 21,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 2000.014,
+   "unit": "MUSD",
+   "quote": "NPV @ 5% ($000) $2,526,939 $2,000,014",
+   "page": 21,
+   "derived": true,
+   "context": {
+    "discount_rate_pct": 5,
+    "derived_note": "$2,000,014 thousand expressed in MUSD"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 70.7,
+   "unit": "%",
+   "quote": "IRR 77.4% 70.7% Payback (years) 1.4 1.4",
+   "page": 22
+  },
+  {
+   "parameter": "payback_years",
+   "value": 1.4,
+   "unit": "years",
+   "quote": "IRR 77.4% 70.7% Payback (years) 1.4 1.4",
+   "page": 22
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine Capital including Pre-Production",
+   "value": 34513,
+   "quote": "Capital including Pre-Production K USD $34,513 $38,762",
+   "page": 21,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant including Heap Leach Pad",
+   "value": 406269,
+   "quote": "Process Plant including Heap Leach Pad K USD $406,269 $76,578",
+   "page": 21,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Cost",
+   "value": 12560,
+   "quote": "Owner's Cost K USD $12,560 $0",
+   "page": 21,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 84203,
+   "quote": "Contingency K USD $84,203 $18,004",
+   "page": 21,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TOTAL CAPITAL COST",
+   "value": 537544,
+   "quote": "TOTAL CAPITAL COST K USD $537,544 $133,344",
+   "page": 21,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Capital including Pre-Production",
+   "value": 38762,
+   "quote": "Capital including Pre-Production K USD $34,513 $38,762",
+   "page": 21,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Plant including Heap Leach Pad",
+   "value": 76578,
+   "quote": "Process Plant including Heap Leach Pad K USD $406,269 $76,578",
+   "page": 21,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Owner's Cost",
+   "value": 0,
+   "quote": "Owner's Cost K USD $12,560 $0",
+   "page": 21,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency",
+   "value": 18004,
+   "quote": "Contingency K USD $84,203 $18,004",
+   "page": 21,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TOTAL CAPITAL COST",
+   "value": 133344,
+   "quote": "TOTAL CAPITAL COST K USD $537,544 $133,344",
+   "page": 21,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Costs",
+   "value": 5.98,
+   "quote": "Costs $787,902 $5.98 $504",
+   "page": 21,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "mining",
+   "context": {
+    "note": "$ per ton processed (stacked), LOM"
+   },
+   "currency": "USD",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Plant",
+   "value": 4.41,
+   "quote": "Plant $580,945 $4.41 $372",
+   "page": 21,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "context": {
+    "note": "$ per ton processed (stacked), LOM"
+   },
+   "currency": "USD",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 1.13,
+   "quote": "G&A $148,718 $1.13 $95",
+   "page": 21,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "context": {
+    "note": "$ per ton processed (stacked), LOM"
+   },
+   "currency": "USD",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Refining",
+   "value": 0.06,
+   "quote": "Refining $8,537 $0.06 $6",
+   "page": 21,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "offsite",
+   "context": {
+    "note": "$ per ton processed (stacked), LOM"
+   },
+   "currency": "USD",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 11.58,
+   "quote": "Operating Cost $1,526,102 $11.58 $977",
+   "page": 21,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "context": {
+    "note": "$ per ton processed (stacked), LOM"
+   },
+   "currency": "USD",
+   "per_short_ton": true,
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Costs",
+   "value": 787902,
+   "quote": "Costs $787,902 $5.98 $504",
+   "page": 21,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "mining",
+   "currency": "USD",
+   "per_short_ton": false
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Plant",
+   "value": 580945,
+   "quote": "Plant $580,945 $4.41 $372",
+   "page": 21,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "processing",
+   "currency": "USD",
+   "per_short_ton": false
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 148718,
+   "quote": "G&A $148,718 $1.13 $95",
+   "page": 21,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "ga",
+   "currency": "USD",
+   "per_short_ton": false
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Refining",
+   "value": 8537,
+   "quote": "Refining $8,537 $0.06 $6",
+   "page": 21,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "offsite",
+   "currency": "USD",
+   "per_short_ton": false
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 1526102,
+   "quote": "Operating Cost $1,526,102 $11.58 $977",
+   "page": 21,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "per_short_ton": false,
+   "is_total": true
+  }
+ ]
+}

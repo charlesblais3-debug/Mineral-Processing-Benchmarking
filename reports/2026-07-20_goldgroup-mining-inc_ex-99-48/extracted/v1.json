@@ -1,0 +1,322 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Cerro Prieto",
+  "title": "NI 43-101 Technical Report - Cerro Prieto Project, Heap Leach Project, Magdalena de Kino, Sonora, Mexico",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2025-04-04",
+  "effective_date_quote": "Report Effective Date: 4 April 2025",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Mexico",
+  "region": "Sonora",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "heap_leach",
+   "adr"
+  ],
+  "quote": "Crushing Plant 186,892 2.68 870 Leaching Pads 243,126 3.61 392 ADR Plant 182,880 2.21 234",
+  "page": 28
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 4200,
+   "unit": "t/d",
+   "quote": "planned maximum capacity of 4,200 tpd",
+   "page": 23,
+   "statistic": "design",
+   "context": {
+    "phase": "maximum crushing plant capacity"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 72,
+   "unit": "%",
+   "quote": "Metallurgical Recoveries Gold 72%",
+   "page": 84,
+   "metal": "Au",
+   "statistic": "design",
+   "context": {
+    "note": "pit optimization parameter"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2400,
+   "unit": "USD/oz",
+   "quote": "Value of Doré gold of USD 2,400/oz and Doré silver of USD 30/oz.",
+   "page": 96,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 30,
+   "unit": "USD/oz",
+   "quote": "Value of Doré gold of USD 2,400/oz and Doré silver of USD 30/oz.",
+   "page": 96,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 8.06,
+   "unit": "MUSD",
+   "quote": "after tax NPV are USD 11,199,031 at an IRR of 35% and USD 8,064,004 at an IRR of 32%",
+   "page": 96,
+   "derived": true,
+   "context": {
+    "discount_rate_pct": 8,
+    "derived_note": "USD 8,064,004 expressed in MUSD"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 32,
+   "unit": "%",
+   "quote": "USD 8,064,004 at an IRR of 32% respectively",
+   "page": 96
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Crushing Circuit 1 Cerro Prieto",
+   "value": 90000,
+   "quote": "Crushing Circuit 1 Cerro Prieto 90,000",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Crushing Circuit 2 Cerro Prieto",
+   "value": 798700,
+   "quote": "Crushing Circuit 2 Cerro Prieto 798,700",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Heavy Equipment",
+   "value": 404000,
+   "quote": "Heavy Equipment 404,000",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Light Vehicles",
+   "value": 105100,
+   "quote": "Light Vehicles 105,100",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Exploration",
+   "value": 21500,
+   "quote": "Exploration 21,500",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Computer Equipment for Exploration, Crushing and Purchasing",
+   "value": 6000,
+   "quote": "Computer Equipment for Exploration, Crushing and Purchasing 6,000",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Metallurgy",
+   "value": 14700,
+   "quote": "Metallurgy 14,700",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "ADR Plant and Pads",
+   "value": 713509,
+   "quote": "ADR Plant and Pads 713,509",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Chemical Laboratory",
+   "value": 55500,
+   "quote": "Chemical Laboratory 55,500",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Medical and HR Services",
+   "value": 1500,
+   "quote": "Medical and HR Services 1,500",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency (15%)",
+   "value": 331576,
+   "quote": "Contingency (15%) 331,576",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Back Up (Tertiary Crusher 3 & 988 loader Engine)",
+   "value": 222500,
+   "quote": "Back Up (Tertiary Crusher 3 & 988 loader Engine 222,500",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total budget capital",
+   "value": 2764585,
+   "quote": "Total (USD) 2,764,585",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true,
+   "review_note": "One-year budget (April 2025 - April 2026) for an operating mine; classed as sustaining though it includes some crushing circuit additions."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining and Exploration",
+   "value": 7.43,
+   "quote": "Mining and Exploration 544,326 7.43 870",
+   "page": 28,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "note": "USD per tonne of ore (budget Apr 2025-Apr 2026, ~stacked ore)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Crushing Plant",
+   "value": 2.68,
+   "quote": "Crushing Plant 186,892 2.68 870",
+   "page": 28,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "note": "USD per tonne of ore (budget Apr 2025-Apr 2026, ~stacked ore)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Leaching Pads",
+   "value": 3.61,
+   "quote": "Leaching Pads 243,126 3.61 392",
+   "page": 28,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "note": "USD per tonne of ore (budget Apr 2025-Apr 2026, ~stacked ore)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "ADR Plant",
+   "value": 2.21,
+   "quote": "ADR Plant 182,880 2.21 234",
+   "page": 28,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "note": "USD per tonne of ore (budget Apr 2025-Apr 2026, ~stacked ore)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Indirect Cost",
+   "value": 2.14,
+   "quote": "Indirect Cost 144,346 2.14 238",
+   "page": 28,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "note": "USD per tonne of ore (budget Apr 2025-Apr 2026, ~stacked ore)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Administrative Costs",
+   "value": 1.12,
+   "quote": "Administrative Costs 61,356 1.12 435",
+   "page": 28,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "note": "USD per tonne of ore (budget Apr 2025-Apr 2026, ~stacked ore)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Overall Total Cost",
+   "value": 19.19,
+   "quote": "Overall Total Cost 1,362,926 19.19 3,039",
+   "page": 28,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "note": "USD per tonne of ore (budget Apr 2025-Apr 2026, ~stacked ore)"
+   }
+  }
+ ]
+}
