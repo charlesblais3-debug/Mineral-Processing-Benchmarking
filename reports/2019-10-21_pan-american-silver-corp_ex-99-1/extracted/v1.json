@@ -1,0 +1,183 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Shahuindo",
+  "title": "Technical Report on the Shahuindo Mine, Cajabamba, Peru",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2016-01-01",
+  "effective_date_quote": "The effective date of this report is 01 January 2016.",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Peru",
+  "region": "Cajamarca",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2016,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "heap_leach"
+  ],
+  "quote": "Gold from the Shahuindo mine will be extracted from the ore via heap leach",
+  "page": 31
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 10000,
+   "unit": "t/d",
+   "quote": "The start-up production plan for the processing of Shahuindo ore is 10,000 tpd (Phase 1)",
+   "page": 31,
+   "context": {
+    "phase": "Phase 1 start-up (ROM heap leach)"
+   },
+   "statistic": "design"
+  },
+  {
+   "parameter": "throughput_tpd",
+   "value": 36000,
+   "unit": "t/d",
+   "quote": "will be further expanded in Phase 2 to 36,000 tonnes per day",
+   "page": 31,
+   "context": {
+    "phase": "Phase 2 (crushing and agglomeration)"
+   },
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1200,
+   "unit": "USD/oz",
+   "quote": "The optimal shell chosen (pit 36) used a gold price of $1,200 per ounce",
+   "page": 207,
+   "metal": "Au"
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 40.6,
+   "unit": "%",
+   "quote": "Internal Rate of Return (IRR) of 40.6%",
+   "page": 269
+  },
+  {
+   "parameter": "payback_years",
+   "value": 4.1,
+   "unit": "years",
+   "quote": "payback period of 4.1 years after taxes",
+   "page": 35
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 4.5,
+   "quote": "Mine 4.50",
+   "page": 268,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "context": {
+    "note": "$/ore tonne placed on leach pad (stacked)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Plant",
+   "value": 2.55,
+   "quote": "Process Plant 2.55",
+   "page": 268,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General Administration",
+   "value": 2.23,
+   "quote": "General Administration 2.23",
+   "page": 268,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 9.28,
+   "quote": "Total Operating Cost 9.28",
+   "page": 268,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "is_total": true
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Mining",
+   "value": 27.5,
+   "quote": "US$M Mining 27.5",
+   "page": 266,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Process Plant",
+   "value": 105.6,
+   "quote": "Process Plant 105.6",
+   "page": 266,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Other",
+   "value": 46.6,
+   "quote": "Other 46.6",
+   "page": 266,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Project Capital",
+   "value": 179.7,
+   "quote": "Total 179.70",
+   "page": 266,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "review_note": "Mine under construction/operating (Phase 1 built 2015); new-construction project capital incl. Phase 2 expansion treated as growth. Table 1.18-2 shows total 179.6."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining",
+   "value": 130.3,
+   "quote": "Mining 130.3",
+   "page": 266,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Plant & Other",
+   "value": 10.4,
+   "quote": "Process Plant & Other 10.4",
+   "page": 266,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Sustaining Capital",
+   "value": 140.7,
+   "quote": "Total 140.7",
+   "page": 266,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  }
+ ]
+}

@@ -1,0 +1,497 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "El Pilar",
+  "title": "El Pilar Project S-K 1300 Technical Report Summary - Feasibility Study",
+  "standard": "S-K 1300",
+  "study_level": "FS",
+  "effective_date": "2022-02-28",
+  "effective_date_quote": "The effective date of this TRS is February 28, 2022.",
+  "primary_commodity": "Cu",
+  "by_products": [],
+  "country": "Mexico",
+  "region": "Sonora",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 37
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "heap_leach",
+   "sx_ew"
+  ],
+  "quote": "These costs include mining and all other cost areas that include mine department, heap leach and the SX-EW Plant.",
+  "page": 32
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 58000,
+   "unit": "t/d",
+   "quote": "The reserves are sufficient for 16 years of production at an average leaching rate of 58,000 t/d",
+   "page": 34,
+   "statistic": "design"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 16,
+   "unit": "years",
+   "quote": "The reserves are sufficient for 16 years of production",
+   "page": 34
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.25,
+   "unit": "%",
+   "quote": "Reserves are 317 Mt at 0.25% total copper",
+   "page": 26,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "note": "mineral reserve grade, total Cu"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3.3,
+   "unit": "USD/lb",
+   "quote": "At a base case with a copper price of $3.30 per pound",
+   "page": 19,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 54.2,
+   "unit": "MUSD",
+   "quote": "after-tax net present value (NPV), discounted at 8%, of $54.2 million",
+   "page": 19,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 9.88,
+   "unit": "%",
+   "quote": "the El Pilar Project has an IRR of 9.88%",
+   "page": 19
+  },
+  {
+   "parameter": "payback_years",
+   "value": 7.0,
+   "unit": "years",
+   "quote": "The estimated payback of capital is 7.0 years",
+   "page": 19
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 1.84,
+   "unit": "USD/lb",
+   "quote": "The operating cash cost for the Project is calculated at $1.84 per pound of copper",
+   "page": 19,
+   "metal": "Cu"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "General Site",
+   "value": 22233,
+   "quote": "General Site $22,233",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine Truck Shop, Fuel, Lube, Truck Wash, etc.",
+   "value": 6179,
+   "quote": "Mine Truck Shop, Fuel, Lube, Truck Wash, etc. $6,179",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Water System",
+   "value": 2959,
+   "quote": "Water System $2,959",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Heap Leach",
+   "value": 60416,
+   "quote": "Heap Leach $60,416",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Solvent Extraction",
+   "value": 24151,
+   "quote": "Solvent Extraction $24,151",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tank Farm",
+   "value": 11686,
+   "quote": "Tank Farm $11,686",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Electrowinning",
+   "value": 39789,
+   "quote": "Electrowinning $39,789",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Main Substation",
+   "value": 3778,
+   "quote": "Main Substation $3,778",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Internal Power Distribution Lines",
+   "value": 1108,
+   "quote": "Internal Power Distribution Lines $1,108",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Power Line and Switch Substation",
+   "value": 9915,
+   "quote": "Power Line and Switch Substation $9,915",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Acid Storage",
+   "value": 3927,
+   "quote": "Acid Storage $3,927",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Laboratory",
+   "value": 2113,
+   "quote": "Laboratory $2,113",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Offices and Warehouse Building",
+   "value": 2318,
+   "quote": "Offices and Warehouse Building $2,318",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Gate House",
+   "value": 230,
+   "quote": "Gate House $230",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Explosive Storage",
+   "value": 582,
+   "quote": "Explosive Storage $582",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Freight",
+   "value": 5832,
+   "quote": "Freight $5,832",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TOTAL DIRECT FIELD COST",
+   "value": 197218,
+   "quote": "TOTAL DIRECT FIELD COST $197,218",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Duties",
+   "value": 2878,
+   "quote": "Duties $2,878",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contractor Mobilization Costs",
+   "value": 749,
+   "quote": "Contractor Mobilization Costs $749",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction Power, Construction & Utilities",
+   "value": 150,
+   "quote": "Construction Power, Construction & Utilities $150",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TOTAL CONSTRUCTED COST",
+   "value": 200994,
+   "quote": "TOTAL CONSTRUCTED COST $200,994",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM & QC",
+   "value": 24942,
+   "quote": "EPCM & QC $24,942",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site CM Facilities",
+   "value": 797,
+   "quote": "Site CM Facilities $797",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Vendor Commissioning and Spare Parts",
+   "value": 2333,
+   "quote": "Vendor Commissioning and Spare Parts $2,333",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Leach Pad and Ponds, Studies and Engineering",
+   "value": 4078,
+   "quote": "Leach Pad and Ponds, Studies and Engineering $4,078",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM SUBTOTAL",
+   "value": 32150,
+   "quote": "EPCM SUBTOTAL $32,150",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TOTAL DIRECT FIELD + EPCM COST",
+   "value": 233144,
+   "quote": "TOTAL DIRECT FIELD + EPCM COST $233,144",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency (10%)",
+   "value": 23314,
+   "quote": "Contingency (10%) $23,314",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "l1": "other"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "First Fill",
+   "value": 5370,
+   "quote": "First Fill $5,370",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "l1": "other"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "FACILITIES INITIAL CAPITAL COST ESTIMATE",
+   "value": 261829,
+   "quote": "FACILITIES INITIAL CAPITAL COST ESTIMATE $261,829",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "MINE EQUIPMENT",
+   "value": 95435,
+   "quote": "MINE EQUIPMENT $95,435",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency (8%)",
+   "value": 7635,
+   "quote": "Contingency (8%) $7,635",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "l1": "other"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "GRAND TOTAL INITIAL CAPITAL COST ESTIMATE",
+   "value": 364899,
+   "quote": "GRAND TOTAL INITIAL CAPITAL COST ESTIMATE $364,899",
+   "page": 33,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "is_total": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital, Processing Facility",
+   "value": 230201,
+   "quote": "Sustaining Capital, Processing Facility ($000) $230,201",
+   "page": 19,
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital, Mine",
+   "value": 144631,
+   "quote": "Sustaining Capital, Mine ($000) $144,631",
+   "page": 19,
+   "l1": "mining",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Sustaining Capital",
+   "value": 374832,
+   "quote": "Total Sustaining Capital ($000) $374,832",
+   "page": 19,
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 1.04,
+   "quote": "Mining $1.04",
+   "page": 32,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "review_note": "operating cost per lb Cu"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Plant",
+   "value": 0.71,
+   "quote": "Process Plant $0.71",
+   "page": 32,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "review_note": "operating cost per lb Cu"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 0.09,
+   "quote": "G&A $0.09",
+   "page": 32,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "review_note": "operating cost per lb Cu"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalty",
+   "value": 0.03,
+   "quote": "Royalty $0.03",
+   "page": 32,
+   "l1": "royalties_taxes",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "review_note": "operating cost per lb Cu"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 1.87,
+   "quote": "Total Operating Cost $1.87",
+   "page": 32,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "review_note": "operating cost per lb Cu"
+  }
+ ]
+}

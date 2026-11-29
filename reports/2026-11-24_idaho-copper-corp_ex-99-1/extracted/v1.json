@@ -1,0 +1,475 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "CuMo",
+  "title": "CuMo Project S-K 1300 Technical Report Summary - Initial Assessment (Idaho Copper Corp)",
+  "standard": "S-K 1300",
+  "study_level": "PEA",
+  "effective_date": "2026-10-14",
+  "effective_date_quote": "Effective Date: October 14, 2026.",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Mo",
+   "Ag"
+  ],
+  "country": "United States",
+  "region": "Idaho",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2026,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "pebble_crush",
+   "ball_mill",
+   "flotation"
+  ],
+  "quote": "15 MW SAG mill (34 ft diameter and 20 ft length) in closed circuit with vibrating screens and two 94-inch pebble crushers. The pebble crusher product will be conveyed to the mill feed conveyor. The discharge from the SAG mill grinding circuit will feed two ball mills per line (24 ft diameter and 40 ft length) in closed circuit with hydrocyclones to produce a product grind size P80 of 63 µm. 14.5.5 | Bulk Flotation Bulk flotation will recover a combination of copper",
+  "page": 117
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 70000,
+   "unit": "st/d",
+   "quote": "This design is expanded to 70,000 stpd",
+   "page": 116,
+   "statistic": "design",
+   "context": {
+    "phase": "expanded plant (initial 35,000 stpd)"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 46,
+   "unit": "years",
+   "quote": "Processing Years years 46 46",
+   "page": 154
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 63,
+   "unit": "µm",
+   "quote": "Grind Size P80 (microns) 63",
+   "page": 116
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.097,
+   "unit": "%",
+   "quote": "Head Grade %Cu 0.097",
+   "page": 116,
+   "metal": "Cu",
+   "statistic": "design",
+   "context": {
+    "note": "process plant design criteria (70 kstpd)"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.87,
+   "unit": "g/t",
+   "quote": "ppm Ag 2.87",
+   "page": 116,
+   "metal": "Ag",
+   "statistic": "design",
+   "context": {
+    "note": "process plant design criteria; ppm = g/t"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 5.0,
+   "unit": "USD/lb",
+   "quote": "Copper Price US$/payable lb Cu 5.00",
+   "page": 155,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 25.0,
+   "unit": "USD/lb",
+   "quote": "Molybdenum Price US$/payable lb Mo 25.00",
+   "page": 155,
+   "metal": "Mo"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 50.0,
+   "unit": "USD/oz",
+   "quote": "Silver Price US$/oz 50.00",
+   "page": 155,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1878,
+   "unit": "MUSD",
+   "quote": "After-Tax NPV @ 8% US$M 1,878 1,482",
+   "page": 20,
+   "context": {
+    "discount_rate_pct": 8,
+    "case": "Base Case including Inferred"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 18.5,
+   "unit": "%",
+   "quote": "After-Tax IRR % 18.50 17.04",
+   "page": 20
+  },
+  {
+   "parameter": "payback_years",
+   "value": 5.9,
+   "unit": "years",
+   "quote": "After-Tax Payback from Production years 5.9 6.0",
+   "page": 20
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 2.63,
+   "unit": "USD/lb",
+   "quote": "Base Case C1 cash cost is US$2.63 per payable lb CuEq",
+   "page": 20,
+   "metal": "Cu",
+   "context": {
+    "basis": "CuEq"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 2.73,
+   "unit": "USD/lb",
+   "quote": "AISC is US$2.73 per payable lb CuEq",
+   "page": 20,
+   "metal": "Cu",
+   "context": {
+    "basis": "CuEq"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site Infrastructure",
+   "value": 64,
+   "quote": "Site Infrastructure 64 7 0 72",
+   "page": 18,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 228,
+   "quote": "Mining 228 267 357 851",
+   "page": 18,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Processing and Material Handling",
+   "value": 622,
+   "quote": "Processing and Material Handling 622 251 131 1,004",
+   "page": 18,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "General Site Facilities and Administration",
+   "value": 14,
+   "quote": "General Site Facilities and Administration 14 2 7 23",
+   "page": 18,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Costs",
+   "value": 7,
+   "quote": "Owner’s Costs 7 0 0 7",
+   "page": 18,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "other"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Site Infrastructure",
+   "value": 7,
+   "quote": "Site Infrastructure 64 7 0 72",
+   "page": 18,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Mining",
+   "value": 267,
+   "quote": "Mining 228 267 357 851",
+   "page": 18,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Processing and Material Handling",
+   "value": 251,
+   "quote": "Processing and Material Handling 622 251 131 1,004",
+   "page": 18,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "General Site Facilities and Administration",
+   "value": 2,
+   "quote": "General Site Facilities and Administration 14 2 7 23",
+   "page": 18,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining",
+   "value": 357,
+   "quote": "Mining 228 267 357 851",
+   "page": 18,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Processing and Material Handling",
+   "value": 131,
+   "quote": "Processing and Material Handling 622 251 131 1,004",
+   "page": 18,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Environmental and Closure",
+   "value": 60,
+   "quote": "Environmental and Closure 0 0 60 60",
+   "page": 18,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "General Site Facilities and Administration",
+   "value": 7,
+   "quote": "General Site Facilities and Administration 14 2 7 23",
+   "page": 18,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal Before Contingency",
+   "value": 935,
+   "quote": "Subtotal Before Contingency 935 527 555 2,017",
+   "page": 18,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency (25%)",
+   "value": 234,
+   "quote": "Contingency (25%) 234 132 139 504",
+   "page": 18,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Capital",
+   "value": 1169,
+   "quote": "Total Capital 1,169 658 693 2,521",
+   "page": 18,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Subtotal Before Contingency",
+   "value": 527,
+   "quote": "Subtotal Before Contingency 935 527 555 2,017",
+   "page": 18,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency (25%)",
+   "value": 132,
+   "quote": "Contingency (25%) 234 132 139 504",
+   "page": 18,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Capital",
+   "value": 658,
+   "quote": "Total Capital 1,169 658 693 2,521",
+   "page": 18,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Subtotal Before Contingency",
+   "value": 555,
+   "quote": "Subtotal Before Contingency 935 527 555 2,017",
+   "page": 18,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency (25%)",
+   "value": 139,
+   "quote": "Contingency (25%) 234 132 139 504",
+   "page": 18,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Capital",
+   "value": 693,
+   "quote": "Total Capital 1,169 658 693 2,521",
+   "page": 18,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Sustaining column includes closure (Environmental and Closure 60)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 5428,
+   "quote": "Mining 5,428 4.82",
+   "page": 19,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing and Material Handling",
+   "value": 10377,
+   "quote": "Material Handling 10,377 9.21",
+   "page": 19,
+   "l1": "processing",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Environmental Activities",
+   "value": 42,
+   "quote": "Environmental Activities 42 0.04",
+   "page": 19,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General Site Administration",
+   "value": 401,
+   "quote": "General Site Administration 401 0.36",
+   "page": 19,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 16247,
+   "quote": "Total Operating Costs 16,247 14.42",
+   "page": 19,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 4.82,
+   "quote": "Mining 5,428 4.82",
+   "page": 19,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing and Material Handling",
+   "value": 9.21,
+   "quote": "Material Handling 10,377 9.21",
+   "page": 19,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Environmental Activities",
+   "value": 0.04,
+   "quote": "Environmental Activities 42 0.04",
+   "page": 19,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General Site Administration",
+   "value": 0.36,
+   "quote": "General Site Administration 401 0.36",
+   "page": 19,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 14.42,
+   "quote": "Total Operating Costs 16,247 14.42",
+   "page": 19,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  }
+ ]
+}

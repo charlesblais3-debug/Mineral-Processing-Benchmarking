@@ -1,0 +1,190 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Rodeo",
+  "title": "Rodeo Project Technical Report Summary, Rodeo, Durango, Mexico",
+  "standard": "S-K 1300",
+  "study_level": "PEA",
+  "effective_date": "2021-10-31",
+  "effective_date_quote": "with an effective date of October 31, 2021",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Mexico",
+  "region": "Durango",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2021,
+  "effective_date_page": 14
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "secondary_crush",
+   "ball_mill",
+   "regrind",
+   "tank_leach",
+   "merrill_crowe"
+  ],
+  "quote": "A jaw crusher followed by a cone crusher provide primary and secondary crushing of feed material. Crushed material enters a grinding circuit comprised of a 10.5 x 13 ft ball mill and a recently installed 8 x 22 ft regrind (secondary) mill, both in closed circuit with cyclones. The product from the mills at 80% passing 325 mesh is thickened and sent to a series of eight agitated lixiviation tanks where cyanide is added with a planned consumption of 3.0 to 3.1 kg/t, and precious metals are leached from the mineralized material at a design flow rate of 1,700 m 3 /day and a total leaching time of 84 hours. Rich solution is separated using counter-current decantation and sent to the Merrill-Crowe circuit",
+  "page": 47
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 520,
+   "unit": "t/d",
+   "quote": "The plant has a design maximum throughput of 520 tpd",
+   "page": 47,
+   "statistic": "design",
+   "context": {
+    "phase": "Plant 2 (Velardena), existing plant processing Rodeo ore"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 3.98,
+   "unit": "g/t",
+   "quote": "an average head grade of 3.98 g/t-Au",
+   "page": 49,
+   "metal": "Au",
+   "statistic": "mean",
+   "context": {
+    "note": "Plant 2 actual Jan-Oct 2021, not LOM"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 75.5,
+   "unit": "%",
+   "quote": "Gold recovery has averaged 75.5%",
+   "page": 49,
+   "metal": "Au",
+   "statistic": "mean",
+   "context": {
+    "note": "Plant 2 actual Jan-Oct 2021, not LOM"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 91.6,
+   "unit": "%",
+   "quote": "silver recovery has averaged 91.6%",
+   "page": 49,
+   "metal": "Ag",
+   "statistic": "mean",
+   "context": {
+    "note": "Plant 2 actual Jan-Oct 2021, not LOM"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1800,
+   "unit": "USD/oz",
+   "quote": "Gold $/oz $1,800",
+   "page": 56,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 25.0,
+   "unit": "USD/oz",
+   "quote": "Silver $/oz $25.00",
+   "page": 56,
+   "metal": "Ag"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure and reclamation",
+   "value": 447,
+   "quote": "estimated $447k for closure and reclamation",
+   "page": 55,
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 3790,
+   "quote": "Mining $3,790 $10.79",
+   "page": 55,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 18278,
+   "quote": "Processing $18,278 $52.04",
+   "page": 55,
+   "l1": "processing",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 1352,
+   "quote": "G&A $1,352 $3.85",
+   "page": 55,
+   "l1": "ga",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 23421,
+   "quote": "Total $23,421 $66.68",
+   "page": 55,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 10.79,
+   "quote": "Mining $3,790 $10.79",
+   "page": 55,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 52.04,
+   "quote": "Processing $18,278 $52.04",
+   "page": 55,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 3.85,
+   "quote": "G&A $1,352 $3.85",
+   "page": 55,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 66.68,
+   "quote": "Total $23,421 $66.68",
+   "page": 55,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

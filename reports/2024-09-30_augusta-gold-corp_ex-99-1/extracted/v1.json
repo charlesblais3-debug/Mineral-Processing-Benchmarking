@@ -1,0 +1,210 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Reward",
+  "title": "Feasibility Technical Report on the Reward Project, Nye County, NV, USA",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2024-09-03",
+  "effective_date_quote": "Report Effective Date: 03 September 2024",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "United States",
+  "region": "Nevada",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "heap_leach",
+   "adr"
+  ],
+  "quote": "amenable to conventional heap leaching with carbon adsorption, desorption and recovery",
+  "page": 120
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 5479,
+   "unit": "st/d",
+   "quote": "Ore will be crushed at an average rate of 5,479 tpd",
+   "page": 120,
+   "statistic": "design",
+   "context": {
+    "phase": "crushing rate (2,000,000 tons per year processed)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 79,
+   "unit": "%",
+   "quote": "Gold Recovery, % 79%",
+   "page": 120,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1975,
+   "unit": "USD/oz",
+   "quote": "gold price of US$1,975 per ounce",
+   "page": 12,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 50.63,
+   "unit": "MUSD",
+   "quote": "NPV at 5% discount rate $63.39 M $50.63 M",
+   "page": 168,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 16.6,
+   "unit": "%",
+   "quote": "IRR 19.5% 16.6%",
+   "page": 168
+  },
+  {
+   "parameter": "aisc",
+   "value": 1328,
+   "unit": "USD/oz",
+   "quote": "All-in sustaining cost (with closure) $/oz Au $1,328",
+   "page": 168,
+   "metal": "Au",
+   "statistic": "lom_average"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-Production Process Capital",
+   "value": 78.9,
+   "quote": "Pre-Production Process Capital $78.9",
+   "page": 150,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining Pre-production Capital",
+   "value": 10.8,
+   "quote": "Mining Pre-production Capital $10.8",
+   "page": 150,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal Capital",
+   "value": 89.7,
+   "quote": "Subtotal Capital $89.7",
+   "page": 150,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Working Capital & Initial Fills",
+   "value": 7.4,
+   "quote": "Working Capital & Initial Fills 1 $7.4",
+   "page": 150,
+   "outside_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital - Mine & Process",
+   "value": 32.1,
+   "quote": "Sustaining Capital – Mine & Process $32.1",
+   "page": 150,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Reclamation and closure",
+   "value": 9.5,
+   "quote": "The estimated LOM reclamation and closure costs are US$9.5 million",
+   "page": 167,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (from RESPEC)",
+   "value": 10.92,
+   "quote": "Mining (from RESPEC) $10.92",
+   "page": 150,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true,
+   "currency": "USD",
+   "context": {
+    "note": "per ton of ore processed (stacked)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 8.09,
+   "quote": "Processing $8.09",
+   "page": 150,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true,
+   "currency": "USD",
+   "context": {
+    "note": "per ton of ore processed (stacked)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 2.88,
+   "quote": "G&A $2.88",
+   "page": 150,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true,
+   "currency": "USD",
+   "context": {
+    "note": "per ton of ore processed (stacked)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 21.88,
+   "quote": "Total Operating Cost 1 $21.88",
+   "page": 150,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true,
+   "currency": "USD",
+   "context": {
+    "note": "per ton of ore processed (stacked)"
+   }
+  }
+ ]
+}

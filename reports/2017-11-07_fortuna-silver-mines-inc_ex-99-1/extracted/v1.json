@@ -1,0 +1,509 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Lindero",
+  "title": "Fortuna Silver Mines Inc.: Lindero Property, Salta Province, Argentina Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2017-10-31",
+  "effective_date_quote": "Effective date of this report is October 31, 2017",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Cu",
+   "Ag"
+  ],
+  "country": "Argentina",
+  "region": "Salta",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2017,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "heap_leach",
+   "adr"
+  ],
+  "quote": "Leach pad $1.18 $26.26 $27.44 Stacking & Solution handling $10.92 $6.81 $17.74 ADR, Electrowinning & refinery",
+  "page": 289
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 18750,
+   "unit": "t/d",
+   "quote": "Processing rate of 18,750 tpd ore",
+   "page": 37,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 75,
+   "unit": "%",
+   "quote": "Overall gold extracted in respect to ore placed on the heap leach is estimated to be approximately 75 %",
+   "page": 253,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1250,
+   "unit": "USD/oz",
+   "quote": "Gold price of US$ 1,250/oz",
+   "page": 32,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 130,
+   "unit": "MUSD",
+   "quote": "The Lindero Project shows an NPV of US$ 130 million after tax using a discount rate of 5 %",
+   "page": 37,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 18,
+   "unit": "%",
+   "quote": "with an internal rate of return (IRR) of 18 %",
+   "page": 37
+  },
+  {
+   "parameter": "payback_years",
+   "value": 3.6,
+   "unit": "years",
+   "quote": "and a payback period of 3.6 years",
+   "page": 37
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Road infrastructure",
+   "value": 2.07,
+   "quote": "Road infrastructure - $2.07 $2.07",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "part_of": "Process plant total direct costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Crushing",
+   "value": 26.1,
+   "quote": "Crushing $14.25 $11.86 $26.10",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "part_of": "Process plant total direct costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Agglomeration",
+   "value": 9.04,
+   "quote": "Agglomeration $4.98 $4.06 $9.04",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "part_of": "Process plant total direct costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Leach pad",
+   "value": 27.44,
+   "quote": "Leach pad $1.18 $26.26 $27.44",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "part_of": "Process plant total direct costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Stacking & Solution handling",
+   "value": 17.74,
+   "quote": "Stacking & Solution handling $10.92 $6.81 $17.74",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "part_of": "Process plant total direct costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "ADR, Electrowinning & refinery",
+   "value": 13.24,
+   "quote": "ADR, Electrowinning & refinery $6.09 $7.14 $13.24",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "part_of": "Process plant total direct costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "SART plant",
+   "value": 21.66,
+   "quote": "SART plant $9.68 $11.99 $21.66",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "part_of": "Process plant total direct costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Laboratories",
+   "value": 2.67,
+   "quote": "Laboratories $1.90 $0.77 $2.67",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "part_of": "Process plant total direct costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Power distribution",
+   "value": 2.67,
+   "quote": "Power distribution $1.62 $1.05 $2.67",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "part_of": "Process plant total direct costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Ancillary facilities",
+   "value": 14.73,
+   "quote": "Ancillary facilities $3.61 $11.12 $14.73",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "part_of": "Process plant total direct costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Water supply & distribution",
+   "value": 9.57,
+   "quote": "Water supply & distribution $5.10 $4.47 $9.57",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "part_of": "Process plant total direct costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process plant total direct costs",
+   "value": 146.93,
+   "quote": "Process plant total direct costs $59.34 $87.59 $146.93",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine total direct costs",
+   "value": 22.06,
+   "quote": "Mine total direct costs $22.06",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Commissioning",
+   "value": 1.5,
+   "quote": "Commissioning $1.50",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Spare parts",
+   "value": 2.0,
+   "quote": "Spare parts $2.00",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 23.53,
+   "quote": "Contingency $23.53",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total direct costs",
+   "value": 196.02,
+   "quote": "Total direct costs $196.02",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirect costs",
+   "value": 8.05,
+   "quote": "Indirect costs $8.05",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM",
+   "value": 16.0,
+   "quote": "EPCM $16.00",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners Costs",
+   "value": 18.96,
+   "quote": "Owners Costs $18.96",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal before working capital & IVA",
+   "value": 239.03,
+   "quote": "Subtotal before working capital & IVA $239.03",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-production operating expenses",
+   "value": 9.85,
+   "quote": "Pre-production operating expenses $9.85",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Working capital",
+   "value": 4.06,
+   "quote": "Working capital $4.06",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Capital credit from pre-production gold revenue",
+   "value": -13.7,
+   "quote": "($13.70)",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total initial capital (excluding IVA)",
+   "value": 239.25,
+   "quote": "Total initial capital (excluding IVA) $239.25",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true,
+   "partial_breakdown": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "IVA",
+   "value": 42.84,
+   "quote": "IVA $42.84",
+   "page": 289,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "outside_total": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Leach pad second phase",
+   "value": 28.5,
+   "quote": "Leach pad second phase $28.50",
+   "page": 296,
+   "part_of": "Process plant total direct costs (expansion)",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "ADR expansion",
+   "value": 8.0,
+   "quote": "ADR expansion $8.00",
+   "page": 296,
+   "part_of": "Process plant total direct costs (expansion)",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Other",
+   "value": 0.27,
+   "quote": "Other $0.27",
+   "page": 296,
+   "part_of": "Process plant total direct costs (expansion)",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process plant total direct costs (expansion)",
+   "value": 36.78,
+   "quote": "Process plant total direct costs $36.78",
+   "page": 296,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine equipment",
+   "value": 41.6,
+   "quote": "Mine equipment $41.60",
+   "page": 296,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total expansion & sustaining capital",
+   "value": 78.38,
+   "quote": "Total expansion & sustaining capital $78.38",
+   "page": 296,
+   "is_total": true,
+   "partial_breakdown": true,
+   "review_note": "Report calls it expansion (Phase 2 leach pad, ADR expansion in Year 3) plus sustaining mine equipment; mapped to sustaining.",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Total closure costs",
+   "value": 35.19,
+   "quote": "Total closure costs $35.19",
+   "page": 296,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine operating costs",
+   "value": 2.47,
+   "quote": "Mine operating costs are estimated to average US$ 2.47/t ore processed",
+   "page": 297,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "note": "per tonne ore processed (stacked)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process operating costs",
+   "value": 5.52,
+   "quote": "Estimated LOM operating costs for the process is estimated to be US$ 5.52/t ore processed",
+   "page": 297,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "note": "per tonne ore processed (stacked)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 2.15,
+   "quote": "G&A costs are estimated to be US$ 2.15/t ore processed",
+   "page": 297,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "note": "per tonne ore processed (stacked)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Distribution and refining",
+   "value": 0.17,
+   "quote": "Distribution and refining costs are estimated to be US$ 0.17/t ore processed",
+   "page": 297,
+   "l1": "offsite",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "note": "per tonne ore processed (stacked)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Project average operating cost",
+   "value": 10.3,
+   "quote": "Total Project average operating cost is estimated to be US$ 10.30/t ore processed",
+   "page": 297,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "note": "per tonne ore processed (stacked)"
+   }
+  }
+ ]
+}

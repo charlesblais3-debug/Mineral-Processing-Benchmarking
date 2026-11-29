@@ -1,0 +1,197 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Dolores",
+  "title": "Technical Report for the Dolores Property, Chihuahua, Mexico",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2022-06-30",
+  "effective_date_quote": "Effective date: June 30, 2022",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Mexico",
+  "region": "Chihuahua",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "heap_leach",
+   "merrill_crowe"
+  ],
+  "quote": "Pregnant leach solution from the heap flows by gravity to a pregnant solution pond and is pumped to the Merrill-Crowe plant",
+  "page": 87
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 15860,
+   "unit": "t/d",
+   "quote": "at an average rate of 15,860 tpd",
+   "page": 87,
+   "context": {
+    "phase": "ROM crushed heap leach circuit"
+   },
+   "statistic": "design"
+  },
+  {
+   "parameter": "throughput_tpd",
+   "value": 5440,
+   "unit": "t/d",
+   "quote": "at an average rate of 5,440 tpd",
+   "page": 87,
+   "context": {
+    "phase": "pulp agglomeration circuit"
+   },
+   "statistic": "design"
+  },
+  {
+   "parameter": "throughput_tpd",
+   "value": 21300,
+   "unit": "t/d",
+   "quote": "combined throughput of approximately 21,300 tpd",
+   "page": 87,
+   "context": {
+    "phase": "combined heap leach + pulp agglomeration"
+   },
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 425,
+   "unit": "µm",
+   "quote": "two-stage grinding to P 80 425 µm at an average rate of 5,440 tpd",
+   "page": 87,
+   "context": {
+    "circuit": "pulp agglomeration"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 68.0,
+   "unit": "%",
+   "quote": "Weighted Avg. 68.0 54.4 100%",
+   "page": 66,
+   "metal": "Au",
+   "context": {
+    "ore_type": "heap leach weighted average (metallurgical recovery model)"
+   },
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 54.4,
+   "unit": "%",
+   "quote": "Weighted Avg. 68.0 54.4 100%",
+   "page": 66,
+   "metal": "Ag",
+   "context": {
+    "ore_type": "heap leach weighted average (metallurgical recovery model)"
+   },
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 89.8,
+   "unit": "%",
+   "quote": "Weighted Avg. 89.8 82.7 100",
+   "page": 66,
+   "metal": "Au",
+   "context": {
+    "ore_type": "pulp agglomeration weighted average (metallurgical recovery model)"
+   },
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 82.7,
+   "unit": "%",
+   "quote": "Weighted Avg. 89.8 82.7 100",
+   "page": 66,
+   "metal": "Ag",
+   "context": {
+    "ore_type": "pulp agglomeration weighted average (metallurgical recovery model)"
+   },
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1600,
+   "unit": "USD/oz",
+   "quote": "Metal prices used are $19.00 per ounce of silver and $1600 per ounce of gold.",
+   "page": 81,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 19.0,
+   "unit": "USD/oz",
+   "quote": "Metal prices used are $19.00 per ounce of silver and $1600 per ounce of gold.",
+   "page": 81,
+   "metal": "Ag"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - ROM heap leach",
+   "value": 6.2,
+   "quote": "the cost of processing is estimated to average $6.20 per tonne plus $3.47 per tonne for G&A",
+   "page": 99,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "context": {
+    "note": "per tonne ore stacked, ROM heap leach route"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - pulp agglomeration",
+   "value": 20.4,
+   "quote": "the cost of processing is estimated to average $20.40 per tonne plus $3.47 per tonne for G&A",
+   "page": 99,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "context": {
+    "note": "per tonne ore, pulp agglomeration route"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site G&A",
+   "value": 3.47,
+   "quote": "the cost of processing is estimated to average $6.20 per tonne plus $3.47 per tonne for G&A",
+   "page": 99,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open pit mining",
+   "value": 2.05,
+   "quote": "Open pit mining costs are estimated to average $2.05 per tonne",
+   "page": 99,
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Heap leach pad construction",
+   "value": 2.62,
+   "quote": "The cost of constructing heap leach pad capacity is estimated to average $2.62 per tonne over the remainder of the Mineral Reserves.",
+   "page": 99,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing"
+  }
+ ]
+}

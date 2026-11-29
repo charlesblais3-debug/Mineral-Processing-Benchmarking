@@ -1,0 +1,307 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Yerington",
+  "title": "Preliminary Feasibility Study & Technical Report Summary - Yerington Copper Project",
+  "standard": "S-K 1300",
+  "study_level": "PFS",
+  "effective_date": "2025-05-31",
+  "effective_date_quote": "with an effective date of May 31, 2025",
+  "primary_commodity": "Cu",
+  "by_products": [],
+  "country": "United States",
+  "region": "Nevada",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2025,
+  "effective_date_page": 3
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "heap_leach",
+   "sx_ew"
+  ],
+  "quote": "Solvent Extraction (SX) facility",
+  "page": 38
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 34,
+   "unit": "Mst/y",
+   "quote": "Average production rate of 34 Mtpa for the Nuton circuit",
+   "page": 42,
+   "statistic": "design",
+   "context": {
+    "note": "report states 'Mtpa' with tons; US short tons assumed"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.21,
+   "unit": "%",
+   "quote": "Total Reserve 225,556 0.23 1,041.1 280,995 0.20 1,099.0 506,551 0.21 2,140.0",
+   "page": 31,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "note": "total mineral reserve grade, Cu%"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.3,
+   "unit": "USD/lb",
+   "quote": "The Project long-term copper price used was $4.30/lb.",
+   "page": 41,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 694,
+   "unit": "MUSD",
+   "quote": "NPV (7%) (LOM) $USM $975 $694",
+   "page": 42,
+   "context": {
+    "discount_rate_pct": 7
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 14.6,
+   "unit": "%",
+   "quote": "IRR (LOM) % 16.9% 14.6%",
+   "page": 42
+  },
+  {
+   "parameter": "payback_years",
+   "value": 6.7,
+   "unit": "years",
+   "quote": "Payback Years 6.4 6.7",
+   "page": 42
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 1.92,
+   "unit": "USD/lb",
+   "quote": "Cash Costs 1 $US/lb payable $1.92",
+   "page": 42,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "aisc",
+   "value": 2.67,
+   "unit": "USD/lb",
+   "quote": "AISC 1 $US/lb payable $2.67",
+   "page": 42,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 12,
+   "unit": "years",
+   "quote": "Mine Life Years 12",
+   "page": 42
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Open Pit Mining",
+   "value": 22.8,
+   "quote": "Open Pit Mining 22.8",
+   "page": 41,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Processing",
+   "value": 143.4,
+   "quote": "Processing 143.4",
+   "page": 41,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure",
+   "value": 176.4,
+   "quote": "Infrastructure 176.4",
+   "page": 41,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Acid Plant/CoGen",
+   "value": 130.2,
+   "quote": "Acid Plant/CoGen 130.2",
+   "page": 41,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Dewatering",
+   "value": 42.5,
+   "quote": "Dewatering 42.5",
+   "page": 41,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirects",
+   "value": 74.0,
+   "quote": "Indirects 74.0",
+   "page": 41,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 134.7,
+   "quote": "Contingency 134.7",
+   "page": 41,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total",
+   "value": 724.0,
+   "quote": "Total 724.0 1007.7 1731.7",
+   "page": 41,
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Open Pit Mining",
+   "value": 40.7,
+   "quote": "Open Pit Mining 22.8 40.7",
+   "page": 41,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Processing",
+   "value": 318.5,
+   "quote": "Processing 143.4 318.5",
+   "page": 41,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Infrastructure",
+   "value": 228.1,
+   "quote": "Infrastructure 176.4 228.1",
+   "page": 41,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Acid Plant/CoGen",
+   "value": 114,
+   "quote": "Acid Plant/CoGen 130.2 114",
+   "page": 41,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Dewatering",
+   "value": 17.5,
+   "quote": "Dewatering 42.5 17.5",
+   "page": 41,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Indirects",
+   "value": 125.7,
+   "quote": "Indirects 74.0 125.7",
+   "page": 41,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency",
+   "value": 163.2,
+   "quote": "Contingency 134.7 163.2",
+   "page": 41,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total",
+   "value": 1007.7,
+   "quote": "Total 724.0 1007.7 1731.7",
+   "page": 41,
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 3.35,
+   "quote": "Mining 1,698,302 3.35 1.18",
+   "page": 377,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true,
+   "review_note": "Scenario 1 (excess acid sales) base case; cost per ton of mineralized material (short tons assumed)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 1.87,
+   "quote": "Processing 946,511 1.87 0.66",
+   "page": 377,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true,
+   "review_note": "Scenario 1 (excess acid sales) base case; cost per ton of mineralized material (short tons assumed)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administrative",
+   "value": 0.24,
+   "quote": "General & Administrative 124,026 0.24 0.09",
+   "page": 377,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true,
+   "review_note": "Scenario 1 (excess acid sales) base case; cost per ton of mineralized material (short tons assumed)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "LOM Operating Cost",
+   "value": 5.47,
+   "quote": "LOM Operating Cost 3,494,471 5.47",
+   "page": 377,
+   "is_total": true,
+   "partial_breakdown": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true,
+   "review_note": "Scenario 1 (excess acid sales) base case; cost per ton of mineralized material (short tons assumed)"
+  }
+ ]
+}

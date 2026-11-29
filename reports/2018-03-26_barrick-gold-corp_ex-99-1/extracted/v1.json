@@ -1,0 +1,178 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Veladero",
+  "title": "Technical Report on the Veladero Gold Mine, San Juan Province, Argentina",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2017-12-31",
+  "effective_date_quote": "The effective date of the Mineral Resource and Mineral Reserve estimates in this report is December 31, 2017",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Argentina",
+  "region": "San Juan",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2018,
+  "effective_date_page": 9
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_gyratory",
+   "secondary_crush",
+   "heap_leach"
+  ],
+  "quote": "After secondary crushing, the crushed ore is hauled by trucks from the crushing station to the heap leach pad",
+  "page": 25
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 90000,
+   "unit": "t/d",
+   "quote": "plant has a capacity of approximately 90,000 tonnes per day (tpd)",
+   "page": 25,
+   "context": {
+    "phase": "crushing plant capacity (two lines)"
+   },
+   "statistic": "design"
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 28.8,
+   "unit": "Mt/a",
+   "quote": "Tonnes Processed Mt 29.5 28.4 28.0 28.8",
+   "page": 162,
+   "context": {
+    "phase": "2017 actual"
+   },
+   "statistic": "single",
+   "basis": "actual"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1200,
+   "unit": "USD/oz",
+   "quote": "gold price of US$1,200/oz, silver price of US$16.50/oz",
+   "page": 24,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 16.5,
+   "unit": "USD/oz",
+   "quote": "gold price of US$1,200/oz, silver price of US$16.50/oz",
+   "page": 24,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "aisc",
+   "value": 987,
+   "unit": "USD/oz",
+   "quote": "AISC US$/oz 815 946 769 987",
+   "page": 162,
+   "metal": "Au",
+   "context": {
+    "year": "2017"
+   },
+   "statistic": "single",
+   "basis": "actual"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining",
+   "value": 94,
+   "quote": "Sustaining 94",
+   "page": 161,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "VLF Expansion",
+   "value": 185,
+   "quote": "VLF Expansion 185",
+   "page": 161,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure",
+   "value": 132,
+   "quote": "Closure 132",
+   "page": 161,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 3.56,
+   "quote": "Mining US$/t mined 3.56",
+   "page": 161,
+   "basis_unit": "per_t_mined",
+   "l1": "mining",
+   "multiplier": "",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 7.11,
+   "quote": "Mining US$/t processed 7.11",
+   "page": 161,
+   "basis_unit": "per_t_milled",
+   "l1": "mining",
+   "context": {
+    "note": "per tonne placed on heap (processed)"
+   },
+   "multiplier": "",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 3.52,
+   "quote": "Processing US$/t processed 3.52",
+   "page": 161,
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "multiplier": "",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 2.96,
+   "quote": "G&A US$/t processed 2.96",
+   "page": 161,
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "multiplier": "",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 13.58,
+   "quote": "Total US$/t processed 13.58",
+   "page": 161,
+   "basis_unit": "per_t_milled",
+   "is_total": true,
+   "multiplier": "",
+   "currency": "USD"
+  }
+ ]
+}
