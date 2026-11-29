@@ -1,0 +1,406 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Namdini",
+  "title": "Namdini Gold Project Feasibility Study (press release)",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2019-10-28",
+  "effective_date_quote": "28 October 2019",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Ghana",
+  "region": "Upper East Region",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2019,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation",
+   "regrind",
+   "cil"
+  ],
+  "quote": "crush, grind, float, regrind, high shear oxidation (AachenTM) and carbon in leach (CIL)",
+  "page": 1
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 9.5,
+   "unit": "Mtpa",
+   "quote": "at a throughput of 9.5 Mtpa",
+   "page": 70,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.13,
+   "unit": "g/t",
+   "quote": "Gold head grade (LOM, Ore Reserve) g/t Au 1.13",
+   "page": 5,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 83,
+   "unit": "%",
+   "quote": "Gold recovery (LOM) % 83",
+   "page": 5,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 130,
+   "unit": "um",
+   "quote": "primary grind size of P80 130 µm",
+   "page": 69,
+   "statistic": "design"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 18.9,
+   "unit": "kWh/t",
+   "quote": "initially 17.3 kwh/t increasing to 18.9 kwh/t (LOM)",
+   "page": 33,
+   "statistic": "p85",
+   "context": {
+    "test": "Bond ball mill work index",
+    "note": "85th percentile design value, LOM; average 16.9 kWh/t"
+   }
+  },
+  {
+   "parameter": "axb",
+   "value": 28.8,
+   "unit": "",
+   "quote": "reducing to 28.8 (LOM)",
+   "page": 33,
+   "statistic": "design",
+   "context": {
+    "test": "JK Drop Weight / SMC"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1350,
+   "unit": "USD/oz",
+   "quote": "Gold price US$/oz 1,350",
+   "page": 5,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 590,
+   "unit": "MUSD",
+   "quote": "Post-Tax NPV US$ (5% discount rate) US$ M 590",
+   "page": 72,
+   "currency": "USD",
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 33,
+   "unit": "%",
+   "quote": "Post-Tax IRR % 33",
+   "page": 72
+  },
+  {
+   "parameter": "aisc",
+   "value": 895,
+   "unit": "USD/oz",
+   "quote": "Life of Mine 895",
+   "page": 72,
+   "metal": "Au",
+   "statistic": "lom_average"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction distributables",
+   "value": 41699,
+   "quote": "Construction distributables 41,699",
+   "page": 68,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Treatment plant costs",
+   "value": 149727,
+   "quote": "Treatment plant costs 149,727",
+   "page": 68,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Reagents and Plant services",
+   "value": 28562,
+   "quote": "Reagents and Plant services 28,562",
+   "page": 68,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure",
+   "value": 60138,
+   "quote": "Infrastructure 60,138",
+   "page": 68,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining Services",
+   "value": 6253,
+   "quote": "Mining Services 6,253",
+   "page": 68,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Management costs",
+   "value": 36313,
+   "quote": "Management costs 36,313",
+   "page": 68,
+   "l1": "indirects",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner’s Project costs",
+   "value": 25207,
+   "quote": "Owner’s Project costs 25,207",
+   "page": 68,
+   "l1": "owners",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal – Process Facility & Infrastructure",
+   "value": 347911,
+   "quote": "347,911",
+   "page": 68,
+   "is_subtotal": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 42196,
+   "quote": "Contingency 42,196",
+   "page": 68,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TOTAL PLANT DEVELOPMENT",
+   "value": 390107,
+   "quote": "390,107",
+   "page": 68,
+   "is_total": true,
+   "review_note": "Estimated taxes during construction of $37M are excluded; escalation excluded",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Flotation TSF sustaining capital",
+   "value": 102696,
+   "quote": "Flotation TSF sustaining capital 102,696",
+   "page": 71,
+   "l1": "tailings_water",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "CIL TSF sustaining capital factor",
+   "value": 20910,
+   "quote": "CIL TSF sustaining capital factor 20,910",
+   "page": 71,
+   "l1": "tailings_water",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Vehicles & equipment sustaining capital",
+   "value": 6678,
+   "quote": "Vehicles & equipment sustaining capital 6,678",
+   "page": 71,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TSF sustaining costs - mining waste to TSF",
+   "value": 27513,
+   "quote": "TSF sustaining costs - mining waste to TSF 27,513",
+   "page": 71,
+   "l1": "tailings_water",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TOTAL (sustaining costs incl. mine closure)",
+   "value": 181586,
+   "quote": "TOTAL 181,586",
+   "page": 71,
+   "is_total": true,
+   "partial_breakdown": true,
+   "review_note": "Stated total includes mine closure cost of 23,789 (Table 14)",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Mine closure cost",
+   "value": 23789,
+   "quote": "Mine closure cost 23,789",
+   "page": 71,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true,
+   "review_note": "Also included within Table 14 TOTAL of sustaining costs"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Power",
+   "value": 5.21,
+   "quote": "Power 49.5 5.21 45%",
+   "page": 70,
+   "l1": "processing",
+   "l2": "power",
+   "part_of": "Total Processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating consumables",
+   "value": 5.06,
+   "quote": "Operating consumables 48.0 5.06 44%",
+   "page": 70,
+   "l1": "processing",
+   "part_of": "Total Processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Maintenance",
+   "value": 0.84,
+   "quote": "Maintenance 8.0 0.84 7%",
+   "page": 70,
+   "l1": "processing",
+   "part_of": "Total Processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Laboratory",
+   "value": 0.2,
+   "quote": "Laboratory 1.9 0.20 2%",
+   "page": 70,
+   "l1": "processing",
+   "part_of": "Total Processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process & maintenance labour",
+   "value": 0.28,
+   "quote": "Process & maintenance labour 2.7 0.28 2%",
+   "page": 70,
+   "l1": "processing",
+   "part_of": "Total Processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Processing",
+   "value": 11.59,
+   "quote": "Total Processing 110.1 11.59 100%",
+   "page": 70,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total G&A",
+   "value": 1.62,
+   "quote": "Total G&A 15.4 1.62 100%",
+   "page": 70,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Contract mining",
+   "value": 10.59,
+   "quote": "Total 10.59",
+   "page": 70,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Owner's costs",
+   "value": 1.43,
+   "quote": "TOTAL 1.43",
+   "page": 70,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  }
+ ]
+}
