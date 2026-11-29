@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1311605/000106299316012413/exhibit99-2.htm",
+  "source": "edgar",
+  "issuer": "KLONDEX MINES LTD",
+  "cik": "1311605",
+  "form": "6-K",
+  "exhibit": "EX-99.2",
+  "filed": "2016-11-18",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2016-11-18_klondex-mines-ltd_ex-99-2",
+  "sha256": "620262e9ac8ffb7d2d31fdcc8f69d5fbdd859b5db56aa75c2e6f7c898fbe75da",
+  "bytes": 969009,
+  "format": "html",
+  "pages": 169,
+  "parsed_on": "2026-11-29"
+}

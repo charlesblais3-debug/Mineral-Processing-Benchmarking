@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1784930/000106299326001792/exhibit99-3.htm",
+  "source": "edgar",
+  "issuer": "Mako Mining Corp.  (MAKO, MAKOF)",
+  "cik": "1784930",
+  "form": "6-K",
+  "exhibit": "EX-99.3",
+  "filed": "2026-04-01",
+  "standard": "NI 43-101",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2026-04-01_mako-mining-corp_ex-99-3",
+  "sha256": "7937120c38f0d380d2ab7dc01f8c809ee8861058f1414da831a873519399aead",
+  "bytes": 79265,
+  "format": "html",
+  "pages": 10,
+  "parsed_on": "2026-11-29"
+}

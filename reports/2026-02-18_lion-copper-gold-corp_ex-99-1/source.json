@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1339688/000106299326001052/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "LION COPPER & GOLD CORP.  (LCGMF)",
+  "cik": "1339688",
+  "form": "8-K",
+  "exhibit": "EX-99.1",
+  "filed": "2026-02-18",
+  "standard": "S-K 1300",
+  "study_level": "FS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2026-02-18_lion-copper-gold-corp_ex-99-1",
+  "sha256": "f30c5579c854110ae4ae0d5bd7a4e11a12b72476a33a69d838032cec030792c6",
+  "bytes": 4585384,
+  "format": "html",
+  "pages": 414,
+  "parsed_on": "2026-11-29"
+}

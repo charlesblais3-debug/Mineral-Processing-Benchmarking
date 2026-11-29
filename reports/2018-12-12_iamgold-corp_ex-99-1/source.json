@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1203464/000106299318004992/exhibit99-1.pdf",
+  "source": "edgar",
+  "issuer": "IAMGOLD CORP  (IAG)",
+  "cik": "1203464",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2018-12-12",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2018-12-12_iamgold-corp_ex-99-1",
+  "sha256": "561f00cbc356e481171366e2904b2ea788fc4f849da3855033862933b7397d48",
+  "bytes": 65503,
+  "format": "pdf",
+  "pages": 5,
+  "parsed_on": "2026-11-29"
+}

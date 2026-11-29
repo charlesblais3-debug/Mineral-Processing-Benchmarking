@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1893899/000141057825002211/tm2515003d8_ex96-1.htm",
+  "source": "edgar",
+  "issuer": "Alaska Silver Corp.  (WAMFF)",
+  "cik": "1893899",
+  "form": "S-1",
+  "exhibit": "EX-96.1",
+  "filed": "2025-09-12",
+  "standard": "S-K 1300",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2025-09-12_alaska-silver-corp_ex-96-1",
+  "sha256": "c2bfecc182d6f6160b866fe3113db69bd28a46672233ed8eb1c2b2ebe453db00",
+  "bytes": 2424058,
+  "format": "html",
+  "pages": 137,
+  "parsed_on": "2026-11-29"
+}

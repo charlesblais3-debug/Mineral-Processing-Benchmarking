@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1718405/000149315226026891/ex99-1.htm",
+  "source": "edgar",
+  "issuer": "HYCROFT MINING HOLDING CORP  (HYMC, HYMCW)",
+  "cik": "1718405",
+  "form": "8-K",
+  "exhibit": "EX-99.1",
+  "filed": "2026-06-02",
+  "standard": "S-K 1300",
+  "study_level": "PFS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2026-06-02_hycroft-mining-holding-corp_ex-99-1",
+  "sha256": "ddddc76cc730aed620a96631fa1dce1d480cefc7fa1bddc5354b6615204f296a",
+  "bytes": 229611,
+  "format": "html",
+  "pages": 10,
+  "parsed_on": "2026-11-29"
+}

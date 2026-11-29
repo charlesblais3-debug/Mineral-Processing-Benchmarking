@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1722387/000106299325000271/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "Integra Resources Corp.  (ITRG)",
+  "cik": "1722387",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2025-01-06",
+  "standard": "NI 43-101",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2025-01-06_integra-resources-corp_ex-99-1",
+  "sha256": "fc843f8482f7cd3a44f7fe913cb4f20a682d0f1cedb73753c5214327e50b0bc3",
+  "bytes": 1945337,
+  "format": "html",
+  "pages": 233,
+  "parsed_on": "2026-11-29"
+}

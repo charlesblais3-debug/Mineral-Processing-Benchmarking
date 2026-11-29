@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1364128/000127956917000002/ex991.pdf",
+  "source": "edgar",
+  "issuer": "ALEXCO RESOURCE CORP",
+  "cik": "1364128",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2017-01-03",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2017-01-03_alexco-resource-corp_ex-99-1",
+  "sha256": "cdb3bd3d3812b6a240851794ec580e9a8179106f3c2f0c737217f73b592717e9",
+  "bytes": 103334,
+  "format": "pdf",
+  "pages": 9,
+  "parsed_on": "2026-11-29"
+}

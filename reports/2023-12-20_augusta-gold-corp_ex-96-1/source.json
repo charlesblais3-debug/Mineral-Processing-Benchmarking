@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1448597/000110465923127748/tm2333213d1_ex96-1.htm",
+  "source": "edgar",
+  "issuer": "AUGUSTA GOLD CORP.  (AUGG)",
+  "cik": "1448597",
+  "form": "10-K/A",
+  "exhibit": "EX-96.1",
+  "filed": "2023-12-20",
+  "standard": "S-K 1300",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2023-12-20_augusta-gold-corp_ex-96-1",
+  "sha256": "f22f855847044f3d46b71d749badcfe4ba73a70df4cfd3d619bce3682283151a",
+  "bytes": 2177184,
+  "format": "html",
+  "pages": 85,
+  "parsed_on": "2026-11-29"
+}

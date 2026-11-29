@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1519469/000119312525183448/d870247dex962.htm",
+  "source": "edgar",
+  "issuer": "ANFIELD ENERGY INC.",
+  "cik": "1519469",
+  "form": "20FR12B",
+  "exhibit": "EX-96.2",
+  "filed": "2025-08-19",
+  "standard": "S-K 1300",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2025-08-19_anfield-energy-inc_ex-96-2",
+  "sha256": "2333f4c2f62b5970051c6751777a331bfbda82ad4680049ebe0f6eddfda3ca09",
+  "bytes": 474972,
+  "format": "html",
+  "pages": 67,
+  "parsed_on": "2026-11-29"
+}

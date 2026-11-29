@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1263364/000149315226053845/ex99-1.htm",
+  "source": "edgar",
+  "issuer": "Idaho Copper Corp  (COPR, COPR-WT)",
+  "cik": "1263364",
+  "form": "8-K",
+  "exhibit": "EX-99.1",
+  "filed": "2026-11-24",
+  "standard": "S-K 1300",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2026-11-24_idaho-copper-corp_ex-99-1",
+  "sha256": "ec3e3a41776ef10ad08bd72be6430799e58a8b95aa137bd95c99f74f3a118220",
+  "bytes": 5323529,
+  "format": "html",
+  "pages": 187,
+  "parsed_on": "2026-11-29"
+}

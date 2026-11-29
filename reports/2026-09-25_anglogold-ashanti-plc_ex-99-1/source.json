@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1973832/000197383226000157/aganevadasitevisitpresen.htm",
+  "source": "edgar",
+  "issuer": "AngloGold Ashanti PLC  (AU)",
+  "cik": "1973832",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2026-09-25",
+  "standard": "S-K 1300",
+  "study_level": "PFS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2026-09-25_anglogold-ashanti-plc_ex-99-1",
+  "sha256": "3c9bc7a87d8aa0733a3fee6b487d37029acef9c5b391ab1c8a096845c9a97759",
+  "bytes": 50110,
+  "format": "html",
+  "pages": 44,
+  "parsed_on": "2026-11-29"
+}

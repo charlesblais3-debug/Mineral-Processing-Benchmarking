@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1879016/000110465925061364/tm2518281d1_ex99-2.htm",
+  "source": "edgar",
+  "issuer": "Ivanhoe Electric Inc.  (IE)",
+  "cik": "1879016",
+  "form": "8-K",
+  "exhibit": "EX-99.2",
+  "filed": "2025-06-23",
+  "standard": "S-K 1300",
+  "study_level": "FS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2025-06-23_ivanhoe-electric-inc_ex-99-2",
+  "sha256": "c4b423f11d4f8f945efc94122e2cd0d0c6d382d8fcb162fdb7b4ac5a7880e45e",
+  "bytes": 42917,
+  "format": "html",
+  "pages": 26,
+  "parsed_on": "2026-11-29"
+}

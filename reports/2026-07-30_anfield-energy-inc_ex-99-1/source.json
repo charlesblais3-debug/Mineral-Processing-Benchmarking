@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1519469/000149315226035302/ex99-1.htm",
+  "source": "edgar",
+  "issuer": "ANFIELD ENERGY INC.  (AEC)",
+  "cik": "1519469",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2026-07-30",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "",
+  "commodity": "",
+  "report_id": "2026-07-30_anfield-energy-inc_ex-99-1",
+  "sha256": "24a45b01268f64d1418bafdff6117b9eb78e90919b2b0b0141fe6b31f096a611",
+  "bytes": 2804218,
+  "format": "html",
+  "pages": 147,
+  "parsed_on": "2026-11-29"
+}
