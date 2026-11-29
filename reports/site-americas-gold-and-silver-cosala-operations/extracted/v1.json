@@ -1,0 +1,229 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Cosalá Operations",
+  "title": "Cosalá Operations, Sinaloa, Mexico, NI 43-101 Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2026-02-04",
+  "effective_date_quote": "Effective Date: 4 February 2026",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Cu",
+   "Pb",
+   "Zn"
+  ],
+  "country": "Mexico",
+  "region": "Sinaloa",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2026,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation",
+   "conc_thickener",
+   "conc_filter"
+  ],
+  "quote": "Once the concentration stage is completed through the flotation process, the copper concentrate is directed to the thickener stage where the percent solids of the product is increased and by means of sedimentation the liquid solid separation is carried out. Subsequently, the thickened concentrate is transferred to the EIMCO rotary drum filter",
+  "page": 153
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 1300,
+   "unit": "t/d",
+   "quote": "only copper concentrate, with an operating capacity of 1,300 t/d",
+   "page": 25,
+   "statistic": "design",
+   "context": {
+    "phase": "EC120 ore, Los Braceros plant (San Rafael ore ran at ~1,750 t/d)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 85.9,
+   "unit": "%",
+   "quote": "2026 110,982 85.9 80.9 97",
+   "page": 101,
+   "metal": "Cu",
+   "statistic": "single",
+   "context": {
+    "to_product": "Cu concentrate",
+    "ore_type": "EC120 actual, 2026 partial year"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 80.9,
+   "unit": "%",
+   "quote": "2026 110,982 85.9 80.9 97",
+   "page": 101,
+   "metal": "Ag",
+   "statistic": "single",
+   "context": {
+    "to_product": "Cu concentrate",
+    "ore_type": "EC120 actual, 2026 partial year"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 97,
+   "unit": "µm",
+   "quote": "2026 110,982 85.9 80.9 97",
+   "page": 101,
+   "statistic": "single",
+   "context": {}
+  },
+  {
+   "parameter": "metal_price",
+   "value": 34,
+   "unit": "USD/oz",
+   "quote": "A silver price of US$34/oz",
+   "page": 24,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.25,
+   "unit": "USD/lb",
+   "quote": "copper price of US$4.25/lb",
+   "page": 24,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 0.85,
+   "unit": "USD/lb",
+   "quote": "lead price of US$0.85/lb",
+   "page": 24,
+   "metal": "Pb"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.1,
+   "unit": "USD/lb",
+   "quote": "a zinc price of US$1.10/lb",
+   "page": 24,
+   "metal": "Zn"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine",
+   "value": 37.1,
+   "quote": "Mine 37.1",
+   "page": 29,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Development",
+   "value": 7.6,
+   "quote": "Development 7.6",
+   "page": 29,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "ug_development"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process/Tailings",
+   "value": 18.4,
+   "quote": "Process/Tailings 18.4",
+   "page": 29,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Other",
+   "value": 30.6,
+   "quote": "Other 30.6",
+   "page": 29,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Capital Expenditure",
+   "value": 93.7,
+   "quote": "Total Capital Expenditure 93.7",
+   "page": 29,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true,
+   "review_note": "Operating mine LOM capital (San Rafael, Zone 120, El Cajon); stated as development, processing, tailings, exploration and fixed assets"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure of the Cosalá Operations",
+   "value": 3.6,
+   "quote": "closure of the Cosalá Operations is approximately US$3.6 M",
+   "page": 27,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 43.01,
+   "quote": "Mining $/t milled 43.01",
+   "page": 29,
+   "l1": "mining",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 21.73,
+   "quote": "Processing $/t milled 21.73",
+   "page": 29,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 19.11,
+   "quote": "G&A $/t milled 19.11",
+   "page": 29,
+   "l1": "ga",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 83.85,
+   "quote": "Total $/t milled 83.85",
+   "page": 29,
+   "is_total": true,
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

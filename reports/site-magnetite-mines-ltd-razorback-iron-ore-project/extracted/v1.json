@@ -1,0 +1,262 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Razorback",
+  "title": "Razorback Iron Ore Project Expansion Study (basis: 2021 PFS Plant Optimised case)",
+  "standard": "JORC",
+  "study_level": "PFS",
+  "effective_date": "2022-03-21",
+  "effective_date_quote": "21 March 2022",
+  "primary_commodity": "Fe",
+  "by_products": [],
+  "country": "Australia",
+  "region": "South Australia",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2022,
+  "effective_date_page": 1
+ },
+ "flowsheet": null,
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 15.5,
+   "unit": "Mt/a",
+   "quote": "Nominal plant feed at scale Mtpa 15.5 46.5",
+   "page": 17,
+   "statistic": "design",
+   "context": {
+    "case": "PFS Plant Optimised"
+   }
+  },
+  {
+   "parameter": "mass_yield_pct",
+   "value": 14.7,
+   "unit": "%",
+   "quote": "LOM yield % 14.7% 14.4%",
+   "page": 17,
+   "statistic": "lom_average",
+   "context": {
+    "product": "magnetite concentrate",
+    "case": "PFS Plant Optimised"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 67.5,
+   "unit": "%",
+   "quote": "assumed a 67.5% Fe concentrate product",
+   "page": 12,
+   "metal": "Fe",
+   "statistic": "design",
+   "context": {
+    "concentrate": "magnetite product"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 30,
+   "unit": "years",
+   "quote": "Model duration Years 30 32",
+   "page": 17,
+   "statistic": "single",
+   "context": {
+    "case": "PFS Plant Optimised"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 110,
+   "unit": "USD/t",
+   "quote": "Reference iron ore price (62% Fe) US$/t 110 110 150 150",
+   "page": 17,
+   "metal": "Fe",
+   "context": {
+    "basis": "62% Fe CFR China reference; US$25/t quality premium added"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.71,
+   "unit": "USD/AUD",
+   "quote": "AUD:USD exchange rate of 0.71",
+   "page": 1,
+   "context": {
+    "pair": "USD/AUD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 660,
+   "unit": "MAUD",
+   "quote": "Post-tax NPV-8b A$M 660 2,455 (all Stages)",
+   "page": 17,
+   "context": {
+    "discount_rate_pct": 8,
+    "case": "PFS Plant Optimised, $110/t"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 19,
+   "unit": "%",
+   "quote": "Post-tax IRR % 19% 27% (all Stages)",
+   "page": 17,
+   "context": {
+    "case": "PFS Plant Optimised, $110/t"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contractor mobilisation",
+   "value": 9,
+   "quote": "Contractor mobilisation 9 9 9 9",
+   "page": 16,
+   "l1": "indirects",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining fleet",
+   "value": 5,
+   "quote": "Mining fleet 5 5 5 (Stage 1) 5 (Stage 1)",
+   "page": 16,
+   "l1": "mining",
+   "l2": "equipment",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Plant",
+   "value": 327,
+   "quote": "Plant 327 327 982 982",
+   "page": 16,
+   "l1": "process",
+   "l2": "general",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings Storage Facility",
+   "value": 38,
+   "quote": "Tailings Storage Facility 38 38 38 38",
+   "page": 16,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Non-Process Infrastructure",
+   "value": 13,
+   "quote": "Non-Process Infrastructure 13 16 23 23",
+   "page": 16,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Water borefield",
+   "value": 30,
+   "quote": "Water borefield 30 30 115 115",
+   "page": 16,
+   "l1": "tailings_water",
+   "l2": "water",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Haul road",
+   "value": 18,
+   "quote": "Haul road 18 18 18 18",
+   "page": 16,
+   "l1": "onsite_infra",
+   "l2": "roads",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Rail and port",
+   "value": 6,
+   "quote": "Rail and port 6 6 131 131",
+   "page": 16,
+   "l1": "offsite_infra",
+   "l2": "port_rail",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Land acquisition & environmental offsets",
+   "value": 7,
+   "quote": "Land acquisition & environmental offsets 7 7 7 7",
+   "page": 16,
+   "l1": "other",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Sub-Total",
+   "value": 453,
+   "quote": "Sub-Total 453 461 1,443 1,443",
+   "page": 16,
+   "is_subtotal": true,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM & other indirect costs",
+   "value": 89,
+   "quote": "EPCM & other indirect costs 89 89 167 167",
+   "page": 16,
+   "l1": "indirects",
+   "l2": "epcm",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 123,
+   "quote": "Contingency 123 125 375 375",
+   "page": 16,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total",
+   "value": 665,
+   "quote": "Total 665 675 1,985 1,985",
+   "page": 16,
+   "is_total": true,
+   "review_note": "PFS Plant Optimised case (3 Mtpa concentrate, Stage 1 basis)",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  }
+ ]
+}

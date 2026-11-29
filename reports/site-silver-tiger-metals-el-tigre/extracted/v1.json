@@ -1,0 +1,457 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "El Tigre",
+  "title": "Stockwork Zone Pre-Feasibility Study and Underground Preliminary Economic Assessment of the El Tigre Silver-Gold Project, Sonora, Mexico",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2025-06-20",
+  "effective_date_quote": "Effective Date: June 20, 2025",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Au"
+  ],
+  "country": "Mexico",
+  "region": "Sonora",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "heap_leach",
+   "merrill_crowe"
+  ],
+  "quote": "material handling of crushed product and loading onto lined heap leach pads. Solution ponds and pumping system allows irrigation of loaded ore and subsequent collection of the pregnant solution. The pregnant solution is pumped to the Merrill Crowe recovery facility",
+  "page": 36
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 7500,
+   "unit": "t/d",
+   "quote": "The initial ore heap leaching rate (Years 1 to 3) is 7,500 tpd",
+   "page": 34,
+   "statistic": "design",
+   "context": {
+    "phase": "Years 1 to 3 (Phase I)"
+   }
+  },
+  {
+   "parameter": "throughput_tpd",
+   "value": 15000,
+   "unit": "t/d",
+   "quote": "Year 4 the crushing rate will increase to 15,000 tpd",
+   "page": 34,
+   "statistic": "design",
+   "context": {
+    "phase": "Years 4 to end of mine life (Phase II)"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 14.9,
+   "unit": "g/t",
+   "quote": "Silver Grade g/t 14.9",
+   "page": 42,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.4,
+   "unit": "g/t",
+   "quote": "Gold Grade g/t 0.40",
+   "page": 42,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 45,
+   "unit": "%",
+   "quote": "Silver Recovery (Oxide/Sulphide) % 45 / 40",
+   "page": 42,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "oxide"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 40,
+   "unit": "%",
+   "quote": "Silver Recovery (Oxide/Sulphide) % 45 / 40",
+   "page": 42,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "sulphide"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 83,
+   "unit": "%",
+   "quote": "Gold Recovery (Oxide/Sulphide) % 83 / 56",
+   "page": 42,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "oxide"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 56,
+   "unit": "%",
+   "quote": "Gold Recovery (Oxide/Sulphide) % 83 / 56",
+   "page": 42,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "sulphide"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 38.0,
+   "unit": "USD/oz",
+   "quote": "Silver Price US$/oz 38.00",
+   "page": 42,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3200,
+   "unit": "USD/oz",
+   "quote": "Gold Price US$/oz 3,200",
+   "page": 42,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 455.6,
+   "unit": "MUSD",
+   "quote": "NPV5% ($M) 737.2 455.6",
+   "page": 42,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 65.7,
+   "unit": "%",
+   "quote": "IRR (%) 87.7 65.7",
+   "page": 42
+  },
+  {
+   "parameter": "payback_years",
+   "value": 1.4,
+   "unit": "years",
+   "quote": "Payback period (years) 1.2 1.4",
+   "page": 42
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 11.7,
+   "unit": "USD/oz",
+   "quote": "Operating Cash Cost US$/oz AgEq 11.7",
+   "page": 42,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "AgEq"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 14.5,
+   "unit": "USD/oz",
+   "quote": "All-in Sustaining Cost US$/oz AgEq 14.5",
+   "page": 42,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "AgEq"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant Direct Costs",
+   "value": 42851,
+   "quote": "Process Plant Direct Costs 42,851 13,584 1,600 58,034",
+   "page": 40,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Process Plant Direct Costs",
+   "value": 13584,
+   "quote": "Process Plant Direct Costs 42,851 13,584 1,600 58,034",
+   "page": 40,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Plant Direct Costs",
+   "value": 1600,
+   "quote": "Process Plant Direct Costs 42,851 13,584 1,600 58,034",
+   "page": 40,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant Indirect Costs",
+   "value": 8121,
+   "quote": "Process Plant Indirect Costs 8,121 - - 8,121",
+   "page": 40,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining Direct Costs",
+   "value": 2660,
+   "quote": "Mining Direct Costs 2,660 4,362 3,956 10,978",
+   "page": 40,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Mining Direct Costs",
+   "value": 4362,
+   "quote": "Mining Direct Costs 2,660 4,362 3,956 10,978",
+   "page": 40,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining Direct Costs",
+   "value": 3956,
+   "quote": "Mining Direct Costs 2,660 4,362 3,956 10,978",
+   "page": 40,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine Pre-stripping",
+   "value": 3362,
+   "quote": "Mine Pre-stripping 3,362 - - 3,362",
+   "page": 40,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "pre_production"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure",
+   "value": 20489,
+   "quote": "Infrastructure 20,489 - - 20,489",
+   "page": 40,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "onsite_infra",
+   "l2": "other"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingencies @ 12%",
+   "value": 9298,
+   "quote": "Contingencies @ 12% 9,298 2,199 622 12,118",
+   "page": 40,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingencies @ 12%",
+   "value": 2199,
+   "quote": "Contingencies @ 12% 9,298 2,199 622 12,118",
+   "page": 40,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingencies @ 12%",
+   "value": 622,
+   "quote": "Contingencies @ 12% 9,298 2,199 622 12,118",
+   "page": 40,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total",
+   "value": 86780,
+   "quote": "Total 86,780 20,145 6,178 113,103",
+   "page": 40,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total",
+   "value": 20145,
+   "quote": "Total 86,780 20,145 6,178 113,103",
+   "page": 40,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total",
+   "value": 6178,
+   "quote": "Total 86,780 20,145 6,178 113,103",
+   "page": 40,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure and rehabilitation after LOM",
+   "value": 6.2,
+   "quote": "$6.2M to close and rehabilitate",
+   "page": 41,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Heap Leach and Processing",
+   "value": 199604,
+   "quote": "Heap Leach and Processing 4.95 199,604",
+   "page": 41,
+   "l1": "processing",
+   "l2": "other",
+   "basis_unit": "total",
+   "currency": "USD",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface Mining",
+   "value": 240120,
+   "quote": "Surface Mining 5.96 240,120",
+   "page": 41,
+   "l1": "mining",
+   "basis_unit": "total",
+   "currency": "USD",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 51300,
+   "quote": "G&A 1.28 51,300",
+   "page": 41,
+   "l1": "ga",
+   "basis_unit": "total",
+   "currency": "USD",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 491024,
+   "quote": "Total 12.19 491,024",
+   "page": 41,
+   "is_total": true,
+   "basis_unit": "total",
+   "currency": "USD",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Heap Leach and Processing",
+   "value": 4.95,
+   "quote": "Heap Leach and Processing 4.95 199,604",
+   "page": 41,
+   "l1": "processing",
+   "l2": "other",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface Mining",
+   "value": 5.96,
+   "quote": "Surface Mining 5.96 240,120",
+   "page": 41,
+   "l1": "mining",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 1.28,
+   "quote": "G&A 1.28 51,300",
+   "page": 41,
+   "l1": "ga",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 12.19,
+   "quote": "Total 12.19 491,024",
+   "page": 41,
+   "is_total": true,
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "multiplier": ""
+  }
+ ]
+}

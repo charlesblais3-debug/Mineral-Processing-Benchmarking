@@ -1,0 +1,241 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Galena Complex",
+  "title": "Galena Complex Technical Report, Shoshone County, Idaho",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2025-10-31",
+  "effective_date_quote": "Effective Date: October 31, 2025",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Pb",
+   "Cu"
+  ],
+  "country": "USA",
+  "region": "Idaho",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2026,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ball_mill",
+   "flotation"
+  ],
+  "quote": "Cyclone underflow returns to the ball mill while overflow goes to a bank of four 100 cubic foot Denver flotation cells for rougher flotation.",
+  "page": 123
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 1200,
+   "unit": "st/d",
+   "quote": "has a capacity of 1,200 stpd",
+   "page": 16,
+   "statistic": "design",
+   "context": {
+    "phase": "after modernization (completed 2027); prior capacity 700 stpd"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 490,
+   "unit": "g/t",
+   "quote": "Ag Grade (gpt) 395 490",
+   "page": 122,
+   "metal": "Ag",
+   "context": {
+    "note": "2025 mill actual"
+   },
+   "statistic": "single"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.26,
+   "unit": "%",
+   "quote": "Cu Grade (%) 0.26% 0.26%",
+   "page": 122,
+   "metal": "Cu",
+   "context": {
+    "note": "2025 mill actual"
+   },
+   "statistic": "single"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 3.7,
+   "unit": "%",
+   "quote": "Pb Grade (%) 3.7% 3.7%",
+   "page": 122,
+   "metal": "Pb",
+   "context": {
+    "note": "2025 mill actual"
+   },
+   "statistic": "single"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 98,
+   "unit": "%",
+   "quote": "Ag Recovery (%) 98% 98%",
+   "page": 122,
+   "metal": "Ag",
+   "statistic": "single"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 98,
+   "unit": "%",
+   "quote": "Cu Recovery (%) 98% 98%",
+   "page": 122,
+   "metal": "Cu",
+   "statistic": "single"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 93,
+   "unit": "%",
+   "quote": "Pb Recovery (%) 93% 93%",
+   "page": 122,
+   "metal": "Pb",
+   "statistic": "single"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 34,
+   "unit": "USD/oz",
+   "quote": "Reserves Price $34.00/oz $4.25/lb $0.85/lb",
+   "page": 133,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.25,
+   "unit": "USD/lb",
+   "quote": "Reserves Price $34.00/oz $4.25/lb $0.85/lb",
+   "page": 133,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 0.85,
+   "unit": "USD/lb",
+   "quote": "Reserves Price $34.00/oz $4.25/lb $0.85/lb",
+   "page": 133,
+   "metal": "Pb"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Paste Backfill",
+   "value": 11.0,
+   "quote": "Paste Backfill $ 11.0",
+   "page": 132,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "infrastructure"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "#3 Shaft Hoisting Upgrades",
+   "value": 1.1,
+   "quote": "#3 Shaft Hoisting Upgrades $ 1.1",
+   "page": 132,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "infrastructure"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Communications",
+   "value": 1.1,
+   "quote": "Communications $ 1.1",
+   "page": 132,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "infrastructure"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Galena Shaft Repurposing",
+   "value": 8.0,
+   "quote": "Galena Shaft Repurposing $ 8.0",
+   "page": 132,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "infrastructure"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Mill Upgrades and Expansion",
+   "value": 4.7,
+   "quote": "Mill Upgrades and Expansion $ 4.7",
+   "page": 132,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Caladay and Coeur Shaft Upgrades",
+   "value": 20.0,
+   "quote": "Caladay and Coeur Shaft Upgrades $ 20.0",
+   "page": 132,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "ug_development"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Modernization Capital",
+   "value": 45.9,
+   "quote": "Total Modernization Capital $ 45.9",
+   "page": 132,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Cost",
+   "value": 16.53,
+   "quote": "Processing Cost ($/t) $16.53",
+   "page": 24,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site G&A",
+   "value": 22.05,
+   "quote": "Site G&A ($/t) $22.05",
+   "page": 24,
+   "l1": "ga",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  }
+ ]
+}

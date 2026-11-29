@@ -1,0 +1,427 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Hawsons",
+  "title": "Hawsons Iron Project Pre-Feasibility Study (Probable Ore Reserve declaration)",
+  "standard": "JORC",
+  "study_level": "PFS",
+  "effective_date": "2025-12-17",
+  "effective_date_quote": "17 December 2025",
+  "primary_commodity": "Fe",
+  "by_products": [],
+  "country": "Australia",
+  "region": "New South Wales",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "magnetic_sep",
+   "conc_filter"
+  ],
+  "quote": "wet grinding, magnetic separation and elutriation circuit, and filtered to produce a +68% Fe magnetite product",
+  "page": 10
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 100,
+   "unit": "Mt/a",
+   "quote": "Processing capacity of 100Mtpa via 3 trains of",
+   "page": 15,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 2, 3 trains of 33 Mtpa"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 26,
+   "unit": "years",
+   "quote": "Life of Mine of 26 years",
+   "page": 1,
+   "statistic": "single"
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 68.6,
+   "unit": "%",
+   "quote": "Average magnetite concentrate grade of 68.6%",
+   "page": 1,
+   "metal": "Fe",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "dtr_wt_pct",
+   "value": 11.7,
+   "unit": "%",
+   "quote": "average grade of 11.7% DTR",
+   "page": 1,
+   "statistic": "lom_average",
+   "context": {
+    "note": "Probable Ore Reserve"
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 9.0,
+   "unit": "kWh/t",
+   "quote": "Bond Ball Mill Index kWh/t 9.00",
+   "page": 22,
+   "statistic": "single",
+   "context": {
+    "test": "Bond ball mill index (Table 6 Comminution Indices)"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 140,
+   "unit": "USD/t",
+   "quote": "product price of $US140/t",
+   "page": 1,
+   "metal": "Fe",
+   "context": {
+    "basis": "magnetite concentrate"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.65,
+   "unit": "USD/AUD",
+   "quote": "AU/US exchange rate of $0.65/$1.00",
+   "page": 1,
+   "context": {
+    "pair": "USD/AUD"
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 75.91,
+   "unit": "AUD/t",
+   "quote": "Life of Mine C1 cash cost of $AU 75.91 ($US 49.34) per tonne",
+   "page": 30,
+   "metal": "Fe",
+   "context": {
+    "basis": "per dry tonne concentrate"
+   },
+   "currency": "AUD"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 393.85,
+   "quote": "Mining 393.85",
+   "page": 28,
+   "l1": "mining",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Processing",
+   "value": 1573.51,
+   "quote": "Processing 1,573.51 729.85",
+   "page": 28,
+   "l1": "process",
+   "l2": "general",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure",
+   "value": 310.63,
+   "quote": "Infrastructure 310.63",
+   "page": 28,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Rail",
+   "value": 136.7,
+   "quote": "Rail 136.70",
+   "page": 28,
+   "l1": "offsite_infra",
+   "l2": "port_rail",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Power Supply",
+   "value": 209.4,
+   "quote": "Power Supply 209.40",
+   "page": 28,
+   "l1": "offsite_infra",
+   "l2": "power",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Accommodation Camp",
+   "value": 11.71,
+   "quote": "Accommodation Camp 11.71",
+   "page": 28,
+   "l1": "onsite_infra",
+   "l2": "camp",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Direct Cost",
+   "value": 2635.81,
+   "quote": "Total Direct Cost 2,635.81 729.85",
+   "page": 28,
+   "is_subtotal": true,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction & Project Indirects",
+   "value": 362.3,
+   "quote": "Construction & Project Indirects 362.30 67.43",
+   "page": 28,
+   "l1": "indirects",
+   "l2": "construction",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Freight",
+   "value": 92.15,
+   "quote": "Freight 92.15 35.19",
+   "page": 28,
+   "l1": "indirects",
+   "l2": "construction",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Spares and first Fills",
+   "value": 53.37,
+   "quote": "Spares and first Fills 53.37",
+   "page": 28,
+   "l1": "indirects",
+   "l2": "first_fills_spares",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM",
+   "value": 172.28,
+   "quote": "EPCM 172.28 54.74",
+   "page": 28,
+   "l1": "indirects",
+   "l2": "epcm",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners Costs",
+   "value": 100.0,
+   "quote": "Owners Costs 100.00 25.00",
+   "page": 28,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Indirect Costs",
+   "value": 780.1,
+   "quote": "Total Indirect Costs 780.10 182.36",
+   "page": 28,
+   "is_subtotal": true,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 495.7,
+   "quote": "Contingency 495.70 138.46",
+   "page": 28,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Capital Cost",
+   "value": 3911.62,
+   "quote": "Total Capital Cost 3,911.62 1,050.66",
+   "page": 28,
+   "is_total": true,
+   "review_note": "Initial (Phase 1) column",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Stage 2 Total Capital Cost (Year 7)",
+   "value": 1050.66,
+   "quote": "Total Capital Cost 3,911.62 1,050.66",
+   "page": 28,
+   "is_total": true,
+   "partial_breakdown": true,
+   "review_note": "Deferred Stage 2 (third processing train) capital, year 7 from start of EPCM; part of the new-build project",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital - LOM",
+   "value": 1730,
+   "quote": "Total 1,730",
+   "page": 29,
+   "is_total": true,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure allowance",
+   "value": 81,
+   "quote": "closure allowance of $AU 81M",
+   "page": 29,
+   "is_total": true,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 35.92,
+   "quote": "Mining 35.92",
+   "page": 30,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Plant",
+   "value": 23.92,
+   "quote": "Process Plant 23.92",
+   "page": 30,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Co-Disposal Facility",
+   "value": 10.19,
+   "quote": "Co-Disposal Facility 10.19",
+   "page": 30,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administration",
+   "value": 5.87,
+   "quote": "General and Administration 5.87",
+   "page": 30,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "C1 Cost",
+   "value": 75.91,
+   "quote": "C1 Cost 75.91",
+   "page": 30,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Product Logistics (FOB)",
+   "value": 36.42,
+   "quote": "Product Logistics (FOB) 36.42",
+   "page": 30,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 5.33,
+   "quote": "Royalties 5.33",
+   "page": 30,
+   "l1": "royalties_taxes",
+   "l2": "royalties",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sea Freight",
+   "value": 20.73,
+   "quote": "Sea Freight 20.73",
+   "page": 30,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "CFR Cost",
+   "value": 138.37,
+   "quote": "CFR Cost 138.37",
+   "page": 30,
+   "is_total": true,
+   "review_note": "Includes rail, port, royalties and sea freight; C1 (site) cost subtotal is 75.91",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD"
+  }
+ ]
+}
