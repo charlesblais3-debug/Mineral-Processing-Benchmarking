@@ -1,0 +1,313 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Pampa de Pongo",
+  "title": "Pampa de Pongo Iron Project Preliminary Economic Assessment Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2008-09-30",
+  "effective_date_quote": "September 30, 2008",
+  "primary_commodity": "Fe",
+  "by_products": [
+   "Cu",
+   "Au"
+  ],
+  "country": "Peru",
+  "region": "Arequipa",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2008,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "magnetic_sep",
+   "flotation",
+   "conc_filter"
+  ],
+  "quote": "Mag Sep, Float, Slurry, Filter",
+  "page": 3
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 75000,
+   "unit": "t/d",
+   "quote": "the production capacity of the mine was estimated to be 75,000 tpd or 27.4 MTPY",
+   "page": 3,
+   "statistic": "design"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 24,
+   "unit": "years",
+   "quote": "The mine production life is 24 years",
+   "page": 3,
+   "statistic": "single"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 39.4,
+   "unit": "%",
+   "quote": "Total 580 39.4 0.09 0.05",
+   "page": 3,
+   "metal": "Fe",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.09,
+   "unit": "%",
+   "quote": "Total 580 39.4 0.09 0.05",
+   "page": 3,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.05,
+   "unit": "g/t",
+   "quote": "Total 580 39.4 0.09 0.05",
+   "page": 3,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 93.4,
+   "unit": "%",
+   "quote": "Iron recovery % 93.4",
+   "page": 3,
+   "metal": "Fe",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 50,
+   "unit": "%",
+   "quote": "Copper recovery % 50",
+   "page": 3,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 50,
+   "unit": "%",
+   "quote": "Gold recovery % 50",
+   "page": 3,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 64.5,
+   "unit": "% Fe",
+   "quote": "Iron pellet grade % Fe 64.5",
+   "page": 3,
+   "metal": "Fe",
+   "statistic": "design",
+   "context": {
+    "concentrate": "iron pellets"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2.0,
+   "unit": "USD/lb",
+   "quote": "Copper Price $/lb 2.00",
+   "page": 3,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 650,
+   "unit": "USD/oz",
+   "quote": "Gold Price $/oz 650",
+   "page": 3,
+   "metal": "Au"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine Construction",
+   "value": 257,
+   "quote": "Mine Construction M$ 2 255 257",
+   "page": 3,
+   "l1": "mining",
+   "review_note": "Single value in the Construction column of Table 5 (pre-production); area lines other than these are split across pre-production/post start-up columns and not loaded; no initial capital total loaded",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Beneficiation",
+   "value": 168,
+   "quote": "Beneficiation M$ 168 168",
+   "page": 3,
+   "l1": "process",
+   "l2": "comminution",
+   "review_note": "Single value in the Construction column of Table 5 (pre-production); area lines other than these are split across pre-production/post start-up columns and not loaded; no initial capital total loaded",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mag Sep, Float, Slurry, Filter",
+   "value": 111,
+   "quote": "Mag Sep, Float, Slurry, Filter M$ 111 111",
+   "page": 3,
+   "l1": "process",
+   "l2": "recovery",
+   "review_note": "Single value in the Construction column of Table 5 (pre-production); area lines other than these are split across pre-production/post start-up columns and not loaded; no initial capital total loaded",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pellet plant",
+   "value": 1010,
+   "quote": "Pellet plant M$ 1,010 1,010",
+   "page": 3,
+   "l1": "process",
+   "l2": "recovery",
+   "review_note": "Single value in the Construction column of Table 5 (pre-production); area lines other than these are split across pre-production/post start-up columns and not loaded; no initial capital total loaded",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM",
+   "value": 354,
+   "quote": "EPCM M$ 354 354",
+   "page": 3,
+   "l1": "indirects",
+   "l2": "epcm",
+   "review_note": "Single value in the Construction column of Table 5 (pre-production); area lines other than these are split across pre-production/post start-up columns and not loaded; no initial capital total loaded",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining capital",
+   "value": 1807,
+   "quote": "Sustaining capital M$ 1,807 1,807",
+   "page": 3,
+   "is_total": true,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 4.73,
+   "quote": "Mining $/t milled 4.73",
+   "page": 3,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Beneficiation",
+   "value": 1.7,
+   "quote": "Beneficiation $/t milled 1.70",
+   "page": 3,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Magnetic separation and Filtering",
+   "value": 1.5,
+   "quote": "Magnetic separation and Filtering $/t milled 1.50",
+   "page": 3,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Flotation plant",
+   "value": 0.3,
+   "quote": "Flotation plant $/t milled 0.30",
+   "page": 3,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Pelletizing plant",
+   "value": 3.14,
+   "quote": "Pelletizing plant $/t milled 3.14",
+   "page": 3,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site services",
+   "value": 0.5,
+   "quote": "Site services $/t milled 0.50",
+   "page": 3,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 0.8,
+   "quote": "G&A $/t milled 0.80",
+   "page": 3,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "OPEX per tonne milled",
+   "value": 12.67,
+   "quote": "OPEX per tonne milled $/t milled 12.67",
+   "page": 3,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "OPEX per tonne of pellets produced",
+   "value": 22.16,
+   "quote": "OPEX per tonne of pellets produced $/t of pellets 22.16",
+   "page": 3,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "review_note": "Per tonne of pellets (final product)"
+  }
+ ]
+}

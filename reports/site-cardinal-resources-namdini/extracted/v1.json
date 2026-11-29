@@ -129,7 +129,9 @@
    "page": 68,
    "multiplier": "k",
    "basis_unit": "total",
-   "currency": "USD"
+   "currency": "USD",
+   "l1": "indirects",
+   "l2": "general"
   },
   {
    "cost_type": "initial_capex",
@@ -139,7 +141,9 @@
    "page": 68,
    "multiplier": "k",
    "basis_unit": "total",
-   "currency": "USD"
+   "currency": "USD",
+   "l1": "process",
+   "l2": "general"
   },
   {
    "cost_type": "initial_capex",

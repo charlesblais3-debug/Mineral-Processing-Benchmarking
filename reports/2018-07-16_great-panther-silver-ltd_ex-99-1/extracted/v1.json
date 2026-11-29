@@ -147,7 +147,7 @@
  ],
  "costs": [
   {
-   "cost_type": "initial_capex",
+   "cost_type": "growth",
    "raw_label": "Lateral Development",
    "value": 3.0,
    "quote": "Lateral Development 14.7 3.0 11.7",
@@ -158,7 +158,7 @@
    "basis_unit": "total"
   },
   {
-   "cost_type": "initial_capex",
+   "cost_type": "growth",
    "raw_label": "Vertical Development",
    "value": 0.8,
    "quote": "Vertical Development 7.5 0.8 6.7",
@@ -169,7 +169,7 @@
    "basis_unit": "total"
   },
   {
-   "cost_type": "initial_capex",
+   "cost_type": "growth",
    "raw_label": "Rehabilitation",
    "value": 1.6,
    "quote": "Rehabilitation 1.6 1.6 0.0",
@@ -180,7 +180,7 @@
    "basis_unit": "total"
   },
   {
-   "cost_type": "initial_capex",
+   "cost_type": "growth",
    "raw_label": "Mine Development Contingency (10%)",
    "value": 0.5,
    "quote": "Mine Development Contingency (10%) 2.3 0.5 1.8",
@@ -190,7 +190,7 @@
    "basis_unit": "total"
   },
   {
-   "cost_type": "initial_capex",
+   "cost_type": "growth",
    "raw_label": "Mine Development Subtotal",
    "value": 5.9,
    "quote": "Subtotal 26.1 5.9 20.2",
@@ -200,7 +200,7 @@
    "basis_unit": "total"
   },
   {
-   "cost_type": "initial_capex",
+   "cost_type": "growth",
    "raw_label": "Process Plant Refurbishment",
    "value": 1.2,
    "quote": "Process Plant Refurbishment 1.2 1.2 0.0",
@@ -211,7 +211,7 @@
    "basis_unit": "total"
   },
   {
-   "cost_type": "initial_capex",
+   "cost_type": "growth",
    "raw_label": "Process Plant Equipment",
    "value": 0.6,
    "quote": "Process Plant Equipment 0.6 0.6 0.0",
@@ -222,7 +222,7 @@
    "basis_unit": "total"
   },
   {
-   "cost_type": "initial_capex",
+   "cost_type": "growth",
    "raw_label": "Plant - EPCM (10%)",
    "value": 0.2,
    "quote": "Plant - EPCM (10%) 0.2 0.2 0.0",
@@ -233,7 +233,7 @@
    "basis_unit": "total"
   },
   {
-   "cost_type": "initial_capex",
+   "cost_type": "growth",
    "raw_label": "Plant Contingency (30%)",
    "value": 0.6,
    "quote": "Plant Contingency (30%) 0.6 0.6 0.0",
@@ -243,7 +243,7 @@
    "basis_unit": "total"
   },
   {
-   "cost_type": "initial_capex",
+   "cost_type": "growth",
    "raw_label": "Processing Plant Subtotal",
    "value": 2.6,
    "quote": "Subtotal 2.6 2.6 0.0",
@@ -253,7 +253,7 @@
    "basis_unit": "total"
   },
   {
-   "cost_type": "initial_capex",
+   "cost_type": "growth",
    "raw_label": "Waste Rock Storage",
    "value": 0.3,
    "quote": "Waste Rock Storage 1.1 0.3 0.8",
@@ -263,7 +263,7 @@
    "basis_unit": "total"
   },
   {
-   "cost_type": "initial_capex",
+   "cost_type": "growth",
    "raw_label": "Tailings Dam",
    "value": 0.0,
    "quote": "Tailings Dam 2.3 0.0 2.3",
@@ -274,7 +274,7 @@
    "basis_unit": "total"
   },
   {
-   "cost_type": "initial_capex",
+   "cost_type": "growth",
    "raw_label": "UG Ancillary Equipment",
    "value": 0.1,
    "quote": "UG Ancillary Equipment 0.1 0.1 0.0",
@@ -285,7 +285,7 @@
    "basis_unit": "total"
   },
   {
-   "cost_type": "initial_capex",
+   "cost_type": "growth",
    "raw_label": "Other Contingency (10%)",
    "value": 0.0,
    "quote": "Other Contingency (10%) 0.3 0.0 0.3",
@@ -295,7 +295,7 @@
    "basis_unit": "total"
   },
   {
-   "cost_type": "initial_capex",
+   "cost_type": "growth",
    "raw_label": "Other Subtotal",
    "value": 0.4,
    "quote": "Subtotal 3.8 0.4 3.4",
@@ -305,14 +305,15 @@
    "basis_unit": "total"
   },
   {
-   "cost_type": "initial_capex",
+   "cost_type": "growth",
    "raw_label": "Total Capital Costs (initial)",
    "value": 8.9,
    "quote": "Total Capital Costs 32.5 8.9 23.6",
    "page": 40,
    "is_total": true,
    "multiplier": "M",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "review_note": "Restart of an existing mine and plant (refurbishment), so growth capital rather than new-build initial CAPEX."
   },
   {
    "cost_type": "sustaining",
