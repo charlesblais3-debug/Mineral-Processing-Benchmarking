@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/903571/000090357114000006/gsr_2014pr30jan2014.htm",
+  "source": "edgar",
+  "issuer": "GOLDEN STAR RESOURCES LTD.",
+  "cik": "903571",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2014-01-31",
+  "standard": "",
+  "study_level": "FS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2014-01-31_golden-star-resources-ltd_ex-99-1",
+  "sha256": "7a8450b870fd3b2e8dc44c419ba84ebd805f320e2128c2024c107f5055ef4c0b",
+  "bytes": 106897,
+  "format": "html",
+  "pages": 4,
+  "parsed_on": "2026-11-29"
+}

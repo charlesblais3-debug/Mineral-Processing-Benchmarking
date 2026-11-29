@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/701818/000157104915002523/t81903_ex99-5.htm",
+  "source": "edgar",
+  "issuer": "KINROSS GOLD CORP  (KGC, KGCRF)",
+  "cik": "701818",
+  "form": "6-K",
+  "exhibit": "EX-99.5",
+  "filed": "2015-03-31",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2015-03-31_kinross-gold-corp_ex-99-5",
+  "sha256": "29e917d6cc04842bb890a8acbd25a56a02b9d05af127c4ab70cdbadb4f93647d",
+  "bytes": 2415232,
+  "format": "html",
+  "pages": 147,
+  "parsed_on": "2026-11-29"
+}

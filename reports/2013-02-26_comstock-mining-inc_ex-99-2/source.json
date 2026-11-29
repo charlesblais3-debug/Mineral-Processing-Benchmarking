@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1120970/000114420413011090/v336228_ex99-2.htm",
+  "source": "edgar",
+  "issuer": "Comstock Mining Inc.  (LODE)",
+  "cik": "1120970",
+  "form": "8-K",
+  "exhibit": "EX-99.2",
+  "filed": "2013-02-26",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2013-02-26_comstock-mining-inc_ex-99-2",
+  "sha256": "2671c1366cd477120adb66ae6593fc9ec5661e96424fe30f0fd5d706b7834b0d",
+  "bytes": 74197,
+  "format": "html",
+  "pages": 10,
+  "parsed_on": "2026-11-29"
+}

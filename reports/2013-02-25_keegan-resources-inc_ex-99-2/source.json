@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1377757/000119907313000209/exh99_2.htm",
+  "source": "edgar",
+  "issuer": "Keegan Resources Inc.  (GAU)",
+  "cik": "1377757",
+  "form": "6-K",
+  "exhibit": "EX-99.2",
+  "filed": "2013-02-25",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2013-02-25_keegan-resources-inc_ex-99-2",
+  "sha256": "c6b51de7ff0813c918fccf4408d33231db19c8fc40c9e19b743fb3a9c2a48375",
+  "bytes": 1736859,
+  "format": "html",
+  "pages": 122,
+  "parsed_on": "2026-11-29"
+}

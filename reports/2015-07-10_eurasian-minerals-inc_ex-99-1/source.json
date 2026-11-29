@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1285786/000106299315003804/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "EURASIAN MINERALS INC  (EMX)",
+  "cik": "1285786",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2015-07-10",
+  "standard": "NI 43-101",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2015-07-10_eurasian-minerals-inc_ex-99-1",
+  "sha256": "27ea9828991bdb34a89b3384fc76c9d5b5615dd04bd0c9170e00505c5be03c3e",
+  "bytes": 1196365,
+  "format": "html",
+  "pages": 157,
+  "parsed_on": "2026-11-29"
+}

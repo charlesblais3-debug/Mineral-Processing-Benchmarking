@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1346917/000114420412041560/v319785_ex99-1.htm",
+  "source": "edgar",
+  "issuer": "GENTOR RESOURCES INC.  (GNTOF)",
+  "cik": "1346917",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2012-07-30",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-07-30_gentor-resources-inc_ex-99-1",
+  "sha256": "aa8433c24ea81c12aa4278509c583e36bd76f8a058d0fd8776d64009633c3948",
+  "bytes": 1439372,
+  "format": "html",
+  "pages": 152,
+  "parsed_on": "2026-11-29"
+}

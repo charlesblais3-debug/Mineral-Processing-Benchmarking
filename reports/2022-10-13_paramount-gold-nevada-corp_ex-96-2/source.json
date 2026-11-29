@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1629210/000095017022019552/pzg-ex96_2.pdf",
+  "source": "edgar",
+  "issuer": "Paramount Gold Nevada Corp.  (PZG)",
+  "cik": "1629210",
+  "form": "10-K",
+  "exhibit": "EX-96.2",
+  "filed": "2022-10-13",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2022-10-13_paramount-gold-nevada-corp_ex-96-2",
+  "sha256": "db9581be5482c8567ffec2f24026fda4eda6aa8425498ffae6c6e7e32c6df353",
+  "bytes": 16428278,
+  "format": "pdf",
+  "pages": 211,
+  "parsed_on": "2026-11-29"
+}

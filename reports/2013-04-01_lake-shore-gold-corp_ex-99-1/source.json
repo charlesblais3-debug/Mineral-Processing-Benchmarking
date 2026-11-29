@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1279944/000110465913026187/a13-9153_1ex99d1.htm",
+  "source": "edgar",
+  "issuer": "LAKE SHORE GOLD CORP",
+  "cik": "1279944",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2013-04-01",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2013-04-01_lake-shore-gold-corp_ex-99-1",
+  "sha256": "482daee1fa97316f21afcd94c64b4f2467cad0d0f7b9ae865286ff727e200aa2",
+  "bytes": 24063987,
+  "format": "html",
+  "pages": 283,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1341335/000121716013000122/fortunatechreportcayllomaame.htm",
+  "source": "edgar",
+  "issuer": "FORTUNA SILVER MINES INC  (FSM)",
+  "cik": "1341335",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2013-04-16",
+  "standard": "",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2013-04-16_fortuna-silver-mines-inc_ex-99-1",
+  "sha256": "f5e8b4379bf9178aaf9b859ba50ac0ae1a074fe75fb38c14e3d6bf5b5a15a5d7",
+  "bytes": 2415321,
+  "format": "html",
+  "pages": 95,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1497270/000114420412019339/v308200_ex99-1.htm",
+  "source": "edgar",
+  "issuer": "Extorre Gold Mines Ltd",
+  "cik": "1497270",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2012-04-02",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-04-02_extorre-gold-mines-ltd_ex-99-1",
+  "sha256": "6fc649988ec33d9a81f94953e2231f895033fbf70de3ff8cc9087a209e65e819",
+  "bytes": 6444356,
+  "format": "html",
+  "pages": 337,
+  "parsed_on": "2026-11-29"
+}

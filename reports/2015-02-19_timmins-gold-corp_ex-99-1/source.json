@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1502154/000106299315000977/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "Timmins Gold Corp.",
+  "cik": "1502154",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2015-02-19",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "",
+  "commodity": "",
+  "report_id": "2015-02-19_timmins-gold-corp_ex-99-1",
+  "sha256": "2255f1aba5963e0a4424d69ca3446098cbc232b97eb5f89bae302a6221033a57",
+  "bytes": 1779951,
+  "format": "html",
+  "pages": 234,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1264089/000110465914069728/a14-21638_2ex99d1.htm",
+  "source": "edgar",
+  "issuer": "YAMANA GOLD INC.",
+  "cik": "1264089",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2014-10-02",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2014-10-02_yamana-gold-inc_ex-99-1",
+  "sha256": "cebf4f0356812ede4f2b3f8bd2a46788205232e7d218e6e34a849af07307f112",
+  "bytes": 3576285,
+  "format": "html",
+  "pages": 176,
+  "parsed_on": "2026-11-29"
+}

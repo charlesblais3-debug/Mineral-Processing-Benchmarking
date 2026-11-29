@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1370431/000119312522207986/d310961dex962.pdf",
+  "source": "edgar",
+  "issuer": "Vedanta Ltd",
+  "cik": "1370431",
+  "form": "20-F",
+  "exhibit": "EX-96.2",
+  "filed": "2022-08-01",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2022-08-01_vedanta-ltd_ex-96-2",
+  "sha256": "0e7a85a2e6a8262f898c832a7d26d7de0b23035b336bb5c7dfb74baee799dde4",
+  "bytes": 9240641,
+  "format": "pdf",
+  "pages": 166,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/764195/000147793214005589/levon_ex991.htm",
+  "source": "edgar",
+  "issuer": "LEVON RESOURCES LTD.  (VBIVQ)",
+  "cik": "764195",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2014-10-23",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2014-10-23_levon-resources-ltd_ex-99-1",
+  "sha256": "30f432e8ca882ddf5947b69cdd5b9858951f47ec07834bff852854e79fe53a3e",
+  "bytes": 1937422,
+  "format": "html",
+  "pages": 141,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1333849/000110262415000558/exh99_1.htm",
+  "source": "edgar",
+  "issuer": "Jaguar Mining Inc",
+  "cik": "1333849",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2015-04-09",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2015-04-09_jaguar-mining-inc_ex-99-1",
+  "sha256": "211243bf6f264ca87ac25c08cb8f907bf44d834d8e129f48b018b3ab1d3bd20c",
+  "bytes": 2317847,
+  "format": "html",
+  "pages": 498,
+  "parsed_on": "2026-11-29"
+}

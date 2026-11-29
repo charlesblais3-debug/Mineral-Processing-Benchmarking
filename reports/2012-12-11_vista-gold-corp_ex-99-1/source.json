@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/783324/000091228212000906/ex99_1.htm",
+  "source": "edgar",
+  "issuer": "VISTA GOLD CORP  (VGZ)",
+  "cik": "783324",
+  "form": "8-K",
+  "exhibit": "EX-99.1",
+  "filed": "2012-12-11",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-12-11_vista-gold-corp_ex-99-1",
+  "sha256": "776d9030c5d2a137ab8477739bccfebec5cdd3a0dc865a31237df8bd0e94e0ae",
+  "bytes": 2760715,
+  "format": "html",
+  "pages": 177,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1322422/000110465912075404/a12-26275_2ex99d1.htm",
+  "source": "edgar",
+  "issuer": "HudBay Minerals Inc.  (HBM)",
+  "cik": "1322422",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2012-11-07",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-11-07_hudbay-minerals-inc_ex-99-1_075404",
+  "sha256": "3ebdb491af3151eb9948c38fc8fb62775cc601c019289c477247ffabc23f8f72",
+  "bytes": 19786673,
+  "format": "html",
+  "pages": 240,
+  "parsed_on": "2026-11-29"
+}

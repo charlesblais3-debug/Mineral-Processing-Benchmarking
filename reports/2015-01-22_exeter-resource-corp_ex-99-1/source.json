@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1306900/000091228215000039/ex99_1.htm",
+  "source": "edgar",
+  "issuer": "EXETER RESOURCE CORP",
+  "cik": "1306900",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2015-01-22",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2015-01-22_exeter-resource-corp_ex-99-1",
+  "sha256": "457d9c3bcfbc1070afd3b94eb52cc30f28cf03cbf767b8d37a2eeea4c142a646",
+  "bytes": 4613730,
+  "format": "html",
+  "pages": 478,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1203464/000119312514010943/d654919dex991.htm",
+  "source": "edgar",
+  "issuer": "IAMGOLD CORP  (IAG)",
+  "cik": "1203464",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2014-01-14",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2014-01-14_iamgold-corp_ex-99-1",
+  "sha256": "54239e5b3f8213c41154e5f0bd819c19197820069e7deba0065fba051fe208fd",
+  "bytes": 2807451,
+  "format": "html",
+  "pages": 243,
+  "parsed_on": "2026-11-29"
+}

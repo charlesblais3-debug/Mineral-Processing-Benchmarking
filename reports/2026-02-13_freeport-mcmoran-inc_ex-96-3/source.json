@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000012/a2025trsmorenci-finalxpubl.pdf",
+  "source": "edgar",
+  "issuer": "FREEPORT-MCMORAN INC  (FCX)",
+  "cik": "831259",
+  "form": "10-K",
+  "exhibit": "EX-96.3",
+  "filed": "2026-02-13",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2026-02-13_freeport-mcmoran-inc_ex-96-3",
+  "sha256": "ca703e524b62429ebfd237bdff568ba6662bf1fe1f9208809f7d86f74a14995b",
+  "bytes": 4436381,
+  "format": "pdf",
+  "pages": 72,
+  "parsed_on": "2026-11-29"
+}

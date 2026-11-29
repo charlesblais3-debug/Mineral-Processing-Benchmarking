@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/919239/000119312514122115/d698900dex995.htm",
+  "source": "edgar",
+  "issuer": "GOLDCORP INC",
+  "cik": "919239",
+  "form": "6-K",
+  "exhibit": "EX-99.5",
+  "filed": "2014-03-31",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2014-03-31_goldcorp-inc_ex-99-5",
+  "sha256": "2990bcea112610f8ec55729cb62124676cbb951f70504a74a60fba442c1eadc1",
+  "bytes": 3674475,
+  "format": "html",
+  "pages": 261,
+  "parsed_on": "2026-11-29"
+}

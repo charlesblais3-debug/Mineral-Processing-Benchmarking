@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1958217/000121390023014897/filename3.htm",
+  "source": "edgar",
+  "issuer": "Lifezone Metals Ltd  (LZM, LZM-WT)",
+  "cik": "1958217",
+  "form": "DRS/A",
+  "exhibit": "EX-96.1",
+  "filed": "2023-02-27",
+  "standard": "",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2023-02-27_lifezone-metals-ltd_ex-96-1",
+  "sha256": "9ff64c723018fa3742ce7806764f157a4885baaedc3d5612778b5e8756a8402a",
+  "bytes": 1142791,
+  "format": "html",
+  "pages": 81,
+  "parsed_on": "2026-11-29"
+}

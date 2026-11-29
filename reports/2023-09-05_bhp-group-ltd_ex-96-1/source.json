@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/811809/000119312523228105/d430164dex961.pdf",
+  "source": "edgar",
+  "issuer": "BHP Group Ltd  (BHP, BHPLF)",
+  "cik": "811809",
+  "form": "20-F",
+  "exhibit": "EX-96.1",
+  "filed": "2023-09-05",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2023-09-05_bhp-group-ltd_ex-96-1",
+  "sha256": "61d3d289d39b8e08c351b7bb828d7bc343e808a0108c43bd4210435191f3a9c8",
+  "bytes": 12756740,
+  "format": "pdf",
+  "pages": 220,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/783324/000078332424000026/vgz-20231231xex96d1.pdf",
+  "source": "edgar",
+  "issuer": "VISTA GOLD CORP  (VGZ)",
+  "cik": "783324",
+  "form": "10-K",
+  "exhibit": "EX-96.1",
+  "filed": "2024-03-14",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2024-03-14_vista-gold-corp_ex-96-1",
+  "sha256": "e5a24fa804ab3ac5804d0700b19627a3d85a9563a63aa9e22c0bd0dfce3e5950",
+  "bytes": 16075853,
+  "format": "pdf",
+  "pages": 409,
+  "parsed_on": "2026-11-29"
+}

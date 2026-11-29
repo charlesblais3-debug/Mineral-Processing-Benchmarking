@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/813639/000147793212000191/coral_ex991.htm",
+  "source": "edgar",
+  "issuer": "CORAL GOLD RESOURCES, LTD.",
+  "cik": "813639",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2012-02-03",
+  "standard": "",
+  "study_level": "PFS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-02-03_coral-gold-resources-ltd_ex-99-1",
+  "sha256": "ea4396cde4723fdddf935df4f4c84cc3858a5994b406fe0b18f2f7aee27dfcd9",
+  "bytes": 7756605,
+  "format": "html",
+  "pages": 298,
+  "parsed_on": "2026-11-29"
+}

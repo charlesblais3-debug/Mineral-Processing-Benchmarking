@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1277866/000106299315001165/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "ENDEAVOUR SILVER CORP  (EXK)",
+  "cik": "1277866",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2015-03-05",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2015-03-05_endeavour-silver-corp_ex-99-1",
+  "sha256": "b971ba326b664265b8d60d3da55951fc60aac493051d8e82b6ab363556f74973",
+  "bytes": 2145710,
+  "format": "html",
+  "pages": 308,
+  "parsed_on": "2026-11-29"
+}

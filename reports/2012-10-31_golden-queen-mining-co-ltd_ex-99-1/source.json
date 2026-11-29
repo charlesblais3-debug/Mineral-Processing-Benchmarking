@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1025362/000106299312004369/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "GOLDEN QUEEN MINING CO LTD",
+  "cik": "1025362",
+  "form": "8-K",
+  "exhibit": "EX-99.1",
+  "filed": "2012-10-31",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-10-31_golden-queen-mining-co-ltd_ex-99-1",
+  "sha256": "5ef8b764bb0c72499bcb4616a77e41a24c2aca2613a57ed22539e2f61efa36c2",
+  "bytes": 1009946,
+  "format": "html",
+  "pages": 201,
+  "parsed_on": "2026-11-29"
+}

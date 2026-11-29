@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1507964/000091228214000382/techreport.htm",
+  "source": "edgar",
+  "issuer": "Corvus Gold Inc.",
+  "cik": "1507964",
+  "form": "FWP",
+  "exhibit": "EX-99.7",
+  "filed": "2014-06-30",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2014-06-30_corvus-gold-inc_ex-99-7",
+  "sha256": "58a8e86dd64f81bb769fc9bf2b2c4a2b477927fe1414a79cd8453077a3ceb73e",
+  "bytes": 5348690,
+  "format": "html",
+  "pages": 236,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1308648/000106299312003190/exhibit99-2.htm",
+  "source": "edgar",
+  "issuer": "FIRST MAJESTIC SILVER CORP  (AG)",
+  "cik": "1308648",
+  "form": "6-K",
+  "exhibit": "EX-99.2",
+  "filed": "2012-08-22",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-08-22_first-majestic-silver-corp_ex-99-2",
+  "sha256": "92c69549932212cc453be61dcf3d433c9ae0534f2ff27c5168b986bde7d0b5ba",
+  "bytes": 1515919,
+  "format": "html",
+  "pages": 130,
+  "parsed_on": "2026-11-29"
+}

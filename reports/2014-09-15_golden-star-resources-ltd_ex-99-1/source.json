@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/903571/000119312514341520/d789047dex991.htm",
+  "source": "edgar",
+  "issuer": "GOLDEN STAR RESOURCES LTD.",
+  "cik": "903571",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2014-09-15",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2014-09-15_golden-star-resources-ltd_ex-99-1",
+  "sha256": "bd8c978f028ff268dbc45f4955aa8c571dc6e099a609eb3e0830369230f64667",
+  "bytes": 77801,
+  "format": "html",
+  "pages": 11,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1271554/000110262415001405/exh99_1.htm",
+  "source": "edgar",
+  "issuer": "ENTREE GOLD INC  (ERLFF)",
+  "cik": "1271554",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2015-09-09",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2015-09-09_entree-gold-inc_ex-99-1",
+  "sha256": "13a3c8b8c0d4ea7790c369013312f13cbcafa12d127fa77168ff96f317f5d6a0",
+  "bytes": 295545,
+  "format": "html",
+  "pages": 16,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1384084/000115752312001528/ex99-42.htm",
+  "source": "edgar",
+  "issuer": "U.S. SILVER CORP",
+  "cik": "1384084",
+  "form": "40FR12B",
+  "exhibit": "EX-99.42",
+  "filed": "2012-03-26",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-03-26_u-s-silver-corp_ex-99-42",
+  "sha256": "c9a1af8f466039f246539a3bf6476923dda656b9f8278211a013674452609d57",
+  "bytes": 2279364,
+  "format": "html",
+  "pages": 334,
+  "parsed_on": "2026-11-29"
+}

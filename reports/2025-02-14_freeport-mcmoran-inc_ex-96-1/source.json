@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125925000006/a2024trscerroverde-finalxp.pdf",
+  "source": "edgar",
+  "issuer": "FREEPORT-MCMORAN INC  (FCX)",
+  "cik": "831259",
+  "form": "10-K",
+  "exhibit": "EX-96.1",
+  "filed": "2025-02-14",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2025-02-14_freeport-mcmoran-inc_ex-96-1",
+  "sha256": "2cc4e0d1fabfb8e008d709f73a75c21d4939dbd8f220f52ce2920e504ea7c2bf",
+  "bytes": 3414820,
+  "format": "pdf",
+  "pages": 73,
+  "parsed_on": "2026-11-29"
+}

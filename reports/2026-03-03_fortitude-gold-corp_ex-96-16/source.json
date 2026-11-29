@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1828377/000110465926022879/ftco-20251231xex96d16.pdf",
+  "source": "edgar",
+  "issuer": "Fortitude Gold Corp  (FTCO)",
+  "cik": "1828377",
+  "form": "10-K",
+  "exhibit": "EX-96.16",
+  "filed": "2026-03-03",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2026-03-03_fortitude-gold-corp_ex-96-16",
+  "sha256": "f6889c7c2d8f59fd98b8c12dd0f5a532a8af69d91cce6407bea24b3a9f3ccbb6",
+  "bytes": 13231382,
+  "format": "pdf",
+  "pages": 189,
+  "parsed_on": "2026-11-29"
+}

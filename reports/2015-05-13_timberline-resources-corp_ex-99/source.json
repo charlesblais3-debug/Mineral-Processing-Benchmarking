@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1288750/000105291815000234/ex99.htm",
+  "source": "edgar",
+  "issuer": "Timberline Resources Corp  (TLRS)",
+  "cik": "1288750",
+  "form": "8-K",
+  "exhibit": "EX-99",
+  "filed": "2015-05-13",
+  "standard": "",
+  "study_level": "FS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2015-05-13_timberline-resources-corp_ex-99",
+  "sha256": "be8651b46e96722465d3a6bfea889da646028585458bfab2e5d1213b01b068de",
+  "bytes": 2735286,
+  "format": "html",
+  "pages": 233,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1408146/000106299312003976/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "EMC METALS CORP.  (SCYYF)",
+  "cik": "1408146",
+  "form": "8-K",
+  "exhibit": "EX-99.1",
+  "filed": "2012-10-09",
+  "standard": "",
+  "study_level": "PEA",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-10-09_emc-metals-corp_ex-99-1",
+  "sha256": "202a7b0bfa88a7ecbba4e9f74f92b0782f7e27549f91901027f799e5b86f5aa6",
+  "bytes": 912553,
+  "format": "html",
+  "pages": 152,
+  "parsed_on": "2026-11-29"
+}

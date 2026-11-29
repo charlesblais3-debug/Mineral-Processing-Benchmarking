@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1286799/000106299312001525/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "Yukon-Nevada Gold Corp.",
+  "cik": "1286799",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2012-05-01",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-05-01_yukon-nevada-gold-corp_ex-99-1",
+  "sha256": "1919d3cdecebb5c47b598a9498304e6944095bdf3c373d6acd5db75a27559e0c",
+  "bytes": 1496621,
+  "format": "html",
+  "pages": 253,
+  "parsed_on": "2026-11-29"
+}

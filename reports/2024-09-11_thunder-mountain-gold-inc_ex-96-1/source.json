@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/711034/000106299324016440/exhibit96-1.pdf",
+  "source": "edgar",
+  "issuer": "THUNDER MOUNTAIN GOLD INC  (THMG)",
+  "cik": "711034",
+  "form": "10-K/A",
+  "exhibit": "EX-96.1",
+  "filed": "2024-09-11",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2024-09-11_thunder-mountain-gold-inc_ex-96-1",
+  "sha256": "543cb7777ac04a08926e6830b8ecf5564d7da440a6cae1a6b875a5a5ac8839be",
+  "bytes": 9547063,
+  "format": "pdf",
+  "pages": 148,
+  "parsed_on": "2026-11-29"
+}

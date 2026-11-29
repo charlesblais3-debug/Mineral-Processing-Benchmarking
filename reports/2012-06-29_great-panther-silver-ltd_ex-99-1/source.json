@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1300050/000106299312002287/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "Great Panther Silver LTD  (GPLDF)",
+  "cik": "1300050",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2012-06-29",
+  "standard": "NI 43-101",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-06-29_great-panther-silver-ltd_ex-99-1",
+  "sha256": "80e89440b5f80e2855f524bc3bc0a1e66ce940089b56ce165bdb0043ad766acd",
+  "bytes": 1016932,
+  "format": "html",
+  "pages": 99,
+  "parsed_on": "2026-11-29"
+}

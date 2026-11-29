@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1288750/000105291815000279/trcpeamay2615.htm",
+  "source": "edgar",
+  "issuer": "Timberline Resources Corp  (TLRS)",
+  "cik": "1288750",
+  "form": "8-K",
+  "exhibit": "EX-99",
+  "filed": "2015-05-28",
+  "standard": "",
+  "study_level": "PEA",
+  "project": "",
+  "commodity": "",
+  "report_id": "2015-05-28_timberline-resources-corp_ex-99",
+  "sha256": "161bfaf7c66664e4a5a5043e6f17bc32701bf053ff6dcc214ecb6f1ba10eb8b4",
+  "bytes": 5717566,
+  "format": "html",
+  "pages": 312,
+  "parsed_on": "2026-11-29"
+}

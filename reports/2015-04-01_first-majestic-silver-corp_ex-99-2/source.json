@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1308648/000127956915000634/v406212_ex992.htm",
+  "source": "edgar",
+  "issuer": "FIRST MAJESTIC SILVER CORP  (AG)",
+  "cik": "1308648",
+  "form": "6-K",
+  "exhibit": "EX-99.2",
+  "filed": "2015-04-01",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2015-04-01_first-majestic-silver-corp_ex-99-2",
+  "sha256": "85a992f289a8b29bad9b6b7adb2840403fe992a7abb8aead1658a24be8203d8c",
+  "bytes": 1627479,
+  "format": "html",
+  "pages": 183,
+  "parsed_on": "2026-11-29"
+}

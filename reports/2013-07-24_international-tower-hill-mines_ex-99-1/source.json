@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1134115/000106299313003552/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "INTERNATIONAL TOWER HILL MINES LTD  (THM)",
+  "cik": "1134115",
+  "form": "8-K",
+  "exhibit": "EX-99.1",
+  "filed": "2013-07-24",
+  "standard": "",
+  "study_level": "FS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2013-07-24_international-tower-hill-mines_ex-99-1",
+  "sha256": "5862786c726fd3813020ae56d216e9b0b00ac51e426b33c793d8b70f3462c247",
+  "bytes": 66866,
+  "format": "html",
+  "pages": 9,
+  "parsed_on": "2026-11-29"
+}

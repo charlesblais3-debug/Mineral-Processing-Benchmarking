@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1286799/000106299313003425/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "Veris Gold Corp.",
+  "cik": "1286799",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2013-07-12",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2013-07-12_veris-gold-corp_ex-99-1",
+  "sha256": "c3b497640671c9b6589a27b0d210002d1fc95454920cb3877dead0f5e4378ba3",
+  "bytes": 1252684,
+  "format": "html",
+  "pages": 257,
+  "parsed_on": "2026-11-29"
+}
