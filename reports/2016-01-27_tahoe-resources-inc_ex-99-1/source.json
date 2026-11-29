@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1510400/000106299316007314/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "TAHOE RESOURCES INC.",
+  "cik": "1510400",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2016-01-27",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2016-01-27_tahoe-resources-inc_ex-99-1",
+  "sha256": "89ee6241774cc43f14950263c9d49aab17f6d089b5bf848c513bdf963ab9d299",
+  "bytes": 2329012,
+  "format": "html",
+  "pages": 297,
+  "parsed_on": "2026-11-29"
+}

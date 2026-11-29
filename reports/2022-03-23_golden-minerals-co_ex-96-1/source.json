@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1011509/000155837022004084/aumn-20211231xex96d1.htm",
+  "source": "edgar",
+  "issuer": "Golden Minerals Co  (AUMN)",
+  "cik": "1011509",
+  "form": "10-K",
+  "exhibit": "EX-96.1",
+  "filed": "2022-03-23",
+  "standard": "S-K 1300",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2022-03-23_golden-minerals-co_ex-96-1",
+  "sha256": "2a706ff2ce77522188c6d0a881d13791a1d841694b27b3925448e816c98d26fd",
+  "bytes": 1162593,
+  "format": "html",
+  "pages": 64,
+  "parsed_on": "2026-11-29"
+}

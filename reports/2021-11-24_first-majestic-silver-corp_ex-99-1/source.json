@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1308648/000162828021024102/ag-2021x11x24nrxex991.htm",
+  "source": "edgar",
+  "issuer": "FIRST MAJESTIC SILVER CORP  (AG)",
+  "cik": "1308648",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2021-11-24",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2021-11-24_first-majestic-silver-corp_ex-99-1",
+  "sha256": "6ed9f19e39a359359b95fd35066cd01b4de27923d10bb654b43868c0df6c504a",
+  "bytes": 132979,
+  "format": "html",
+  "pages": 8,
+  "parsed_on": "2026-11-29"
+}

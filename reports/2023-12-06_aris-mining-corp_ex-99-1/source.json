@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1964504/000106299323022005/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "Aris Mining Corp  (ARMN, CLGDF)",
+  "cik": "1964504",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2023-12-06",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2023-12-06_aris-mining-corp_ex-99-1",
+  "sha256": "22bea8a9de6a2d784ed07b898fa2cb5bddba73258bde6ca6f38cae952b8a1b4e",
+  "bytes": 487101,
+  "format": "html",
+  "pages": 62,
+  "parsed_on": "2026-11-29"
+}

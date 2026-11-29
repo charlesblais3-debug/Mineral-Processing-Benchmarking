@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1973832/000197383226000012/q4fullyear2025resultsprese.pdf",
+  "source": "edgar",
+  "issuer": "AngloGold Ashanti PLC  (AU)",
+  "cik": "1973832",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2026-02-20",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2026-02-20_anglogold-ashanti-plc_ex-99-1",
+  "sha256": "d6a175a8dfd01b2ee3fbafdfed6efec4878a775f11090ba383d72c516b4180b1",
+  "bytes": 11313965,
+  "format": "pdf",
+  "pages": 38,
+  "parsed_on": "2026-11-29"
+}

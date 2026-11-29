@@ -1,0 +1,30 @@
+{
+  "mining": [
+    1,
+    1
+  ],
+  "testwork": [
+    2,
+    2
+  ],
+  "reserves": [
+    3,
+    3
+  ],
+  "recovery": [
+    3,
+    3
+  ],
+  "costs": [
+    4,
+    6
+  ],
+  "economics": [
+    4,
+    6
+  ],
+  "summary": [
+    7,
+    87
+  ]
+}

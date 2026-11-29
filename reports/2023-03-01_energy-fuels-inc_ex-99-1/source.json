@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1385849/000106299323005315/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "ENERGY FUELS INC  (UUUU)",
+  "cik": "1385849",
+  "form": "8-K",
+  "exhibit": "EX-99.1",
+  "filed": "2023-03-01",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2023-03-01_energy-fuels-inc_ex-99-1",
+  "sha256": "10c6f7fa1cdeed5c638250acb805bdc9e32234e12eda0053e676b70c9c474b57",
+  "bytes": 2026943,
+  "format": "html",
+  "pages": 197,
+  "parsed_on": "2026-11-29"
+}

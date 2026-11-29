@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1561540/000119312526450219/d376163dex9962.htm",
+  "source": "edgar",
+  "issuer": "Torex Resources Inc.",
+  "cik": "1561540",
+  "form": "40FR12B",
+  "exhibit": "EX-99.62",
+  "filed": "2026-11-06",
+  "standard": "",
+  "study_level": "PFS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2026-11-06_torex-resources-inc_ex-99-62",
+  "sha256": "45271ebd1c619c14b33889b238a6088388f099f877b676880710b3cbe3afa729",
+  "bytes": 184891,
+  "format": "html",
+  "pages": 10,
+  "parsed_on": "2026-11-29"
+}

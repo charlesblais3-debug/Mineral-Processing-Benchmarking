@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1517006/000095010323008569/dp195022_ex9901.htm",
+  "source": "edgar",
+  "issuer": "Gatos Silver, Inc.  (GATO)",
+  "cik": "1517006",
+  "form": "8-K",
+  "exhibit": "EX-99.1",
+  "filed": "2023-06-07",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2023-06-07_gatos-silver-inc_ex-99-1",
+  "sha256": "1c87e17d1cf738897da5119a2eb21e96184ea9c6d543f4a63641183c2b0151d9",
+  "bytes": 92468,
+  "format": "html",
+  "pages": 7,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1263011/000149315220017354/ex_99-65.htm",
+  "source": "edgar",
+  "issuer": "EXCELLON RESOURCES INC  (EXNRF)",
+  "cik": "1263011",
+  "form": "40FR12B/A",
+  "exhibit": "EX-99.65",
+  "filed": "2020-09-08",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2020-09-08_excellon-resources-inc_ex-99-65",
+  "sha256": "f58b829f68be696281c2eeaf4d586d8ddfb1ebbf264aa47fd7486f2a274730ca",
+  "bytes": 122641,
+  "format": "html",
+  "pages": 6,
+  "parsed_on": "2026-11-29"
+}

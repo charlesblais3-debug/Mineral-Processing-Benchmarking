@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1001838/000155837022002995/scco-20211231ex9692df9bd.pdf",
+  "source": "edgar",
+  "issuer": "SOUTHERN COPPER CORP/  (SCCO)",
+  "cik": "1001838",
+  "form": "10-K/A",
+  "exhibit": "EX-96.9",
+  "filed": "2022-03-08",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2022-03-08_southern-copper-corp_ex-96-9",
+  "sha256": "4950c1b418980e6245ddd63f4d0981f4fd0429b3b9f2f2e10b7c9ce7cdd7e609",
+  "bytes": 8640809,
+  "format": "pdf",
+  "pages": 250,
+  "parsed_on": "2026-11-29"
+}

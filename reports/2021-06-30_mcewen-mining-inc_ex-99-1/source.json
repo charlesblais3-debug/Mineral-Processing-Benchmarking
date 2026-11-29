@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/314203/000110465921087642/tm2120751d2_ex99-1.htm",
+  "source": "edgar",
+  "issuer": "McEwen Mining Inc.  (MUX, MQMNW)",
+  "cik": "314203",
+  "form": "8-K",
+  "exhibit": "EX-99.1",
+  "filed": "2021-06-30",
+  "standard": "",
+  "study_level": "FS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2021-06-30_mcewen-mining-inc_ex-99-1",
+  "sha256": "62df27ca5bf26612131b14476cef5ce2c964826588498a37e50b3b0e2379ff9d",
+  "bytes": 65038,
+  "format": "html",
+  "pages": 10,
+  "parsed_on": "2026-11-29"
+}

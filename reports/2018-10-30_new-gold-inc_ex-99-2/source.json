@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/800166/000127956918002132/ex992.htm",
+  "source": "edgar",
+  "issuer": "New Gold Inc. /FI  (NGD)",
+  "cik": "800166",
+  "form": "6-K",
+  "exhibit": "EX-99.2",
+  "filed": "2018-10-30",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2018-10-30_new-gold-inc_ex-99-2",
+  "sha256": "d95d99d698b45558f417020ea25a778c9ae013180a5950ed04464e56b719afe1",
+  "bytes": 963468,
+  "format": "html",
+  "pages": 76,
+  "parsed_on": "2026-11-29"
+}

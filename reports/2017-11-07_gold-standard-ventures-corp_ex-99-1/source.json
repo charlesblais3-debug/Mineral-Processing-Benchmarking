@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1321847/000119380517003398/e617440_ex99-1.htm",
+  "source": "edgar",
+  "issuer": "Gold Standard Ventures Corp.",
+  "cik": "1321847",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2017-11-07",
+  "standard": "",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2017-11-07_gold-standard-ventures-corp_ex-99-1",
+  "sha256": "3e9b43b531cf54ea1971576cd2c73cf565ffaa8d799bac5f68160274e8f4c8e5",
+  "bytes": 2534155,
+  "format": "html",
+  "pages": 258,
+  "parsed_on": "2026-11-29"
+}

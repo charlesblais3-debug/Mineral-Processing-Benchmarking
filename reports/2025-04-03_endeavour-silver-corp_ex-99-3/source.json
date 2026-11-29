@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1277866/000110465925031591/tm2510167d10_ex99-3.htm",
+  "source": "edgar",
+  "issuer": "ENDEAVOUR SILVER CORP  (EXK)",
+  "cik": "1277866",
+  "form": "6-K",
+  "exhibit": "EX-99.3",
+  "filed": "2025-04-03",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2025-04-03_endeavour-silver-corp_ex-99-3",
+  "sha256": "d69de4dc6b11940d43596842dcfce93fed926bfd121f9f89d5e916d6e39f0011",
+  "bytes": 542659,
+  "format": "html",
+  "pages": 70,
+  "parsed_on": "2026-11-29"
+}

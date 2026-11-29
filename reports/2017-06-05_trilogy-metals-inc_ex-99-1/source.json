@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1543418/000127956917001202/ex991.pdf",
+  "source": "edgar",
+  "issuer": "Trilogy Metals Inc.  (TMQ)",
+  "cik": "1543418",
+  "form": "8-K",
+  "exhibit": "EX-99.1",
+  "filed": "2017-06-05",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2017-06-05_trilogy-metals-inc_ex-99-1",
+  "sha256": "98c0b25b63c99ad28c7a5762a848d9e687f0101248dc4ece2ead61c084b1c67f",
+  "bytes": 52042,
+  "format": "pdf",
+  "pages": 3,
+  "parsed_on": "2026-11-29"
+}

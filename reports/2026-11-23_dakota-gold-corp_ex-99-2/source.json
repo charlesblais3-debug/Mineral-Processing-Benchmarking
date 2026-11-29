@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1852353/000110465926131078/tm2629467d1_ex99-2.htm",
+  "source": "edgar",
+  "issuer": "Dakota Gold Corp.  (DC)",
+  "cik": "1852353",
+  "form": "8-K",
+  "exhibit": "EX-99.2",
+  "filed": "2026-11-23",
+  "standard": "S-K 1300",
+  "study_level": "PFS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2026-11-23_dakota-gold-corp_ex-99-2",
+  "sha256": "b25cda8d4ed59b9e2ea928088c4ac085a29b1ea2784d7feaf60fb181fb36d807",
+  "bytes": 68981,
+  "format": "html",
+  "pages": 38,
+  "parsed_on": "2026-11-29"
+}

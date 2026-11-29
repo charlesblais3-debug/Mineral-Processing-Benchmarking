@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/919239/000119312517095502/d535171dex995.htm",
+  "source": "edgar",
+  "issuer": "GOLDCORP INC",
+  "cik": "919239",
+  "form": "6-K",
+  "exhibit": "EX-99.5",
+  "filed": "2017-03-24",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2017-03-24_goldcorp-inc_ex-99-5",
+  "sha256": "ad89b1bc21932ed0ade497a7f6944dff564febc1dfad4f444ebce293c2721790",
+  "bytes": 4765417,
+  "format": "html",
+  "pages": 135,
+  "parsed_on": "2026-11-29"
+}

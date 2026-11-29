@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/314203/000110465926124571/mux-ex99.htm",
+  "source": "edgar",
+  "issuer": "McEwen Inc.  (MUX)",
+  "cik": "314203",
+  "form": "10-Q",
+  "exhibit": "EX-99",
+  "filed": "2026-11-09",
+  "standard": "S-K 1300",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2026-11-09_mcewen-inc_ex-99",
+  "sha256": "3d20d158450d926dc0dc836b024d0e7ab1c8e52b124e00daaadf56be2dc55a4c",
+  "bytes": 3435512,
+  "format": "html",
+  "pages": 215,
+  "parsed_on": "2026-11-29"
+}

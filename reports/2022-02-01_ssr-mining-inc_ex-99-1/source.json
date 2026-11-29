@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/921638/000127956922000141/ex991.pdf",
+  "source": "edgar",
+  "issuer": "SSR MINING INC.  (SSRM, SSRGF)",
+  "cik": "921638",
+  "form": "8-K",
+  "exhibit": "EX-99.1",
+  "filed": "2022-02-01",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2022-02-01_ssr-mining-inc_ex-99-1",
+  "sha256": "24264fa974aa266fdffd7091d7f37a0db540161fc070fdfc82596697c2c84ef1",
+  "bytes": 228256,
+  "format": "pdf",
+  "pages": 8,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1507964/000127956916003171/ex991.pdf",
+  "source": "edgar",
+  "issuer": "Corvus Gold Inc.",
+  "cik": "1507964",
+  "form": "8-K",
+  "exhibit": "EX-99.1",
+  "filed": "2016-04-13",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2016-04-13_corvus-gold-inc_ex-99-1",
+  "sha256": "3983f8335606d623303e6bdbe8873d9a5649ae7c3f9a75b4ab2cc8c1ce3c9547",
+  "bytes": 375298,
+  "format": "pdf",
+  "pages": 6,
+  "parsed_on": "2026-11-29"
+}

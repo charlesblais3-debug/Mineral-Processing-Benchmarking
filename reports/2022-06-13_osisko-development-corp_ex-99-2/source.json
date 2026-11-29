@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1431852/000106299322014731/exhibit99-2.htm",
+  "source": "edgar",
+  "issuer": "Osisko Development Corp.  (ODV, ODVWZ)",
+  "cik": "1431852",
+  "form": "6-K",
+  "exhibit": "EX-99.2",
+  "filed": "2022-06-13",
+  "standard": "S-K 1300",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2022-06-13_osisko-development-corp_ex-99-2",
+  "sha256": "11d21ee6c681d9dd81573b4cab464df6125df0b19936f373d1da18b22b94528a",
+  "bytes": 2575204,
+  "format": "html",
+  "pages": 210,
+  "parsed_on": "2026-11-29"
+}

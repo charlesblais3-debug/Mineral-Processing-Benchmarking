@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/771992/000077199222000106/pascorp-doloresni43x101tec.htm",
+  "source": "edgar",
+  "issuer": "PAN AMERICAN SILVER CORP  (PAAS, PAASF)",
+  "cik": "771992",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2022-12-02",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2022-12-02_pan-american-silver-corp_ex-99-1",
+  "sha256": "5142a108c4a45ab5f51c840c060f979b09ee679b463b2f9dd6fd1f1313e70971",
+  "bytes": 1713785,
+  "format": "html",
+  "pages": 108,
+  "parsed_on": "2026-11-29"
+}

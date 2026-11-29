@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1853962/000162828026068966/i-80goldcorppressreleaseq3.htm",
+  "source": "edgar",
+  "issuer": "i-80 Gold Corp.  (IAUX, IAUX-WT)",
+  "cik": "1853962",
+  "form": "8-K",
+  "exhibit": "EX-99.1",
+  "filed": "2026-11-02",
+  "standard": "",
+  "study_level": "PFS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2026-11-02_i-80-gold-corp_ex-99-1",
+  "sha256": "14cd96cfea4d6af1fca8e7be19cfc9515f712dcc00e443a6c900ba2e9bdafe39",
+  "bytes": 288820,
+  "format": "html",
+  "pages": 16,
+  "parsed_on": "2026-11-29"
+}

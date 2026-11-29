@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/771992/000077199217000023/dolores2017forfiling2017-0.htm",
+  "source": "edgar",
+  "issuer": "PAN AMERICAN SILVER CORP  (PAAS, PAASF)",
+  "cik": "771992",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2017-03-21",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2017-03-21_pan-american-silver-corp_ex-99-1",
+  "sha256": "41bf204bfff96c3416d30312b3bf8dda3abfde3a35fc813e88cb5acea599102e",
+  "bytes": 1430150,
+  "format": "html",
+  "pages": 98,
+  "parsed_on": "2026-11-29"
+}

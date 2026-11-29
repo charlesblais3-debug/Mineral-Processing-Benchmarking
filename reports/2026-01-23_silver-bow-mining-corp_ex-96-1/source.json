@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/2067674/000153949726000142/ex96-1.htm",
+  "source": "edgar",
+  "issuer": "SILVER BOW MINING CORP.",
+  "cik": "2067674",
+  "form": "S-1",
+  "exhibit": "EX-96.1",
+  "filed": "2026-01-23",
+  "standard": "S-K 1300",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2026-01-23_silver-bow-mining-corp_ex-96-1",
+  "sha256": "ce255584f973d41dd5e6a658b7118be51b866d540a39f271201d570331b23807",
+  "bytes": 2329291,
+  "format": "html",
+  "pages": 66,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1853962/000127956922000790/ex99112.htm",
+  "source": "edgar",
+  "issuer": "i-80 Gold Corp.  (IAUX)",
+  "cik": "1853962",
+  "form": "40FR12B/A",
+  "exhibit": "EX-99.112",
+  "filed": "2022-05-12",
+  "standard": "NI 43-101",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2022-05-12_i-80-gold-corp_ex-99-112",
+  "sha256": "e9187ee6eb43310fe4256fccc90408870e3cbb31091a0bc2c81dcd894b765d17",
+  "bytes": 1579301,
+  "format": "html",
+  "pages": 106,
+  "parsed_on": "2026-11-29"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/919239/000127956916004529/ex991.pdf",
+  "source": "edgar",
+  "issuer": "GOLDCORP INC",
+  "cik": "919239",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2016-10-27",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2016-10-27_goldcorp-inc_ex-99-1",
+  "sha256": "13783e2476dfe6499f3928c39ae6f6d3285db555c676e5a5099110f4704b07f7",
+  "bytes": 258651,
+  "format": "pdf",
+  "pages": 18,
+  "parsed_on": "2026-11-29"
+}

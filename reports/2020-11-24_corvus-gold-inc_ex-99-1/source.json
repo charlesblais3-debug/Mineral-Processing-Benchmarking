@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1507964/000117184320008166/exh_991.htm",
+  "source": "edgar",
+  "issuer": "Corvus Gold Inc.",
+  "cik": "1507964",
+  "form": "8-K",
+  "exhibit": "EX-99.1",
+  "filed": "2020-11-24",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "",
+  "commodity": "",
+  "report_id": "2020-11-24_corvus-gold-inc_ex-99-1",
+  "sha256": "ed8af6b5cfa86bd2ce60106922e9656bc300cdb81ce1802d6a83bb91aab221c2",
+  "bytes": 3157026,
+  "format": "html",
+  "pages": 337,
+  "parsed_on": "2026-11-29"
+}
