@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1488533/000106299312005235/exhibit99-15.htm",
+  "source": "edgar",
+  "issuer": "Bridgeport Ventures Inc.",
+  "cik": "1488533",
+  "form": "6-K",
+  "exhibit": "EX-99.15",
+  "filed": "2012-12-03",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-12-03_bridgeport-ventures-inc_ex-99-15",
+  "sha256": "ce47fdd6a369106d2e865d741c4f22e470ba0daaf6e77f7b7d1af442425532b6",
+  "bytes": 124696,
+  "format": "html",
+  "pages": 38,
+  "parsed_on": "2026-11-29"
+}

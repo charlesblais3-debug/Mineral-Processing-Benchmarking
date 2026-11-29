@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1407007/000117625615000076/exhibit99-2.htm",
+  "source": "edgar",
+  "issuer": "Rio Alto Mining Ltd",
+  "cik": "1407007",
+  "form": "6-K",
+  "exhibit": "EX-99",
+  "filed": "2015-03-03",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2015-03-03_rio-alto-mining-ltd_ex-99",
+  "sha256": "20569b98b9d9e8be12916c5e4d476748def0f5d3f146e85ac73611b5337c2d69",
+  "bytes": 1826959,
+  "format": "html",
+  "pages": 225,
+  "parsed_on": "2026-11-29"
+}

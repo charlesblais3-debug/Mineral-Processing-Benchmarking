@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1286597/000114420414032278/v378586_ex99-1.htm",
+  "source": "edgar",
+  "issuer": "BANRO CORP",
+  "cik": "1286597",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2014-05-20",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2014-05-20_banro-corp_ex-99-1",
+  "sha256": "bcb9a3e9ae57befe1dc33d1be09220e56f4c23eafe8cb7f0751553d9fe914ee9",
+  "bytes": 2127650,
+  "format": "html",
+  "pages": 150,
+  "parsed_on": "2026-11-29"
+}

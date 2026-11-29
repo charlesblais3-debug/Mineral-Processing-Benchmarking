@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1275166/000127956915000611/v406059_ex99-1.htm",
+  "source": "edgar",
+  "issuer": "SILVERCREST MINES INC",
+  "cik": "1275166",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2015-03-31",
+  "standard": "",
+  "study_level": "PFS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2015-03-31_silvercrest-mines-inc_ex-99-1",
+  "sha256": "290cdd2fb1bcd10135d6864851fa2ce915cb0cc6d66d9b8675d1d318a5fae564",
+  "bytes": 2183724,
+  "format": "html",
+  "pages": 185,
+  "parsed_on": "2026-11-29"
+}

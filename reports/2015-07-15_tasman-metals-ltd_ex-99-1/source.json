@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1474547/000114420415042695/v415241_ex99-1.htm",
+  "source": "edgar",
+  "issuer": "TASMAN METALS LTD.",
+  "cik": "1474547",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2015-07-15",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2015-07-15_tasman-metals-ltd_ex-99-1",
+  "sha256": "ec146ad5bfc7952263fa8dc60e8a6624b869403cec5a6332c40ea1481f7d7698",
+  "bytes": 4665455,
+  "format": "html",
+  "pages": 378,
+  "parsed_on": "2026-11-29"
+}

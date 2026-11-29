@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1031093/000107997313000338/ex99x2.htm",
+  "source": "edgar",
+  "issuer": "SILVER BULL RESOURCES, INC.  (SVBL)",
+  "cik": "1031093",
+  "form": "8-K",
+  "exhibit": "EX-99.2",
+  "filed": "2013-05-14",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2013-05-14_silver-bull-resources-inc_ex-99-2",
+  "sha256": "3548c4b5566930515c0af1d7c364d6862ca0a485b3e9f7d0984e82779ead3043",
+  "bytes": 944168,
+  "format": "html",
+  "pages": 402,
+  "parsed_on": "2026-11-29"
+}

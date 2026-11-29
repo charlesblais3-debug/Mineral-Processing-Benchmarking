@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1514341/000119312514136307/d705826dex997.htm",
+  "source": "edgar",
+  "issuer": "Quest Rare Minerals Ltd.",
+  "cik": "1514341",
+  "form": "6-K",
+  "exhibit": "EX-99.7",
+  "filed": "2014-04-09",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2014-04-09_quest-rare-minerals-ltd_ex-99-7",
+  "sha256": "39f245d32899580bc64dd4798e0c95323ae45b42619252424cceb6dac394e477",
+  "bytes": 198914,
+  "format": "html",
+  "pages": 13,
+  "parsed_on": "2026-11-29"
+}

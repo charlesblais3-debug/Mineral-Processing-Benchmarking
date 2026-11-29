@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/910569/000117625612000606/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "CANADIAN ZINC CORP",
+  "cik": "910569",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2012-08-24",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-08-24_canadian-zinc-corp_ex-99-1",
+  "sha256": "312243121b1c8648ca5bcb2b465c3c69e7e7915b61a0c31f06f2a3179daeb2c8",
+  "bytes": 1249064,
+  "format": "html",
+  "pages": 204,
+  "parsed_on": "2026-11-29"
+}

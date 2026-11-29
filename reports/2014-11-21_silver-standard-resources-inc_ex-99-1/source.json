@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/921638/000119312514421934/d825679dex991.htm",
+  "source": "edgar",
+  "issuer": "SILVER STANDARD RESOURCES INC  (SSRM, SSRGF)",
+  "cik": "921638",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2014-11-21",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2014-11-21_silver-standard-resources-inc_ex-99-1",
+  "sha256": "401cf2c75b60795e7428ae90b1c82a8e4807d279539fbd0c78d27436921eeb58",
+  "bytes": 2139927,
+  "format": "html",
+  "pages": 233,
+  "parsed_on": "2026-11-29"
+}

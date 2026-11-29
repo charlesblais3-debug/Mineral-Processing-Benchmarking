@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/766011/000110262414001966/exh99_2.htm",
+  "source": "edgar",
+  "issuer": "CALEDONIA MINING CORP  (CMCL)",
+  "cik": "766011",
+  "form": "6-K",
+  "exhibit": "EX-99.2",
+  "filed": "2014-12-02",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2014-12-02_caledonia-mining-corp_ex-99-2",
+  "sha256": "b43dd25231242025bdb403896752afac4d32803b1e56b9a8b7039190091b3072",
+  "bytes": 3153769,
+  "format": "html",
+  "pages": 295,
+  "parsed_on": "2026-11-29"
+}

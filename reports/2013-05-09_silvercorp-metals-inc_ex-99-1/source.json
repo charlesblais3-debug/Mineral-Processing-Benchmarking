@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1340677/000117625613000294/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "SILVERCORP METALS INC  (SVM)",
+  "cik": "1340677",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2013-05-09",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2013-05-09_silvercorp-metals-inc_ex-99-1",
+  "sha256": "8d2dcb103e12255f415432c573ebda7eeecb8bd3efea2f5ff0b11801947b4fef",
+  "bytes": 2600153,
+  "format": "html",
+  "pages": 227,
+  "parsed_on": "2026-11-29"
+}

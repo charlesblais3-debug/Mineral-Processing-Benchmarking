@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1303936/000106299313000311/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "CARDERO RESOURCE CORP.",
+  "cik": "1303936",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2013-01-17",
+  "standard": "NI 43-101",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2013-01-17_cardero-resource-corp_ex-99-1",
+  "sha256": "fd02d2b5134130f85e2fec780d725504c9df6beee3b1ac3baccffdf72a463c99",
+  "bytes": 745721,
+  "format": "html",
+  "pages": 146,
+  "parsed_on": "2026-11-29"
+}
