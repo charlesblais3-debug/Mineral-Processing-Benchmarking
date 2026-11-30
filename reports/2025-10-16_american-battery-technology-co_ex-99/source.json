@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1576873/000149315225018287/ex96-1.htm",
+  "source": "edgar",
+  "issuer": "AMERICAN BATTERY TECHNOLOGY Co  (ABAT)",
+  "cik": "1576873",
+  "form": "8-K",
+  "exhibit": "EX-99",
+  "filed": "2025-10-16",
+  "standard": "",
+  "study_level": "PFS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2025-10-16_american-battery-technology-co_ex-99",
+  "sha256": "ee60008d1960a32a8f3185255a4b516c81444a361874e2521d34538cbf472ac0",
+  "bytes": 4505428,
+  "format": "html",
+  "pages": 144,
+  "parsed_on": "2026-11-30"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1728205/000172820524000034/ex963dfs-nal22724.htm",
+  "source": "edgar",
+  "issuer": "Piedmont Lithium Inc.  (PLL, PLLTL)",
+  "cik": "1728205",
+  "form": "10-K",
+  "exhibit": "EX-96.3",
+  "filed": "2024-02-29",
+  "standard": "S-K 1300",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2024-02-29_piedmont-lithium-inc_ex-96-3",
+  "sha256": "20d550cd8f49b666caac74275901f872f19182d70d5a836ac75151bb915c6455",
+  "bytes": 683952,
+  "format": "html",
+  "pages": 86,
+  "parsed_on": "2026-11-30"
+}

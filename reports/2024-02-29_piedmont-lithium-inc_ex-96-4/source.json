@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1728205/000172820524000034/ex964dfs-authier22724.htm",
+  "source": "edgar",
+  "issuer": "Piedmont Lithium Inc.  (PLL, PLLTL)",
+  "cik": "1728205",
+  "form": "10-K",
+  "exhibit": "EX-96.4",
+  "filed": "2024-02-29",
+  "standard": "S-K 1300",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2024-02-29_piedmont-lithium-inc_ex-96-4",
+  "sha256": "a957dd31909d78c34bda5ba48b88b20c591a878044760316b1bf203adedea739",
+  "bytes": 666631,
+  "format": "html",
+  "pages": 175,
+  "parsed_on": "2026-11-30"
+}

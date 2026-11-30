@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1848309/000117184325001837/ex_796089.htm",
+  "source": "edgar",
+  "issuer": "Sigma Lithium Corp  (SGML)",
+  "cik": "1848309",
+  "form": "40-F",
+  "exhibit": "EX-99.4",
+  "filed": "2025-03-31",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2025-03-31_sigma-lithium-corp_ex-99-4",
+  "sha256": "41868a74f5a5289645db188b0af814ab403d5f60b8d6f392ce768647eaf00dd3",
+  "bytes": 8960097,
+  "format": "html",
+  "pages": 596,
+  "parsed_on": "2026-11-30"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1487718/000121390024012686/ea193412ex96-1_american.htm",
+  "source": "edgar",
+  "issuer": "AMERICAN BATTERY MATERIALS, INC.  (BLTH)",
+  "cik": "1487718",
+  "form": "S-1",
+  "exhibit": "EX-96.1",
+  "filed": "2024-02-12",
+  "standard": "S-K 1300",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2024-02-12_american-battery-materials-inc_ex-96-1",
+  "sha256": "a65a90ce83ae63691a58d17beee17e3cf5c98109a4f1ef5c63c453c3de2388c4",
+  "bytes": 485260,
+  "format": "html",
+  "pages": 31,
+  "parsed_on": "2026-11-30"
+}

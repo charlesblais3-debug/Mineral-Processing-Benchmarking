@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1095052/000106299316009340/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "PLATINUM GROUP METALS LTD  (PLG)",
+  "cik": "1095052",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2016-05-02",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2016-05-02_platinum-group-metals-ltd_ex-99-1",
+  "sha256": "265d7db89dc58b3a0024c5eb2f3007626c0f2ede2c4ac5e4a4d3ef474da0ce30",
+  "bytes": 664851,
+  "format": "html",
+  "pages": 134,
+  "parsed_on": "2026-11-30"
+}

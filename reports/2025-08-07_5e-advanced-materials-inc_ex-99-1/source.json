@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1888654/000119312525174941/d932700dex991.htm",
+  "source": "edgar",
+  "issuer": "5E Advanced Materials, Inc.  (FEAM, FEAV)",
+  "cik": "1888654",
+  "form": "8-K",
+  "exhibit": "EX-99.1",
+  "filed": "2025-08-07",
+  "standard": "S-K 1300",
+  "study_level": "PFS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2025-08-07_5e-advanced-materials-inc_ex-99-1",
+  "sha256": "c0a27592270b02d46f44b1cc40f74b83f8b62c9a10936baafa6df960929bc096",
+  "bytes": 118771,
+  "format": "html",
+  "pages": 15,
+  "parsed_on": "2026-11-30"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1440972/000110465926032465/tm269254d1_ex99-1.htm",
+  "source": "edgar",
+  "issuer": "Lithium Argentina AG  (LAR)",
+  "cik": "1440972",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2026-03-20",
+  "standard": "S-K 1300",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2026-03-20_lithium-argentina-ag_ex-99-1_032465",
+  "sha256": "9c5d3d8cd536317721eda1689e12dc6dc081c261c7cf80606cbed88ab737557a",
+  "bytes": 4578259,
+  "format": "html",
+  "pages": 216,
+  "parsed_on": "2026-11-30"
+}

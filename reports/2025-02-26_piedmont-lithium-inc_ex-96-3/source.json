@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1728205/000172820525000047/ex963s-k1300nalproject.htm",
+  "source": "edgar",
+  "issuer": "Piedmont Lithium Inc.  (PLL, PLLTL)",
+  "cik": "1728205",
+  "form": "10-K",
+  "exhibit": "EX-96.3",
+  "filed": "2025-02-26",
+  "standard": "S-K 1300",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2025-02-26_piedmont-lithium-inc_ex-96-3",
+  "sha256": "98603871122f12fb989ddcd78b704d59c61b4515642f9f4f210ffea26445fb1b",
+  "bytes": 613508,
+  "format": "html",
+  "pages": 80,
+  "parsed_on": "2026-11-30"
+}

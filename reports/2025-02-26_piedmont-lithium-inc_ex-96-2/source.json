@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1728205/000172820525000047/ex962s-k1300authierlithi.htm",
+  "source": "edgar",
+  "issuer": "Piedmont Lithium Inc.  (PLL, PLLTL)",
+  "cik": "1728205",
+  "form": "10-K",
+  "exhibit": "EX-96.2",
+  "filed": "2025-02-26",
+  "standard": "S-K 1300",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2025-02-26_piedmont-lithium-inc_ex-96-2",
+  "sha256": "50b1d7582ade0183b995017fa3fb1fbfab4ff0823a83cfcb35439f52be0876ee",
+  "bytes": 508203,
+  "format": "html",
+  "pages": 73,
+  "parsed_on": "2026-11-30"
+}

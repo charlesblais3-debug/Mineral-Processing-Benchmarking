@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1951089/000121390022082274/ff42022ex96-1_critical.htm",
+  "source": "edgar",
+  "issuer": "Critical Metals Corp.  (CRML, CRMLW)",
+  "cik": "1951089",
+  "form": "F-4",
+  "exhibit": "EX-96.1",
+  "filed": "2022-12-23",
+  "standard": "S-K 1300",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2022-12-23_critical-metals-corp_ex-96-1",
+  "sha256": "d87aaf16964b11c836d6852ce5674ad6bcc596710e5f405eb5f8f56d666edd95",
+  "bytes": 1295498,
+  "format": "html",
+  "pages": 85,
+  "parsed_on": "2026-11-30"
+}

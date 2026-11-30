@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1227654/000122765422000340/cmp-2022xex962amendedogden.htm",
+  "source": "edgar",
+  "issuer": "COMPASS MINERALS INTERNATIONAL INC  (CMP)",
+  "cik": "1227654",
+  "form": "10-K",
+  "exhibit": "EX-96.2",
+  "filed": "2022-12-14",
+  "standard": "S-K 1300",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2022-12-14_compass-minerals-international_ex-96-2",
+  "sha256": "8ae768c694d19df604cdbb74cff08822ca78190c5164b4b0b5032ca1120f9b39",
+  "bytes": 1945771,
+  "format": "html",
+  "pages": 153,
+  "parsed_on": "2026-11-30"
+}
