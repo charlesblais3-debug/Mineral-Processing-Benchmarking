@@ -1,0 +1,190 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "La Guitarra",
+  "title": "La Guitarra Silver Mine, Temascaltepec, Mexico NI 43-101 Technical Report on Mineral Resource and Mineral Reserve Update",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2015-03-15",
+  "effective_date_quote": "Effective date: March 15 th , 2015",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Au"
+  ],
+  "country": "Mexico",
+  "region": "Estado de Mexico",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2015,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation"
+  ],
+  "quote": "the actual performance of the industrial flotation plant of La Guitarra",
+  "page": 98
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 520,
+   "unit": "t/d",
+   "quote": "currently processes 520 tpd",
+   "page": 19,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 127,
+   "unit": "g/t",
+   "quote": "average\nsilver head grade of 127 g/t",
+   "page": 17,
+   "metal": "Ag",
+   "statistic": "single",
+   "context": {
+    "period": "2014 actual"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 85,
+   "unit": "%",
+   "quote": "Metallurgical recovery used was 85% for\nsilver and 79% for gold.",
+   "page": 19,
+   "metal": "Ag",
+   "statistic": "design",
+   "context": {
+    "note": "used for reserve cut-off; 2014 plant performance"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 79,
+   "unit": "%",
+   "quote": "silver and 79% for gold.",
+   "page": 19,
+   "metal": "Au",
+   "statistic": "design",
+   "context": {
+    "note": "used for reserve cut-off; 2014 plant performance"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 20,
+   "unit": "USD/oz",
+   "quote": "Metal prices considered were $20 USD/oz\nAg, $1,200 USD/oz Au.",
+   "page": 19,
+   "metal": "Ag",
+   "context": {
+    "note": "mineral reserve price"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1200,
+   "unit": "USD/oz",
+   "quote": "$1,200 USD/oz Au",
+   "page": 19,
+   "metal": "Au",
+   "context": {
+    "note": "mineral reserve price"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 17.93,
+   "quote": "Mining\n17.93\n3.41",
+   "page": 172,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Milling",
+   "value": 15.84,
+   "quote": "Milling\n15.84\n3.01",
+   "page": 172,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Indirect",
+   "value": 14.54,
+   "quote": "Indirect\n14.54\n2.76",
+   "page": 172,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 6.96,
+   "quote": "G&A\n6.96\n1.32",
+   "page": 172,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Subtotal",
+   "value": 55.27,
+   "quote": "Subtotal\n55.27\n10.50",
+   "page": 172,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Plant & Infrastructure",
+   "value": 7.15,
+   "quote": "Sustaining Plant & Infrastructure\n7.15\n1.36",
+   "page": 172,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Development",
+   "value": 13.61,
+   "quote": "Sustaining Development\n13.61\n2.59",
+   "page": 172,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Infill Exploration",
+   "value": 1.64,
+   "quote": "Infill Exploration\n1.64\n0.31",
+   "page": 172,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Subtotal",
+   "value": 22.4,
+   "quote": "Subtotal\n22.40\n4.26",
+   "page": 172,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

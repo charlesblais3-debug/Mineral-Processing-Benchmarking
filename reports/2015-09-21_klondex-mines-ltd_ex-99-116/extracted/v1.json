@@ -1,0 +1,202 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Midas",
+  "title": "Preliminary Feasibility Study for the Midas Mine, Elko County, Nevada",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2014-08-31",
+  "effective_date_quote": "with an effective date of August 31, 2014",
+  "effective_date_page": 3,
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "USA",
+  "region": "Nevada",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2015
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "tank_leach",
+   "merrill_crowe"
+  ],
+  "page": 165,
+  "quote": "The mill uses conventional leach technology with Counter Current Decantation followed by Merrill Crowe precipitation."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 1200,
+   "unit": "st/d",
+   "quote": "nameplate capacity of 1,200 tpd",
+   "page": 165,
+   "statistic": "design",
+   "context": {
+    "note": "existing mill nameplate"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.378,
+   "unit": "oz/ton",
+   "quote": "Avg.GoldGrade(opt) 0.378",
+   "page": 193,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 10.93,
+   "unit": "oz/ton",
+   "quote": "Avg.SilverGrade(opt) 10.93",
+   "page": 193,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 94,
+   "unit": "%",
+   "quote": "Avg.GoldMetallurgicalRecovery 94%",
+   "page": 193,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 92,
+   "unit": "%",
+   "quote": "Avg.SilverMetallurgicalRecovery 92%",
+   "page": 193,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1000,
+   "unit": "USD/oz",
+   "quote": "GoldPrice($/oz) $1,000.00",
+   "page": 193,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 15.83,
+   "unit": "USD/oz",
+   "quote": "SilverPrice($/oz) $15.83",
+   "page": 193,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 466,
+   "unit": "USD/oz",
+   "quote": "CashCost($/oz)1. $466",
+   "page": 193,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "note": "net of by-product credits"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 30.2,
+   "unit": "MUSD",
+   "quote": "5%DiscountedCashFlow($Millions) $30.2",
+   "page": 193,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "payback_years",
+   "value": 0.6,
+   "unit": "years",
+   "quote": "PaybackPeriod(Years) 0.6",
+   "page": 193
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total capital (Mine Development)",
+   "value": 1.56,
+   "quote": "$1,301 $259 $1,560",
+   "page": 188,
+   "multiplier": "M",
+   "is_total": true,
+   "review_note": "Table 21-1 in $000s: mine development only, 2014-2017"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Average Mining Cost",
+   "value": 211.83,
+   "quote": "Average Mining Cost $211.83 /ton",
+   "page": 188,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Haulage Portal to Mill",
+   "value": 2.0,
+   "quote": "Haulage Portal to Mill $2.00 /ton",
+   "page": 189,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Fixed Cost",
+   "value": 41.67,
+   "quote": "$41.67 /ton",
+   "page": 189,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Variable Cost",
+   "value": 26.18,
+   "quote": "$26.18 /ton",
+   "page": 189,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site Administration and G&A",
+   "value": 33.19,
+   "quote": "$33.19 /ton",
+   "page": 189,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 314.87,
+   "quote": "Total $314.87 /ton",
+   "page": 189,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  }
+ ]
+}

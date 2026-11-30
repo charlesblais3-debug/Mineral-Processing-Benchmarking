@@ -1,0 +1,353 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Mt Todd",
+  "title": "Mt Todd Gold Project, 50,000 tpd Feasibility Study, Northern Territory, Australia, S-K 1300 Technical Report Summary",
+  "standard": "S-K 1300",
+  "study_level": "FS",
+  "effective_date": "2024-03-12",
+  "effective_date_quote": "Effective Date: March 12, 2024",
+  "effective_date_page": 1,
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Australia",
+  "region": "Northern Territory",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2023
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "secondary_crush",
+   "tertiary_crush",
+   "hpgr",
+   "ore_sorting",
+   "elution_ew",
+   "cyanide_detox"
+  ],
+  "quote": "primary crushing, closed circuit secondary crushing, closed circuit tertiary crushing using high pressure grinding rolls (HPGRs), ore sorting, two-stage grinding, cyclone classification, pre-leach thickening, leach and adsorption, elution electrowinning and smelting, carbon regeneration, tailings detoxification",
+  "page": 37
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 50000,
+   "unit": "t/d",
+   "quote": "Daily Ore Feed Rate t/d 50,000",
+   "page": 39,
+   "statistic": "design"
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 17.75,
+   "unit": "Mt/y",
+   "quote": "Annual Ore Feed Rate Mt/a 17.75",
+   "page": 39,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.82,
+   "unit": "g/t",
+   "quote": "Gold Head Grade g/t 0.82",
+   "page": 39,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 91.9,
+   "unit": "%",
+   "quote": "Gold Recovery % 91.9",
+   "page": 39,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 40,
+   "unit": "µm",
+   "quote": "Grind P80 to Leach μm 40",
+   "page": 39,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1800,
+   "unit": "USD/oz",
+   "quote": "a gold price of US$1,800/oz",
+   "page": 45,
+   "metal": "Au"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.69,
+   "unit": "USD/AUD",
+   "quote": "a US$0.69:AUD1.00 exchange rate",
+   "page": 45,
+   "context": {
+    "pair": "USD per AUD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1131.4,
+   "unit": "MUSD",
+   "quote": "After-tax NPV5%: .................................................................... US$1,131.4 million",
+   "page": 45,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 20.4,
+   "unit": "%",
+   "quote": "IRR:  20.4%",
+   "page": 45
+  },
+  {
+   "parameter": "payback_years",
+   "value": 4.0,
+   "unit": "years",
+   "quote": "Payback (After-tax): ................................................................ 4.0 years",
+   "page": 45
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 913,
+   "unit": "USD/oz",
+   "quote": "Cash costs (including Royalties): ....................................... US$913/oz-Au.",
+   "page": 45,
+   "metal": "Au",
+   "statistic": "lom_average"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 99865,
+   "quote": "Mining 6.2% $94,127 $5,738 $99,865",
+   "page": 43,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant",
+   "value": 622487,
+   "quote": "Process Plant 11.0% $560,796 $61,691 $622,487",
+   "page": 43,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Services",
+   "value": 63518,
+   "quote": "Project Services 9.6% $56,893 $6,625 $63,518",
+   "page": 43,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Infrastructure",
+   "value": 54592,
+   "quote": "Project Infrastructure 10.5% $49,389 $5,203 $54,592",
+   "page": 43,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Permanent Accommodation",
+   "value": 464,
+   "quote": "Accommodation 10.0% $422 $42 $464",
+   "page": 43,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site Establishment & Early Works",
+   "value": 29886,
+   "quote": "Works 12.6% $26,553 $3,334 $29,886",
+   "page": 43,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Management, Engineering, EPCM Svcs",
+   "value": 124569,
+   "quote": "EPCM Svcs 12.0% $111,185 $13,384 $124,569",
+   "page": 43,
+   "l1": "indirects",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-Production Costs",
+   "value": 34169,
+   "quote": "Pre-Production Costs 10.0% $31,071 $3,098 $34,169",
+   "page": 43,
+   "l1": "owners",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Initial Capital",
+   "value": 1029550,
+   "quote": "$930,436 $99,114 $1,029,550",
+   "page": 43,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "review_note": "Contingency (9.2% overall) is embedded in each area total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining (sustaining)",
+   "value": 620109,
+   "quote": "$583,957 $36,152 $620,109",
+   "page": 43,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Plant (sustaining)",
+   "value": 37036,
+   "quote": "$33,498 $3,539 $37,036",
+   "page": 43,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Project Services (sustaining)",
+   "value": 93551,
+   "quote": "$86,468 $7,082 $93,551",
+   "page": 43,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Project Infrastructure (sustaining)",
+   "value": 8275,
+   "quote": "$7,502 $773 $8,275",
+   "page": 43,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Asset Sale",
+   "value": -42756,
+   "quote": "($42,756) $0 ($42,756)",
+   "page": 43,
+   "l1": "other",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Sustaining Capital",
+   "value": 716216,
+   "quote": "$668,670 $47,546 $716,216",
+   "page": 43,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open Pit Mine",
+   "value": 7.68,
+   "quote": "Open Pit Mine 7.68 2.30",
+   "page": 44,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "CIP Process Plant",
+   "value": 10.3,
+   "quote": "CIP Process Plant 10.30",
+   "page": 44,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Project Services",
+   "value": 0.3,
+   "quote": "Project Services 0.30",
+   "page": 44,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 1.05,
+   "quote": "G&A 1.05",
+   "page": 44,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Costs",
+   "value": 19.33,
+   "quote": "Operating Costs 19.33",
+   "page": 44,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  }
+ ]
+}

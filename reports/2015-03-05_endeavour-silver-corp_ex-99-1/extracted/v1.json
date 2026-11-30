@@ -1,0 +1,262 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "El Cubo",
+  "title": "Unidad El Cubo, Guanajuato, Mexico NI 43-101 Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2014-10-31",
+  "effective_date_quote": "The Mineral Resources have an effective date of October 31, 2014.",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Au"
+  ],
+  "country": "Mexico",
+  "region": "Guanajuato",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2014,
+  "effective_date_page": 33
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation"
+  ],
+  "quote": "completely rebuilt grinding and flotation circuits",
+  "page": 256
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 1600,
+   "unit": "t/d",
+   "quote": "ramping up the throughput to 1,600 tpd",
+   "page": 256,
+   "statistic": "steady_state",
+   "context": {
+    "note": "El Tajo flotation plant"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 105,
+   "unit": "g/t",
+   "quote": "grading 105 g/t silver and 1.59 g/t gold",
+   "page": 256,
+   "metal": "Ag",
+   "statistic": "single",
+   "context": {
+    "period": "2014 actual"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.59,
+   "unit": "g/t",
+   "quote": "grading 105 g/t silver and 1.59 g/t gold",
+   "page": 256,
+   "metal": "Au",
+   "statistic": "single",
+   "context": {
+    "period": "2014 actual"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 88,
+   "unit": "%",
+   "quote": "Silver and gold recoveries averaged 88%",
+   "page": 256,
+   "metal": "Ag",
+   "statistic": "single",
+   "context": {
+    "period": "2014 actual"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 85.9,
+   "unit": "%",
+   "quote": "Silver and gold recoveries averaged 88% and 85.9%, respectively",
+   "page": 256,
+   "metal": "Au",
+   "statistic": "single",
+   "context": {
+    "period": "2014 actual"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 18.0,
+   "unit": "USD/oz",
+   "quote": "Silver price ($US)\n$18.00",
+   "page": 238,
+   "metal": "Ag",
+   "context": {
+    "note": "reserve breakeven cut-off input"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1260,
+   "unit": "USD/oz",
+   "quote": "Gold price ($US)\n$1,260",
+   "page": 238,
+   "metal": "Au",
+   "context": {
+    "note": "reserve breakeven cut-off input"
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 15.37,
+   "unit": "USD/oz",
+   "quote": "was $15.37 per oz",
+   "page": 286,
+   "metal": "Ag",
+   "statistic": "single",
+   "context": {
+    "basis": "net of gold credits and royalties",
+    "period": "2014 actual"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Development",
+   "value": 8808511,
+   "quote": "Mine Development\n8,808,511",
+   "page": 286,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "total",
+   "review_note": "2015 capital cost estimate for the El Cubo mines (one-year budget)"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Infrastructure",
+   "value": 1474148,
+   "quote": "Mine Infrastructure\n1,474,148",
+   "page": 286,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "total",
+   "review_note": "2015 capital cost estimate for the El Cubo mines (one-year budget)"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Equipment",
+   "value": 2203942,
+   "quote": "Underground Equipment\n2,203,94 2",
+   "page": 286,
+   "l1": "mining",
+   "derived": true,
+   "derived_note": "printed as 2,203,94 2 (stray space in source); total 15,060,844 confirms 2,203,942",
+   "multiplier": "",
+   "basis_unit": "total",
+   "review_note": "2015 capital cost estimate for the El Cubo mines (one-year budget)"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Plant Infrastructure",
+   "value": 2291890,
+   "quote": "Plant Infrastructure\n2,291,890",
+   "page": 286,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total",
+   "review_note": "2015 capital cost estimate for the El Cubo mines (one-year budget)"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Vehicles",
+   "value": 145423,
+   "quote": "Vehicles\n145,423",
+   "page": 286,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "total",
+   "review_note": "2015 capital cost estimate for the El Cubo mines (one-year budget)"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Office and IT",
+   "value": 136930,
+   "quote": "Office and IT\n136,930",
+   "page": 286,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "total",
+   "review_note": "2015 capital cost estimate for the El Cubo mines (one-year budget)"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TOTAL",
+   "value": 15060844,
+   "quote": "TOTAL\n15,060,844",
+   "page": 286,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "total",
+   "review_note": "2015 capital cost estimate for the El Cubo mines (one-year budget)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 54.2,
+   "quote": "Mining\n54.20",
+   "page": 287,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "review_note": "2014 actual, before adjustment for finished goods"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 27.23,
+   "quote": "Processing\n27.23",
+   "page": 287,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "review_note": "2014 actual, before adjustment for finished goods"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 17.98,
+   "quote": "G&A\n17.98",
+   "page": 287,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "review_note": "2014 actual, before adjustment for finished goods"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalty",
+   "value": 0.48,
+   "quote": "Royalty\n0.48",
+   "page": 287,
+   "l1": "royalties_taxes",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "review_note": "2014 actual, before adjustment for finished goods"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 99.89,
+   "quote": "Total\n99.89",
+   "page": 287,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "review_note": "2014 actual, before adjustment for finished goods"
+  }
+ ]
+}

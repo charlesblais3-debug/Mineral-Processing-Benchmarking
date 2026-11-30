@@ -1,0 +1,166 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Turmalina",
+  "title": "Technical Report on the Turmalina Mine, Minas Gerais State, Brazil",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2014-12-31",
+  "effective_date_quote": "with the effective date of December 31, 2014",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Brazil",
+  "region": "Minas Gerais",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2015,
+  "effective_date_page": 19
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "secondary_crush",
+   "tertiary_crush",
+   "ball_mill",
+   "tank_leach",
+   "cip",
+   "elution_ew",
+   "cyanide_detox"
+  ],
+  "quote": "The process flowsheet includes three-stage crushing and screening to minus 3/8”, primary grinding using a ball mill, secondary grinding using a ball mill, thickening, cyanide leaching, carbon-in-pulp (CIP), elution, electrowinning, and smelting. The tailings are conveyed to a detoxification unit for arsenic removal and cyanide destruction",
+  "page": 61
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 2000,
+   "unit": "t/d",
+   "quote": "nominal processing capacity of 2,000 dry metric tonnes (dmt) per day",
+   "page": 61,
+   "statistic": "design"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Primary Development",
+   "value": 13218,
+   "quote": "Primary Development US$ '000 13,218",
+   "page": 440,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Equipment",
+   "value": 11830,
+   "quote": "Mine Equipment US$ '000 11,830",
+   "page": 440,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Plant Equipment",
+   "value": 1260,
+   "quote": "Plant Equipment US$ '000 1,260",
+   "page": 440,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Engineering",
+   "value": 752,
+   "quote": "Engineering US$ '000 752",
+   "page": 440,
+   "l1": "other",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Brownfield Exploration",
+   "value": 6954,
+   "quote": "Brownfield Exploration US$ '000 6,954",
+   "page": 440,
+   "l1": "other",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Reclamation and Closure",
+   "value": 100,
+   "quote": "Reclamation and Closure US$ '000 100",
+   "page": 440,
+   "l1": "other",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Capital",
+   "value": 34114,
+   "quote": "Total Capital US$ '000 34,114",
+   "page": 440,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (Underground)",
+   "value": 42.94,
+   "quote": "Mining (Underground) US$/t milled 42.94",
+   "page": 443,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 24.01,
+   "quote": "Processing US$/t milled 24.01",
+   "page": 443,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 11.78,
+   "quote": "G&A US$/t milled 11.78",
+   "page": 443,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Unit Operating Cost",
+   "value": 78.73,
+   "quote": "Total Unit Operating Cost US$/t milled 78.73",
+   "page": 443,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

@@ -1,0 +1,485 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Fox Complex",
+  "title": "Technical Report Summary on the Initial Assessment of the Fox Complex, Ontario, Canada",
+  "standard": "S-K 1300",
+  "study_level": "PEA",
+  "effective_date": "2021-12-31",
+  "effective_date_quote": "December 31, 2021",
+  "effective_date_page": 1,
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Canada",
+  "region": "Ontario",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "CAD",
+  "cost_base_year": 2021
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ball_mill",
+   "regrind",
+   "elution_ew"
+  ],
+  "quote": "fed to a primary ball mill operating in closed-circuit.  Sized material is transferred to regrind with two ball mills operating in parallel in closed-circuit.  Final sized product is then leached with cyanide and recovered to activated carbon.  The gold is stripped from the carbon and recovered with electrowinning cells",
+  "page": 377
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 1950,
+   "unit": "t/d",
+   "quote": "100% Grey Fox/Froome t/d 1,950",
+   "page": 379,
+   "statistic": "design",
+   "context": {
+    "case": "Plant feed rate nominal, 100% Grey Fox/Froome"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 4.06,
+   "unit": "g/t",
+   "quote": "Head Grade (Diluted) g/t 4.06",
+   "page": 28,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 89.5,
+   "unit": "%",
+   "quote": "Average Recovery % 89.5",
+   "page": 28,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 130,
+   "unit": "µm",
+   "quote": "Grind size (P80) μm 130",
+   "page": 379,
+   "statistic": "design"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 20.9,
+   "unit": "kWh/t",
+   "quote": "Froome kWh/t 20.9",
+   "page": 379,
+   "statistic": "design",
+   "context": {
+    "test": "Bond work index (design criteria)",
+    "ore_type": "Froome"
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 25.9,
+   "unit": "kWh/t",
+   "quote": "Grey Fox kWh/t 25.9",
+   "page": 379,
+   "statistic": "design",
+   "context": {
+    "test": "Bond work index (design criteria)",
+    "ore_type": "Grey Fox"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1650,
+   "unit": "USD/oz",
+   "quote": "Gold Price Assumption* US$/oz 1,650",
+   "page": 28,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 175.0,
+   "unit": "MUSD",
+   "quote": "NPV @ 5% US$M 227.6 175.0",
+   "page": 28,
+   "currency": "USD",
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 796.8,
+   "unit": "USD/oz",
+   "quote": "LOM Average Cash Costs US$/oz 796.80",
+   "page": 28,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "aisc",
+   "value": 1223.5,
+   "unit": "USD/oz",
+   "quote": "LOM Average AISC US$/oz 1,223.50",
+   "page": 28,
+   "metal": "Au",
+   "statistic": "lom_average"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Froome",
+   "value": 20.7,
+   "quote": "Froome 20.7",
+   "page": 47,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "review_note": "Report states all capital is sustaining for the operating complex; includes new Grey Fox, Stock West and Fuller mines, so classed as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Grey Fox – Surface Infrastructure",
+   "value": 28.3,
+   "quote": "Surface Infrastructure 28.3",
+   "page": 47,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Grey Fox – Mine Development",
+   "value": 69.5,
+   "quote": "Mine Development 69.5",
+   "page": 47,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Grey Fox – Mobile Equipment",
+   "value": 30.7,
+   "quote": "Mobile Equipment 30.7",
+   "page": 47,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Grey Fox – UG Infrastructure",
+   "value": 15.8,
+   "quote": "UG Infrastructure 15.8",
+   "page": 47,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Grey Fox – Indirects & Owners’ Costs",
+   "value": 9.2,
+   "quote": "Indirects & Owners’ Costs 9.2",
+   "page": 47,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Grey Fox Subtotal",
+   "value": 153.5,
+   "quote": "Grey Fox Subtotal 153.5",
+   "page": 47,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Stock West – Surface Infrastructure",
+   "value": 15.8,
+   "quote": "Surface Infrastructure 15.8",
+   "page": 47,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Stock West – Mine Development",
+   "value": 35.8,
+   "quote": "Mine Development 35.8",
+   "page": 47,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Stock West – Mobile Equipment",
+   "value": 11.7,
+   "quote": "Mobile Equipment 11.7",
+   "page": 47,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Stock West – UG Infrastructure",
+   "value": 12.3,
+   "quote": "UG Infrastructure 12.3",
+   "page": 47,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Stock West – Indirects & Owners’ Costs",
+   "value": 4.4,
+   "quote": "Indirects & Owners’ Costs 4.4",
+   "page": 47,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Stock West Subtotal",
+   "value": 80.0,
+   "quote": "Stock West Subtotal 80.0",
+   "page": 47,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Fuller – Surface Infrastructure",
+   "value": 21.9,
+   "quote": "Surface Infrastructure 21.9",
+   "page": 47,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Fuller – Mine Development",
+   "value": 33.2,
+   "quote": "Mine Development 33.2",
+   "page": 47,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Fuller – Mobile Equipment",
+   "value": 13.0,
+   "quote": "Mobile Equipment 13.0",
+   "page": 47,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Fuller – UG Infrastructure",
+   "value": 6.6,
+   "quote": "UG Infrastructure 6.6",
+   "page": 47,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Fuller – Indirects & Owners’ Costs",
+   "value": 5.0,
+   "quote": "Indirects & Owners’ Costs 5.0",
+   "page": 47,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Fuller Subtotal",
+   "value": 79.7,
+   "quote": "Fuller Subtotal 79.7",
+   "page": 47,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Process Facilities",
+   "value": 7.3,
+   "quote": "Process Facilities 7.3",
+   "page": 47,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Tailings Facility",
+   "value": 17.3,
+   "quote": "Tailings Facility 17.3",
+   "page": 47,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency",
+   "value": 79.0,
+   "quote": "Contingency 79.0",
+   "page": 47,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Grand Total",
+   "value": 437.5,
+   "quote": "Grand Total 437.5",
+   "page": 47,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 67.6,
+   "quote": "Mining 512,612 67.60 62.3",
+   "page": 48,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 25.48,
+   "quote": "Processing 193,193 25.48 23.5",
+   "page": 48,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 15.47,
+   "quote": "G&A 117,324 15.47 14.3",
+   "page": 48,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 108.55,
+   "quote": "Total 823,130 108.55 100.0",
+   "page": 48,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining LOM",
+   "value": 512612,
+   "quote": "Mining 512,612 67.60 62.3",
+   "page": 48,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing LOM",
+   "value": 193193,
+   "quote": "Processing 193,193 25.48 23.5",
+   "page": 48,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A LOM",
+   "value": 117324,
+   "quote": "G&A 117,324 15.47 14.3",
+   "page": 48,
+   "l1": "ga",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total LOM",
+   "value": 823130,
+   "quote": "Total 823,130 108.55 100.0",
+   "page": 48,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  }
+ ]
+}

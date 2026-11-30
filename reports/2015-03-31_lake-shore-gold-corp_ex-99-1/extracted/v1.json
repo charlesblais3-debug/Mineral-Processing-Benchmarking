@@ -1,0 +1,290 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Bell Creek",
+  "title": "NI 43-101 Technical Report, Updated Mineral Reserve Estimate for Bell Creek Mine, Hoyle Township, Timmins, Ontario",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2014-12-31",
+  "effective_date_quote": "The effective date is of this report is December 31, 2014.",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Canada",
+  "region": "Ontario",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "CAD",
+  "cost_base_year": 2015,
+  "effective_date_page": 15
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "gravity",
+   "cil",
+   "cip"
+  ],
+  "quote": "one stage crushing circuit, ore storage dome, one-stage grinding circuit with gravity recovery, followed by pre-oxidation and cyanidation of the slurry with CIL and CIP recovery",
+  "page": 150
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 3300,
+   "unit": "t/d",
+   "quote": "The current 3,300 tonne per day processing plant",
+   "page": 150,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 94.5,
+   "unit": "%",
+   "quote": "Mill Recovery 94.5%",
+   "page": 135,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1100,
+   "unit": "USD/oz",
+   "quote": "Gold Price ($US) $1,100",
+   "page": 135,
+   "metal": "Au"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.9,
+   "unit": "USD/CAD",
+   "quote": "Exchange Rate 0.90",
+   "page": 135,
+   "context": {
+    "pair": "USD per CAD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Engineering and Environment studies/projects",
+   "value": 390,
+   "quote": "Engineering and Environment studies/projects $ 390",
+   "page": 161,
+   "l1": "other",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Ventilation Related",
+   "value": 214,
+   "quote": "Ventilation Related $ 214",
+   "page": 161,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Raise Development",
+   "value": 2808,
+   "quote": "Raise Development $ 2,808",
+   "page": 161,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Construction",
+   "value": 1138,
+   "quote": "Underground Construction $ 1,138",
+   "page": 161,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Electrical Related",
+   "value": 4324,
+   "quote": "Electrical Related $ 4,324",
+   "page": 161,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Geology & Diamond Drilling",
+   "value": 5661,
+   "quote": "Geology & Diamond Drilling $ 5,661",
+   "page": 161,
+   "l1": "other",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Fixed Plant",
+   "value": 620,
+   "quote": "Fixed Plant $ 620",
+   "page": 161,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Truck Haulage",
+   "value": 1925,
+   "quote": "Underground Truck Haulage $ 1,925",
+   "page": 161,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mobile Equipment",
+   "value": 15814,
+   "quote": "Mobile Equipment $ 15,814",
+   "page": 161,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Ramp Development",
+   "value": 6862,
+   "quote": "Ramp Development $ 6,862",
+   "page": 161,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Lateral Development",
+   "value": 3033,
+   "quote": "Lateral Development $ 3,033",
+   "page": 161,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Indirect Costs Allocated to Capital",
+   "value": 15751,
+   "quote": "Indirect Costs Allocated to Capital $ 15,751",
+   "page": 161,
+   "l1": "indirects",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency on Infrastructure Projects (2016 to 2020)",
+   "value": 288,
+   "quote": "Contingency on Infrastructure Projects (2016 to 2020) $ 288",
+   "page": 161,
+   "l1": "contingency",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Subtotal Capital",
+   "value": 58828,
+   "quote": "Subtotal Capital $ 58,828",
+   "page": 161,
+   "is_subtotal": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Subtotal Bell Creek Mill Related Projects",
+   "value": 3760,
+   "quote": "Subtotal Bell Creek Mill Related Projects $ 3,760",
+   "page": 161,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Estimated Capital Costs",
+   "value": 62588,
+   "quote": "Total Estimated Capital Costs $ 62,588",
+   "page": 161,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Milling",
+   "value": 39629,
+   "quote": "Milling $ 39,629",
+   "page": 163,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs (LOM)",
+   "value": 179825,
+   "quote": "Total Operating Costs $ 179,825",
+   "page": 163,
+   "is_total": true,
+   "partial_breakdown": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "review_note": "Listed line items sum to 180,430 (not 179,825); only milling retained as a line"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs per tonne",
+   "value": 100.3,
+   "quote": "$ 100.3 / tonn",
+   "page": 163,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  }
+ ]
+}

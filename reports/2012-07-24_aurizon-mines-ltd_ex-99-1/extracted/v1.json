@@ -1,0 +1,231 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Joanna",
+  "title": "Feasibility Study of the Hosco Deposit - Joanna Gold Project for Aurizon Mines Ltd.",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2012-06-05",
+  "effective_date_quote": "Effective Date: June 5th, 2012",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Canada",
+  "region": "Quebec",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "CAD",
+  "cost_base_year": 2012,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "gravity",
+   "flotation",
+   "pox",
+   "cip"
+  ],
+  "page": 47,
+  "quote": "Ore processing requires crushing, grinding, gravity, flotation, pressure oxidation, cyanide leaching and CIP gold extraction."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 8500,
+   "unit": "t/d",
+   "quote": "nominal flow of 8,500 tonnes per calendar day or 3.1 Mt/y",
+   "page": 40,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.26,
+   "unit": "g/t",
+   "quote": "Based on an average head grade of 1.26 g/t",
+   "page": 40,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 87.5,
+   "unit": "%",
+   "quote": "a gold recovery of 87.5% was assumed for the purposes of the FS",
+   "page": 40,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 90,
+   "unit": "µm",
+   "quote": "a decision was taken to choose a P 80 of 90 µm as the grinding circuit product size",
+   "page": 193,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1350,
+   "unit": "USD/oz",
+   "quote": "A gold price of $1350/oz based on a 36 month moving average to the end of May 2012",
+   "page": 46,
+   "metal": "Au",
+   "review_note": "US dollar at par with CAD per report"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 39.0,
+   "quote": "Mining 39.0 24.6",
+   "page": 366,
+   "l1": "mining",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Concentrator and Site Infrastructure",
+   "value": 301.6,
+   "quote": "Concentrator and Site Infrastructure 301.6 1.0",
+   "page": 366,
+   "l1": "process",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Environmental and Tailings Management",
+   "value": 81.5,
+   "quote": "Environmental and Tailings Management 81.5 44.6",
+   "page": 366,
+   "l1": "tailings_water",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TOTAL",
+   "value": 422.2,
+   "quote": "TOTAL 422.2 70.2",
+   "page": 366,
+   "is_total": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining",
+   "value": 24.6,
+   "quote": "Mining 39.0 24.6",
+   "page": 366,
+   "l1": "mining",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Concentrator and Site Infrastructure",
+   "value": 1.0,
+   "quote": "Concentrator and Site Infrastructure 301.6 1.0",
+   "page": 366,
+   "l1": "process",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Environmental and Tailings Management",
+   "value": 44.6,
+   "quote": "Environmental and Tailings Management 81.5 44.6",
+   "page": 366,
+   "l1": "tailings_water",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TOTAL",
+   "value": 70.2,
+   "quote": "TOTAL 422.2 70.2",
+   "page": 366,
+   "is_total": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure and Restoration",
+   "value": 27.1,
+   "quote": "Closure and Restoration 0 27.1",
+   "page": 366,
+   "l1": "other",
+   "is_total": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 11.92,
+   "quote": "Mining 11.92 337",
+   "page": 367,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Concentrator and Infrastructure",
+   "value": 12.37,
+   "quote": "Concentrator and Infrastructure 12.37 349",
+   "page": 367,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sales, General & Administration",
+   "value": 0.59,
+   "quote": "Sales, General & Administration 0.59 17",
+   "page": 367,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Environmental and Tailings Management",
+   "value": 0.45,
+   "quote": "Environmental and Tailings Management 0.45 13",
+   "page": 367,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TOTAL",
+   "value": 25.32,
+   "quote": "TOTAL 25.32 716",
+   "page": 367,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transportation and Refining",
+   "value": 0.11,
+   "quote": "Transportation and Refining 0.11 3",
+   "page": 367,
+   "l1": "offsite",
+   "outside_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 0.95,
+   "quote": "Royalties ( varies according to gold price) 0.95 27",
+   "page": 367,
+   "l1": "royalties_taxes",
+   "outside_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Rampura Agucha",
+  "title": "Hindustan Zinc Limited SEC S-K 1300 Technical Summary Report, Rampura Agucha Mine",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2022-07-29",
+  "effective_date_quote": "effective date of this report is 29 July 2022.",
+  "primary_commodity": "Zn",
+  "by_products": [
+   "Pb",
+   "Ag"
+  ],
+  "country": "India",
+  "region": "Rajasthan",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 25
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation"
+  ],
+  "quote": "Differential floatation of lead & zinc: Streams 1, 2, 3 & 4 have individual flotation circuits.",
+  "page": 119
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 6.5,
+   "unit": "Mtpa",
+   "quote": "The CPP at RAM has a nominal capacity of 6.5Mtpa",
+   "page": 23,
+   "statistic": "design",
+   "context": {
+    "note": "concentrator nominal capacity; treats Rampura Agucha and Kayad ore"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 9.71,
+   "unit": "%",
+   "quote": "10.06\n9.71",
+   "page": 36,
+   "metal": "Zn",
+   "statistic": "single",
+   "context": {
+    "period": "FY2021 actual",
+    "note": "last column (F2021) of Table 12 production"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.83,
+   "unit": "%",
+   "quote": "1.87\n1.83",
+   "page": 36,
+   "metal": "Pb",
+   "statistic": "single",
+   "context": {
+    "period": "FY2021 actual",
+    "note": "last column (F2021) of Table 12 production"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 53.6,
+   "unit": "g/t",
+   "quote": "50.3\n53.6",
+   "page": 36,
+   "metal": "Ag",
+   "statistic": "single",
+   "context": {
+    "period": "FY2021 actual",
+    "note": "last column (F2021) of Table 12 production"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 89.3,
+   "unit": "%",
+   "quote": "87.9\n89.3",
+   "page": 36,
+   "metal": "Zn",
+   "statistic": "single",
+   "context": {
+    "period": "FY2021 actual",
+    "note": "last column (F2021) of Table 12 production",
+    "to_product": "Zn concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 57.8,
+   "unit": "%",
+   "quote": "54.9\n57.8",
+   "page": 36,
+   "metal": "Pb",
+   "statistic": "single",
+   "context": {
+    "period": "FY2021 actual",
+    "note": "last column (F2021) of Table 12 production",
+    "to_product": "Pb concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 61.1,
+   "unit": "%",
+   "quote": "60.2\n61.1",
+   "page": 36,
+   "metal": "Ag",
+   "statistic": "single",
+   "context": {
+    "period": "FY2021 actual",
+    "note": "last column (F2021) of Table 12 production"
+   }
+  }
+ ],
+ "costs": []
+}

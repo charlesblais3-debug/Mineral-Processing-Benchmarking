@@ -1,0 +1,406 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Talapoosa",
+  "title": "Preliminary Economic Assessment on the Talapoosa Project, Nevada",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2015-04-27",
+  "effective_date_quote": "Report Effective Date: April 27, 2015",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "USA",
+  "region": "Nevada",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2015,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "heap_leach",
+   "merrill_crowe"
+  ],
+  "page": 30,
+  "quote": "Heap leaching of the PEA resources in conjunction with Merrill Crowe processing of the pregnant solution was preferentially selected"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 3.8,
+   "unit": "Mst/y",
+   "quote": "Annual Production M st/y 3.8",
+   "page": 28,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.022,
+   "unit": "oz/st",
+   "quote": "Average Grade oz/st 0.022 Au 0.339 Ag",
+   "page": 28,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.339,
+   "unit": "oz/st",
+   "quote": "Average Grade oz/st 0.022 Au 0.339 Ag",
+   "page": 28,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 66,
+   "unit": "%",
+   "quote": "Average Recovery % 66 Au 52 Ag",
+   "page": 28,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 52,
+   "unit": "%",
+   "quote": "Average Recovery % 66 Au 52 Ag",
+   "page": 28,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1150,
+   "unit": "USD/oz",
+   "quote": "Gold Price $/oz 1150",
+   "page": 28,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 16,
+   "unit": "USD/oz",
+   "quote": "Silver Price $/oz 16",
+   "page": 28,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 136,
+   "unit": "MUSD",
+   "quote": "After-Tax NPV @ 5% Discount Rate M $ 136",
+   "page": 29,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 39,
+   "unit": "%",
+   "quote": "After-Tax IRR % 39",
+   "page": 29
+  },
+  {
+   "parameter": "payback_years",
+   "value": 3.1,
+   "unit": "years",
+   "quote": "After-tax Payback Period (from Start of Production) years 3.1",
+   "page": 29
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 543,
+   "unit": "USD/oz",
+   "quote": "operating cost (net of silver credits) of $543 per ounce of gold",
+   "page": 29,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "note": "operating cost only; excludes royalties, refining, NPT, capital"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 682,
+   "unit": "USD/oz",
+   "quote": "“All-in” cost (net of silver credits) of $682 per ounce of gold",
+   "page": 29,
+   "metal": "Au",
+   "statistic": "lom_average"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 2.5,
+   "quote": "Mining 2.5 0.8 3.3",
+   "page": 269,
+   "l1": "mining",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Processing",
+   "value": 29.6,
+   "quote": "Processing 29.6 0 29.6",
+   "page": 269,
+   "l1": "process",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site",
+   "value": 3.5,
+   "quote": "Site 3.5 1.5 5.0",
+   "page": 269,
+   "l1": "onsite_infra",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Reclamation (bond)",
+   "value": 2.0,
+   "quote": "Reclamation (bond) 2.0 -2.0 0",
+   "page": 269,
+   "l1": "other",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Direct Costs",
+   "value": 37.7,
+   "quote": "Direct Costs 37.7 0.3 38.0",
+   "page": 269,
+   "is_subtotal": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirect Costs",
+   "value": 7.8,
+   "quote": "Indirect Costs 7.8 0 7.8",
+   "page": 269,
+   "l1": "indirects",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 5.7,
+   "quote": "Contingency 5.7 0.4 6.1",
+   "page": 269,
+   "l1": "contingency",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Capital Costs with Contingencies",
+   "value": 51.2,
+   "quote": "Total Capital Costs with Contingencies 51.2 0.7 51.9",
+   "page": 269,
+   "is_total": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 5.74,
+   "quote": "Mining 237,802 5.74 51",
+   "page": 272,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 3.75,
+   "quote": "Processing 155,414 3.75 33",
+   "page": 272,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administrative",
+   "value": 0.85,
+   "quote": "General & Administrative 35,207 0.85 7",
+   "page": 272,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Reclamation",
+   "value": 0.27,
+   "quote": "Reclamation 11,183 0.27 2",
+   "page": 272,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 10.61,
+   "quote": "Total Operating Costs 439,607 10.61 94",
+   "page": 272,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties and Refining Charges",
+   "value": 0.31,
+   "quote": "Royalties and Refining Charges 13,037 0.31 3",
+   "page": 272,
+   "l1": "royalties_taxes",
+   "outside_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Nevada Net Proceeds Tax",
+   "value": 0.42,
+   "quote": "Nevada Net Proceeds Tax 17,455 0.42 4",
+   "page": 272,
+   "l1": "royalties_taxes",
+   "outside_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining total (per ton mined)",
+   "value": 2.32,
+   "quote": "Total 237,802 2.32 100",
+   "page": 272,
+   "l1": "mining",
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing – Primary Crushing",
+   "value": 1.49,
+   "quote": "Primary Crushing 61,768 1.49 40",
+   "page": 273,
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing – Pumps",
+   "value": 0.2,
+   "quote": "Pumps 8,360 0.20 5",
+   "page": 273,
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing – Reagents",
+   "value": 0.71,
+   "quote": "Reagents 29,603 0.71 19",
+   "page": 273,
+   "l1": "processing",
+   "l2": "reagents",
+   "part_of": "Processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing – Conveyors",
+   "value": 0.16,
+   "quote": "Conveyors 6,653 0.16 4",
+   "page": 273,
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing – Drip Lines",
+   "value": 0.05,
+   "quote": "Drip Lines 2,071 0.05 1",
+   "page": 273,
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing – Labor",
+   "value": 0.85,
+   "quote": "Labor 35,322 0.85 23",
+   "page": 273,
+   "l1": "processing",
+   "l2": "labour",
+   "part_of": "Processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing – Vehicles – Fuel and Maintenance",
+   "value": 0.03,
+   "quote": "Vehicles – Fuel and Maintenance 1,283 0.03 1",
+   "page": 273,
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing – Rehandle at Crusher",
+   "value": 0.25,
+   "quote": "Rehandle at Crusher 10,355 0.25 7",
+   "page": 273,
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  }
+ ]
+}

@@ -1,0 +1,305 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Cordero",
+  "title": "Cordero Project September 2014 Mineral Resource Update Technical Report, Chihuahua, Mexico",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2014-10-15",
+  "effective_date_quote": "This report is current as of October 15, 2014.",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Zn",
+   "Pb",
+   "Au"
+  ],
+  "country": "Mexico",
+  "region": "Chihuahua",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2011,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation"
+  ],
+  "quote": "The flotation results showed that the average recoveries of 93.56% lead and 84% silver reported into the lead/silver concentrate",
+  "page": 78
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 40000,
+   "unit": "t/d",
+   "quote": "nominal processing capacity of 40,000 mtpd",
+   "page": 125,
+   "statistic": "design",
+   "context": {
+    "note": "March 2012 PEA (M3) results summarised in this report"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.4,
+   "unit": "%",
+   "quote": "Mill Feed\n213,793\n0.40\n0.26\n0.07\n22.40",
+   "page": 126,
+   "metal": "Zn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.26,
+   "unit": "%",
+   "quote": "213,793\n0.40\n0.26",
+   "page": 126,
+   "metal": "Pb",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.07,
+   "unit": "g/t",
+   "quote": "0.26\n0.07\n22.40",
+   "page": 126,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 22.4,
+   "unit": "g/t",
+   "quote": "0.07\n22.40",
+   "page": 126,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 72,
+   "unit": "%",
+   "quote": "Zinc\n72%",
+   "page": 126,
+   "metal": "Zn",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Zn concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 84,
+   "unit": "%",
+   "quote": "Lead\n84%",
+   "page": 126,
+   "metal": "Pb",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Pb concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 74.6,
+   "unit": "%",
+   "quote": "Silver\n10.6%\n74.6%",
+   "page": 126,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Pb concentrate",
+    "note": "10.6% to Zn concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 20,
+   "unit": "%",
+   "quote": "Gold\n20%\n20%",
+   "page": 126,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Pb concentrate",
+    "note": "20% to Zn concentrate and 20% to Pb concentrate"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 25.15,
+   "unit": "USD/oz",
+   "quote": "Silver\n$25.15/oz.",
+   "page": 129,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 0.91,
+   "unit": "USD/lb",
+   "quote": "Zinc\n$0.91/lb.",
+   "page": 129,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 0.96,
+   "unit": "USD/lb",
+   "quote": "Lead\n$0.96/lb.",
+   "page": 129,
+   "metal": "Pb"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1384.77,
+   "unit": "USD/oz",
+   "quote": "Gold\n$1,384.77/oz.",
+   "page": 129,
+   "metal": "Au"
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 14.8,
+   "unit": "%",
+   "quote": "IRR % after taxes\n14.80%",
+   "page": 130
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Processing plant, tailings storage facility and infrastructure",
+   "value": 500,
+   "quote": "a capital expenditure of approximately $500 million will be required to construct the processing plant, tailings storage facility, and infrastructure",
+   "page": 125,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "review_note": "Approximate (M3, Q4 2011 US$); excludes mine capital, so not a full project total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Life of mine sustaining capital",
+   "value": 65.8,
+   "quote": "The total life of mine sustaining capital is estimated to be $65.8 million.",
+   "page": 129,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 594211,
+   "quote": "Mining\n$\n594,211\n$\n2.78",
+   "page": 129,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Plant",
+   "value": 1282758,
+   "quote": "Process Plant\n$\n1,282,758\n$\n6.00",
+   "page": 129,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General Administration",
+   "value": 160345,
+   "quote": "General Administration\n$\n160,345\n$\n0.75",
+   "page": 129,
+   "l1": "ga",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Treatment & Refining Charges",
+   "value": 873360,
+   "quote": "Treatment & Refining Charges\n$\n873,360\n$\n4.09",
+   "page": 129,
+   "l1": "offsite",
+   "l2": "tc_rc",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 2910674,
+   "quote": "Total Operating Cost\n$\n2,910,674\n$\n13.61",
+   "page": 129,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 2.78,
+   "quote": "Mining\n$\n594,211\n$\n2.78",
+   "page": 129,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Plant",
+   "value": 6.0,
+   "quote": "Process Plant\n$\n1,282,758\n$\n6.00",
+   "page": 129,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General Administration",
+   "value": 0.75,
+   "quote": "General Administration\n$\n160,345\n$\n0.75",
+   "page": 129,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Treatment & Refining Charges",
+   "value": 4.09,
+   "quote": "Treatment & Refining Charges\n$\n873,360\n$\n4.09",
+   "page": 129,
+   "l1": "offsite",
+   "l2": "tc_rc",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 13.61,
+   "quote": "Total Operating Cost\n$\n2,910,674\n$\n13.61",
+   "page": 129,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Reclamation & Closure",
+   "value": 37,
+   "quote": "Reclamation & Closure was estimated at approximately $37 million.",
+   "page": 129,
+   "multiplier": "M",
+   "basis_unit": "total"
+  }
+ ]
+}
