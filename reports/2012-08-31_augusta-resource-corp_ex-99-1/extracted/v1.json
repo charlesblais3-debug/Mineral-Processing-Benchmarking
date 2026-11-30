@@ -1,0 +1,491 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Rosemont",
+  "title": "Rosemont Copper Project Form 43-101F1 Technical Report (Updated Feasibility Study)",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2012-07-24",
+  "effective_date_quote": "The effective date of the report is the issue date of the press release, which was July 24, 2012.",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Mo",
+   "Ag",
+   "Au"
+  ],
+  "country": "USA",
+  "region": "Arizona",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2012,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "flotation"
+  ],
+  "quote": "employ a conventional SAG mill/flotation circuit processing 75,000 short tons",
+  "page": 17
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 75000,
+   "unit": "st/d",
+   "quote": "employ a conventional SAG mill/flotation circuit processing 75,000 short tons",
+   "page": 17,
+   "statistic": "design",
+   "context": {
+    "note": "short tons; initial rate, increasing to 90,000 tpd in year 12"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 105,
+   "unit": "µm",
+   "quote": "crushing and grinding the ore to 80% passing 105 micron size distribution",
+   "page": 23,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3.5,
+   "unit": "USD/lb",
+   "quote": "$3.50 / pound",
+   "page": 25,
+   "metal": "Cu",
+   "context": {
+    "note": "60/40 weighted average base case"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 14.19,
+   "unit": "USD/lb",
+   "quote": "$14.19 / pound",
+   "page": 25,
+   "metal": "Mo",
+   "context": {
+    "note": "60/40 weighted average base case"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3.9,
+   "unit": "USD/oz",
+   "quote": "$3.90 / ounce",
+   "page": 25,
+   "metal": "Ag",
+   "context": {
+    "note": "base case; Silver Wheaton agreement"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 2507.6,
+   "unit": "MUSD",
+   "quote": "$2,507.6",
+   "page": 26,
+   "context": {
+    "discount_rate_pct": 8,
+    "note": "Base case (60/40 prices)"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 37.9,
+   "unit": "%",
+   "quote": "37.9%",
+   "page": 26
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.3,
+   "unit": "years",
+   "quote": "2.3",
+   "page": 26
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site General",
+   "value": 20901243,
+   "quote": "Site General\n$20,901,243",
+   "page": 243,
+   "l1": "onsite_infra",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Modifications to Highway 83",
+   "value": 2051500,
+   "quote": "Modifications to Highway 83\n$2,051,500",
+   "page": 243,
+   "l1": "offsite_infra",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine",
+   "value": 252475842,
+   "quote": "Mine\n$252,475,842",
+   "page": 243,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine Waste Rock Stockpile",
+   "value": 2845058,
+   "quote": "Mine Waste Rock Stockpile\n$2,845,058",
+   "page": 243,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Primary Crushing",
+   "value": 27233116,
+   "quote": "Primary Crushing\n$27,233,116",
+   "page": 243,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Overland Conveyor & Crushed Ore Storage",
+   "value": 19504880,
+   "quote": "Overland Conveyor & Crushed Ore Storage\n$19,504,880",
+   "page": 243,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "SAG Feed Conveyors",
+   "value": 14354630,
+   "quote": "SAG Feed Conveyors\n$14,354,630",
+   "page": 243,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Grinding & Classification",
+   "value": 143324365,
+   "quote": "Grinding & Classification\n$143,324,365",
+   "page": 243,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Copper Flotation & Regrind",
+   "value": 38335262,
+   "quote": "Copper Flotation & Regrind\n$38,335,262",
+   "page": 243,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Molybdenum Flotation & Regrind",
+   "value": 5955877,
+   "quote": "Molybdenum Flotation & Regrind\n$5,955,877",
+   "page": 243,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Copper Concentrate Thickening and Filtration",
+   "value": 18854379,
+   "quote": "Copper Concentrate Thickening and Filtration\n$18,854,379",
+   "page": 243,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Molybdenum Concentrate Thickeneing & Filtration",
+   "value": 2129194,
+   "quote": "Molybdenum Concentrate Thickeneing & Filtration\n$2,129,194",
+   "page": 243,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings Dewatering & Stockpile",
+   "value": 175346385,
+   "quote": "Tailings Dewatering & Stockpile\n$175,346,385",
+   "page": 243,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Fresh Water System",
+   "value": 43013672,
+   "quote": "Fresh Water System\n$43,013,672",
+   "page": 243,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Water System",
+   "value": 11582261,
+   "quote": "Process Water System\n$11,582,261",
+   "page": 243,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Fire Water System",
+   "value": 2501752,
+   "quote": "Fire Water System\n$2,501,752",
+   "page": 243,
+   "l1": "onsite_infra",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Main Substation & Power Distribution",
+   "value": 12667938,
+   "quote": "Main Substation & Power Distribution\n$12,667,938",
+   "page": 243,
+   "l1": "onsite_infra",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Power Transmission Lines",
+   "value": 32706094,
+   "quote": "Power Transmission Lines\n$32,706,094",
+   "page": 243,
+   "l1": "offsite_infra",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Reagents",
+   "value": 7829199,
+   "quote": "Reagents\n$7,829,199",
+   "page": 243,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Ancillary Facilities",
+   "value": 37015115,
+   "quote": "Ancillary Facilities\n$37,015,115",
+   "page": 243,
+   "l1": "onsite_infra",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Sub - Total Direct Cost",
+   "value": 870627762,
+   "quote": "$870,627,762",
+   "page": 243,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirect Field Cost (Mobilization)",
+   "value": 3065779,
+   "quote": "$3,065,779",
+   "page": 243,
+   "l1": "indirects",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Arizona Transaction Privilege Tax",
+   "value": 12056808,
+   "quote": "$12,056,808",
+   "page": 243,
+   "l1": "indirects",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM",
+   "value": 83305157,
+   "quote": "$83,305,157",
+   "page": 243,
+   "l1": "indirects",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Contracted Cost",
+   "value": 969055506,
+   "quote": "$969,055,506",
+   "page": 243,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Commissioning & Capital Spare Parts",
+   "value": 20352288,
+   "quote": "$20,352,288",
+   "page": 243,
+   "l1": "indirects",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 51526777,
+   "quote": "$51,526,777",
+   "page": 243,
+   "l1": "contingency",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Power Line Gross-up Tax (TEP)",
+   "value": 19480369,
+   "quote": "$19,480,369",
+   "page": 243,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Evaluated Project Cost",
+   "value": 1060414940,
+   "quote": "$1,060,414,940",
+   "page": 243,
+   "is_total": true,
+   "review_note": "Excludes Owner's cost per section 1.11.2",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Subtotal Mining",
+   "value": 2226007788,
+   "quote": "$2,226,007,788",
+   "page": 246,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "total",
+   "is_subtotal": false
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Mill Operations",
+   "value": 2822545570,
+   "quote": "$2,822,545,570",
+   "page": 246,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Supporting Facilities",
+   "value": 276708841,
+   "quote": "$276,708,841",
+   "page": 246,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 5325262199,
+   "quote": "$5,325,262,199",
+   "page": 246,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (per ton ore processed)",
+   "value": 3.37,
+   "quote": "$3.37",
+   "page": 246,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mill Operations",
+   "value": 4.27,
+   "quote": "$4.27",
+   "page": 246,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Supporting Facilities",
+   "value": 0.42,
+   "quote": "$0.42",
+   "page": 246,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 8.05,
+   "quote": "$8.05 per ton of ore treated",
+   "page": 246,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  }
+ ]
+}

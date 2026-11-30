@@ -1,0 +1,317 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Fekola",
+  "title": "NI 43-101 Technical Report Feasibility Study on the Fekola Gold Project in Mali",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2015-06-30",
+  "effective_date_quote": "June 30, 2015",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Mali",
+  "region": "Kayes",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2015,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "cip",
+   "elution_ew",
+   "cyanide_detox"
+  ],
+  "page": 33,
+  "quote": "SABC grinding circuit."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 4,
+   "unit": "Mtpa",
+   "quote": "Plant Throughput tpa 4,000,000",
+   "page": 36,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.35,
+   "unit": "g/t",
+   "quote": "Average Gold Grade Processed (g/t) 2.35",
+   "page": 425,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 92.8,
+   "unit": "%",
+   "quote": "Average Recovery - Gold (%) (Weighted Average) 92.8",
+   "page": 425,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 75,
+   "unit": "µm",
+   "quote": "Grind Size µm 75",
+   "page": 36,
+   "statistic": "design"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 20.3,
+   "unit": "kWh/t",
+   "quote": "Bond Ball Mill Work Index (BWi) kWh/t 20.3",
+   "page": 36,
+   "statistic": "design",
+   "context": {
+    "test": "Bond ball mill"
+   }
+  },
+  {
+   "parameter": "axb",
+   "value": 28.1,
+   "unit": "",
+   "quote": "SMC Axb 28.1",
+   "page": 36,
+   "statistic": "design",
+   "context": {
+    "test": "SMC"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1300,
+   "unit": "USD/oz",
+   "quote": "Gold Price (US$/oz) 1,300",
+   "page": 425,
+   "metal": "Au"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction Indirects",
+   "value": 84200,
+   "quote": "Construction Indirects 84,200",
+   "page": 406,
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Treatment Plant Costs",
+   "value": 102195400,
+   "quote": "Treatment Plant Costs 102,195,400",
+   "page": 406,
+   "l1": "process"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Reagents and Plant Service",
+   "value": 23326600,
+   "quote": "Reagents and Plant Service 23,326,600",
+   "page": 406,
+   "l1": "process"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure",
+   "value": 81954800,
+   "quote": "Infrastructure 81,954,800",
+   "page": 406,
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 40467300,
+   "quote": "Mining 40,467,300",
+   "page": 406,
+   "l1": "mining"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Engineering",
+   "value": 13206300,
+   "quote": "Engineering 13,206,300",
+   "page": 406,
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners Project Costs",
+   "value": 80865100,
+   "quote": "Owners Project Costs 80,865,100",
+   "page": 406,
+   "l1": "owners"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners Operation Costs (Working Capital)",
+   "value": 6963300,
+   "quote": "Owners Operation Costs (Working Capital) 6,963,300",
+   "page": 406,
+   "l1": "owners"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal",
+   "value": 349063000,
+   "quote": "Subtotal 349,063,000",
+   "page": 406,
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 45937000,
+   "quote": "Contingency 45,937,000",
+   "page": 406,
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Grand Total",
+   "value": 395000000,
+   "quote": "Grand Total 395,000,000",
+   "page": 406,
+   "is_total": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Lease Payments",
+   "value": 75400000,
+   "quote": "Lease Payments 75,400,000",
+   "page": 46,
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Infrastructure (TSF)",
+   "value": 51000000,
+   "quote": "Infrastructure 51,000,000",
+   "page": 46,
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining",
+   "value": 32900000,
+   "quote": "Mining 32,900,000",
+   "page": 46,
+   "l1": "mining"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Closure and Rehabilitation",
+   "value": 20400000,
+   "quote": "Closure and Rehabilitation 20,400,000",
+   "page": 46,
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Deferred Capital Total",
+   "value": 179700000,
+   "quote": "Total 179,700,000",
+   "page": 46,
+   "is_total": true,
+   "review_note": "Deferred capital incl. lease payments and closure/rehabilitation"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Labour",
+   "value": 0.83,
+   "quote": "Processing Labour 3,337,124 0.83",
+   "page": 402,
+   "l1": "processing",
+   "l2": "labour",
+   "part_of": "Subtotal - Processing & Maintenance",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Power",
+   "value": 9.2,
+   "quote": "Power 36,807,925 9.20",
+   "page": 402,
+   "l1": "processing",
+   "l2": "power",
+   "part_of": "Subtotal - Processing & Maintenance",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Consumables",
+   "value": 7.27,
+   "quote": "Consumables 29,097,026 7.27",
+   "page": 402,
+   "l1": "processing",
+   "l2": "media_liners",
+   "part_of": "Subtotal - Processing & Maintenance",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Maintenance Materials",
+   "value": 0.98,
+   "quote": "Maintenance Materials 3,933,073 0.98",
+   "page": 402,
+   "l1": "processing",
+   "l2": "maintenance",
+   "part_of": "Subtotal - Processing & Maintenance",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Subtotal - Processing & Maintenance",
+   "value": 18.29,
+   "quote": "Subtotal - Processing & Maintenance 73,184,522 18.29",
+   "page": 402,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administration",
+   "value": 3.72,
+   "quote": "General & Administration 14,893,612 3.72",
+   "page": 402,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 22.01,
+   "quote": "Total 88,078,134 22.01",
+   "page": 402,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining total (per t rock)",
+   "value": 2.99,
+   "quote": "Total 803,584,000 2.99",
+   "page": 401,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "is_total": true
+  }
+ ]
+}

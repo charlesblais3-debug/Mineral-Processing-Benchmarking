@@ -1,0 +1,105 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Mesquite",
+  "title": "Technical Report on the Mesquite Mine, Imperial County, California, USA",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2014-02-28",
+  "effective_date_quote": "Technical Report NI 43-101 – February 28, 2014",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "USA",
+  "region": "California",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2014,
+  "effective_date_page": 6
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "heap_leach"
+  ],
+  "page": 227,
+  "quote": "ROM ore, with lime added for pH control, is trucked to the heap leach pad."
+ },
+ "facts": [
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.018,
+   "unit": "oz/ton",
+   "quote": "The total life-of-mine tonnage will be approximately 128 million tons at an average grade of 0.018 opt gold",
+   "page": 38,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1300,
+   "unit": "USD/oz",
+   "quote": "Mineral Reserves are estimated using an average long-term gold price of US$1,300 per ounce",
+   "page": 38,
+   "metal": "Au"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total sustaining capital (LOM)",
+   "value": 130.7,
+   "quote": "Capital costs total $130.7 million over the life of mine",
+   "page": 254,
+   "multiplier": "M",
+   "is_total": true,
+   "review_note": "Includes closure cost line and equipment replacement/leach pad expansion; line items given only by year"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (per ton mined)",
+   "value": 1.43,
+   "quote": "Mining 1.22 1.49 1.49 1.41 1.43",
+   "page": 257,
+   "basis_unit": "per_t_mined",
+   "l1": "mining",
+   "is_total": true,
+   "multiplier": "",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Heap Leach processing",
+   "value": 1.65,
+   "quote": "Heap Leach 1.67 1.70 1.36 1.28 1.65",
+   "page": 257,
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "multiplier": "",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 0.88,
+   "quote": "G&A 0.73 0.72 0.86 0.68 0.88",
+   "page": 257,
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "multiplier": "",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total operating cost per ton processed",
+   "value": 6.3,
+   "quote": "The total operating cost for the Mesquite Mine is $6.30 per ton processed",
+   "page": 254,
+   "basis_unit": "per_t_milled",
+   "is_total": true,
+   "partial_breakdown": true,
+   "multiplier": "",
+   "per_short_ton": true,
+   "review_note": "Mining cost per ton of ore processed not stated separately"
+  }
+ ]
+}

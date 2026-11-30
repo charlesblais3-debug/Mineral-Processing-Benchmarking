@@ -1,0 +1,78 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Jinfeng",
+  "title": "Technical Report for the Jinfeng Gold Mine, China",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2011-03-15",
+  "effective_date_quote": "Effective Date: March 15, 2011",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "China",
+  "region": "Guizhou",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2011,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "sag_mill",
+   "ball_mill",
+   "flotation",
+   "conc_thickener",
+   "biox",
+   "cil",
+   "elution_ew"
+  ],
+  "page": 22,
+  "quote": "Blended ore is then put through a primary jaw crusher and forms a mill stockpile ahead of further crushing and grinding. The mill stockpiled material then is fed into a SAG mill leading into the primary and secondary ball mill units. The ore then proceeds though a flotation circuit where, after thickening, the concentrate is transferred to two bio-oxidation tanks using the patented BIOX ® process."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.5,
+   "unit": "Mtpa",
+   "quote": "The Jinfeng ore is processed in a 1.5 Mt/a process plant",
+   "page": 22,
+   "statistic": "design"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "opex",
+   "raw_label": "OP Mining Costs",
+   "value": 3.5,
+   "quote": "OP Mining Costs $/t ore mined 3.50",
+   "page": 108,
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "l1": "mining",
+   "review_note": "stated per tonne of ore mined"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "UG Mining Costs",
+   "value": 40.6,
+   "quote": "UG Mining Costs $/t ore mined 40.60",
+   "page": 108,
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "l1": "mining",
+   "review_note": "stated per tonne of ore mined; underground"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Costs",
+   "value": 25.1,
+   "quote": "Processing Costs $/t milled 25.10",
+   "page": 108,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing"
+  }
+ ]
+}

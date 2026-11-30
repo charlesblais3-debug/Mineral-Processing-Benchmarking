@@ -1,0 +1,279 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Cuajone",
+  "title": "S-K 1300 Technical Report Summary on the Cuajone Operations, Moquegua Department, Peru",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2024-12-31",
+  "effective_date_quote": "Report Date:  December 31, 2024",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Mo"
+  ],
+  "country": "Peru",
+  "region": "Moquegua",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ball_mill",
+   "flotation"
+  ],
+  "quote": "ball mills operate in closed circuit with a cluster of hydrocyclones per mill.  Oversized underflow material returns to the ball mills for further grinding, and the finer overflow material is sent to the flotation circuit.",
+  "page": 169
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 90000,
+   "unit": "t/d",
+   "quote": "nominal processing rate of 90 kt/d of sulfide material at the concentrator facility",
+   "page": 22,
+   "statistic": "design",
+   "context": {
+    "note": "sulfide concentrator; plus 3.2 kt/d oxide at leach facility"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 240,
+   "unit": "µm",
+   "quote": "Flotation feed is 80% passing 240 μm",
+   "page": 169,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 85.0,
+   "unit": "%",
+   "quote": "average LOM recoveries of 85.0% for copper by concentration",
+   "page": 21,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 62.7,
+   "unit": "%",
+   "quote": "62.7% for molybdenum by concentration",
+   "page": 21,
+   "metal": "Mo",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3.3,
+   "unit": "USD/lb",
+   "quote": "copper price of $3.30/lb",
+   "page": 21,
+   "metal": "Cu",
+   "context": {
+    "note": "mineral reserve price"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 10.0,
+   "unit": "USD/lb",
+   "quote": "molybdenum price of $10.00/lb",
+   "page": 21,
+   "metal": "Mo",
+   "context": {
+    "note": "mineral reserve price"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1790.2,
+   "unit": "MUSD",
+   "quote": "NPV @ 10%\n$M\n1,790.2",
+   "page": 227,
+   "context": {
+    "discount_rate_pct": 10
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining equipment",
+   "value": 2457.4,
+   "quote": "Mining equipment\n2,457.4",
+   "page": 215,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Water and fuel tanks, and fuel station relocation",
+   "value": 18.0,
+   "quote": "Water and fuel tanks, and fuel station relocation\n18.0",
+   "page": 215,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Leach pad expansion",
+   "value": 62.1,
+   "quote": "Leach pad expansion\n62.1",
+   "page": 215,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Existing tailings storage facility (Quebrada Honda) raise",
+   "value": 73.2,
+   "quote": "Existing tailings storage facility (Quebrada Honda) raise\n73.2",
+   "page": 215,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Filtered tailings plant, inc. land acquisition",
+   "value": 671.2,
+   "quote": "Filtered tailings plant, inc. land acquisition\n671.2",
+   "page": 215,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Primary crusher relocation",
+   "value": 68.8,
+   "quote": "Primary crusher relocation\n68.8",
+   "page": 215,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process facilities sustaining and maintenance",
+   "value": 1426.1,
+   "quote": "Process facilities sustaining and maintenance\n1,426.1",
+   "page": 215,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Other general sustaining and maintenance",
+   "value": 342.8,
+   "quote": "Other general sustaining and maintenance\n342.8",
+   "page": 215,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Subtotal Direct + Indirect cost",
+   "value": 5119.7,
+   "quote": "Subtotal Direct + Indirect cost\n5,119.7",
+   "page": 215,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency",
+   "value": 138.6,
+   "quote": "Contingency\n138.6",
+   "page": 215,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total",
+   "value": 5258.3,
+   "quote": "Total\n5,258.3",
+   "page": 215,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure cost (inc. IGV)",
+   "value": 438.5,
+   "quote": "Closure cost (inc. IGV)\n$M\n438.5",
+   "page": 227,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 9561.8,
+   "quote": "2.53\n9,561.8",
+   "page": 220,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "includes ore rehandling; G&A included in mining and process"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process",
+   "value": 16031.9,
+   "quote": "10.56\n16,031.9",
+   "page": 220,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "sulfide and oxide processing; G&A included"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 25593.7,
+   "quote": "Total\n25,593.7",
+   "page": 220,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 2.53,
+   "quote": "$/t mined1\n2.53",
+   "page": 220,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_mined"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process",
+   "value": 10.56,
+   "quote": "$/t processed2\n10.56",
+   "page": 220,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

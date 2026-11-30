@@ -1,0 +1,392 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "777 Mine",
+  "title": "777 Mine NI 43-101 Technical Report, Flin Flon, Manitoba",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2012-10-15",
+  "effective_date_quote": "Effective Date: October 15, 2012",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Zn",
+   "Au",
+   "Ag"
+  ],
+  "country": "Canada",
+  "region": "Manitoba",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "CAD",
+  "cost_base_year": 2012,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "rod_mill",
+   "ball_mill",
+   "flotation",
+   "conc_filter"
+  ],
+  "quote": "Flin Flon Concentrator using a rod/ball mill and froth flotation circuit, producing zinc and copper concentrates",
+  "page": 19
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 4300,
+   "unit": "t/d",
+   "quote": "The 777 Mine and 777 North expansion is designed to produce approximately 4,300 tonnes per day of ore.",
+   "page": 34,
+   "statistic": "design",
+   "context": {
+    "note": "777 Mine (~4,000 t/d) plus 777 North expansion (330 t/d); milled at Flin Flon Concentrator"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 72.5,
+   "unit": "%",
+   "quote": "Gold\n72.5\n57.0",
+   "page": 119,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "area": "777 Mine"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 64.0,
+   "unit": "%",
+   "quote": "Silver\n64.0\n45.0",
+   "page": 119,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "area": "777 Mine"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 93.0,
+   "unit": "%",
+   "quote": "Copper\n93.0\n85.0",
+   "page": 119,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "area": "777 Mine",
+    "to_product": "Cu concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 85.2,
+   "unit": "%",
+   "quote": "Zinc\n85.2\n85.0",
+   "page": 119,
+   "metal": "Zn",
+   "statistic": "lom_average",
+   "context": {
+    "area": "777 Mine",
+    "to_product": "Zn concentrate"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2.75,
+   "unit": "USD/lb",
+   "quote": "$2.75/lb for copper",
+   "page": 161,
+   "metal": "Cu",
+   "context": {
+    "note": "reserve NSR price"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.0,
+   "unit": "USD/lb",
+   "quote": "$1.00/lb for zinc (includes premium)",
+   "page": 160,
+   "metal": "Zn",
+   "context": {
+    "note": "reserve NSR price"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1100,
+   "unit": "USD/oz",
+   "quote": "$1,100/oz for gold",
+   "page": 161,
+   "metal": "Au",
+   "context": {
+    "note": "reserve NSR price"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 22.0,
+   "unit": "USD/oz",
+   "quote": "$22.00/oz for silver",
+   "page": 161,
+   "metal": "Ag",
+   "context": {
+    "note": "reserve NSR price"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 1.05,
+   "unit": "CAD/USD",
+   "quote": "currency exchange rate of 1.05 C$/US$",
+   "page": 161,
+   "context": {
+    "pair": "CAD per USD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Surface Construction and Equipment Repairs",
+   "value": 16320,
+   "quote": "Surface Construction and Equipment Repairs\n16,320",
+   "page": 215,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "C$000s, LOM, 777 Mine + 777 North"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Installations",
+   "value": 5755,
+   "quote": "Underground Installations\n5,755",
+   "page": 215,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "C$000s, LOM, 777 Mine + 777 North"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Replacement Mine Equipment",
+   "value": 32202,
+   "quote": "Replacement Mine Equipment\n32,202",
+   "page": 215,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "C$000s, LOM, 777 Mine + 777 North"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Equipment",
+   "value": 2890,
+   "quote": "Mine Equipment\n2,890",
+   "page": 215,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "C$000s, LOM, 777 Mine + 777 North"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Development",
+   "value": 71905,
+   "quote": "Underground Development\n71,905",
+   "page": 215,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "C$000s, LOM, 777 Mine + 777 North"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "General Mine Expense",
+   "value": 33047,
+   "quote": "General Mine Expense\n33,047",
+   "page": 215,
+   "l1": "other",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "C$000s, LOM, 777 Mine + 777 North"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Sustaining Capital",
+   "value": 162120,
+   "quote": "Total Sustaining Capital\n162,120",
+   "page": 215,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "C$000s, LOM, 777 Mine + 777 North"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Ore Extraction and Removal",
+   "value": 231702,
+   "quote": "Ore Extraction and Removal\n231,702\n18.71",
+   "page": 216,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Development",
+   "value": 98282,
+   "quote": "Operating Development\n98,282\n7.94",
+   "page": 216,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General Mine Expense",
+   "value": 165263,
+   "quote": "General Mine Expense\n165,263\n13.34",
+   "page": 216,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Concentrating",
+   "value": 165709,
+   "quote": "Concentrating\n165,709\n13.38",
+   "page": 216,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Mine/Mill Operating Cost",
+   "value": 660957,
+   "quote": "660,957\n53.37",
+   "page": 216,
+   "is_subtotal": true,
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing & Refining",
+   "value": 355767,
+   "quote": "Processing & Refining\n355,767\n28.73",
+   "page": 216,
+   "l1": "offsite",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G & A",
+   "value": 413360,
+   "quote": "G & A\n413,360\n33.38",
+   "page": 216,
+   "l1": "ga",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 1430083,
+   "quote": "Total Operating Cost\n1,430,083\n115.47",
+   "page": 216,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Ore Extraction and Removal",
+   "value": 18.71,
+   "quote": "Ore Extraction and Removal\n231,702\n18.71",
+   "page": 216,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Development",
+   "value": 7.94,
+   "quote": "Operating Development\n98,282\n7.94",
+   "page": 216,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General Mine Expense",
+   "value": 13.34,
+   "quote": "General Mine Expense\n165,263\n13.34",
+   "page": 216,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Concentrating",
+   "value": 13.38,
+   "quote": "Concentrating\n165,709\n13.38",
+   "page": 216,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Mine/Mill Operating Cost",
+   "value": 53.37,
+   "quote": "660,957\n53.37",
+   "page": 216,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing & Refining",
+   "value": 28.73,
+   "quote": "Processing & Refining\n355,767\n28.73",
+   "page": 216,
+   "l1": "offsite",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G & A",
+   "value": 33.38,
+   "quote": "G & A\n413,360\n33.38",
+   "page": 216,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 115.47,
+   "quote": "Total Operating Cost\n1,430,083\n115.47",
+   "page": 216,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

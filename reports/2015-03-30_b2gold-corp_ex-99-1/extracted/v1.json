@@ -1,0 +1,153 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "La Libertad",
+  "title": "NI 43-101 Technical Report La Libertad Mine, La Libertad Region, Nicaragua",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2014-12-31",
+  "effective_date_quote": "Effective Date: December 31, 2014",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Nicaragua",
+  "region": "Chontales",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2014,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "sag_mill",
+   "ball_mill",
+   "tank_leach",
+   "cip",
+   "adr"
+  ],
+  "quote": "crushed in a primary jaw crusher and combined with the fines and conveyed to the stockpile. The coarse ore is sent to the grinding circuit consisting of a SAG mill and two ball mills. The SAG discharge and the ball mill discharge have a common sump. The material from the sump is pumped to cyclones and the cyclone underflow goes to the ball mills. The cyclone overflow goes to the thickener. The thickener underflow is pumped to the leach tanks. The ground ore is leached in eleven tanks with oxygen and cyanide added to tank \"0\" and tank No. 3. Lead nitrate is also added to leach feed. The leached slurry is processed through a 6-stage CIP circuit where gold and silver soluble values are recovered from solution. The carbon from the first CIP tank is periodically removed and loaded into a special truck and delivered to the ADR plant",
+  "page": 132
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 6000,
+   "unit": "t/d",
+   "quote": "The La Libertad mill was expanded in 2013 to process about 6000 mtpd.",
+   "page": 132,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 94,
+   "unit": "%",
+   "quote": "With sustained gold recovery at 94% the recovery circuit is",
+   "page": 132,
+   "metal": "Au",
+   "statistic": "operating"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1300,
+   "unit": "USD/oz",
+   "quote": "Gold Price $1,300 / oz",
+   "page": 123,
+   "metal": "Au",
+   "context": {
+    "use": "pit design"
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 572,
+   "unit": "USD/oz",
+   "quote": "The total cash operating cost per ounce of gold for 2014 was $572.",
+   "page": 133,
+   "metal": "Au",
+   "statistic": "2014 actual"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Mining Capital",
+   "value": 18124504,
+   "quote": "Total Mining Capital $18,124,504",
+   "page": 140,
+   "l1": "mining",
+   "is_subtotal": true,
+   "review_note": "Table 20-1 includes some non-sustaining items (property purchase); report gives no grand total",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Processing Capital",
+   "value": 29011703,
+   "quote": "Total Processing Capital $29,011,703",
+   "page": 140,
+   "l1": "process",
+   "l2": "general",
+   "is_subtotal": true,
+   "review_note": "Includes TSF 4th stage; report gives no grand total",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Site General",
+   "value": 2000000,
+   "quote": "Total Site General $2,000,000",
+   "page": 140,
+   "l1": "onsite_infra",
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (mill operating cost)",
+   "value": 13.33,
+   "quote": "The processing cost for 2014 was $13.33/ton of ore.",
+   "page": 133,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process maintenance",
+   "value": 2.75,
+   "quote": "The maintenance cost was $2.75/ton of ore.",
+   "page": 133,
+   "l1": "processing",
+   "l2": "maintenance",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Plant G&A",
+   "value": 4.56,
+   "quote": "G & A for the plant was $4.56/ton of ore.",
+   "page": 133,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (total cost per tonne rock)",
+   "value": 2.6,
+   "quote": "TOTAL $0.08 $0.21 $2.08 $0.23 $2.60",
+   "page": 141,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_mined"
+  }
+ ]
+}

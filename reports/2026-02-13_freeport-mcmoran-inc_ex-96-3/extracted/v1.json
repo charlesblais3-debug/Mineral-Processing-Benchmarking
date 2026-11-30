@@ -1,0 +1,223 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Morenci",
+  "title": "Technical Report Summary of Mineral Reserves and Mineral Resources for Morenci Mine, Arizona, U.S.",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2025-12-31",
+  "effective_date_quote": "The effective date of this TRS is December 31, 2025.",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Mo"
+  ],
+  "country": "USA",
+  "region": "Arizona",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2025,
+  "effective_date_page": 12
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "secondary_crush",
+   "tertiary_crush",
+   "ball_mill",
+   "flotation",
+   "regrind"
+  ],
+  "quote": "Product from these secondary cone crushers is advanced to a tertiary hydraulic roll crusher (HRC)",
+  "page": 54
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 140000,
+   "unit": "st/d",
+   "quote": "targeted annual average mill production rate of 140,000 tons of ore per day from 2026 to 2044",
+   "page": 50,
+   "statistic": "design",
+   "context": {
+    "note": "short tons; mill (Morenci + Metcalf concentrators)"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3.25,
+   "unit": "USD/lb",
+   "quote": "Copper ($ per pound)\n$ 3.25",
+   "page": 65,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 14,
+   "unit": "USD/lb",
+   "quote": "Molybdenum ($ per pound)\n$ 14",
+   "page": 65,
+   "metal": "Mo"
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 2.7,
+   "unit": "USD/lb",
+   "quote": "Unit net cash cost ($ per pound of copper)\n$2.70",
+   "page": 63,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "net of by-product credits"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1100,
+   "unit": "MUSD",
+   "quote": "Net present value @ 8% ($ billions)\n$ 1.1",
+   "page": 65,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine",
+   "value": 1.4,
+   "quote": "Mine\n$1.4",
+   "page": 63,
+   "l1": "mining",
+   "multiplier": "B",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Leach and SX/EW",
+   "value": 1.4,
+   "quote": "Leach and SX/EW\n1.4",
+   "page": 63,
+   "l1": "process",
+   "l2": "recovery",
+   "multiplier": "B",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Concentrator",
+   "value": 1.4,
+   "quote": "Concentrator\n1.4",
+   "page": 63,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "B",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Supporting Infrastructure and Environmental",
+   "value": 0.1,
+   "quote": "Supporting Infrastructure and Environmental\n0.1",
+   "page": 63,
+   "l1": "onsite_infra",
+   "multiplier": "B",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Capital Expenditures",
+   "value": 4.3,
+   "quote": "Total Capital Expenditures\n$4.3",
+   "page": 63,
+   "is_total": true,
+   "multiplier": "B",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 15.0,
+   "quote": "Mine\n$15.0",
+   "page": 63,
+   "l1": "mining",
+   "multiplier": "B",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Leach and SX/EW",
+   "value": 4.7,
+   "quote": "Leach and SX/EW\n4.7",
+   "page": 63,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "B",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Concentrator",
+   "value": 8.3,
+   "quote": "Concentrator\n8.3",
+   "page": 63,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "B",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Balance",
+   "value": 5.5,
+   "quote": "Balance\n5.5",
+   "page": 63,
+   "l1": "other",
+   "multiplier": "B",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total site cash operating costs",
+   "value": 33.5,
+   "quote": "Total site cash operating costs\n33.5",
+   "page": 63,
+   "is_total": true,
+   "multiplier": "B",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Freight",
+   "value": 0.6,
+   "quote": "Freight\n0.6",
+   "page": 63,
+   "outside_total": true,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "B",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Treatment charges",
+   "value": 0.5,
+   "quote": "Treatment charges\n0.5",
+   "page": 63,
+   "outside_total": true,
+   "l1": "offsite",
+   "l2": "tc_rc",
+   "multiplier": "B",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure (LOM)",
+   "value": 1.5,
+   "quote": "The total closure cost estimate in the LOM plan is approximately $1.5 billion",
+   "page": 61,
+   "multiplier": "B",
+   "basis_unit": "total"
+  }
+ ]
+}

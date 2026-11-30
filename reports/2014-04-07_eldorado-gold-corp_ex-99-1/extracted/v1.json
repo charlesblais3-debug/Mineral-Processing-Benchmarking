@@ -1,0 +1,441 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Certej",
+  "title": "Technical Report for the Certej Project, Romania",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2014-02-01",
+  "effective_date_quote": "Effective Date: February 2014",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Romania",
+  "region": "Hunedoara",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2014,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "sag_mill",
+   "ball_mill",
+   "flotation",
+   "regrind",
+   "conc_thickener",
+   "pox",
+   "cil",
+   "elution_ew"
+  ],
+  "page": 129,
+  "quote": "· | single stage primary crushing of run-of-mine (ROM) ore using a jaw crusher;\n· | grinding of ore by semi-autogenous grinding (SAG) followed by ball milling;\n· | rougher-scavenger and cleaner flotation to produce a gold-silver concentrate;\n· | concentrate regrinding by ball milling followed by thickening in a conventional thickener; and,\n· | dewatering of the flotation tailings in a conventional thickener.\nFrom the ore preparation\nand flotation section, the thickened concentrate slurry will be forwarded to the concentrate oxidation and cyanidation section,\nwhile the flotation tailings slurry will be forwarded to a tailings management facility (TMF) for impoundment;\nThe concentrate oxidation\nand cyanidation section comprises the following principal unit operations:\n· | pressure oxidation of the sulphide concentrate in two parallel autoclave trains followed by hot curing of the pressure oxidation\nproduct solids;\n· | counter current decantation (CCD) washing of the pressure oxidation product solids with recycled neutralization solution;\n· | neutralization of the acidic pressure oxidation liquor with limestone and lime, followed by dewatering of the neutralization\ntailings in a conventional thickener;\n· | lime boil treatment of the washed, pressure oxidation product solids to enhance silver recovery;\n· | cyanide leaching ofthe washed and lime boiled pressure oxidation product solids in a conventional cyanide-in-leach (CIL) circuit,\nwith subsequent thickening of the CIL tailings in a conventional thickener;\n· | recovery of gold and silver from the loaded carbon by stripping in an two-stage Zadra stripping circuit, with concurrent electrowinning"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 3,
+   "unit": "Mtpa",
+   "quote": "Throughput Mtpa 3",
+   "page": 172,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.63,
+   "unit": "g/t",
+   "quote": "Gold Grade g/t 1.63",
+   "page": 172,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 11,
+   "unit": "g/t",
+   "quote": "Silver Grade g/t 11",
+   "page": 172,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 87.4,
+   "unit": "%",
+   "quote": "Overall Gold Recovery % 87.4%",
+   "page": 172,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 80.0,
+   "unit": "%",
+   "quote": "Overall Silver Recovery % 80.0%",
+   "page": 172,
+   "metal": "Ag",
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 90,
+   "unit": "µm",
+   "quote": "a product size of 80% passing 90 µm",
+   "page": 130,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1250,
+   "unit": "USD/oz",
+   "quote": "Assumed Gold Price $/oz 1250",
+   "page": 172,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 16.5,
+   "unit": "USD/oz",
+   "quote": "Assumed Silver Price $/oz 16.50",
+   "page": 172,
+   "metal": "Ag"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Overall Site",
+   "value": 15362,
+   "quote": "A Overall Site 15,362 7,618 11,817",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Overall Site",
+   "value": 7618,
+   "quote": "A Overall Site 15,362 7,618 11,817",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Overall Site",
+   "value": 11817,
+   "quote": "A Overall Site 15,362 7,618 11,817",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine",
+   "value": 84402,
+   "quote": "B Mine 84,402 64,111",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine",
+   "value": 64111,
+   "quote": "B Mine 84,402 64,111",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Crushing",
+   "value": 12157,
+   "quote": "C Crushing 12,157",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "process"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant (Concentrator)",
+   "value": 59031,
+   "quote": "D Process Plant (Concentrator) 59,031 8,000",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "process"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Plant (Concentrator)",
+   "value": 8000,
+   "quote": "D Process Plant (Concentrator) 59,031 8,000",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "process"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "POX",
+   "value": 99750,
+   "quote": "E POX 99,750 21,000",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "process"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "POX",
+   "value": 21000,
+   "quote": "E POX 99,750 21,000",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "process"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "CIL",
+   "value": 17376,
+   "quote": "F CIL 17,376",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "process"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings",
+   "value": 23586,
+   "quote": "G Tailings 23,586 73,803",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings",
+   "value": 73803,
+   "quote": "G Tailings 23,586 73,803",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure",
+   "value": 10206,
+   "quote": "H Infrastructure 10,206 1,170",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Infrastructure",
+   "value": 1170,
+   "quote": "H Infrastructure 10,206 1,170",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Ancillary Facilities",
+   "value": 7166,
+   "quote": "J Ancillary Facilities 7,166",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Off Site Infrastructure",
+   "value": 30501,
+   "quote": "K Off Site Infrastructure 30,501 4,000",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "offsite_infra"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Off Site Infrastructure",
+   "value": 4000,
+   "quote": "K Off Site Infrastructure 30,501 4,000",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "offsite_infra"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Direct",
+   "value": 359537,
+   "quote": "Direct 359,537 179,701",
+   "page": 18,
+   "multiplier": "k",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirects",
+   "value": 88374,
+   "quote": "Indirects 88,374 15,228",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Cost",
+   "value": 11960,
+   "quote": "Owner’s Cost 11,960",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "owners"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 79276,
+   "quote": "Contingency 79,276 45,873 5,908",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Installed Cost",
+   "value": 539147,
+   "quote": "Total Installed Cost 539,147 240,802 17,725",
+   "page": 18,
+   "multiplier": "k",
+   "is_total": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Direct",
+   "value": 179701,
+   "quote": "Direct 359,537 179,701",
+   "page": 18,
+   "multiplier": "k",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Indirects",
+   "value": 15228,
+   "quote": "Indirects 88,374 15,228",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency",
+   "value": 45873,
+   "quote": "Contingency 79,276 45,873 5,908",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Installed Cost",
+   "value": 240802,
+   "quote": "Total Installed Cost 539,147 240,802 17,725",
+   "page": 18,
+   "multiplier": "k",
+   "is_total": true
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Contingency",
+   "value": 5908,
+   "quote": "Contingency 79,276 45,873 5,908",
+   "page": 18,
+   "multiplier": "k",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Total Installed Cost",
+   "value": 17725,
+   "quote": "Total Installed Cost 539,147 240,802 17,725",
+   "page": 18,
+   "multiplier": "k",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Cost (mined)",
+   "value": 1.87,
+   "quote": "Mining Cost (mined) US$/t mined 1.87",
+   "page": 18,
+   "basis_unit": "per_t_mined",
+   "l1": "mining",
+   "is_total": true,
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Cost (ore)",
+   "value": 6.4,
+   "quote": "Mining Cost (ore) US$/t ore 6.40 301",
+   "page": 18,
+   "basis_unit": "per_t_milled",
+   "l1": "mining",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Cost",
+   "value": 19.54,
+   "quote": "Processing Cost US$/t ore 19.54 918",
+   "page": 18,
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 2.79,
+   "quote": "G&A US$/t ore 2.79 131",
+   "page": 18,
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Cost",
+   "value": 28.73,
+   "quote": "Operating Cost US$/t ore 28.73 1,350",
+   "page": 18,
+   "basis_unit": "per_t_milled",
+   "is_subtotal": true,
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Oxygen Plant Lease",
+   "value": 3.13,
+   "quote": "Oxygen Plant Lease US$/t ore 3.13 147",
+   "page": 18,
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 31.86,
+   "quote": "Total Operating Cost US$/t ore 31.86 1,497",
+   "page": 18,
+   "basis_unit": "per_t_milled",
+   "is_total": true,
+   "multiplier": ""
+  }
+ ]
+}

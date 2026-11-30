@@ -1,0 +1,164 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Lagunas Norte",
+  "title": "Technical Report on the Lagunas Norte Mine, La Libertad Region, Peru",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2015-08-31",
+  "effective_date_quote": "Technical Report NI 43-101 – August 31, 2015",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Peru",
+  "region": "La Libertad",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2014,
+  "effective_date_page": 3
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "secondary_crush",
+   "heap_leach",
+   "merrill_crowe"
+  ],
+  "page": 21,
+  "quote": "The recovery process used at Lagunas Norte is a two-stage conventional crushing circuit, followed by heap leaching, and a Merrill Crowe zinc cementation plant"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 42000,
+   "unit": "t/d",
+   "quote": "The crushing circuit was originally designed to crush 42,000 tpd",
+   "page": 22,
+   "statistic": "design",
+   "context": {
+    "note": "original crusher design capacity"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.26,
+   "unit": "g/t",
+   "quote": "Totals 69.7 1.26 4.5",
+   "page": 129,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "note": "heap leach placement schedule 2015-2018"
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 497,
+   "unit": "USD/oz",
+   "quote": "The adjusted operating cost per ounce of gold production over the LOM is US$497/oz",
+   "page": 25,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "aisc",
+   "value": 809,
+   "unit": "USD/oz",
+   "quote": "Total all in sustaining cost (AISC) per ounce, including sustaining capital, over the LOM is US$809/oz",
+   "page": 25,
+   "metal": "Au",
+   "statistic": "lom_average"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Engineered Facilities",
+   "value": 160,
+   "quote": "Engineered Facilities 160",
+   "page": 150,
+   "multiplier": "M",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital",
+   "value": 6,
+   "quote": "Sustaining Capital 6",
+   "page": 150,
+   "multiplier": "M",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Other",
+   "value": 206,
+   "quote": "Other 206",
+   "page": 150,
+   "multiplier": "M",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Capital Expenditures",
+   "value": 372,
+   "quote": "Total Capital Expenditures 372",
+   "page": 150,
+   "multiplier": "M",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine operating (per t ore mined)",
+   "value": 4.58,
+   "quote": "US$/t ore mined 4.58",
+   "page": 151,
+   "basis_unit": "per_t_milled",
+   "l1": "mining",
+   "review_note": "per tonne of ore mined; heap leach ore mined ~ ore processed",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process operating cost",
+   "value": 3.44,
+   "quote": "Total LOM Costs US$/t process 3.44",
+   "page": 151,
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 1.44,
+   "quote": "General and administrative (G&A) costs average US$1.44 per tonne ore processed",
+   "page": 25,
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total mine operating cost",
+   "value": 9.46,
+   "quote": "The total Mine operating cost is US$9.46 per tonne processed",
+   "page": 25,
+   "basis_unit": "per_t_milled",
+   "is_total": true,
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining total (per t moved)",
+   "value": 2.2,
+   "quote": "Total LOM Costs US$/t moved 2.20",
+   "page": 151,
+   "basis_unit": "per_t_mined",
+   "l1": "mining",
+   "is_total": true,
+   "multiplier": ""
+  }
+ ]
+}

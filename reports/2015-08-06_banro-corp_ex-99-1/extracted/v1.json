@@ -1,0 +1,164 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Twangiza",
+  "title": "NI 43-101 Technical Report Mineral Resource and Reserve Update, Twangiza Gold Mine",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2015-07-29",
+  "effective_date_quote": "Effective Date of Report: July 29, 2015",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Democratic Republic of the Congo",
+  "region": "South Kivu",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2015,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "gravity",
+   "ilr",
+   "cil",
+   "cip",
+   "cyanide_detox",
+   "elution_ew"
+  ],
+  "quote": "Gravity and Intensive Cyanidation • Trash Removal • Leach and Adsorption Carbon-in-Leach (CIL)/Carbon-in-Pulp (CIP) • Carbon Safety and Detoxification • Tailings Dam Storage and Return • Acid Wash • Elution • Electrowinning",
+  "page": 134
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.7,
+   "unit": "Mt/y",
+   "quote": "the process plant as of December 2014 treating 1.7 Mtpa of a blend of soft",
+   "page": 134,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1200,
+   "unit": "USD/oz",
+   "quote": "results for a gold price of $1,200 per ounce",
+   "page": 101,
+   "metal": "Au"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining - Sustaining Capital",
+   "value": 26,
+   "quote": "Mining – Sustaining Capital 26",
+   "page": 166,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Processing - Sustaining Capital",
+   "value": 6,
+   "quote": "Capital 6 used in 2015 zero based budget",
+   "page": 166,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TMF Construction Capital",
+   "value": 46,
+   "quote": "TMF Construction Capital 46",
+   "page": 166,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings - Sustaining Capital",
+   "value": 30,
+   "quote": "Tailings – Sustaining Capital 30",
+   "page": 166,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "General & Administration - Sustaining Capital",
+   "value": 21,
+   "quote": "General & Administration - 21",
+   "page": 166,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Banro Foundation",
+   "value": 1,
+   "quote": "Banro Foundation 1",
+   "page": 166,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total - Capitalised Expenditure",
+   "value": 130,
+   "quote": "Total – Capitalised Expenditure 130",
+   "page": 166,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Total (forecast in mine plan)",
+   "value": 5.95,
+   "quote": "MiningTotal 16.06 10.49 142 9.53 5.95 107",
+   "page": 164,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Total (forecast in mine plan)",
+   "value": 20.04,
+   "quote": "ProcessingTotal 36.00 23.52 318 32.09 20.04 360",
+   "page": 164,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A Total (forecast in mine plan)",
+   "value": 12.89,
+   "quote": "G&ATotal 21.61 14.12 191 20.62 12.89 232",
+   "page": 164,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs (forecast in mine plan)",
+   "value": 38.88,
+   "quote": "TotalOperatingCosts 73.67 48.12 651 62.24 38.88 699",
+   "page": 164,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}
