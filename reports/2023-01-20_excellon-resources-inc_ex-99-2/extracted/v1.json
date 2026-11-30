@@ -412,7 +412,8 @@
    "quote": "Total Mining Costs 52,220,404 7,040,953 8.39",
    "page": 18,
    "basis_unit": "total",
-   "l1": "mining"
+   "l1": "mining",
+   "multiplier": ""
   },
   {
    "cost_type": "opex",
@@ -431,7 +432,8 @@
    "page": 18,
    "basis_unit": "total",
    "l1": "processing",
-   "l2": "other"
+   "l2": "other",
+   "multiplier": ""
   },
   {
    "cost_type": "opex",
@@ -450,7 +452,8 @@
    "quote": "Tailings 14,597,557 1,968,210 2.35",
    "page": 18,
    "basis_unit": "total",
-   "l1": "tailings_water"
+   "l1": "tailings_water",
+   "multiplier": ""
   },
   {
    "cost_type": "opex",
@@ -468,7 +471,8 @@
    "quote": "Total G&A 27,787,644 3,746,649 4.47",
    "page": 18,
    "basis_unit": "total",
-   "l1": "ga"
+   "l1": "ga",
+   "multiplier": ""
   },
   {
    "cost_type": "opex",
@@ -486,7 +490,8 @@
    "quote": "Technical Services 4,975,345 670,833 0.80",
    "page": 18,
    "basis_unit": "total",
-   "l1": "other"
+   "l1": "other",
+   "multiplier": ""
   },
   {
    "cost_type": "opex",
@@ -505,7 +510,8 @@
    "page": 18,
    "basis_unit": "total",
    "l1": "other",
-   "is_total": true
+   "is_total": true,
+   "multiplier": ""
   },
   {
    "cost_type": "opex",

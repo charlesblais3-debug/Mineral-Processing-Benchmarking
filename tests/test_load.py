@@ -129,3 +129,9 @@ def test_unit_costs_default_to_no_multiplier():
     from pipeline.extract import load
     src = inspect.getsource(load.load_report)
     assert '"" if per_unit else "M"' in src     # per-tonne lines without a multiplier are not scaled by 1e6
+
+
+def test_implausible_total_guard_present():
+    import inspect
+    from pipeline.extract import load
+    assert "5e11" in inspect.getsource(load.load_report)   # whole-dollar totals with default "M" are caught

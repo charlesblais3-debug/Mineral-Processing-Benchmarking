@@ -1,0 +1,211 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "San José (Argentina)",
+  "title": "SEC SK §229.1304 Technical Report on the San José Silver-Gold Mine, Santa Cruz, Argentina",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2020-12-25",
+  "effective_date_quote": "25 Dec 2020",
+  "effective_date_page": 1,
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Au"
+  ],
+  "country": "Argentina",
+  "region": "Santa Cruz",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2020
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation",
+   "ilr"
+  ],
+  "quote": "Sulphide-Ag-Au concentrate production by flotation; • ILR leaching of concentrate, CCD of pregnant leach solution (“PLS”), solution clarification, EW and doré production",
+  "page": 115
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 1500,
+   "unit": "t/d",
+   "quote": "Modifications included the installation of a second ball mill increasing tonnage capacity to 1,500 tpd.",
+   "page": 158,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 6.51,
+   "unit": "g/t",
+   "quote": "- 6.51",
+   "page": 25,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 398,
+   "unit": "g/t",
+   "quote": "- 398",
+   "page": 25,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 20,
+   "unit": "USD/oz",
+   "quote": "Price US$/oz $20.00 $1,800.00",
+   "page": 127,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1800,
+   "unit": "USD/oz",
+   "quote": "Price US$/oz $20.00 $1,800.00",
+   "page": 127,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 167.8,
+   "unit": "MUSD",
+   "quote": "Au Metal Price US$M 125.3 146.6 167.8",
+   "page": 25,
+   "context": {
+    "discount_rate_pct": 5,
+    "case": "Base case"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Capital Development",
+   "value": 12785,
+   "quote": "Capital Development 10,299 2,487 - - - - - - - - - - - 12,785",
+   "page": 22,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital",
+   "value": 25974,
+   "quote": "Sustaining Capital 12,647 13,328 - - - - - - - - - - - 25,974",
+   "page": 22,
+   "l1": "other",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Support and Infrastructure",
+   "value": 7257,
+   "quote": "Support and Infrastructure 3,533 3,724 - - - - - - - - - - - 7,257",
+   "page": 22,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure",
+   "value": 31699,
+   "quote": "20,000 -6,990 10,647 7,279 77 77 77 106 106 106 106 106 31,699",
+   "page": 22,
+   "l1": "other",
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Geology",
+   "value": 9.49,
+   "quote": "Geology 9.90 9.10 - 9.49",
+   "page": 22,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 75.74,
+   "quote": "Mine 78.71 72.92 - 75.74",
+   "page": 22,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 16.76,
+   "quote": "Royalties 15.99 17.49 - 16.76",
+   "page": 22,
+   "l1": "royalties_taxes",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Plant",
+   "value": 40.58,
+   "quote": "Process Plant 41.39 39.82 - 40.58",
+   "page": 22,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General Services",
+   "value": 46.0,
+   "quote": "General Services 47.93 44.17 - 46.00",
+   "page": 22,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Admin",
+   "value": 48.69,
+   "quote": "Admin 50.98 46.52 - 48.69",
+   "page": 22,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 237.26,
+   "quote": "Total 244.89 230.02 - 237.26",
+   "page": 22,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  }
+ ]
+}

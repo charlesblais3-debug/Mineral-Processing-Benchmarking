@@ -162,7 +162,8 @@
    "page": 197,
    "l1": "mining",
    "l2": "ug_development",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "multiplier": ""
   },
   {
    "cost_type": "sustaining",
@@ -172,7 +173,8 @@
    "page": 197,
    "l1": "mining",
    "l2": "equipment",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "multiplier": ""
   },
   {
    "cost_type": "sustaining",
@@ -182,7 +184,8 @@
    "page": 197,
    "l1": "process",
    "l2": "general",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "multiplier": ""
   },
   {
    "cost_type": "sustaining",
@@ -191,7 +194,8 @@
    "quote": "Vehicles 361,505 418,000",
    "page": 197,
    "l1": "other",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "multiplier": ""
   },
   {
    "cost_type": "sustaining",
@@ -201,7 +205,8 @@
    "page": 197,
    "l1": "onsite_infra",
    "l2": "buildings",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "multiplier": ""
   },
   {
    "cost_type": "sustaining",
@@ -211,7 +216,8 @@
    "page": 197,
    "l1": "onsite_infra",
    "l2": "buildings",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "multiplier": ""
   },
   {
    "cost_type": "sustaining",
@@ -221,7 +227,8 @@
    "page": 197,
    "is_total": true,
    "review_note": "Actual 2021 capital (table caption says 2020/2021; column header is Actual 2021).",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "multiplier": ""
   },
   {
    "cost_type": "opex",

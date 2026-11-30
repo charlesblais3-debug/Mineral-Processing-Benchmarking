@@ -213,7 +213,8 @@
    "quote": "Long-term infrastructure 6,619,659 8,549,651",
    "page": 71,
    "l1": "other",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "multiplier": ""
   },
   {
    "cost_type": "sustaining",
@@ -223,7 +224,8 @@
    "page": 71,
    "l1": "mining",
    "l2": "equipment",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "multiplier": ""
   },
   {
    "cost_type": "sustaining",
@@ -232,7 +234,8 @@
    "quote": "Exploration BDD 451,418",
    "page": 71,
    "l1": "other",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "multiplier": ""
   },
   {
    "cost_type": "sustaining",
@@ -241,7 +244,8 @@
    "quote": "Eq Mine-Plant Investment 6,473,854 2,938,550",
    "page": 71,
    "l1": "other",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "multiplier": ""
   },
   {
    "cost_type": "sustaining",
@@ -251,7 +255,8 @@
    "page": 71,
    "is_total": true,
    "review_note": "2025 actual column; budget/projection years 2026-2030 not extracted. Lines sum to total within 1 USD.",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "multiplier": ""
   },
   {
    "cost_type": "opex",
@@ -260,7 +265,8 @@
    "quote": "Mine 24,930,042 26,491,585",
    "page": 71,
    "l1": "mining",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "multiplier": ""
   },
   {
    "cost_type": "opex",
@@ -269,7 +275,8 @@
    "quote": "Maintenance 7,955,346 10,639,101",
    "page": 71,
    "l1": "mining",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "multiplier": ""
   },
   {
    "cost_type": "opex",
@@ -279,7 +286,8 @@
    "page": 71,
    "l1": "processing",
    "l2": "other",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "multiplier": ""
   },
   {
    "cost_type": "opex",
@@ -289,7 +297,8 @@
    "page": 71,
    "l1": "processing",
    "l2": "maintenance",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "multiplier": ""
   },
   {
    "cost_type": "opex",
@@ -298,7 +307,8 @@
    "quote": "Utility Vehic. 529,313 717,733",
    "page": 71,
    "l1": "other",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "multiplier": ""
   },
   {
    "cost_type": "opex",
@@ -308,7 +318,8 @@
    "page": 71,
    "l1": "ga",
    "review_note": "G&A and services includes concentrate haulage per report text.",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "multiplier": ""
   },
   {
    "cost_type": "opex",
@@ -318,7 +329,8 @@
    "page": 71,
    "is_total": true,
    "review_note": "2025 actual column; lines sum to total within 1 USD.",
-   "basis_unit": "total"
+   "basis_unit": "total",
+   "multiplier": ""
   },
   {
    "cost_type": "opex",

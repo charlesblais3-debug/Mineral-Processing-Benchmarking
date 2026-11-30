@@ -1,0 +1,495 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Del Toro",
+  "title": "NI 43-101 Technical Report for the Del Toro Silver Mine, Zacatecas State, Mexico (Updated and Restated)",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2012-08-20",
+  "effective_date_quote": "August 20, 2012",
+  "effective_date_page": 2,
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Pb",
+   "Zn",
+   "Au"
+  ],
+  "country": "Mexico",
+  "region": "Zacatecas",
+  "mine_type": "underground",
+  "project_status": "construction",
+  "currency": "USD",
+  "cost_base_year": 2012
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "merrill_crowe",
+   "flotation",
+   "regrind",
+   "conc_thickener",
+   "conc_filter"
+  ],
+  "quote": "conventional Merrill-Crowe circuit consisting of diatomaceous-earth pregnant-solution pressure filters, de-aeration towers, zinc-dust feeders, plate-and-frame precipitate filters, a precipitate dryer, and induction furnaces. The product will be doré bullion. The flotation circuit will consist of a crushing and grinding circuit followed by sequential lead and zinc flotation. The rougher lead concentrate will be reground and subjected to two stages of cleaning. Zinc rougher concentrate will not be reground but will also be subjected to two stages of cleaning. Lead and zinc concentrates will be separately thickened and then filtered in plate-and-frame filters.",
+  "page": 22
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 4000,
+   "unit": "t/d",
+   "quote": "4,000 tonnes per day or 2,000 tonnes of sulfide ore and 2,000 tonnes of oxide ore",
+   "page": 24,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 79,
+   "unit": "%",
+   "quote": "metallurgical silver recoveries of 79% in sulfides and 81% in oxides",
+   "page": 19,
+   "metal": "Ag",
+   "statistic": "design",
+   "context": {
+    "ore_type": "sulfides"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 81,
+   "unit": "%",
+   "quote": "metallurgical silver recoveries of 79% in sulfides and 81% in oxides",
+   "page": 19,
+   "metal": "Ag",
+   "statistic": "design",
+   "context": {
+    "ore_type": "oxides"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 53,
+   "unit": "%",
+   "quote": "lead and zinc recoveries from sulfides of 53% and 57%, respectively",
+   "page": 19,
+   "metal": "Pb",
+   "statistic": "design",
+   "context": {
+    "ore_type": "sulfides",
+    "to_product": "Pb concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 57,
+   "unit": "%",
+   "quote": "lead and zinc recoveries from sulfides of 53% and 57%, respectively",
+   "page": 19,
+   "metal": "Zn",
+   "statistic": "design",
+   "context": {
+    "ore_type": "sulfides",
+    "to_product": "Zn concentrate"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 25,
+   "unit": "USD/oz",
+   "quote": "Silver $25.00/oz, Lead $0.90/lb, Zinc $0.90/lb, Gold $1,600/oz",
+   "page": 19,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 0.9,
+   "unit": "USD/lb",
+   "quote": "Silver $25.00/oz, Lead $0.90/lb, Zinc $0.90/lb, Gold $1,600/oz",
+   "page": 19,
+   "metal": "Pb"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 0.9,
+   "unit": "USD/lb",
+   "quote": "Silver $25.00/oz, Lead $0.90/lb, Zinc $0.90/lb, Gold $1,600/oz",
+   "page": 19,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 191.1,
+   "unit": "MUSD",
+   "quote": "an after-tax NPV of $191.1 million at a discount rate of 5 percent",
+   "page": 124,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "payback_years",
+   "value": 3.5,
+   "unit": "years",
+   "quote": "PAYBACK 3.5",
+   "page": 25
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine Development",
+   "value": 10289181,
+   "quote": "Mine Development $5,259,339 $3,707,559 $1,322,283 $10,289,181",
+   "page": 113,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Exploration",
+   "value": 8000000,
+   "quote": "Exploration $4,000,000 $2,000,000 $2,000,000 $8,000,000",
+   "page": 113,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "San Francisco Shaft and Mine Equipment",
+   "value": 20225000,
+   "quote": "Mine Equipment $12,510,000 $7,715,000 - $20,225,000",
+   "page": 113,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant",
+   "value": 76572795,
+   "quote": "Process Plant $32,227,500 $44,345,295 - $76,572,795",
+   "page": 113,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Direct Field Costs",
+   "value": 115086976,
+   "quote": "Total Direct Field Costs $53,996,839 $57,767,854 $3,322,283 $115,086,976",
+   "page": 113,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner Costs",
+   "value": 1200000,
+   "quote": "Owner Costs $1,200,000 - - $1,200,000",
+   "page": 113,
+   "l1": "owners",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "First Fills (Process + Mine)",
+   "value": 2000000,
+   "quote": "First Fills (Process + Mine) $500,000 $1,000,000 $500,000 $2,000,000",
+   "page": 113,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Indirect Costs",
+   "value": 3200000,
+   "quote": "Total Indirect Costs $1,700,000 $1,000,000 $500,000 $3,200,000",
+   "page": 113,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Capital Expenditures",
+   "value": 118286976,
+   "quote": "Total Capital Expenditures $55,696,839 $58,767,854 $3,822,283 $118,286,976",
+   "page": 113,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingencies @ 5%",
+   "value": 5914349,
+   "quote": "Contingencies @ 5% $2,784,842 $2,938,393 $191,114 $5,914,349",
+   "page": 113,
+   "l1": "contingency",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TOTALS",
+   "value": 124201325,
+   "quote": "TOTALS $58,481,681 $61,706,247 $4,013,397 $124,201,325",
+   "page": 113,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Development (sustaining)",
+   "value": 4985257,
+   "quote": "Mine Development - - - $1,126,476 $1,084,240 $1,084,240 $1,084,240 $606,061 $4,985,257",
+   "page": 114,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Exploration (sustaining)",
+   "value": 7500000,
+   "quote": "Exploration - - - $2,000,000 $2,000,000 $2,000,000 $1,500,000 - $7,500,000",
+   "page": 114,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Equipment (sustaining)",
+   "value": 3652000,
+   "quote": "$702,000 $200,000 $1,732,000 $540,000 $478,000 - $3,652,000",
+   "page": 114,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Plant Equipment (sustaining)",
+   "value": 800000,
+   "quote": "$200,000 $150,000 $150,000 $150,000 $150,000 - $800,000",
+   "page": 114,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Site Reclamation",
+   "value": 350000,
+   "quote": "$150,000 $150,000 $50,000 $350,000",
+   "page": 114,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings pond Lifts",
+   "value": 850000,
+   "quote": "$150,000 $150,000 $150,000 $150,000 $150,000 $100,000 $850,000",
+   "page": 114,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Closure",
+   "value": 2000000,
+   "quote": "Mine Closure - - - - - - - $2,000,000 $2,000,000",
+   "page": 114,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TOTALS (sustaining)",
+   "value": 20137257,
+   "quote": "$4,074,240 $3,512,240 $2,756,061 $20,137,257",
+   "page": 114,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sulfides – Mine",
+   "value": 19.88,
+   "quote": "Mine $19.88 Milling 11.12",
+   "page": 115,
+   "l1": "mining",
+   "part_of": "Sub-Total Sulfides",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sulfides – Milling",
+   "value": 11.12,
+   "quote": "Milling 11.12 Site G&A 1.52 Freight",
+   "page": 115,
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Sub-Total Sulfides",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sulfides – Site G&A",
+   "value": 1.52,
+   "quote": "Site G&A 1.52 Freight & Insurance",
+   "page": 115,
+   "l1": "ga",
+   "part_of": "Sub-Total Sulfides",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sulfides – Freight & Insurance",
+   "value": 4.07,
+   "quote": "Freight & Insurance 4.07",
+   "page": 115,
+   "l1": "offsite",
+   "part_of": "Sub-Total Sulfides",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sulfides – Smelting, Refining, Penalties",
+   "value": 33.5,
+   "quote": "Smelting, Refining, Penalties 33.5",
+   "page": 115,
+   "l1": "offsite",
+   "part_of": "Sub-Total Sulfides",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sub-Total Sulfides",
+   "value": 70.09,
+   "quote": "Sub-Total Sulfides $70.09",
+   "page": 115,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Oxides – Mine",
+   "value": 19.99,
+   "quote": "Mine $19.99 Milling 17.63",
+   "page": 115,
+   "l1": "mining",
+   "part_of": "Sub-Total Oxides",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Oxides – Milling",
+   "value": 17.63,
+   "quote": "Milling 17.63 Site G&A 1.52 Smelting",
+   "page": 115,
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Sub-Total Oxides",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Oxides – Site G&A",
+   "value": 1.52,
+   "quote": "Site G&A 1.52 Smelting, Refining",
+   "page": 115,
+   "l1": "ga",
+   "part_of": "Sub-Total Oxides",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Oxides – Smelting, Refining",
+   "value": 1.33,
+   "quote": "Smelting, Refining 1.33",
+   "page": 115,
+   "l1": "offsite",
+   "part_of": "Sub-Total Oxides",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sub-Total Oxides",
+   "value": 40.47,
+   "quote": "Sub-Total Oxides $40.47",
+   "page": 115,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Average Cost SULFIDES + OXIDES",
+   "value": 55.28,
+   "quote": "Average Cost SULFIDES + OXIDES $55.28",
+   "page": 115,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  }
+ ]
+}

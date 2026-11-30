@@ -97,7 +97,8 @@
    "quote": "Mine Mobile Equipment $ 185,250 $ 69,469 $ 23,156 $ 277,875",
    "page": 155,
    "l1": "mining",
-   "l2": "equipment"
+   "l2": "equipment",
+   "multiplier": ""
   },
   {
    "cost_type": "sustaining",
@@ -106,7 +107,8 @@
    "quote": "Mine Fixed Equipment $ 94,000 $ 35,250 $ 11,750 $ 141,000",
    "page": 155,
    "l1": "mining",
-   "l2": "equipment"
+   "l2": "equipment",
+   "multiplier": ""
   },
   {
    "cost_type": "sustaining",
@@ -115,7 +117,8 @@
    "quote": "Plant Fixed Equipment $ 168,000 $ 126,000 $ 42,000 $ 336,000",
    "page": 155,
    "l1": "process",
-   "l2": "general"
+   "l2": "general",
+   "multiplier": ""
   },
   {
    "cost_type": "sustaining",
@@ -123,7 +126,8 @@
    "value": 300000,
    "quote": "Various Others $ 150,000 $ 112,500 $ 37,500 $ 300,000",
    "page": 155,
-   "l1": "other"
+   "l1": "other",
+   "multiplier": ""
   },
   {
    "cost_type": "sustaining",
@@ -131,7 +135,8 @@
    "value": 1054875,
    "quote": "Total Capex $ 597,250 $ 343,219 $ 114,406 $ 1,054,875",
    "page": 155,
-   "is_total": true
+   "is_total": true,
+   "multiplier": ""
   },
   {
    "cost_type": "closure",

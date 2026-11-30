@@ -238,6 +238,9 @@ def load_report(report_id: str, con: sqlite3.Connection | None = None) -> dict:
             mult = 1
         elif per_unit and mult != 1:
             problems.append(f"cost '{c['raw_label']}': multiplier {c.get('multiplier')!r} on a unit cost ({c.get('basis_unit')})")
+        if not per_unit and abs(c["value"] * mult) > 5e11:     # > half a trillion: whole-dollar figure with default "M"
+            problems.append(f"cost '{c['raw_label']}': {c['value']:,} x {mult:g} is implausibly large - "
+                            "the report may state whole dollars or $000s; set multiplier '' or 'k'")
         value = c["value"] * mult
         note = None
         if c.get("per_short_ton"):           # $/short ton -> $/tonne (1 t = 1.10231 st)

@@ -101,7 +101,8 @@
    "value": 84200,
    "quote": "Construction Indirects 84,200",
    "page": 406,
-   "l1": "indirects"
+   "l1": "indirects",
+   "multiplier": ""
   },
   {
    "cost_type": "initial_capex",
@@ -109,7 +110,8 @@
    "value": 102195400,
    "quote": "Treatment Plant Costs 102,195,400",
    "page": 406,
-   "l1": "process"
+   "l1": "process",
+   "multiplier": ""
   },
   {
    "cost_type": "initial_capex",
@@ -117,7 +119,8 @@
    "value": 23326600,
    "quote": "Reagents and Plant Service 23,326,600",
    "page": 406,
-   "l1": "process"
+   "l1": "process",
+   "multiplier": ""
   },
   {
    "cost_type": "initial_capex",
@@ -125,7 +128,8 @@
    "value": 81954800,
    "quote": "Infrastructure 81,954,800",
    "page": 406,
-   "l1": "onsite_infra"
+   "l1": "onsite_infra",
+   "multiplier": ""
   },
   {
    "cost_type": "initial_capex",
@@ -133,7 +137,8 @@
    "value": 40467300,
    "quote": "Mining 40,467,300",
    "page": 406,
-   "l1": "mining"
+   "l1": "mining",
+   "multiplier": ""
   },
   {
    "cost_type": "initial_capex",
@@ -141,7 +146,8 @@
    "value": 13206300,
    "quote": "Engineering 13,206,300",
    "page": 406,
-   "l1": "indirects"
+   "l1": "indirects",
+   "multiplier": ""
   },
   {
    "cost_type": "initial_capex",
@@ -149,7 +155,8 @@
    "value": 80865100,
    "quote": "Owners Project Costs 80,865,100",
    "page": 406,
-   "l1": "owners"
+   "l1": "owners",
+   "multiplier": ""
   },
   {
    "cost_type": "initial_capex",
@@ -157,7 +164,8 @@
    "value": 6963300,
    "quote": "Owners Operation Costs (Working Capital) 6,963,300",
    "page": 406,
-   "l1": "owners"
+   "l1": "owners",
+   "multiplier": ""
   },
   {
    "cost_type": "initial_capex",
@@ -165,7 +173,8 @@
    "value": 349063000,
    "quote": "Subtotal 349,063,000",
    "page": 406,
-   "is_subtotal": true
+   "is_subtotal": true,
+   "multiplier": ""
   },
   {
    "cost_type": "initial_capex",
@@ -173,7 +182,8 @@
    "value": 45937000,
    "quote": "Contingency 45,937,000",
    "page": 406,
-   "l1": "contingency"
+   "l1": "contingency",
+   "multiplier": ""
   },
   {
    "cost_type": "initial_capex",
@@ -181,7 +191,8 @@
    "value": 395000000,
    "quote": "Grand Total 395,000,000",
    "page": 406,
-   "is_total": true
+   "is_total": true,
+   "multiplier": ""
   },
   {
    "cost_type": "sustaining",
@@ -189,7 +200,8 @@
    "value": 75400000,
    "quote": "Lease Payments 75,400,000",
    "page": 46,
-   "l1": "other"
+   "l1": "other",
+   "multiplier": ""
   },
   {
    "cost_type": "sustaining",
@@ -197,7 +209,8 @@
    "value": 51000000,
    "quote": "Infrastructure 51,000,000",
    "page": 46,
-   "l1": "tailings_water"
+   "l1": "tailings_water",
+   "multiplier": ""
   },
   {
    "cost_type": "sustaining",
@@ -205,7 +218,8 @@
    "value": 32900000,
    "quote": "Mining 32,900,000",
    "page": 46,
-   "l1": "mining"
+   "l1": "mining",
+   "multiplier": ""
   },
   {
    "cost_type": "sustaining",
@@ -213,7 +227,8 @@
    "value": 20400000,
    "quote": "Closure and Rehabilitation 20,400,000",
    "page": 46,
-   "l1": "other"
+   "l1": "other",
+   "multiplier": ""
   },
   {
    "cost_type": "sustaining",
@@ -222,7 +237,8 @@
    "quote": "Total 179,700,000",
    "page": 46,
    "is_total": true,
-   "review_note": "Deferred capital incl. lease payments and closure/rehabilitation"
+   "review_note": "Deferred capital incl. lease payments and closure/rehabilitation",
+   "multiplier": ""
   },
   {
    "cost_type": "opex",
