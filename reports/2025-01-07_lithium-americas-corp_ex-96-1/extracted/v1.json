@@ -1,0 +1,436 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Thacker Pass",
+  "title": "S-K 1300 Technical Report Summary - Thacker Pass Project, Humboldt County, Nevada, USA",
+  "standard": "S-K 1300",
+  "study_level": "FS",
+  "effective_date": "2024-12-31",
+  "effective_date_page": 10,
+  "effective_date_quote": "Mineral Reserves Estimate with and effective date of December 31, 2024",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "USA",
+  "region": "Nevada",
+  "mine_type": "open_pit",
+  "project_status": "construction",
+  "currency": "USD",
+  "cost_base_year": 2024
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "tank_leach",
+   "li_refinery"
+  ],
+  "page": 20,
+  "quote": "The upgraded ore slurry is then processed in a leach circuit using sulfuric acid to extract the lithium from the lithium-bearing clay."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 7522,
+   "unit": "t/d",
+   "quote": "about 2.7 M dry tonnes per year, or 7,522 dry t/d of feed",
+   "page": 230,
+   "statistic": "design",
+   "context": {
+    "phase": "each Phase 1-4 expansion (beneficiation ROM feed)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 80.4,
+   "unit": "%",
+   "quote": "the 85-year LOM lithium carbonate recovery averages 80.4%",
+   "page": 235,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "lithium carbonate",
+    "ore_type": "85-year LOM"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 82.1,
+   "unit": "%",
+   "quote": "the first 25 years realizes an average recovery of 82.1%",
+   "page": 235,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "lithium carbonate",
+    "ore_type": "Years 1-25"
+   }
+  },
+  {
+   "parameter": "payable_production",
+   "value": 40000,
+   "unit": "t/y",
+   "quote": "Nominal Design LCE Production (t/y) 40,000 40,000 40,000 40,000",
+   "page": 21,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "product": "lithium carbonate (LCE)",
+    "period": "per phase, Phases 1-4"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 24000,
+   "unit": "USD/t",
+   "quote": "is set at $24,000 US$/t beginning year 1 of production",
+   "page": 26,
+   "metal": "Li",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 8700,
+   "unit": "MUSD",
+   "quote": "After tax Net Present Value (“NPV”) @ 8% discount rate $-B 8.7",
+   "page": 29,
+   "derived": true,
+   "context": {
+    "discount_rate_pct": 8,
+    "derived_note": "printed as $8.7 B (85-year LOM base case); converted to MUSD"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 20.0,
+   "unit": "%",
+   "quote": "After tax Internal Rate of Return % 20.0",
+   "page": 29
+  },
+  {
+   "parameter": "payback_years",
+   "value": 8.7,
+   "unit": "years",
+   "quote": "undiscounted payback period of 8.7 years",
+   "page": 32
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine Infrastructure (Phase 1)",
+   "value": 86,
+   "quote": "Infrastructure 86 0 0 0 0 86",
+   "page": 326,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Facilities (Phase 1)",
+   "value": 2,
+   "quote": "Facilities 2 0 0 0 0 2",
+   "page": 326,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process and Acid Plants (Phase 1)",
+   "value": 2842,
+   "quote": "Process and Acid Plants 2,842 2,326 2,754 4,074 0 11,995",
+   "page": 326,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Development Capital (Phase 1)",
+   "value": 2930,
+   "quote": "TOTAL DEVELOPMENT CAPITAL 2,930 2,328 2,754 4,315 114 12,441",
+   "page": 326,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Phase 1 column of five-phase build (Ph2-Ph5 growth capital 12,441 total LOM incl. Ph1 not loaded); includes lithium carbonate refinery and sulfuric acid plant"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Equipment Capital",
+   "value": 3100,
+   "quote": "Equipment Capital 3,100",
+   "page": 327,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Supplies",
+   "value": 169,
+   "quote": "Supplies 169",
+   "page": 327,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Pit Development",
+   "value": 27,
+   "quote": "Pit Development 27",
+   "page": 327,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Infrastructure",
+   "value": 76,
+   "quote": "Infrastructure 76",
+   "page": 327,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Facilities",
+   "value": 56,
+   "quote": "Facilities 56",
+   "page": 327,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Limestone Quarry",
+   "value": 17,
+   "quote": "Limestone Quarry 17",
+   "page": 327,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Plant Mobile Equipment",
+   "value": 93,
+   "quote": "Plant Equipment Capital 93",
+   "page": 327,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Plant",
+   "value": 763,
+   "quote": "Process Plant 763",
+   "page": 327,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sulfuric Acid Plant",
+   "value": 1759,
+   "quote": "Sulfuric Acid Plant 1,759",
+   "page": 327,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Storage Facilities",
+   "value": 603,
+   "quote": "Storage Facilities 603",
+   "page": 327,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "3rd Party Capital Repayment",
+   "value": 259,
+   "quote": "3 rd Party Capital Repayment** 259",
+   "page": 327,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Sustaining Capital (85-year LOM)",
+   "value": 6921,
+   "quote": "Total 6,921",
+   "page": 327,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 1767,
+   "quote": "Mine 239 1,767 22",
+   "page": 350,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Lithium Processing and Acid Plant",
+   "value": 5946,
+   "quote": "Lithium Processing and Acid Plant 804 5,946 74",
+   "page": 350,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Labor",
+   "value": 427,
+   "quote": "Labor 58 427",
+   "page": 350,
+   "l1": "processing",
+   "l2": "labour",
+   "part_of": "Lithium Processing and Acid Plant",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Raw Materials",
+   "value": 3916,
+   "quote": "Raw Materials 529 3,916",
+   "page": 350,
+   "l1": "processing",
+   "l2": "reagents",
+   "part_of": "Lithium Processing and Acid Plant",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Fuel (non-mining)",
+   "value": 34,
+   "quote": "Fuel (non-mining) 5 34",
+   "page": 350,
+   "l1": "processing",
+   "l2": "power",
+   "part_of": "Lithium Processing and Acid Plant",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Net Power Imported",
+   "value": 760,
+   "quote": "Net Power Imported 103 760",
+   "page": 350,
+   "l1": "processing",
+   "l2": "power",
+   "part_of": "Lithium Processing and Acid Plant",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Maintenance, Parts, Outside Services",
+   "value": 264,
+   "quote": "Maintenance, Parts, Outside Services 36 264",
+   "page": 350,
+   "l1": "processing",
+   "l2": "maintenance",
+   "part_of": "Lithium Processing and Acid Plant",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Supplies",
+   "value": 157,
+   "quote": "Supplies 21 157",
+   "page": 350,
+   "l1": "processing",
+   "l2": "maintenance",
+   "part_of": "Lithium Processing and Acid Plant",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Tailings",
+   "value": 387,
+   "quote": "Tailings 52 387",
+   "page": 350,
+   "l1": "tailings_water",
+   "part_of": "Lithium Processing and Acid Plant",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administrative",
+   "value": 326,
+   "quote": "General & Administrative 44 326 4",
+   "page": 350,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 8039,
+   "quote": "Total 1,086 8,039 100",
+   "page": 350,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  }
+ ]
+}

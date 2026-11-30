@@ -1,0 +1,546 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Waterberg",
+  "title": "Waterberg Definitive Feasibility Study Update",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2024-10-09",
+  "effective_date_quote": "09 October 2024",
+  "primary_commodity": "PGM",
+  "by_products": [
+   "Ni",
+   "Cu",
+   "Au",
+   "Rh"
+  ],
+  "country": "South Africa",
+  "region": "Limpopo",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "ZAR",
+  "cost_base_year": 2024,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ball_mill",
+   "flotation"
+  ],
+  "quote": "The primary milling circuit will consist of a 14 MW, 7.21 m × 11.13 m EGL grate discharge ball mill operating in closed circuit with a classification screen.",
+  "page": 475
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 4.8,
+   "unit": "Mt/a",
+   "quote": "Annual ROM Treatment Rate (tpa) 4,800,000",
+   "page": 470,
+   "statistic": "design",
+   "derived": true,
+   "context": {
+    "derived_note": "4,800,000 tpa stated in Table 17-1; 400 ktpm concentrator",
+    "phase": "full plant"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.96,
+   "unit": "g/t",
+   "quote": "LOM mill feed grade of 2.96 g/t 4E",
+   "page": 242,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "4E"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 76.0,
+   "unit": "%",
+   "quote": "Pt % LOM Average 76.0",
+   "page": 642,
+   "metal": "Pt",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "flotation concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 79.3,
+   "unit": "%",
+   "quote": "Pd % LOM Average 79.3",
+   "page": 642,
+   "metal": "Pd",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "flotation concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 70.7,
+   "unit": "%",
+   "quote": "Au % LOM Average 70.7",
+   "page": 642,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "flotation concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 70.7,
+   "unit": "%",
+   "quote": "Rh % LOM Average 70.7",
+   "page": 642,
+   "metal": "Rh",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "flotation concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 81.0,
+   "unit": "%",
+   "quote": "Cu % LOM Average 81.0",
+   "page": 642,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "flotation concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 43.6,
+   "unit": "%",
+   "quote": "Ni % LOM Average 43.6",
+   "page": 642,
+   "metal": "Ni",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "flotation concentrate"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 80,
+   "unit": "g/t",
+   "quote": "LOM average 4E concentrate grade of 80 g/t",
+   "page": 642,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "4E",
+    "concentrate": "flotation concentrate"
+   }
+  },
+  {
+   "parameter": "mass_yield_pct",
+   "value": 2.87,
+   "unit": "%",
+   "quote": "mass pull to achieve an 80 g/t 4E product is 2.87%",
+   "page": 242,
+   "statistic": "lom_average",
+   "context": {
+    "product": "flotation concentrate"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1605,
+   "unit": "USD/oz",
+   "quote": "Pt USD/oz 1 144 1 233 1 330 1 605 1 605",
+   "page": 58,
+   "metal": "Pt",
+   "statistic": "single",
+   "context": {
+    "note": "consensus long-term real"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1062,
+   "unit": "USD/oz",
+   "quote": "Pd USD/oz 1 089 1 095 1 122 1 062 1 062",
+   "page": 58,
+   "metal": "Pd",
+   "statistic": "single",
+   "context": {
+    "note": "consensus long-term real"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1812,
+   "unit": "USD/oz",
+   "quote": "Au USD/oz 2 155 2 005 2 008 1 812 1 812",
+   "page": 58,
+   "metal": "Au",
+   "statistic": "single",
+   "context": {
+    "note": "consensus long-term real"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 6209,
+   "unit": "USD/oz",
+   "quote": "Rh USD/oz 4 627 4 794 4 561 6 209 6 209",
+   "page": 58,
+   "metal": "Rh",
+   "statistic": "single",
+   "context": {
+    "note": "consensus long-term real"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.53,
+   "unit": "USD/lb",
+   "quote": "Cu USD/lb 4.77 4.83 4.85 4.53 4.53",
+   "page": 58,
+   "metal": "Cu",
+   "statistic": "single",
+   "context": {
+    "note": "consensus long-term real"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 9.73,
+   "unit": "USD/lb",
+   "quote": "Ni USD/lb 8.68 8.85 9.09 9.73 9.73",
+   "page": 58,
+   "metal": "Ni",
+   "statistic": "single",
+   "context": {
+    "note": "consensus long-term real"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 569,
+   "unit": "MUSD",
+   "quote": "post-tax NPV 8.0% of R11 557 M (US$569 M)",
+   "page": 647,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 14.2,
+   "unit": "%",
+   "quote": "an IRR of 14.2%",
+   "page": 677
+  },
+  {
+   "parameter": "payback_years",
+   "value": 5.8,
+   "unit": "years",
+   "quote": "undiscounted payback period from first production of 5.8 years",
+   "page": 62
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 658,
+   "unit": "USD/oz",
+   "quote": "Total Cash Cost 658",
+   "page": 648,
+   "metal": "PGM",
+   "context": {
+    "basis": "4E",
+    "note": "USD per 4E oz; after by-product Ni/Cu credits"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 761,
+   "unit": "USD/oz",
+   "quote": "Total All-in Sustaining Cost 761",
+   "page": 648,
+   "metal": "PGM",
+   "context": {
+    "basis": "4E",
+    "note": "USD per 4E oz"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 20.07,
+   "unit": "ZAR/USD",
+   "quote": "R20.07 to the US$",
+   "page": 61,
+   "context": {
+    "pair": "ZAR per USD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine",
+   "value": 5039,
+   "quote": "Mine 5 039 14 836 253 739",
+   "page": 586,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Plant",
+   "value": 4476,
+   "quote": "Plant 4 476 30 224 1",
+   "page": 586,
+   "l1": "process",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Backfill and Dewatering Plant (TSF)",
+   "value": 1835,
+   "quote": "Backfill and Dewatering Plant (TSF) 1 835 0 91 0",
+   "page": 586,
+   "l1": "tailings_water",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings Deposition (TSF)",
+   "value": 263,
+   "quote": "Tailings Deposition (TSF) 263 649 13 32",
+   "page": 586,
+   "l1": "tailings_water",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Regional Infrastructure",
+   "value": 1869,
+   "quote": "Regional Infrastructure 1 869 47 95 2",
+   "page": 586,
+   "l1": "offsite_infra",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Indirects",
+   "value": 1372,
+   "quote": "Project Indirects 1 372 0 70 0",
+   "page": 586,
+   "l1": "indirects",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Sub-Total 1",
+   "value": 14854,
+   "quote": "Sub-Total 1 14 854 15 562 746 775",
+   "page": 586,
+   "is_subtotal": true,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner Fleet Purchases",
+   "value": 698,
+   "quote": "Owner Fleet Purchases 698 4 720 35 235",
+   "page": 586,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total CapEx (excl. Capitalized OpEx)",
+   "value": 15553,
+   "quote": "Total CapEx (excl. Capitalized OpEx) 15 553 37 733",
+   "page": 586,
+   "is_subtotal": true,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Capitalized OpEx",
+   "value": 3309,
+   "quote": "Capitalized OpEx 3 309 0 165 0",
+   "page": 586,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total CapEx (incl. Capitalized OpEx)",
+   "value": 18862,
+   "quote": "Total CapEx (incl. Capitalized OpEx) 18,862 37 733",
+   "page": 586,
+   "is_total": true,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine",
+   "value": 14836,
+   "quote": "Mine 5 039 14 836",
+   "page": 586,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Plant",
+   "value": 30,
+   "quote": "Plant 4 476 30 224 1",
+   "page": 586,
+   "l1": "process",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings Deposition (TSF)",
+   "value": 649,
+   "quote": "Tailings Deposition (TSF) 263 649 13 32",
+   "page": 586,
+   "l1": "tailings_water",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Regional Infrastructure",
+   "value": 47,
+   "quote": "Regional Infrastructure 1 869 47 95 2",
+   "page": 586,
+   "l1": "offsite_infra",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Owner Fleet Purchases",
+   "value": 4720,
+   "quote": "Owner Fleet Purchases 698 4 720 35 235",
+   "page": 586,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Rebuild and replacement of equipment",
+   "value": 17450,
+   "quote": "Rebuild and replacement of equipment 0 17 450 0 869",
+   "page": 586,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total CapEx (excl. Capitalized OpEx)",
+   "value": 37733,
+   "quote": "Total CapEx (excl. Capitalized OpEx) 15 553 37 733",
+   "page": 586,
+   "is_total": true,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 389,
+   "quote": "Mining 389 19",
+   "page": 61,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 195,
+   "quote": "Processing 195 10",
+   "page": 61,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Engineering and Infrastructure",
+   "value": 186,
+   "quote": "Engineering and Infrastructure 186 9",
+   "page": 61,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administration",
+   "value": 39,
+   "quote": "General and Administration 39 2",
+   "page": 61,
+   "l1": "ga",
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total On-site Operating Costs",
+   "value": 808,
+   "quote": "Total On-site Operating Costs 808 40",
+   "page": 61,
+   "is_total": true,
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

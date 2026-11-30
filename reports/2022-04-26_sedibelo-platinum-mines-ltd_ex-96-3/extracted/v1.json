@@ -1,0 +1,449 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Kruidfontein",
+  "title": "The Kruidfontein PGM Project, North West Province, South Africa - Initial Assessment Technical Report Summary",
+  "standard": "S-K 1300",
+  "study_level": "PEA",
+  "effective_date": "2021-12-31",
+  "effective_date_quote": "Effective Date: 31 December 2021",
+  "primary_commodity": "PGM",
+  "by_products": [
+   "Ni",
+   "Cu"
+  ],
+  "country": "South Africa",
+  "region": "North West",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "ZAR",
+  "cost_base_year": 2021,
+  "effective_date_page": 1
+ },
+ "flowsheet": null,
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 160,
+   "unit": "kt/month",
+   "quote": "planned to have a production rate of 160 ktpm RoM ore at steady state, from either the Merensky or UG2 reefs",
+   "page": 5,
+   "statistic": "design",
+   "context": {
+    "phase": "steady state, either reef"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 5.74,
+   "unit": "g/t",
+   "quote": "Feed grade (6E g/t) 5.74",
+   "page": 72,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "6E",
+    "scenario": "UG2"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 75,
+   "unit": "%",
+   "quote": "Recovery (%) 75%",
+   "page": 72,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "6E",
+    "scenario": "UG2"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 2605,
+   "unit": "MZAR",
+   "quote": "positive NPV 9.0% of ZAR2 605 million",
+   "page": 83,
+   "currency": "ZAR",
+   "context": {
+    "discount_rate_pct": 9,
+    "scenario": "UG2, three-year trailing average prices"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 11.6,
+   "unit": "%",
+   "quote": "IRRs of 11.6% and 10.7%",
+   "page": 83,
+   "context": {
+    "scenario": "UG2"
+   }
+  },
+  {
+   "parameter": "payback_years",
+   "value": 13,
+   "unit": "years",
+   "quote": "shown to be 13 years and 15 years for the UG2 and Merensky",
+   "page": 83,
+   "context": {
+    "scenario": "UG2, from start of construction"
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 17431,
+   "unit": "ZAR/oz",
+   "quote": "(ZAR/6E oz) 17 431",
+   "page": 82,
+   "metal": "PGM",
+   "currency": "ZAR",
+   "context": {
+    "basis": "6E",
+    "scenario": "UG2",
+    "note": "Av. LoM unit cost incl royalty, per 6E oz"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Surface (Phase 1)",
+   "value": 1635,
+   "quote": "Surface (ZARm) 1 030 1 635",
+   "page": 67,
+   "l1": "onsite_infra",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Main Shaft (Phase 1)",
+   "value": 2942,
+   "quote": "Main Shaft (ZARm) 1 853 2 942",
+   "page": 67,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Vent Shaft (Phase 1)",
+   "value": 1248,
+   "quote": "Vent Shaft (ZARm) 786 1 248",
+   "page": 67,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Develop inc Raises (Phase 1)",
+   "value": 645,
+   "quote": "Develop inc Raises (ZARm) 406 645",
+   "page": 67,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Concentrator & TSF (Phase 1)",
+   "value": 1402,
+   "quote": "Concentrator & TSF (ZARm) 883 1 402",
+   "page": 67,
+   "l1": "process",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirects & Contingency (Phase 1)",
+   "value": 3767,
+   "quote": "Indirects & Contingency (ZARm) 2 373 3 767",
+   "page": 67,
+   "l1": "indirects",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Phase 1 UG2 Project Capital",
+   "value": 11638,
+   "quote": "Phase 1 UG2 Project Capital (ZARm) 7 331 11 638",
+   "page": 67,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Surface (Phase 2)",
+   "value": 940,
+   "quote": "Surface (ZARm) 592 940",
+   "page": 67,
+   "l1": "onsite_infra",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Main Shaft (Phase 2)",
+   "value": 2826,
+   "quote": "Main Shaft (ZARm) 1 780 2 826",
+   "page": 67,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Vent Shaft (Phase 2)",
+   "value": 1327,
+   "quote": "Vent Shaft (ZARm) 836 1 327",
+   "page": 67,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Develop inc Raises (Phase 2)",
+   "value": 851,
+   "quote": "Develop inc Raises (ZARm) 536 851",
+   "page": 67,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirects & Contingency (Phase 2)",
+   "value": 1324,
+   "quote": "Indirects & Contingency (ZARm) 834 1 324",
+   "page": 67,
+   "l1": "indirects",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Phase 2 UG2 Project Capital",
+   "value": 7268,
+   "quote": "Phase 2 UG2 Project Capital (ZARm) 4 578 7 268",
+   "page": 67,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total UG2 Project Capital",
+   "value": 18906,
+   "quote": "Total UG2 Project Capital (ZARm) 11 909 18 906",
+   "page": 67,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "review_note": "Escalated Dec'21 values from the 2010 Concept Study; Phase 2 is later-staged capital included in the project total. Same total for Merensky-only scenario. The adjusted TEM uses Project Capex of ZAR19 607m (Table 18.16) - not loaded."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Labour",
+   "value": 858,
+   "quote": "Labour (R/t RoM) 429 545 858 1 090",
+   "page": 68,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Fuel/Maintenance TMM",
+   "value": 54,
+   "quote": "Fuel/Maintenance TMM (R/t RoM) 34 43 54 69",
+   "page": 68,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Power",
+   "value": 282,
+   "quote": "Power (R/t RoM) 81 102 282 358",
+   "page": 68,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Water",
+   "value": 24,
+   "quote": "Water (R/t RoM) 15 19 24 30",
+   "page": 68,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Explosives",
+   "value": 65,
+   "quote": "Explosives (R/t RoM) 41 52 65 83",
+   "page": 68,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Drill Steel",
+   "value": 52,
+   "quote": "Drill Steel (R/t RoM) 33 42 52 67",
+   "page": 68,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Support",
+   "value": 38,
+   "quote": "Support (R/t RoM) 24 31 38 48",
+   "page": 68,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Stores",
+   "value": 109,
+   "quote": "Stores (R/t RoM) 68 87 109 138",
+   "page": 68,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Maintenance",
+   "value": 139,
+   "quote": "Maintenance (R/t RoM) 88 111 139 177",
+   "page": 68,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Fridge Plant power",
+   "value": 27,
+   "quote": "Fridge Plant power (R/t RoM) 8 10 27 34",
+   "page": 68,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Fridge plant maintenance",
+   "value": 8,
+   "quote": "Fridge plant maintenance (R/t RoM) 5 6 8 10",
+   "page": 68,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Vertical shaft operating",
+   "value": 24,
+   "quote": "Vertical shaft operating (R/t RoM) 15 19 24 30",
+   "page": 68,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Plant & tailings",
+   "value": 191,
+   "quote": "Plant & tailings (R/t RoM) 120 153 191 242",
+   "page": 68,
+   "l1": "processing",
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Working Cost",
+   "value": 1869,
+   "quote": "Total Working Cost (R/t RoM) 1 060 1 347 1 869 2 376",
+   "page": 68,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Contingency (20%)",
+   "value": 374,
+   "quote": "Contingency (20%) (R/t RoM) - - 374 475",
+   "page": 68,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Opex including contingency",
+   "value": 2243,
+   "quote": "Total Opex including contingency (R/t RoM) 1 060 1 347 2 243 2 851",
+   "page": 68,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "is_total": true,
+   "review_note": "Stated per tonne RoM (used as per tonne milled); UG2 escalated Dec'21 column; UG2 scenario"
+  }
+ ]
+}

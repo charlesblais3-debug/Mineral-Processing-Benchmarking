@@ -1,0 +1,250 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Tonopah Flats",
+  "title": "Technical Report Summary and Pre-Feasibility Study, Tonopah Flats Lithium Project, Nevada, USA",
+  "standard": "S-K 1300",
+  "study_level": "PFS",
+  "effective_date": "2025-09-04",
+  "effective_date_page": 1,
+  "effective_date_quote": "technical report and pre-feasibility study is effective as of the 4 th day of September, 2025.",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "USA",
+  "region": "Nevada",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2025
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "li_refinery"
+  ],
+  "page": 15,
+  "quote": "LHM will be produced using a combination of electrochemical conversion and crystallization."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 11.9,
+   "unit": "Mt/y",
+   "quote": "nameplate feed tonnage of 11.9 million tpa (Mtpa) of claystone",
+   "page": 15,
+   "statistic": "design",
+   "context": {
+    "phase": "nameplate, full 30,000 tpa LHM build-out"
+   }
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 12.4,
+   "unit": "Mt/y",
+   "quote": "average refinery feed rate of 12.4 Mtpa",
+   "page": 16,
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.0805,
+   "unit": "%",
+   "quote": "an average of 805 ppm Li grade processed",
+   "page": 17,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "derived": true,
+   "context": {
+    "basis": "Li",
+    "derived_note": "printed as 805 ppm Li; converted to %"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 48,
+   "unit": "%",
+   "quote": "a total recovery including beneficiation, extraction, and refining of 48%",
+   "page": 17,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "LHM"
+   }
+  },
+  {
+   "parameter": "payable_production",
+   "value": 30000,
+   "unit": "t/y",
+   "quote": "average production of 30,000 tpa of LHM",
+   "page": 17,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "product": "lithium hydroxide monohydrate (LHM)"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 23000,
+   "unit": "USD/t",
+   "quote": "Selling price of $23,000/t LHM",
+   "page": 126,
+   "metal": "Li",
+   "context": {
+    "product": "lithium hydroxide monohydrate (LHM)"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 2570,
+   "unit": "MUSD",
+   "quote": "$2.57 billion after-tax net present value (NPV) at an 8% discount rate",
+   "page": 17,
+   "derived": true,
+   "context": {
+    "discount_rate_pct": 8,
+    "derived_note": "printed as $2.57 billion; converted to MUSD"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 21.8,
+   "unit": "%",
+   "quote": "21.8% Internal Rate of Return (IRR)",
+   "page": 17
+  },
+  {
+   "parameter": "payback_years",
+   "value": 7.5,
+   "unit": "years",
+   "quote": "7.5-year payback of initial capital",
+   "page": 17
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-Mining Cost",
+   "value": 10170,
+   "quote": "Pre-Mining Cost $- $10,170 $- $- $- $- $- $- $- $10,170",
+   "page": 16,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process/Milling",
+   "value": 1493848,
+   "quote": "Process/ Milling $91,234 $373,462 $746,924 $282,228 $- $- $- $- $- $1,493,848",
+   "page": 16,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "process"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Initial and pre-production capital through year 5",
+   "value": 2.0,
+   "quote": "approximately $2.0 billion in pre-production and initial capital expenditures through year 5",
+   "page": 16,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "is_total": true,
+   "partial_breakdown": true,
+   "review_note": "Stated approximate total through Year 5 (incl. mining capital, owner's costs, contingency); only Pre-Mining and Process/Milling lines loaded. Includes the claystone-to-LHM refinery (30,000 tpa in 3 phases)"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "New and sustaining capital over remaining LOM",
+   "value": 205.6,
+   "quote": "$205.6 million in new and sustaining capital costs over the remaining LOM",
+   "page": 16,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "l1": "other",
+   "partial_breakdown": true
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure Provisions",
+   "value": 150,
+   "quote": "Closure Provisions $- $- $- $- $- $- $- $- $150 $150",
+   "page": 16,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "is_total": true,
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Mining Cost",
+   "value": 2476,
+   "quote": "Total Mining Cost 3,247,358 70,595 2,476 35.4%",
+   "page": 16,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "LHM (lithium hydroxide monohydrate)",
+    "scope": "LOM average"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process/Refining",
+   "value": 4307,
+   "quote": "Process/Refining 5,649,008 122,805 4,307 61.6%",
+   "page": 16,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "LHM (lithium hydroxide monohydrate)",
+    "scope": "LOM average"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administrative",
+   "value": 131,
+   "quote": "General & Administrative 171,953 3,738 131 1.9%",
+   "page": 16,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "LHM (lithium hydroxide monohydrate)",
+    "scope": "LOM average"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Reclamation Cost",
+   "value": 80,
+   "quote": "Reclamation Cost 105,331 2,290 80 1.1%",
+   "page": 16,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "LHM (lithium hydroxide monohydrate)",
+    "scope": "LOM average"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Cost",
+   "value": 6994,
+   "quote": "Operating Cost 9,173,699 199,428 6,994 100.0%",
+   "page": 16,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "LHM (lithium hydroxide monohydrate)",
+    "scope": "LOM average"
+   }
+  }
+ ]
+}

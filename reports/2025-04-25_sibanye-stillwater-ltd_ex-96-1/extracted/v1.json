@@ -1,0 +1,174 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Sibanye-Stillwater US PGM Operations",
+  "title": "Technical Report Summary of the Sibanye-Stillwater US PGM Operations situated in Montana, United States",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2024-12-31",
+  "effective_date_quote": "Effective Date: 31 December 2024",
+  "primary_commodity": "PGM",
+  "by_products": [
+   "Ni",
+   "Cu"
+  ],
+  "country": "United States",
+  "region": "Montana",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "matte_smelting",
+   "pgm_refinery"
+  ],
+  "quote": "Ore processing plants at Stillwater and East Boulder Mines and the smelter and base metal refinery at the Columbus Metallurgical Complex have been in continuous operation for decades.",
+  "page": 47
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.1,
+   "unit": "Mst/y",
+   "quote": "steady state average of 1.1 million tons per annum milled from FY2031 onwards",
+   "page": 6,
+   "statistic": "steady_state",
+   "context": {
+    "concentrator": "Stillwater Concentrator",
+    "phase": "FY2031 onwards"
+   }
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 0.728,
+   "unit": "Mst/y",
+   "quote": "average steady state production level of approximately 728 thousand tons per annum milled by FY2031",
+   "page": 6,
+   "statistic": "steady_state",
+   "derived": true,
+   "context": {
+    "concentrator": "East Boulder Concentrator",
+    "derived_note": "728 thousand tons stated; expressed as 0.728 million short tons"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 91.48,
+   "unit": "%",
+   "quote": "2E Recovery Stillwater Mine – 91.48%",
+   "page": 5,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "2E",
+    "concentrator": "Stillwater Concentrator"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 90.33,
+   "unit": "%",
+   "quote": "2E Recovery East Boulder Mine – 90.33%",
+   "page": 5,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "2E",
+    "concentrator": "East Boulder Concentrator"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1172,
+   "unit": "USD/oz",
+   "quote": "Mineral Reserve Declaration Pd and Pt Price – $1 172",
+   "page": 6,
+   "metal": "PGM",
+   "statistic": "single",
+   "context": {
+    "basis": "2E",
+    "note": "Pd and Pt declaration price used for Mineral Reserves"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 2126.2,
+   "unit": "MUSD",
+   "quote": "Sibanye-Stillwater US PGM Operations NPV $ million 5,033.4 3,224.2 2,126.2",
+   "page": 7,
+   "context": {
+    "discount_rate_pct": 5,
+    "note": "real discount rate; combined Stillwater + East Boulder"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 26,
+   "unit": "%",
+   "quote": "The Internal Rate of Return (IRR) of the Sibanye-Stillwater US PGM Operations is 26%",
+   "page": 6
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Stillwater Mine capital budget FY2025-FY2049",
+   "value": 3.2,
+   "quote": "The total capital budget for Stillwater Mine for the FY2025 to FY2049 period is approximately $3.2 billion",
+   "page": 76,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "l1": "mining",
+   "review_note": "Total capital budget FY2025 onwards stated per site (includes capitalised development and some project capital); no operation-wide total stated."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "East Boulder Mine capital budget FY2025-FY2059",
+   "value": 1.1,
+   "quote": "The total capital budget for East Boulder Mine for the FY2025 to FY2059 period is approximately $1.1 billion",
+   "page": 77,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "l1": "mining",
+   "review_note": "Total capital budget FY2025 onwards stated per site (includes capitalised development and some project capital); no operation-wide total stated."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Columbus Metallurgical Complex capital budget FY2025-FY2059",
+   "value": 580,
+   "quote": "The total capital budget for the Columbus Metallurgical Complex for the FY2025 to FY2059 period is approximately $580 million",
+   "page": 6,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "review_note": "Total capital budget FY2025 onwards stated per site (includes capitalised development and some project capital); no operation-wide total stated."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Stillwater Mine mining and processing (LoM average)",
+   "value": 350,
+   "quote": "overall LoM average of $350/ton processed",
+   "page": 6,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true,
+   "l1": "other",
+   "review_note": "Stillwater Mine total mining and processing cost (site G&A included), LoM average per short ton processed at the Stillwater concentrator; no cost-total flag since the East Boulder figure is reported separately."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "East Boulder Mine mining and processing (LoM average)",
+   "value": 216,
+   "quote": "resulting in a LoM average of $216/ton processed",
+   "page": 6,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true,
+   "l1": "other",
+   "review_note": "East Boulder Mine total mining and processing cost, LoM average per short ton processed at the East Boulder concentrator."
+  }
+ ]
+}

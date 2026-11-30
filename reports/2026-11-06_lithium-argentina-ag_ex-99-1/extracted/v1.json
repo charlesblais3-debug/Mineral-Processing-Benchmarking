@@ -1,0 +1,486 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Cauchari-Olaroz",
+  "title": "2026 Cauchari-Olaroz S-K 1300 Technical Report, Jujuy Province, Argentina",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2026-09-15",
+  "effective_date_page": 25,
+  "effective_date_quote": "Effective Date: September 15, 2026",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "Argentina",
+  "region": "Jujuy",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2026
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "evaporation_ponds",
+   "li_refinery"
+  ],
+  "page": 47,
+  "quote": "pumping brine from the salar, concentrating the brine through evaporation ponds, and taking the brine concentrate through a hydrometallurgical facility to produce high-grade lithium carbonate"
+ },
+ "facts": [
+  {
+   "parameter": "payable_production",
+   "value": 40000,
+   "unit": "t/y",
+   "quote": "Li 2 CO 3 production tonnes per year 40,000",
+   "page": 49,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "product": "lithium carbonate (LCE)",
+    "period": "design capacity"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 53.7,
+   "unit": "%",
+   "quote": "Plant Overall Efficiency (lithium recovery) % 53.7",
+   "page": 49,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "to_product": "lithium carbonate (plant design efficiency; 63% achieved in 2025)"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Salar Development",
+   "value": 51.0,
+   "quote": "Salar Development 51.0",
+   "page": 55,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Evaporation Ponds",
+   "value": 175.5,
+   "quote": "Evaporation Ponds 175.5",
+   "page": 55,
+   "l1": "process",
+   "l2": "recovery",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Lithium Carbonate Plant and Aux.",
+   "value": 361.7,
+   "quote": "Lithium Carbonate Plant and Aux. 361.7",
+   "page": 55,
+   "l1": "process",
+   "l2": "recovery",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Reagents",
+   "value": 26.2,
+   "quote": "Reagents 26.2",
+   "page": 55,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "On-Site Infrastructure",
+   "value": 108.7,
+   "quote": "On-Site Infrastructure 108.7",
+   "page": 55,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Off-site Services",
+   "value": 13.6,
+   "quote": "Off-site Services 13.6",
+   "page": 55,
+   "l1": "offsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Direct Cost",
+   "value": 736.7,
+   "quote": "Total Direct Cost 736.7",
+   "page": 55,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Indirect Cost",
+   "value": 224.5,
+   "quote": "Total Indirect Cost 224.5",
+   "page": 55,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Direct and Indirect Cost",
+   "value": 961.2,
+   "quote": "Total Direct and Indirect 961.2",
+   "page": 55,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Others",
+   "value": 17.8,
+   "quote": "Others 17.8",
+   "page": 55,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Capital",
+   "value": 979,
+   "quote": "Total Capital 979",
+   "page": 55,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Operating 40,000 tpa LCE plant; capital fully expended to date (Estimate to complete nil), 100% project basis"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining capital (LOM)",
+   "value": 971000,
+   "quote": "Total 237,000 734,000 971,000",
+   "page": 57,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "other",
+   "is_total": true
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Expansion (45,000 tpa scoping): Wells and Ponds",
+   "value": 421033293,
+   "quote": "Wells and Ponds $ 421,033,293",
+   "page": 68,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Expansion (45,000 tpa scoping): Salts Stockpile Areas",
+   "value": 23377718,
+   "quote": "Initial $ 23,377,718",
+   "page": 68,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Expansion (45,000 tpa scoping): Purification Plants",
+   "value": 47368630,
+   "quote": "Purification Plants $ 47,368,630",
+   "page": 68,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Expansion (45,000 tpa scoping): Solvent Extraction",
+   "value": 200648657,
+   "quote": "Solvent Extraction $ 200,648,657",
+   "page": 68,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Expansion (45,000 tpa scoping): Lce Plant",
+   "value": 107935857,
+   "quote": "Lce Plant $ 107,935,857",
+   "page": 68,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Expansion (45,000 tpa scoping): Energy",
+   "value": 69489876,
+   "quote": "Energy $ 69,489,876",
+   "page": 68,
+   "l1": "onsite_infra",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Expansion (45,000 tpa scoping): Infrastructure",
+   "value": 99387348,
+   "quote": "Infrastructure $ 99,387,348",
+   "page": 68,
+   "l1": "onsite_infra",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Expansion (45,000 tpa scoping): Utilities Plants",
+   "value": 16135210,
+   "quote": "Utilities Plants $ 16,135,210",
+   "page": 68,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Expansion (45,000 tpa scoping): Operator's Costs",
+   "value": 28299257,
+   "quote": "Operator's Costs $ 28,299,257",
+   "page": 68,
+   "l1": "owners",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Expansion (45,000 tpa scoping): Total Capital Expenditures",
+   "value": 1013675846,
+   "quote": "Total Capital Expenditures USD $ 1,013,675,846",
+   "page": 68,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "total",
+   "review_note": "Scoping-level 45,000 tpa LCE SX/DLE expansion included in same report (effective 30 Sep 2026); its economics (NPV 3,064 MUSD, opex 5,006 USD/t) are NOT loaded as they belong to the expansion, not the operating plant"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Reagents",
+   "value": 1975,
+   "quote": "Reagents 78,986 1,975 36%",
+   "page": 56,
+   "l1": "processing",
+   "l2": "reagents",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Maintenance",
+   "value": 408,
+   "quote": "Maintenance 16,300 408 8%",
+   "page": 56,
+   "l1": "processing",
+   "l2": "maintenance",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Electric Power",
+   "value": 184,
+   "quote": "Electric Power 7,362 184 3%",
+   "page": 56,
+   "l1": "processing",
+   "l2": "power",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Pond Salt Harvesting",
+   "value": 506,
+   "quote": "Pond Salt Harvesting 20,259 506 9%",
+   "page": 56,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Solid Waste Management (Rises)",
+   "value": 173,
+   "quote": "Solid Waste Management (Rises) 6,933 173 3%",
+   "page": 56,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Natural Gas",
+   "value": 114,
+   "quote": "Natural Gas 4,567 114 2%",
+   "page": 56,
+   "l1": "processing",
+   "l2": "power",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Manpower",
+   "value": 796,
+   "quote": "Manpower 31,823 796 15%",
+   "page": 56,
+   "l1": "processing",
+   "l2": "labour",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Other Personnel Expenses",
+   "value": 63,
+   "quote": "Other Personnel Expenses 2,516 63 1%",
+   "page": 56,
+   "l1": "processing",
+   "l2": "labour",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Catering, Security & Third-Party Services",
+   "value": 646,
+   "quote": "Catering, Security & Third-Party Services 25,860 646 12%",
+   "page": 56,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Consumables",
+   "value": 106,
+   "quote": "Consumables 4,226 106 2%",
+   "page": 56,
+   "l1": "processing",
+   "l2": "maintenance",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Diesel",
+   "value": 21,
+   "quote": "Diesel 829 21 0%",
+   "page": 56,
+   "l1": "processing",
+   "l2": "power",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Bus-in/Bus-out Transportation",
+   "value": 23,
+   "quote": "Bus-in/Bus-out Transportation 938 23 0%",
+   "page": 56,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Direct Costs Subtotal",
+   "value": 5015,
+   "quote": "Direct Costs Subtotal 200,598 5,015 93%",
+   "page": 56,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 396,
+   "quote": "G&A 15,824 396 7%",
+   "page": 56,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 5411,
+   "quote": "Total Operating Costs 216,423 5,411 100%",
+   "page": 56,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  }
+ ]
+}

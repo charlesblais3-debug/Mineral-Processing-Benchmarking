@@ -1,0 +1,221 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Rustenburg",
+  "title": "Technical Report Summary on the Rustenburg Operation, near Rustenburg, North West Province, South Africa",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2025-12-31",
+  "effective_date_quote": "Situated near Rustenburg, North West Province, South Africa 31 December 2025",
+  "primary_commodity": "PGM",
+  "by_products": [
+   "Ni",
+   "Cu",
+   "Au",
+   "Rh"
+  ],
+  "country": "South Africa",
+  "region": "North West",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "ZAR",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "dms",
+   "ball_mill",
+   "regrind",
+   "flotation"
+  ],
+  "quote": "Major Equipment Quantity Dense Media Separators (DMS) 2 Ball mills 9 Regrind mills 7 Flotation cells 164",
+  "page": 42
+ },
+ "facts": [
+  {
+   "parameter": "head_grade_lom",
+   "value": 3.34,
+   "unit": "g/t",
+   "quote": "Head Grade (g/t) 3.34 2.29",
+   "page": 63,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "4E",
+    "scope": "all material processed",
+    "concentrators": "Waterval UG2, Waterval Retrofit, K1, K2, Platinum Mile (tailings) concentrators"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 86.0,
+   "unit": "%",
+   "quote": "Recoveries (%) 86.0 77.4",
+   "page": 63,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "4E",
+    "scope": "all material processed",
+    "concentrators": "Waterval UG2, Waterval Retrofit, K1, K2, Platinum Mile (tailings) concentrators"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 3.44,
+   "unit": "g/t",
+   "quote": "Head Grade (g/t) 3.44 2.91",
+   "page": 63,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "4E",
+    "scope": "underground RoM"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 86.6,
+   "unit": "%",
+   "quote": "Recoveries (%) 86.6 84.8",
+   "page": 63,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "4E",
+    "scope": "underground RoM"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 4372,
+   "unit": "MZAR",
+   "quote": "0% -22,567 -9,097 -2,362 4,372 11,107",
+   "page": 65,
+   "currency": "ZAR",
+   "context": {
+    "discount_rate_pct": 15.76,
+    "note": "base case real discount rate; Rm"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Project Capital",
+   "value": 4274,
+   "quote": "Project Capital (Rm) 4,274",
+   "page": 61,
+   "l1": "other",
+   "review_note": "Table 80 LOM totals: Project 4,274 + Capitalised Development 5,319 + Sustaining/SIB 7,899 = Total 17,493 Rm (Table 85 shows 16,093 Rm total capital expenditure in the TEM).",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Capitalised Development",
+   "value": 5319,
+   "quote": "Capitalised Development (Rm) 5,319",
+   "page": 61,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining/SIB Capital",
+   "value": 7899,
+   "quote": "Sustaining/SIB Capital (Rm) 887* 951* 1,536* 7,899",
+   "page": 61,
+   "l1": "other",
+   "review_note": "Historical columns include capitalised development; LOM value shown separately from capitalised development in the Total.",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Costs (LOM)",
+   "value": 51377,
+   "quote": "Processing Costs (Rm) 2,752 3,902 4,843 51,377",
+   "page": 61,
+   "l1": "processing",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Direct Shaft Costs (LOM)",
+   "value": 175474,
+   "quote": "Direct Shaft Costs (Rm) 11,520 14,419 14,877 175,474",
+   "page": 61,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Production Overheads (LOM)",
+   "value": 17557,
+   "quote": "Production Overheads (Rm) 1,206 853 920 17,557",
+   "page": 61,
+   "l1": "ga",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Allocated Centralised Costs (LOM)",
+   "value": 46508,
+   "quote": "Allocated Centralised Costs (Rm) 2.370 2,645 2,790 46,508",
+   "page": 61,
+   "l1": "ga",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost (LOM)",
+   "value": 290915,
+   "quote": "Total Operating Cost (Rm) 15,480 21,819 23,430 290,915",
+   "page": 61,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Environmental (LOM)",
+   "value": 832,
+   "quote": "Environmental (Rm) 0 0 0 832",
+   "page": 61,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "outside_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Cost (LOM average)",
+   "value": 2085,
+   "quote": "Operating Cost (R/t) 957 1,084 1,274 2,085",
+   "page": 61,
+   "is_total": true,
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "review_note": "LoM average per tonne milled, incl. allocated centralised costs (R397/t); 117.2 Mt milled LOM."
+  }
+ ]
+}

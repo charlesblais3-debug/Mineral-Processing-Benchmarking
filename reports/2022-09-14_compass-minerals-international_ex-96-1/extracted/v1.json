@@ -1,0 +1,567 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Great Salt Lake Lithium",
+  "title": "Technical Report Summary, Updated Initial Assessment, Lithium and LCE Mineral Resource Estimate, Compass Minerals GSL / Ogden Site, Utah",
+  "standard": "S-K 1300",
+  "study_level": "PEA",
+  "effective_date": "2022-03-03",
+  "effective_date_page": 1,
+  "effective_date_quote": "Effective Date: March 3, 2022",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "USA",
+  "region": "Utah",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2021
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "dle",
+   "li_refinery"
+  ],
+  "page": 148,
+  "quote": "The East Plant will consist of DustGard brine filtration, IB filtration, multiple DLE units to produce Lithium Chloride Brine, and one Lithium Carbonate conversion and refining unit"
+ },
+ "facts": [
+  {
+   "parameter": "payable_production",
+   "value": 10791,
+   "unit": "t/y",
+   "quote": "Estimated Annual Production (tonnes LCE) | 10,791 | 24,398",
+   "page": 185,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "product": "LCE (East plant, lithium carbonate)",
+    "period": "East plant"
+   }
+  },
+  {
+   "parameter": "payable_production",
+   "value": 24398,
+   "unit": "t/y",
+   "quote": "Estimated Annual Production (tonnes LCE) | 10,791 | 24,398",
+   "page": 185,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "product": "LCE (West plant, LHM)",
+    "period": "West plant"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 90,
+   "unit": "%",
+   "quote": "The pilot testing confirmed high (90%) lithium recovery can be realized from the GSL brine",
+   "page": 93,
+   "metal": "Li",
+   "statistic": "single",
+   "context": {
+    "to_product": "DLE pilot test, GSL brine"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 15881,
+   "unit": "USD/t",
+   "quote": "Lithium Carbonate (US$/Tonne) $15,881",
+   "page": 184,
+   "metal": "Li",
+   "context": {
+    "product": "lithium carbonate (LOM average, East plant); LHM 16,672 USD/t"
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 4461.9,
+   "unit": "USD/t",
+   "quote": "Unit Cash Cost ($/metric tonne LCE) | $4,461.9 | $5,106.5",
+   "page": 185,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "LCE, East plant (West plant 5,106.5)"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 626,
+   "unit": "MUSD",
+   "quote": "Post-Tax NPV | US$(M) | $626 | $1,400",
+   "page": 187,
+   "context": {
+    "discount_rate_pct": 8,
+    "plant": "East plant (West plant 1,400 MUSD)"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 27.7,
+   "unit": "%",
+   "quote": "Post-Tax IRR | % | 27.7% | 23.4%",
+   "page": 187,
+   "context": {
+    "plant": "East plant (West plant 23.4%)"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "General & Infrastructure (East plant)",
+   "value": 2.2,
+   "quote": "General & Infrastructure | $2.2 | $49.9",
+   "page": 181,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "General & Infrastructure (West plant)",
+   "value": 49.9,
+   "quote": "General & Infrastructure | $2.2 | $49.9",
+   "page": 181,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Solution Ponds (East plant)",
+   "value": 11.2,
+   "quote": "Solution Ponds | $11.2 | $46.1",
+   "page": 181,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Solution Ponds (West plant)",
+   "value": 46.1,
+   "quote": "Solution Ponds | $11.2 | $46.1",
+   "page": 181,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant (East plant)",
+   "value": 117.3,
+   "quote": "Process Plant | $117.3 | $293.0",
+   "page": 181,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Process Plant (West plant)",
+   "value": 293.0,
+   "quote": "Process Plant | $117.3 | $293.0",
+   "page": 181,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contractor Indirects (East plant)",
+   "value": 7.8,
+   "quote": "Contractor Indirects | $7.8 | $18.2",
+   "page": 181,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contractor Indirects (West plant)",
+   "value": 18.2,
+   "quote": "Contractor Indirects | $7.8 | $18.2",
+   "page": 181,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction Equipment (East plant)",
+   "value": 5.0,
+   "quote": "Construction Equipment | $5.0 | $8.6",
+   "page": 181,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Construction Equipment (West plant)",
+   "value": 8.6,
+   "quote": "Construction Equipment | $5.0 | $8.6",
+   "page": 181,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Surveying & Testing Services (East plant)",
+   "value": 0.2,
+   "quote": "Surveying & Testing Services | $0.2 | $1.0",
+   "page": 181,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Surveying & Testing Services (West plant)",
+   "value": 1.0,
+   "quote": "Surveying & Testing Services | $0.2 | $1.0",
+   "page": 181,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM (East plant)",
+   "value": 17.8,
+   "quote": "EPCM | $17.8 | $51.7",
+   "page": 181,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "EPCM (West plant)",
+   "value": 51.7,
+   "quote": "EPCM | $17.8 | $51.7",
+   "page": 181,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Spare Parts & Initial Fills (East plant)",
+   "value": 27.7,
+   "quote": "Spare Parts & Initial Fills | $27.7 | $56.6",
+   "page": 181,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Spare Parts & Initial Fills (West plant)",
+   "value": 56.6,
+   "quote": "Spare Parts & Initial Fills | $27.7 | $56.6",
+   "page": 181,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Commissioning & Vendor Representatives (East plant)",
+   "value": 2.8,
+   "quote": "Commissioning & Vendor Representatives | $2.8 | $7.0",
+   "page": 181,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Commissioning & Vendor Representatives (West plant)",
+   "value": 7.0,
+   "quote": "Commissioning & Vendor Representatives | $2.8 | $7.0",
+   "page": 181,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Freight (East plant)",
+   "value": 5.5,
+   "quote": "Freight | $5.5 | $6.9",
+   "page": 181,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Freight (West plant)",
+   "value": 6.9,
+   "quote": "Freight | $5.5 | $6.9",
+   "page": 181,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Costs (East plant)",
+   "value": 11.3,
+   "quote": "Owner's Costs | $11.3 | $29.2",
+   "page": 181,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Owner's Costs (West plant)",
+   "value": 29.2,
+   "quote": "Owner's Costs | $11.3 | $29.2",
+   "page": 181,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency (East plant)",
+   "value": 53.3,
+   "quote": "Contingency | $53.3 | $142.0",
+   "page": 181,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency (West plant)",
+   "value": 142.0,
+   "quote": "Contingency | $53.3 | $142.0",
+   "page": 181,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TOTAL (East plant)",
+   "value": 262.0,
+   "quote": "TOTAL | $262.0 | $710.1",
+   "page": 181,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "East plant (10,791 t/a Li2CO3) taken as initial build; includes DLE and carbonate plant; solution ponds are existing Compass ponds"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "TOTAL (West plant)",
+   "value": 710.1,
+   "quote": "TOTAL | $262.0 | $710.1",
+   "page": 181,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "West plant (LHM, 24,398 t/a LCE) is a separate later facility with 3-year construction; loaded as growth"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining: Ponds (East plant, LOM)",
+   "value": 11,
+   "quote": "$11 million, $117 million, and $292 million for the East Plant",
+   "page": 185,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining: Processing Facility (East plant, LOM)",
+   "value": 117,
+   "quote": "$11 million, $117 million, and $292 million for the East Plant",
+   "page": 185,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining: Resin Replacement (East plant, LOM)",
+   "value": 292,
+   "quote": "$11 million, $117 million, and $292 million for the East Plant",
+   "page": 185,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure (East plant)",
+   "value": 28,
+   "quote": "while for the East operation, $28M is paid in year 34",
+   "page": 186,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Utilities: Power",
+   "value": 116,
+   "quote": "Power | $1,252,871 | $116",
+   "page": 179,
+   "l1": "processing",
+   "l2": "power",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "LCE (East plant, Li2CO3)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Utilities: Natural Gas",
+   "value": 480,
+   "quote": "Natural Gas | $5,174,455 | $480",
+   "page": 179,
+   "l1": "processing",
+   "l2": "power",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "LCE (East plant, Li2CO3)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Labor: Overhead",
+   "value": 169,
+   "quote": "Overhead | $1,826,719 | $169",
+   "page": 179,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "LCE (East plant, Li2CO3)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Labor: Operations",
+   "value": 596,
+   "quote": "Operations | $6,429,375 | $596",
+   "page": 179,
+   "l1": "processing",
+   "l2": "labour",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "LCE (East plant, Li2CO3)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Reagents",
+   "value": 1372,
+   "quote": "Reagents | $14,803,403 | $1,372",
+   "page": 179,
+   "l1": "processing",
+   "l2": "reagents",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "LCE (East plant, Li2CO3)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Waste",
+   "value": 23,
+   "quote": "Waste | $246,554 | $23",
+   "page": 179,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "LCE (East plant, Li2CO3)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Packaging",
+   "value": 20,
+   "quote": "Packaging | $215,826 | $20",
+   "page": 179,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "LCE (East plant, Li2CO3)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Maintenance",
+   "value": 69,
+   "quote": "Maintenance | $748,480 | $69",
+   "page": 179,
+   "l1": "processing",
+   "l2": "maintenance",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "LCE (East plant, Li2CO3)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Supplies",
+   "value": 7,
+   "quote": "Operating Supplies | $74,848 | $7",
+   "page": 179,
+   "l1": "processing",
+   "l2": "maintenance",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "LCE (East plant, Li2CO3)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Contingency (10%)",
+   "value": 285,
+   "quote": "Contingency (10%) | $3,077,253 | $285",
+   "page": 179,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "LCE (East plant, Li2CO3)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total (East plant plant-level)",
+   "value": 3137,
+   "quote": "$33,849,783 | $3,137",
+   "page": 179,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "LCE (East plant, Li2CO3)"
+   },
+   "review_note": "Plant operating cost excl. SG&A, royalties and technology fee; Table 19.2 all-in unit cash cost 4,461.9 USD/t LCE loaded as cash_cost"
+  }
+ ]
+}

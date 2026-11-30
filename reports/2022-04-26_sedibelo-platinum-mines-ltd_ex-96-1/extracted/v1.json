@@ -1,0 +1,369 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "PPM-Sedibelo-Magazynskraal (P-S-M)",
+  "title": "The PPM-Sedibelo-Magazynskraal PGM Project, North West Province, South Africa Technical Report Summary",
+  "standard": "S-K 1300",
+  "study_level": "PFS",
+  "effective_date": "2021-12-31",
+  "effective_date_quote": "Effective Date: 31 December 2021",
+  "primary_commodity": "PGM",
+  "by_products": [
+   "Cr",
+   "Ni",
+   "Cu"
+  ],
+  "country": "South Africa",
+  "region": "North West",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "study",
+  "currency": "ZAR",
+  "cost_base_year": 2021,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation"
+  ],
+  "quote": "two conventional MF2 (mill-float mill-float) design concentrators, Merensky",
+  "page": 5
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 300,
+   "unit": "kt/month",
+   "quote": "on average 300 ktpm of run-of-mine ( RoM ) ore to two conventional",
+   "page": 47,
+   "statistic": "single",
+   "context": {
+    "phase": "current West Pit open-pit feed to the Merensky (230 ktpm) and UG2 (67 ktpm) concentrators"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 75.0,
+   "unit": "%",
+   "quote": "Merensky concentrator recovery (%) 75.0%",
+   "page": 218,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "4E",
+    "ore_type": "Merensky (silicate)",
+    "concentrator": "PPM Merensky"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 82.0,
+   "unit": "%",
+   "quote": "UG2 concentrator recovery (%) 82.0%",
+   "page": 218,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "4E",
+    "ore_type": "UG2",
+    "concentrator": "PPM UG2"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 28300,
+   "unit": "MZAR",
+   "quote": "real-terms post-tax NPV 9.0% of ZAR28.3bn",
+   "page": 224,
+   "context": {
+    "discount_rate_pct": 9
+   },
+   "currency": "ZAR"
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 15661,
+   "unit": "ZAR/oz",
+   "quote": "(ZAR/oz 4E payable) 15 661",
+   "page": 220,
+   "metal": "PGM",
+   "currency": "ZAR",
+   "context": {
+    "basis": "4E",
+    "note": "LOM average, per payable 4E oz; incl. SIB, closure, corporate overheads and contingency"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Exploration",
+   "value": 118.3,
+   "quote": "Exploration (ZARm) 118.3",
+   "page": 210,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Pre-Implementation",
+   "value": 294.9,
+   "quote": "Pre-Implementation (ZARm) 294.9",
+   "page": 210,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Mining",
+   "value": 10794.6,
+   "quote": "Mining (ZARm) 10 794.6",
+   "page": 210,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Surface Infrastructure",
+   "value": 1955.2,
+   "quote": "Surface Infrastructure (ZARm) 1 955.2",
+   "page": 210,
+   "l1": "onsite_infra",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Services (Surface Infrastructure)",
+   "value": 640.3,
+   "quote": "Services (Surface Infrastructure) (ZARm) 640.3",
+   "page": 210,
+   "l1": "onsite_infra",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Metallurgical Processing",
+   "value": 1993.4,
+   "quote": "Metallurgical Processing (ZARm) 1 993.4",
+   "page": 210,
+   "l1": "process",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency",
+   "value": 1092.6,
+   "quote": "Contingency (ZARm) 1 092.6",
+   "page": 210,
+   "l1": "contingency",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total P-S-M Project",
+   "value": 16889.2,
+   "quote": "Total P-S-M Project (ZARm) 16 889.2",
+   "page": 210,
+   "is_total": true,
+   "l1": "other",
+   "review_note": "Project is processed at the existing PPM concentrators and mine (West Pit existing; East Pit and underground blocks new): capital reported as growth.",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (LOM)",
+   "value": 43070,
+   "quote": "Mining (ZARm) 43 070",
+   "page": 219,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Engineering (LOM)",
+   "value": 4297,
+   "quote": "Engineering (ZARm) 4 297",
+   "page": 219,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - concentrator & laboratory (LOM)",
+   "value": 21427,
+   "quote": "Processing - concentrator & laboratory (ZARm) 21 427",
+   "page": 219,
+   "l1": "processing",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - TSP (LOM)",
+   "value": 1799,
+   "quote": "Processing - TSP (ZARm) 1 799",
+   "page": 219,
+   "l1": "processing",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Chromite (LOM)",
+   "value": 156,
+   "quote": "Processing - Chromite (ZARm) 156",
+   "page": 220,
+   "l1": "processing",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Ore transport costs (LOM)",
+   "value": 994,
+   "quote": "Ore transport costs (ZARm) 994",
+   "page": 220,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "On-mine G&A costs (LOM)",
+   "value": 9471,
+   "quote": "On-mine G&A costs (ZARm) 9 471",
+   "page": 220,
+   "l1": "ga",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "SLP/Mining Charter III (LOM)",
+   "value": 4226,
+   "quote": "SLP/Mining Charter III (ZARm) 4 226",
+   "page": 220,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Environmental (LOM)",
+   "value": 473,
+   "quote": "Environmental (ZARm) 473",
+   "page": 220,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Closure liability (LOM)",
+   "value": 1385,
+   "quote": "Closure liability (ZARm) 1 385",
+   "page": 220,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Corporate Overheads (LOM)",
+   "value": 5025,
+   "quote": "Corporate Overheads (ZARm) 5 025",
+   "page": 220,
+   "l1": "ga",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "MRM G&A Costs (LOM)",
+   "value": 1279,
+   "quote": "MRM G&A Costs (ZARm) 1 279",
+   "page": 220,
+   "l1": "ga",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "SIB costs (LOM)",
+   "value": 4978,
+   "quote": "SIB costs (ZARm) 4 978",
+   "page": 220,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Contingency (LOM)",
+   "value": 4680,
+   "quote": "Contingency (ZARm) 4 680",
+   "page": 220,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Costs (LOM)",
+   "value": 103260,
+   "quote": "Operating Costs (ZARm) 103 260",
+   "page": 219,
+   "is_total": true,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Unit cost (cash cost)",
+   "value": 624,
+   "quote": "Unit cost (cash cost) (ZAR/t RoM) 624",
+   "page": 220,
+   "is_total": true,
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "review_note": "Per t RoM; includes SIB, closure, corporate overheads and contingency; per tonne RoM used as per tonne milled"
+  }
+ ]
+}

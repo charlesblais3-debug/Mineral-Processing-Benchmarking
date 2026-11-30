@@ -1,0 +1,240 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Marikana",
+  "title": "Technical Report Summary on the Marikana Operation, near Brits, North West, South Africa",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2025-12-31",
+  "effective_date_quote": "Situated near Brits, North West, South Africa 31 December 2025",
+  "primary_commodity": "PGM",
+  "by_products": [
+   "Ni",
+   "Cu",
+   "Au",
+   "Rh"
+  ],
+  "country": "South Africa",
+  "region": "North West",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "ZAR",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "matte_smelting"
+  ],
+  "quote": "The smelter filters, dries, and melts the concentrate in order to extract PGMs and base metals from the gangue material.",
+  "page": 41
+ },
+ "facts": [
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.95,
+   "unit": "g/t",
+   "quote": "Head Grade (g/t) 2.95 2.82",
+   "page": 64,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "4E",
+    "scope": "all material processed (underground + surface/tailings), current ops incl. E4",
+    "concentrators": "K3 Mix, K3 UG2, K4, EPL, BTT, ETTP (Rowland and EPC on care and maintenance)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 81.2,
+   "unit": "%",
+   "quote": "Head Grade (g/t) 2.95 2.82 2.22 2.28 2.32 2.32 2.32 2.31 2.80 2.76 3.53 Recoveries (%) 81.2",
+   "page": 64,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "4E",
+    "scope": "all material processed (underground + surface/tailings); surface material recovery 18.2%"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 3.52,
+   "unit": "g/t",
+   "quote": "Head Grade (g/t) 3.52 3.67",
+   "page": 64,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "4E",
+    "scope": "underground RoM"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 85.9,
+   "unit": "%",
+   "quote": "Recoveries (%) 85.9 84.2",
+   "page": 64,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "4E",
+    "scope": "underground RoM"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 8020,
+   "unit": "MZAR",
+   "quote": "NPV@the base case Discount Rate (Rm) -25,560 -8,770 -375 8,020",
+   "page": 69,
+   "currency": "ZAR",
+   "context": {
+    "discount_rate_pct": 15.74,
+    "scope": "current operations including E4 decline project",
+    "note": "Rm"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Project Capital (current operations)",
+   "value": 3010,
+   "quote": "Project Capital++ (Rm) 3,010",
+   "page": 62,
+   "l1": "other",
+   "review_note": "Operating mine: Marikana operation LOM capex (Table 92) incl. E4 decline and KTD1 tailings new projects; Table 97 total capital expenditure 42,123 Rm = 3,010 + 24,155 + 14,958.",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "E4 Decline Project Capital",
+   "value": 5976,
+   "quote": "E4 Decline Project Capital++ (Rm) 5,976",
+   "page": 62,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "KTD1 Tailings",
+   "value": 1031,
+   "quote": "KTD1 Tailings++ (Rm) 1,031",
+   "page": 62,
+   "l1": "tailings_water",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining/SIB Capital (current operations, incl. capitalised development)",
+   "value": 24155,
+   "quote": "Sustaining/SIB Capital++ (Rm) 24,155",
+   "page": 62,
+   "l1": "other",
+   "review_note": "Footnote on Table 92 says sustaining includes capitalised development; capitalised development LOM 19,639 Rm not loaded separately. E4 decline sustaining 7,951 Rm is loaded as a separate line; no combined total stated.",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "E4 Decline Sustaining/SIB Capital",
+   "value": 7951,
+   "quote": "E4 Decline Sustaining/SIB Capital (Rm) 7,951",
+   "page": 62,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Costs (LOM)",
+   "value": 93952,
+   "quote": "Processing Costs (Rm) 2,963 3,576 3,545 93,952",
+   "page": 63,
+   "l1": "processing",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Direct Shaft Costs (LOM)",
+   "value": 289477,
+   "quote": "Direct Shaft Costs (Rm) 10,545 11,197 12,369 289,477",
+   "page": 63,
+   "l1": "mining",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Production Overheads (LOM)",
+   "value": 16804,
+   "quote": "Production Overheads (Rm) 832 913 914 16,804",
+   "page": 63,
+   "l1": "ga",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Allocated Centralised Costs (LOM)",
+   "value": 79228,
+   "quote": "Allocated Centralised Costs (Rm) 2,419 2,708 3,078 79,228",
+   "page": 63,
+   "l1": "ga",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost (LOM)",
+   "value": 479461,
+   "quote": "Total Operating Cost (Rm) 16,759 18,394 19,906 479,461",
+   "page": 63,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Environmental (LOM)",
+   "value": 794,
+   "quote": "Environmental (Rm) 0 0 0 794",
+   "page": 63,
+   "l1": "other",
+   "currency": "ZAR",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "outside_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Cost (LOM average)",
+   "value": 1630,
+   "quote": "Operating Cost (R/t) 1,344 1,588 1,787 1,630",
+   "page": 63,
+   "is_total": true,
+   "currency": "ZAR",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "review_note": "Table 94 states 1,630 R/t LoM; section text gives R1,612/t average operating cost. Table value used. Includes allocated centralised costs (R323/t); 245.5 Mt milled LOM."
+  }
+ ]
+}

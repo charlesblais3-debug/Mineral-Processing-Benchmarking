@@ -1,0 +1,80 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Salar de Atacama",
+  "title": "Technical Report Summary, Operation Report Salar de Atacama, Novandino Litio SpA (formerly SQM Salar SpA)",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2026-04-13",
+  "effective_date_page": 4,
+  "effective_date_quote": "The effective date of this TRS Report is April 13, 2026",
+  "primary_commodity": "Li",
+  "by_products": [
+   "K"
+  ],
+  "country": "Chile",
+  "region": "Antofagasta",
+  "project_status": "operating",
+  "currency": "USD"
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "evaporation_ponds"
+  ],
+  "page": 37,
+  "quote": "to solar evaporation ponds and salt harvesting sectors"
+ },
+ "facts": [
+  {
+   "parameter": "payable_production",
+   "value": 210000,
+   "unit": "t/y",
+   "quote": "The production capacity of the lithium carbonate plant at LCP until the year 2025 was 210,000 tonnes per year",
+   "page": 4,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "product": "lithium carbonate (Li2CO3) plant capacity",
+    "period": "until 2025"
+   }
+  },
+  {
+   "parameter": "payable_production",
+   "value": 220000,
+   "unit": "t/y",
+   "quote": "Lithium Carbonate ktpy 220 193 223 218 198",
+   "page": 60,
+   "metal": "Li",
+   "statistic": "single",
+   "derived": true,
+   "context": {
+    "product": "lithium carbonate (Li2CO3)",
+    "period": "2026 forecast",
+    "derived_note": "printed as 220 ktpy; converted to t/y"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 12500,
+   "unit": "USD/t",
+   "quote": "a base value of 12,500 USD/tonne has been considered",
+   "page": 60,
+   "metal": "Li",
+   "context": {
+    "product": "lithium carbonate (long-term); LiOH assumed same"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 4003,
+   "unit": "MUSD",
+   "quote": "Net Present Value (NPV) after Financial Cost & Taxes. (MUS$) 10% 4,003",
+   "page": 60,
+   "context": {
+    "discount_rate_pct": 10,
+    "note": "2026-2030 cash flows only, after financial costs and taxes, before dividends to CODELCO (3,292 after dividends)"
+   }
+  }
+ ],
+ "costs": []
+}

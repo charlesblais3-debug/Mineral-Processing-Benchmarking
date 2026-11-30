@@ -1,0 +1,426 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "LANXESS Smackover",
+  "title": "NI 43-101 Technical Report, Preliminary Economic Assessment of LANXESS Smackover Project",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2019-08-01",
+  "effective_date_page": 5,
+  "effective_date_quote": "Effective Date; 01 August 2019.",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "USA",
+  "region": "Arkansas",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2019
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "dle"
+  ],
+  "page": 117,
+  "quote": "a process that uses a stable, fine-grained solid adsorbent material to selectively extract"
+ },
+ "facts": [
+  {
+   "parameter": "payable_production",
+   "value": 20900,
+   "unit": "t/y",
+   "quote": "The total lithium carbonate production is 20,900 tpy",
+   "page": 22,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "product": "lithium carbonate (Li2CO3)",
+    "period": "after Phase 3"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 90,
+   "unit": "%",
+   "quote": "The final product lithium recovery is about 90%",
+   "page": 22,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "to_product": "lithium carbonate"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 13550,
+   "unit": "USD/t",
+   "quote": "three-year rolling average price of US$13,550/t for the lithium carbonate product",
+   "page": 23,
+   "metal": "Li",
+   "context": {
+    "product": "lithium carbonate"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 989.432,
+   "unit": "MUSD",
+   "quote": "Net Present Value (NPV) Post-Tax US$ 989,432,000",
+   "page": 24,
+   "derived": true,
+   "context": {
+    "discount_rate_pct": 8,
+    "derived_note": "printed 989,432,000 US$; converted to MUSD"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 36.0,
+   "unit": "%",
+   "quote": "Internal Rate of Return (IRR) Post-Tax % 36.0",
+   "page": 203
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Phase 1: South Lithium Chloride Plant",
+   "value": 106886000,
+   "quote": "South Lithium Chloride Plant 106,886,000",
+   "page": 22,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Phase 1: Central Lithium Carbonate Plant - Train No 1",
+   "value": 27711000,
+   "quote": "Central Lithium Carbonate Plant – Train N o 1 27,711,000",
+   "page": 22,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Phase 1: Pipelines",
+   "value": 2340000,
+   "quote": "Pipelines 2,340,000",
+   "page": 22,
+   "l1": "offsite_infra",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Phase 1: Contingency 25%",
+   "value": 34234000,
+   "quote": "Contingency 25% 34,234,000",
+   "page": 22,
+   "l1": "contingency",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Phase 2: West Lithium Chloride Plant",
+   "value": 99393000,
+   "quote": "West Lithium Chloride Plant 99,393,000",
+   "page": 23,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Phase 2: Central Lithium Carbonate Plant - Train No 2",
+   "value": 25769000,
+   "quote": "Central Lithium Carbonate Plant – Train N o 2 25,769,000",
+   "page": 23,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Phase 2: Pipelines",
+   "value": 3780000,
+   "quote": "Pipelines 3,780,000",
+   "page": 23,
+   "l1": "offsite_infra",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Phase 2: Contingency 25%",
+   "value": 32236000,
+   "quote": "Contingency 25% 32,236,000",
+   "page": 23,
+   "l1": "contingency",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Phase 3: Central Lithium Chloride Plant",
+   "value": 66589000,
+   "quote": "Central Lithium Chloride Plant 66,589,000",
+   "page": 23,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Phase 3: Central Lithium Carbonate Plant - Train No 3",
+   "value": 17261000,
+   "quote": "Central Lithium Carbonate Plant – Train N o 3 17,261,000",
+   "page": 23,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Phase 3: Contingency 25%",
+   "value": 20963000,
+   "quote": "Contingency 25% 20,963,000",
+   "page": 23,
+   "l1": "contingency",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Phase 1 Subtotal",
+   "value": 171171000,
+   "quote": "Phase 1 Subtotal 171,171,000",
+   "page": 22,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Phase 2 Subtotal",
+   "value": 161178000,
+   "quote": "Phase 2 Subtotal 161,178,000",
+   "page": 23,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Phase 3 Subtotal",
+   "value": 104813000,
+   "quote": "Phase 3 Subtotal 104,813,000",
+   "page": 23,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "CAPEX TOTAL",
+   "value": 437162000,
+   "quote": "CAPEX TOTAL 437,162,000",
+   "page": 23,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "total",
+   "review_note": "Three phased builds (South, West, Central tail-brine sources); all phases summed; Class 5 estimate; includes lithium chloride extraction plants and central lithium carbonate plant"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Manpower",
+   "value": 6710000,
+   "quote": "Manpower 3,745,000 5,680,000 6,710,000",
+   "page": 198,
+   "l1": "processing",
+   "l2": "labour",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "Li2CO3",
+    "phase": "Phase 3 (20,900 t/a)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Electrical Power",
+   "value": 9097000,
+   "quote": "Electrical Power 4,040,000 7,306,000 9,097,000",
+   "page": 198,
+   "l1": "processing",
+   "l2": "power",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "Li2CO3",
+    "phase": "Phase 3 (20,900 t/a)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Reagents & Consumables",
+   "value": 64936000,
+   "quote": "Reagents & Consumables 30,138,000 55,615,000 64,936,000",
+   "page": 198,
+   "l1": "processing",
+   "l2": "reagents",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "Li2CO3",
+    "phase": "Phase 3 (20,900 t/a)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Water",
+   "value": 1070000,
+   "quote": "Water 496,000 916,000 1,070,000",
+   "page": 198,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "Li2CO3",
+    "phase": "Phase 3 (20,900 t/a)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Natural Gas",
+   "value": 1254000,
+   "quote": "Natural Gas 582,000 1,074,000 1,254,000",
+   "page": 198,
+   "l1": "processing",
+   "l2": "power",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "Li2CO3",
+    "phase": "Phase 3 (20,900 t/a)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Miscellaneous Direct Expenditures",
+   "value": 1299000,
+   "quote": "Miscellaneous Direct Expenditures 605,000 1,098,000 1,299,000",
+   "page": 199,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "Li2CO3",
+    "phase": "Phase 3 (20,900 t/a)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sustaining Capital Cost",
+   "value": 3061000,
+   "quote": "Sustaining Capital Cost 1,199,000 2,314,000 3,061,000",
+   "page": 199,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "Li2CO3",
+    "phase": "Phase 3 (20,900 t/a)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Brine Transportation",
+   "value": 123000,
+   "quote": "Brine Transportation 48,000 123,000 123,000",
+   "page": 199,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "Li2CO3",
+    "phase": "Phase 3 (20,900 t/a)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Land lease",
+   "value": 300000,
+   "quote": "Land lease 100,000 200,000 300,000",
+   "page": 199,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "Li2CO3",
+    "phase": "Phase 3 (20,900 t/a)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Subtotal",
+   "value": 87849000,
+   "quote": "Subtotal 40,953,000 74,326,000 87,849,000",
+   "page": 199,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "Li2CO3",
+    "phase": "Phase 3 (20,900 t/a)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Indirect Operational Expenditures",
+   "value": 2410000,
+   "quote": "Indirect Operational Expenditures 1,009,000 1,901,000 2,410,000",
+   "page": 199,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "Li2CO3",
+    "phase": "Phase 3 (20,900 t/a)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TOTAL",
+   "value": 90259000,
+   "quote": "TOTAL 41,962,000 76,227,000 90,259,000",
+   "page": 199,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "Li2CO3",
+    "phase": "Phase 3 (20,900 t/a)"
+   },
+   "review_note": "Report's OPEX includes sustaining capital (3,061,000/yr in Phase 3) as a line"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "All-in OPEX per tonne of product",
+   "value": 4319,
+   "quote": "All-in OPEX per one metric tonne of production is US$4,319",
+   "page": 199,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "Li2CO3",
+    "phase": "Phase 3"
+   }
+  }
+ ]
+}

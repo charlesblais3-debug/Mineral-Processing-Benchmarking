@@ -1,0 +1,352 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "North American Lithium (NAL Expansion)",
+  "title": "NAL Expansion Pre-Feasibility Study, NI 43-101 Technical Report, North American Lithium, Quebec",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2026-08-14",
+  "effective_date_page": 10,
+  "effective_date_quote": "0 MDV Final Issue 14-Aug-2026 AM",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "Canada",
+  "region": "Quebec",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "CAD",
+  "cost_base_year": 2026
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ore_sorting",
+   "magnetic_sep",
+   "flotation"
+  ],
+  "page": 38,
+  "quote": "The existing crusher, ore sorting, new crusher and ore storage areas are designed to operate with an availability of 65%. The processing plant, including the grinding, classification, desliming, magnetic separation, flotation and dewatering units, is designed to operate at 90% availability."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 6500,
+   "unit": "t/d",
+   "quote": "The expansion is scheduled to produce an annual average rate of 6,500 tpd of blended ore.",
+   "page": 38,
+   "statistic": "design",
+   "context": {
+    "phase": "Stage 2/3 expanded (base 3,780 tpd)"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.17,
+   "unit": "%",
+   "quote": "Average Feed Grade % Li 2 O 1.12% 1.17%",
+   "page": 44,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "Li2O",
+    "case": "Expansion"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 71.2,
+   "unit": "%",
+   "quote": "The average metallurgical recovery over the LOM is 71.2% for the expansion and 69.2% for the base case",
+   "page": 44,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "Li2O",
+    "case": "Expansion"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 5.4,
+   "unit": "%",
+   "quote": "Target Concentrate Li 2 O grade % 5.40 5.40 5.40 5.40",
+   "page": 37,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "concentrate": "SC5.4",
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "strip_ratio",
+   "value": 7.1,
+   "unit": "t:t",
+   "quote": "Strip Ratio - 7.1 7.1",
+   "page": 44
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2137,
+   "unit": "USD/t",
+   "quote": "Average Price 6% Li 2 O USD$/t $2,260 $2,137",
+   "page": 44,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "product": "SC6 (6% Li2O) concentrate",
+    "case": "Expansion"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 3218,
+   "unit": "MCAD",
+   "quote": "NPV 8% (post-tax) C$M 2,274 3,218",
+   "page": 44,
+   "currency": "CAD",
+   "context": {
+    "discount_rate_pct": 8,
+    "case": "Expansion (whole NAL incl. base operations)"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 49.9,
+   "unit": "%",
+   "quote": "IRR Expansion (post-tax) % - 49.9%",
+   "page": 44,
+   "context": {
+    "case": "Expansion only"
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 876,
+   "unit": "CAD/t",
+   "quote": "LOM C1 Cost Concentrate C$/t conc 1,048 876",
+   "page": 44,
+   "metal": "Li",
+   "currency": "CAD",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "per tonne dry concentrate"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 954,
+   "unit": "CAD/t",
+   "quote": "LOM AISC C$/t conc 1,126 954",
+   "page": 44,
+   "metal": "Li",
+   "currency": "CAD",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "per tonne dry concentrate"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 1.35,
+   "unit": "CAD/USD",
+   "quote": "An exchange rate of 1.35 CAD/USD was fixed over the LOM for the Project.",
+   "page": 44,
+   "context": {
+    "pair": "CAD per USD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Mechanical Direct",
+   "value": 56.9,
+   "quote": "Mechanical Direct $14.3 $19.8 $22.9 $56.9",
+   "page": 43,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Other Disciplines Direct",
+   "value": 161.8,
+   "quote": "Other Disciplines Direct $41.9 $38.9 $80.9 $161.8",
+   "page": 43,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Indirect Costs",
+   "value": 74.1,
+   "quote": "Indirect Costs $17.0 $22.2 $35.0 $74.1",
+   "page": 43,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Before Contingency",
+   "value": 292.8,
+   "quote": "Total Before Contingency $73.2 $80.9 $138.7 $292.8",
+   "page": 43,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency P50 (30%)",
+   "value": 73.2,
+   "quote": "Contingency P 5 0 (30%) $18.3 $20.2 $34.7 $73.2",
+   "page": 43,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total",
+   "value": 366.1,
+   "quote": "Total $91.5 $101.1 $173.4 $366.1",
+   "page": 43,
+   "is_total": true,
+   "review_note": "Expansion capital at the operating NAL plant (3 stages); classed as growth, not new-build.",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings",
+   "value": 357.7,
+   "quote": "Tailings $357.7 $357.7",
+   "page": 43,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Stay in Business Capital (SIBC)",
+   "value": 120.9,
+   "quote": "Stay in Business Capital (SIBC) $105.4 $120.9",
+   "page": 43,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining",
+   "value": 22.9,
+   "quote": "Mining $22.9 $22.9",
+   "page": 43,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Compensation",
+   "value": 25.6,
+   "quote": "Compensation $25.6 $25.6",
+   "page": 43,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total",
+   "value": 527.1,
+   "quote": "Total $511.7 $527.1",
+   "page": 43,
+   "is_total": true,
+   "review_note": "Expansion-case column (base case 511.7).",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Cost (ore and waste)",
+   "value": 7.91,
+   "quote": "Mining Cost (ore and waste) C$/t mined 8.60 7.91",
+   "page": 44,
+   "l1": "mining",
+   "basis_unit": "per_t_mined",
+   "multiplier": "",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process cost",
+   "value": 34.81,
+   "quote": "Process cost C$/t milled 42.57 34.81",
+   "page": 44,
+   "l1": "processing",
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 13.05,
+   "quote": "G&A C$/t milled 17.31 13.05",
+   "page": 44,
+   "l1": "ga",
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transport Cost",
+   "value": 119.81,
+   "quote": "Transport Cost C$/t conc 142.37 119.81",
+   "page": 44,
+   "l1": "offsite",
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "LOM C1 Cost Concentrate",
+   "value": 876,
+   "quote": "LOM C1 Cost Concentrate C$/t conc 1,048 876",
+   "page": 44,
+   "is_total": true,
+   "partial_breakdown": true,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total OPEX",
+   "value": 5949,
+   "quote": "Total OPEX C$M 7,086 5,949",
+   "page": 44,
+   "is_total": true,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "partial_breakdown": true
+  }
+ ]
+}

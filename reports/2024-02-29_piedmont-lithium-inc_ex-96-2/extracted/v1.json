@@ -1,0 +1,424 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Ewoyaa",
+  "title": "Technical Report Summary, Ewoyaa Lithium Project, Ghana (Feasibility Study)",
+  "standard": "S-K 1300",
+  "study_level": "FS",
+  "effective_date": "2023-12-31",
+  "effective_date_page": 1,
+  "effective_date_quote": "with an effective date of December 31, 2023",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "Ghana",
+  "region": "Central Region",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2023
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "secondary_crush",
+   "tertiary_crush",
+   "dms"
+  ],
+  "page": 50,
+  "quote": "ROM Feed, Primary & Secondary Crushing • Tertiary Crushing • DMS Plant Feed Circuit • DMS Feed Prep Circuit • Primary Coarse & Fines DMS Circuits"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 2.7,
+   "unit": "Mt/a",
+   "quote": "DMS Plant Feed Rate Mtpa 2.7",
+   "page": 5,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.22,
+   "unit": "%",
+   "quote": "Li2O Head Grade (average) % 1.22",
+   "page": 5,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 62.1,
+   "unit": "%",
+   "quote": "Average Whole of Ore Recovery SC6 % 62.1",
+   "page": 5,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "SC6",
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 67.2,
+   "unit": "%",
+   "quote": "Average Whole of Ore Recovery SC5.5 % 67.2",
+   "page": 5,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "SC5.5",
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "strip_ratio",
+   "value": 14.8,
+   "unit": "t:t",
+   "quote": "Strip Ratio W:O 14.8",
+   "page": 5
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1709,
+   "unit": "USD/t",
+   "quote": "SC6 Sell Price, LOM Average, FOB Ghana US$/t 1,709",
+   "page": 5,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "product": "SC6 concentrate"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1219,
+   "unit": "MUSD",
+   "quote": "NPV8 Post Tax US$M 1,219",
+   "page": 5,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 94.5,
+   "unit": "%",
+   "quote": "Post-tax IRR % 94.5",
+   "page": 5
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 402,
+   "unit": "USD/t",
+   "quote": "C1 Cash Cost, after secondary product credits US$/t 402",
+   "page": 5,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "per tonne SC concentrate, net of secondary product credits"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 708,
+   "unit": "USD/t",
+   "quote": "All In Sustaining Cost (AISC) US$/t 708",
+   "page": 5,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "per tonne SC concentrate"
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 21.39,
+   "unit": "kWh/t",
+   "quote": "BBMWi kWh/t 21.39 18.06 20.19 19.72 21.43",
+   "page": 7,
+   "statistic": "single",
+   "context": {
+    "test": "Bond ball mill (BBMWi)",
+    "ore_type": "Ewoyaa Starter P1 fresh, Comp 17"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site General and Infrastructure",
+   "value": 23.5,
+   "quote": "Site General and Infrastructure 23.5 12.7",
+   "page": 12,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant - DMS",
+   "value": 73.2,
+   "quote": "Process Plant - DMS 73.2 39.5",
+   "page": 12,
+   "l1": "process",
+   "l2": "dms",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Indirects",
+   "value": 27.6,
+   "quote": "Project Indirects 27.6 14.9",
+   "page": 12,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners Costs",
+   "value": 33.4,
+   "quote": "Owners Costs 33.4 18.0",
+   "page": 12,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Modular Plant - DMS",
+   "value": 15.3,
+   "quote": "Modular Plant - DMS 15.3 8.3",
+   "page": 12,
+   "l1": "process",
+   "l2": "dms",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal",
+   "value": 173.0,
+   "quote": "Subtotal 173.0 93.4",
+   "page": 12,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 12.2,
+   "quote": "Contingency 12.2 6.6",
+   "page": 12,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total",
+   "value": 185.2,
+   "quote": "Total 185.2 100.0",
+   "page": 12,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Land Access and Resettlement Costs",
+   "value": 98.9,
+   "quote": "Land Access and Resettlement Costs 98.9",
+   "page": 12,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TSF Development Stages 2 and 3",
+   "value": 0.8,
+   "quote": "TSF Development Stages 2 and 3 0.8",
+   "page": 12,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "New Tailings Line to Ewoyaa Pit",
+   "value": 0.9,
+   "quote": "New Tailings Line to Ewoyaa Pit 0.9",
+   "page": 12,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "New Water Line from Ewoyaa Pit to Plant",
+   "value": 0.5,
+   "quote": "New Water Line from Ewoyaa Pit to Plant 0.5",
+   "page": 12,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sediment Control Structures 3-5",
+   "value": 0.1,
+   "quote": "Sediment Control Structures 3-5 0.1",
+   "page": 12,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Plant and Buildings",
+   "value": 7.0,
+   "quote": "Plant and Buildings 7.0",
+   "page": 12,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Vehicle and Fleet Replacements",
+   "value": 1.1,
+   "quote": "Vehicle and Fleet Replacements 1.1",
+   "page": 12,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital Infrastructure and Equipment",
+   "value": 2.9,
+   "quote": "Sustaining Capital Infrastructure and Equipment: 2.9",
+   "page": 12,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Rehabilitation and Closure Costs",
+   "value": 45.8,
+   "quote": "Rehabilitation and Closure Costs 45.8",
+   "page": 12,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Contractor",
+   "value": 455,
+   "quote": "Mining Contractor 1,529,673 $/t mined 3.81 455",
+   "page": 12,
+   "l1": "mining",
+   "basis_unit": "per_t_concentrate",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Atlantic Mine Management",
+   "value": 12,
+   "quote": "Atlantic Mine Management 38,785 $/t mined 0.10 12",
+   "page": 12,
+   "l1": "mining",
+   "basis_unit": "per_t_concentrate",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 60,
+   "quote": "Processing 202,169 $/t processed 7.88 60",
+   "page": 12,
+   "l1": "processing",
+   "basis_unit": "per_t_concentrate",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administration",
+   "value": 50,
+   "quote": "General and Administration 168,758 $/dmt concentrate 50.15 50",
+   "page": 12,
+   "l1": "ga",
+   "basis_unit": "per_t_concentrate",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Spodumene Selling",
+   "value": 30,
+   "quote": "Spodumene Selling 100,195 $/dmt concentrate 29.81 30",
+   "page": 12,
+   "l1": "offsite",
+   "basis_unit": "per_t_concentrate",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Secondary Product Selling Costs",
+   "value": 43,
+   "quote": "Secondary Product Selling Costs 145,242 $/dmt secondary product 32.65 43",
+   "page": 12,
+   "l1": "offsite",
+   "basis_unit": "per_t_concentrate",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Secondary Product Credits",
+   "value": -248,
+   "quote": "Secondary Product Credits -834,681 $/dmt concentrate -248",
+   "page": 12,
+   "l1": "other",
+   "basis_unit": "per_t_concentrate",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 402,
+   "quote": "Total Operating Cost 1,349,946 $/dmt concentrate 402",
+   "page": 12,
+   "is_total": true,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Contractor (per t mined)",
+   "value": 3.81,
+   "quote": "Mining Contractor 1,529,673 $/t mined 3.81 455",
+   "page": 12,
+   "l1": "mining",
+   "basis_unit": "per_t_mined",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (per t processed)",
+   "value": 7.88,
+   "quote": "Processing 202,169 $/t processed 7.88 60",
+   "page": 12,
+   "l1": "processing",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  }
+ ]
+}

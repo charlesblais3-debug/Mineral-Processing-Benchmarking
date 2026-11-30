@@ -1,0 +1,422 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "PPG Salars",
+  "title": "S-K 1300 Technical Report Scoping Study Report at the PPG Salars, Salta Province, Argentina",
+  "standard": "S-K 1300",
+  "study_level": "PEA",
+  "effective_date": "2025-12-31",
+  "effective_date_page": 1,
+  "effective_date_quote": "Effective Date: December 31, 2025",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "Argentina",
+  "region": "Salta",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2025
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "evaporation_ponds",
+   "dle"
+  ],
+  "page": 28,
+  "quote": "After the brine is concentrated to approximately 3 g/L lithium in the ponds, it’s sent to solvent extraction circuits where lithium is selectively extracted and concentrated to 19 g/L"
+ },
+ "facts": [
+  {
+   "parameter": "payable_production",
+   "value": 51006,
+   "unit": "t/y",
+   "quote": "LCE Production (nom) TPA 51,006 153,018",
+   "page": 33,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "product": "LCE (40,000 t/a Li2CO3 + 12,500 t/a LiOH.H2O)",
+    "period": "Phase 1"
+   }
+  },
+  {
+   "parameter": "payable_production",
+   "value": 153018,
+   "unit": "t/y",
+   "quote": "LCE Production (nom) TPA 51,006 153,018",
+   "page": 33,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "product": "LCE (120,000 t/a Li2CO3 + 37,500 t/a LiOH.H2O)",
+    "period": "after Phase 3"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 75,
+   "unit": "%",
+   "quote": "an overall lithium recovery efficiency of 75%",
+   "page": 33,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "to_product": "LCE / Li2CO3 + LiOH"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 18000,
+   "unit": "USD/t",
+   "quote": "Pricing for lithium carbonate of US$18,000 and lithium hydroxide monohydrate (LHM) of US$17,800 per ton was used",
+   "page": 33,
+   "metal": "Li",
+   "context": {
+    "product": "lithium carbonate (LCE); LHM 17,800 USD/t"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 5766.032301,
+   "unit": "MUSD",
+   "quote": "Net Present Value (NPV) Post-Tax US$ - 5,766,032,301",
+   "page": 213,
+   "derived": true,
+   "context": {
+    "discount_rate_pct": 10,
+    "derived_note": "printed 5,766,032,301 US$ (after all three phases, incl. RIGI); converted to MUSD"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 32.7,
+   "unit": "%",
+   "quote": "Rate of Return (IRR) Post-Tax % - 32.7%",
+   "page": 213,
+   "context": {
+    "note": "after all three phases, including RIGI benefits"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Wellfield (Phase 1)",
+   "value": 103431233,
+   "quote": "WELLFIELD $ 103,431,233 $ 188,999,721",
+   "page": 32,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Evaporation Ponds (Phase 1)",
+   "value": 233942960,
+   "quote": "EVAPORATION PONDS $ 233,942,960",
+   "page": 32,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TMA Areas (Initial) (Phase 1)",
+   "value": 22365351,
+   "quote": "TMA AREAS (Initial) $ 22,365,351",
+   "page": 32,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Solvent Extraction (Phase 1)",
+   "value": 214871407,
+   "quote": "SOLVENT EXTRACTION $ 214,871,407",
+   "page": 32,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Purification Plants (Phase 1)",
+   "value": 50726301,
+   "quote": "PURIFICATION PLANTS $ 50,726,301",
+   "page": 32,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Electrodialysis & LHM Plants (Phase 1)",
+   "value": 85706660,
+   "quote": "ELECTRODIALYSIS&LHM PLANTS $ 85,706,660",
+   "page": 32,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Utilities Plants (Phase 1)",
+   "value": 16135210,
+   "quote": "UTILITIES PLANTS $ 16,135,210",
+   "page": 32,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "LCE Plant (Phase 1)",
+   "value": 91668862,
+   "quote": "LCE PLANT $ 91,668,862",
+   "page": 32,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Energy (Phase 1)",
+   "value": 56380653,
+   "quote": "ENERGY $ 56,380,653",
+   "page": 32,
+   "l1": "onsite_infra",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure (Phase 1)",
+   "value": 169942333,
+   "quote": "INFRASTRUCTURE $ 169,942,333",
+   "page": 32,
+   "l1": "onsite_infra",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "VAT Add On (Phase 1)",
+   "value": 47140956,
+   "quote": "VAT ADD ON $ 47,140,956",
+   "page": 32,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners Costs (Phase 1)",
+   "value": 31981793,
+   "quote": "OWNERS COSTS $ 31,981,793",
+   "page": 32,
+   "l1": "owners",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Capital Expenditures (Phase 1)",
+   "value": 1124293717,
+   "quote": "TOTAL CAPITAL EXPENDITURES $ 1,124,293,717",
+   "page": 32,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "total",
+   "review_note": "Phase 1 of 3 phases (Phase 2 and 3 capex 1,108,130,936 and 1,068,784,553 not loaded; project total 3,301,209,207); includes solvent extraction and Li2CO3/LiOH plants"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Labour + Camp",
+   "value": 32337683,
+   "quote": "LABOUR + CAMP $ 32,337,683",
+   "page": 32,
+   "l1": "processing",
+   "l2": "labour",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "LCE",
+    "phase": "Phase 1 (51,006 t/a LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Reagents",
+   "value": 73623821,
+   "quote": "REAGENTS $ 73,623,821",
+   "page": 32,
+   "l1": "processing",
+   "l2": "reagents",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "LCE",
+    "phase": "Phase 1 (51,006 t/a LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Power & Energy",
+   "value": 72225910,
+   "quote": "POWER & ENERGY $ 72,225,910",
+   "page": 32,
+   "l1": "processing",
+   "l2": "power",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "LCE",
+    "phase": "Phase 1 (51,006 t/a LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 7859050,
+   "quote": "G&A $ 7,859,050",
+   "page": 32,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "LCE",
+    "phase": "Phase 1 (51,006 t/a LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Membrane",
+   "value": 2017000,
+   "quote": "MEMBRANE $ 2,017,000",
+   "page": 32,
+   "l1": "processing",
+   "l2": "maintenance",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "LCE",
+    "phase": "Phase 1 (51,006 t/a LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Salts Disposal",
+   "value": 15538911,
+   "quote": "SALTS DISPOSAL $ 15,538,911",
+   "page": 32,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "LCE",
+    "phase": "Phase 1 (51,006 t/a LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Consumables",
+   "value": 9705600,
+   "quote": "CONSUMABLES $ 9,705,600",
+   "page": 32,
+   "l1": "processing",
+   "l2": "maintenance",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "LCE",
+    "phase": "Phase 1 (51,006 t/a LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Product Transportation",
+   "value": 10500000,
+   "quote": "PRODUCT TRANSPORTATION $ 10,500,000",
+   "page": 32,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "LCE",
+    "phase": "Phase 1 (51,006 t/a LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Maintenance",
+   "value": 21888841,
+   "quote": "MAINTENANCE $ 21,888,841",
+   "page": 32,
+   "l1": "processing",
+   "l2": "maintenance",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "LCE",
+    "phase": "Phase 1 (51,006 t/a LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Services",
+   "value": 13886999,
+   "quote": "SERVICES $ 13,886,999",
+   "page": 32,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "LCE",
+    "phase": "Phase 1 (51,006 t/a LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Contingency",
+   "value": 12979663,
+   "quote": "CONTINGENCY $ 12,979,663",
+   "page": 32,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "LCE",
+    "phase": "Phase 1 (51,006 t/a LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Annual Costs",
+   "value": 272563478,
+   "quote": "TOTAL ANNUAL COSTS $ 272,563,478",
+   "page": 32,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_year",
+   "context": {
+    "product": "LCE",
+    "phase": "Phase 1 (51,006 t/a LCE)"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Cost per tonne LCE (Phase 1)",
+   "value": 5344,
+   "quote": "COST/T LCE $ 5,344 $ 5,045 $ 5,027",
+   "page": 32,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "LCE",
+    "phase": "Phase 1 (5,045 Phase 2; 5,027 Phase 3)"
+   }
+  }
+ ]
+}

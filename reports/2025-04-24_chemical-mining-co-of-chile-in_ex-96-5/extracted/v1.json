@@ -1,0 +1,129 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Mount Holland",
+  "title": "Technical Report Summary, Mount Holland Lithium Project (Production), SQM",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2025-04-17",
+  "effective_date_page": 2,
+  "effective_date_quote": "is current as at 17th April, 2025",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2025
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "dms",
+   "flotation"
+  ],
+  "page": 15,
+  "quote": "Improvement processes are in place to optimize recovery from the DMS and cyclone circuits, and fine-tune flotation control to maintain product grade consistently within target ranges."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.9,
+   "unit": "Mt/a",
+   "quote": "forecast to stabilize in the order of 160 kt/month (or 1.9 Mtpa)",
+   "page": 4,
+   "statistic": "steady_state"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 43,
+   "unit": "years",
+   "quote": "The LoM provides a mine life of 43 years and a processing life of 46 years.",
+   "page": 4
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.54,
+   "unit": "%",
+   "quote": "Concentrator feed grade Li2O% 1.54",
+   "page": 4,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 75,
+   "unit": "%",
+   "quote": "Spodumene concentrate is produced with a nominal recovery of 75% per cent over the LoM",
+   "page": 35,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "Li2O",
+    "to_product": "SC5.5"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 5.5,
+   "unit": "%",
+   "quote": "The concentrator produces spodumene concentrate at a 5.5% Li2O grade.",
+   "page": 4,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "concentrate": "SC5.5",
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "strip_ratio",
+   "value": 5.1,
+   "unit": "t:t",
+   "quote": "Stripping ratio waste t : ore t 5.1",
+   "page": 4
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.65,
+   "unit": "USD/AUD",
+   "quote": "2025 - 2027 :1 0.65",
+   "page": 35,
+   "context": {
+    "pair": "USD per AUD (2025-2027)"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Total LoM capital expenditure (incl. remaining Kwinana LiOH refinery spend)",
+   "value": 656,
+   "quote": "Total LoM capital expenditure is US$656M",
+   "page": 4,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "process",
+   "l2": "refinery",
+   "is_total": true,
+   "review_note": "Project includes the downstream Kwinana lithium hydroxide refinery; this LoM capital covers remaining refinery spend and other LoM capital, excluding sunk mine, concentrator and most refinery construction costs. Split between sustaining and non-sustaining not given; 100% project basis (SQM share US$328M). Classified as growth because stated as total LoM capital at an operating asset."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Average unit operating cost per tonne of LiOH (LoM, post refinery commissioning)",
+   "value": 7423,
+   "quote": "US$7,423 per tonne of lithium hydroxide produced",
+   "page": 4,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "l1": "other",
+   "is_total": true,
+   "review_note": "Per tonne of LiOH product (mine + concentrator + Kwinana refinery), not per tonne of spodumene concentrate."
+  }
+ ]
+}

@@ -1,0 +1,556 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Keliber",
+  "title": "S-K 1300 Technical Report Summary for Sibanye-Stillwater on Keliber Lithium Project, Finland",
+  "standard": "S-K 1300",
+  "study_level": "FS",
+  "effective_date": "2024-12-31",
+  "effective_date_page": 1,
+  "effective_date_quote": "EFFECTIVE DATE: 31 December 2024",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "Finland",
+  "region": "Central Ostrobothnia",
+  "mine_type": "open_pit",
+  "project_status": "construction",
+  "currency": "EUR",
+  "cost_base_year": 2024
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ore_sorting",
+   "flotation",
+   "calcination",
+   "li_refinery"
+  ],
+  "page": 35,
+  "quote": "Concentration comprising crushing, optical sorting, grinding, and flotation to produce a spodumene concentrate; • Conversion of the spodumene concentrate from alpha to beta-spodumene by roasting in a rotary kiln; and • Soda leaching in an autoclave and hydrometallurgical processing including solution purification, crystallisation, and dewatering to produce lithium hydroxide."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 0.75,
+   "unit": "Mt/a",
+   "quote": "Grinding / milling capacity tpa (nominal) 750,000",
+   "page": 58,
+   "statistic": "design",
+   "derived": true,
+   "context": {
+    "derived_note": "750,000 tpa expressed as Mt/a"
+   }
+  },
+  {
+   "parameter": "payable_production",
+   "value": 15000,
+   "unit": "t/a",
+   "quote": "Final product (LiOH·H2O) tonnes produced tpa (nominal) 15,000",
+   "page": 58,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "product": "LiOH·H2O (battery grade)",
+    "note": "refinery product, not ore throughput"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 20000,
+   "unit": "USD/t",
+   "quote": "LiOH.H2O Price USD/t ddp 20,000",
+   "page": 58,
+   "metal": "Li",
+   "context": {
+    "product": "LiOH.H2O",
+    "note": "pit optimisation price, 2025-2028 and long term"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 411.67,
+   "unit": "MEUR",
+   "quote": "NPV, 8% @31 Oct 2024 EURm 411.67",
+   "page": 106,
+   "currency": "EUR",
+   "context": {
+    "discount_rate_pct": 8,
+    "note": "post-royalties and post-tax; includes refinery"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 16.87,
+   "unit": "%",
+   "quote": "IRR % 16.87",
+   "page": 106
+  },
+  {
+   "parameter": "payback_years",
+   "value": 5.4,
+   "unit": "years",
+   "quote": "Capital Payback Period Years 5.4",
+   "page": 106
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 7963,
+   "unit": "EUR/t",
+   "quote": "Lithium Hydroxide Cash Cost C1 (adjusted for NPR) EUR/t LiOH 7,963",
+   "page": 103,
+   "metal": "Li",
+   "currency": "EUR",
+   "statistic": "steady_state",
+   "context": {
+    "basis": "per tonne LiOH, steady state 2030"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 1.13,
+   "unit": "USD/EUR",
+   "quote": "USD-EUR Exchange Rate of 1.13 (as at 31 October 2024)",
+   "page": 107,
+   "context": {
+    "pair": "USD per EUR"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Syväjärvi Mine",
+   "value": 18,
+   "quote": "Syväjärvi Mine 18 3",
+   "page": 101,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Rapasaari Mine",
+   "value": 68,
+   "quote": "Rapasaari Mine 68 10",
+   "page": 101,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Concentrator Plant (Päiväneva site)",
+   "value": 228,
+   "quote": "Concentrator Plant (Päiväneva site) 228 35",
+   "page": 101,
+   "l1": "process",
+   "l2": "concentrator",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Keliber lithium Refinery site (LiOH refinery)",
+   "value": 152,
+   "quote": "Keliber lithium Refinery site 152 23",
+   "page": 101,
+   "l1": "process",
+   "l2": "li_refinery",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Engineering & Construction Services",
+   "value": 41,
+   "quote": "Engineering & Construction Services 41 6",
+   "page": 101,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site Facilities During Construction",
+   "value": 10,
+   "quote": "Site Facilities During Construction 10 2",
+   "page": 101,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction Equipment",
+   "value": 13,
+   "quote": "Construction Equipment 13 2",
+   "page": 101,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Spare Parts",
+   "value": 26,
+   "quote": "Spare Parts 26 4",
+   "page": 101,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Commissioning",
+   "value": 1,
+   "quote": "Commissioning 1 0",
+   "page": 101,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners' Cost",
+   "value": 18,
+   "quote": "Owners' Cost 18 3",
+   "page": 101,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 45,
+   "quote": "Contingency 45 7",
+   "page": 101,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Grants + Adjustments",
+   "value": 4,
+   "quote": "Grants + Adjustments 4 1",
+   "page": 101,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Plant-Related Costs - Concentrator Plant (Päiväneva site)",
+   "value": 5,
+   "quote": "Concentrator Plant (Päiväneva site) 5 1",
+   "page": 101,
+   "l1": "process",
+   "l2": "concentrator",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Plant-Related Costs - Keliber Refinery site (LiOH refinery)",
+   "value": 22,
+   "quote": "Keliber Refinery site 22 3",
+   "page": 101,
+   "l1": "process",
+   "l2": "li_refinery",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Capex",
+   "value": 651,
+   "quote": "Total Capex 651 100",
+   "page": 101,
+   "is_total": true,
+   "review_note": "Total includes the Keliber lithium hydroxide refinery (Kokkola) as well as mines and concentrator. Also includes sustaining capex over project life per text ('Total Capex ... Sustaining Capex scheduled throughout'); initial period Oct 2024 - Dec 2026.",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Opex",
+   "value": 515,
+   "quote": "Mining Opex 515 22",
+   "page": 101,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Crushing & Sorting and Concentrator Opex",
+   "value": 217,
+   "quote": "Crushing & Sorting and Concentrator Opex 217 9",
+   "page": 101,
+   "l1": "processing",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Conversion & Keliber lithium Refinery Opex",
+   "value": 885,
+   "quote": "Conversion & Keliber lithium Refinery Opex 885 39",
+   "page": 101,
+   "l1": "processing",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Other Variable Opex",
+   "value": 101,
+   "quote": "Other Variable Opex 101 4",
+   "page": 101,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Freight and Transportation",
+   "value": 32,
+   "quote": "Freight and Transportation 32 1",
+   "page": 101,
+   "l1": "offsite",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Fixed Costs",
+   "value": 520,
+   "quote": "Fixed Costs 520 23",
+   "page": 101,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties and Fees",
+   "value": 23,
+   "quote": "Royalties and Fees 23 1",
+   "page": 101,
+   "l1": "royalties_taxes",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Opex",
+   "value": 2293,
+   "quote": "Total Opex 2,293 100",
+   "page": 101,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Cost per Product Tonne",
+   "value": 1767,
+   "quote": "Mining Cost per Product Tonne EUR/t LiOH 1,767",
+   "page": 103,
+   "l1": "mining",
+   "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Crushing, Sorting & Stockpiling per Product Tonne",
+   "value": 20,
+   "quote": "Crushing, Sorting & Stockpiling per Product Tonne EUR/t LiOH 20",
+   "page": 103,
+   "l1": "processing",
+   "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Concentrator, incl. Water Treatment per Product Tonne",
+   "value": 724,
+   "quote": "Concentrator, incl. Water Treatment per Product Tonne EUR/t LiOH 724",
+   "page": 103,
+   "l1": "processing",
+   "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Conversion & Keliber lithium Refinery per Product Tonne",
+   "value": 3038,
+   "quote": "Conversion & Keliber lithium Refinery per Product Tonne EUR/t LiOH 3,038",
+   "page": 103,
+   "l1": "processing",
+   "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Other Variable Costs per Product Tonne",
+   "value": 348,
+   "quote": "Other Variable Costs per Product Tonne EUR/t LiOH 348",
+   "page": 103,
+   "l1": "other",
+   "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Freight and Transportation per Product Tonne",
+   "value": 109,
+   "quote": "Freight and Transportation per Product Tonne EUR/t LiOH 109",
+   "page": 103,
+   "l1": "offsite",
+   "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Labour Cost per Product Tonne",
+   "value": 897,
+   "quote": "Process Labour Cost per Product Tonne EUR/t LiOH 897",
+   "page": 103,
+   "l1": "processing",
+   "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Other Operating Costs per Product Tonne",
+   "value": 126,
+   "quote": "Other Operating Costs per Product Tonne EUR/t LiOH 126",
+   "page": 103,
+   "l1": "other",
+   "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Property-Related Cost per Product Tonne",
+   "value": 36,
+   "quote": "Property-Related Cost per Product Tonne EUR/t LiOH 36",
+   "page": 103,
+   "l1": "other",
+   "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Other Cost per Product Tonne",
+   "value": 141,
+   "quote": "Other Cost per Product Tonne EUR/t LiOH 141",
+   "page": 103,
+   "l1": "other",
+   "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Selling, G&A Costs per Product Tonne",
+   "value": 586,
+   "quote": "Selling, G&A Costs per Product Tonne EUR/t LiOH 586",
+   "page": 103,
+   "l1": "ga",
+   "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Fees & Royalties",
+   "value": 79,
+   "quote": "Fees & Royalties EUR/t LiOH 79",
+   "page": 103,
+   "l1": "royalties_taxes",
+   "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Cost per Product Tonne",
+   "value": 7869,
+   "quote": "Total Cost per Product Tonne EUR/t LiOH 7,869",
+   "page": 103,
+   "is_total": true,
+   "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Cost per Ore Tonne",
+   "value": 36,
+   "quote": "Mining Cost per Ore Tonne EUR/t ore 36",
+   "page": 103,
+   "l1": "mining",
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "currency": "EUR"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Crushing, Sorting & Stockpiling per Ore Tonne",
+   "value": 0.4,
+   "quote": "Crushing, Sorting & Stockpiling per Ore Tonne EUR/t ore 0.40",
+   "page": 103,
+   "l1": "processing",
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "currency": "EUR"
+  }
+ ]
+}

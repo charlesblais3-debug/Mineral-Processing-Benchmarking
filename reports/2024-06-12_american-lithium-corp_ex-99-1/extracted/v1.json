@@ -1,0 +1,342 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Falchani",
+  "title": "Falchani Lithium Project, Peru, NI 43-101 Technical Report, Preliminary Economic Assessment Update",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2024-01-10",
+  "effective_date_page": 1,
+  "effective_date_quote": "Effective Date: 10 JANUARY 2024",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "Peru",
+  "region": "Puno",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD"
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "tank_leach",
+   "li_refinery"
+  ],
+  "page": 35,
+  "quote": "followed by a warm (95 °C) sulfuric acid tank leach with a residence time of 24 hours, to extract 85% of lithium to leach solution"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 6.0,
+   "unit": "Mt/y",
+   "quote": "Plant Design Throughput (Phase 3 - Year 11 to 43) M t/y 6.0",
+   "page": 36,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 3, Year 11 to 43"
+   }
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.5,
+   "unit": "Mt/y",
+   "quote": "Plant Design Throughput (Phase 1 - Year 1 to 5) M t/y 1.5",
+   "page": 35,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 1, Year 1 to 5"
+   }
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 3.0,
+   "unit": "Mt/y",
+   "quote": "Plant Design Throughput (Phase 2 - Year 6 to 10) M t/y 3.0",
+   "page": 35,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 2, Year 6 to 10"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.338,
+   "unit": "%",
+   "quote": "Lithium Head grade RoM (Year 1- 32) ppm Li 3 380",
+   "page": 36,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "derived": true,
+   "context": {
+    "basis": "Li",
+    "derived_note": "printed as 3 380 ppm Li; converted to % (0.338)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 80,
+   "unit": "%",
+   "quote": "An overall recovery of 80% from mineralized material to Li 2 CO 3 is utilized in the PEA",
+   "page": 35,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "to_product": "Li2CO3"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 150,
+   "unit": "µm",
+   "quote": "mineralized material will be crushed to a P80 of 150 μm",
+   "page": 35,
+   "statistic": "design"
+  },
+  {
+   "parameter": "payable_production",
+   "value": 23000,
+   "unit": "t/y",
+   "quote": "Lithium Production as LC (Phase 1) t/y 23 000",
+   "page": 36,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "product": "lithium carbonate (LC)",
+    "period": "Phase 1"
+   }
+  },
+  {
+   "parameter": "payable_production",
+   "value": 84000,
+   "unit": "t/y",
+   "quote": "Lithium Production as LC (Phase 2 - RoM) t/y 84 000",
+   "page": 36,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "product": "lithium carbonate (LC)",
+    "period": "Phase 2 run-of-mine feed"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 22500,
+   "unit": "USD/t",
+   "quote": "based LoM price of $ 22 500/t LCE",
+   "page": 42,
+   "metal": "Li",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 5109,
+   "unit": "MUSD",
+   "quote": "NPV (8%) $ M 5 109 5 585",
+   "page": 43,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 32.0,
+   "unit": "%",
+   "quote": "IRR % 32.0",
+   "page": 43
+  },
+  {
+   "parameter": "payback_years",
+   "value": 3.0,
+   "unit": "years",
+   "quote": "Payback Period (undiscounted) years 3.0",
+   "page": 43
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining Capital (Phase 1)",
+   "value": 10.3,
+   "quote": "Mining Capital 10.3 10.3 20.6",
+   "page": 40,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant, Direct Costs (Phase 1)",
+   "value": 399.9,
+   "quote": "Process Plant, Direct Costs 399.9 359.9",
+   "page": 40,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Plant/Mine, Infrastructure (Phase 1)",
+   "value": 36.3,
+   "quote": "Plant/Mine, Infrastructure 36.3 32.7",
+   "page": 40,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Bulk Infrastructure (Phase 1)",
+   "value": 35.1,
+   "quote": "Bulk Infrastructure 35.1 17.6",
+   "page": 40,
+   "l1": "offsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings (Phase 1)",
+   "value": 29.2,
+   "quote": "Tailings 29.2",
+   "page": 40,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Direct Costs (Phase 1)",
+   "value": 510.8,
+   "quote": "Total Direct Costs 510.8 420.5",
+   "page": 40,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirect Costs (Phase 1)",
+   "value": 109.7,
+   "quote": "Indirect Costs 109.7 98.7",
+   "page": 40,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency (Phase 1)",
+   "value": 60.1,
+   "quote": "Contingency 60.1 54.1",
+   "page": 40,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Project Capital Cost (Phase 1)",
+   "value": 680.6,
+   "quote": "Total Project Capital Cost 680.6 573.3",
+   "page": 40,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Phase 1 column of three-phase Base Case (LoM total 2,565.5 incl. closure 36); includes sulfuric acid plant and Li2CO3 plant"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure",
+   "value": 36,
+   "quote": "An allowance of $ 36,000,000 has been made for the closure costs",
+   "page": 221,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining capital (LoM)",
+   "value": 259.9,
+   "quote": "providing a LoM cost of 259.9$ M",
+   "page": 221,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A Costs",
+   "value": 134,
+   "quote": "G&A Costs $/t LC 134 134",
+   "page": 41,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LC/LCE)",
+    "scope": "LoM Base Case"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Costs",
+   "value": 464,
+   "quote": "Mining Costs $/t LC 464 464",
+   "page": 41,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LC/LCE)",
+    "scope": "LoM Base Case"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Costs",
+   "value": 4403,
+   "quote": "Processing Costs $/t LC 4 403 5 017",
+   "page": 41,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LC/LCE)",
+    "scope": "LoM Base Case"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Tailings Costs",
+   "value": 90,
+   "quote": "Tailings Costs $/t LC 90 90",
+   "page": 41,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LC/LCE)",
+    "scope": "LoM Base Case"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Unit Cost",
+   "value": 5092,
+   "quote": "Total Unit Cost $/t LC 5 092 5 705",
+   "page": 41,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium carbonate (LC/LCE)",
+    "scope": "LoM Base Case"
+   }
+  }
+ ]
+}

@@ -1,0 +1,664 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Neves",
+  "title": "SK-1300 Technical Report Summary on the Neves Lithium Project, Minas Gerais State, Brazil (Feasibility Study)",
+  "standard": "S-K 1300",
+  "study_level": "FS",
+  "effective_date": "2025-05-15",
+  "effective_date_page": 1,
+  "effective_date_quote": "Effective Date: May 15, 2025",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "Brazil",
+  "region": "Minas Gerais",
+  "mine_type": "open_pit",
+  "project_status": "construction",
+  "currency": "USD",
+  "cost_base_year": 2025
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "dms"
+  ],
+  "page": 130,
+  "quote": "The process plant beneficiation design specifies dense media separation (DMS) to recover spodumene and is based on an annual plant throughput of approximately 1.16 million metric tonnes."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.1,
+   "unit": "Mt/a",
+   "quote": "Plant throughput (average) Mt/a 1.1",
+   "page": 31,
+   "statistic": "lom_average",
+   "context": {
+    "note": "design basis text says approximately 1.16 Mt/a"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.17,
+   "unit": "%",
+   "quote": "LOM average Li 2 O grade % 1.17%",
+   "page": 31,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 61.7,
+   "unit": "%",
+   "quote": "LOM metallurgical recovery % 61.70%",
+   "page": 31,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 5.5,
+   "unit": "%",
+   "quote": "LOM average product – Li 2 O grade % 5.50%",
+   "page": 31,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "concentrate": "SC5.5",
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "strip_ratio",
+   "value": 16.8,
+   "unit": "t:t",
+   "quote": "LOM average strip ratio t 16.8",
+   "page": 31
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1700,
+   "unit": "USD/t",
+   "quote": "LOM SC5.5 price US$/t 1,700",
+   "page": 31,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "product": "SC5.5 concentrate"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 539.2,
+   "unit": "MUSD",
+   "quote": "NPV of $539.2M using a 7% discount rate",
+   "page": 31,
+   "context": {
+    "discount_rate_pct": 7
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 145,
+   "unit": "%",
+   "quote": "IRR of 145% and a NPV of $539.2M",
+   "page": 31
+  },
+  {
+   "parameter": "payback_years",
+   "value": 0.92,
+   "unit": "years",
+   "quote": "The payback period after start of operations is 0.92 years.",
+   "page": 31
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 489,
+   "unit": "USD/t",
+   "quote": "C1 Cost US$/t SC5.5 489",
+   "page": 32,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "per tonne SC5.5 concentrate"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 594,
+   "unit": "USD/t",
+   "quote": "All in Sustaining cost US$/t SC5.5 594",
+   "page": 32,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "per tonne SC5.5 concentrate",
+    "note": "text says USD595/t including royalties"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 6.0,
+   "unit": "BRL/USD",
+   "quote": "An exchange rate of BRL 6.00 per USD 1.00 was used",
+   "page": 31,
+   "context": {
+    "pair": "BRL per USD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Bins & Conveyors",
+   "value": 2.99,
+   "quote": "Bins & Conveyors 2.99 2.99",
+   "page": 30,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Buildings",
+   "value": 3.97,
+   "quote": "Buildings 0.45 3.52 3.97",
+   "page": 30,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "DMS",
+   "value": 5.86,
+   "quote": "DMS 5.86 5.86",
+   "page": 30,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Effluent",
+   "value": 2.93,
+   "quote": "Effluent 2.93 2.93",
+   "page": 30,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "MV Subs & Automation",
+   "value": 4.98,
+   "quote": "MV Subs & Automation 2.20 2.78 4.98",
+   "page": 30,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Piping",
+   "value": 0.76,
+   "quote": "Piping 0.76 0.76",
+   "page": 30,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Screens - Prep & sizing",
+   "value": 1.64,
+   "quote": "Screens - Prep & sizing 1.64 1.64",
+   "page": 30,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Spares",
+   "value": 1.4,
+   "quote": "Spares 1.35 0.05 1.40",
+   "page": 30,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Steelwork & Platework",
+   "value": 1.56,
+   "quote": "Steelwork & Platework 1.56 1.56",
+   "page": 30,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tanks",
+   "value": 0.64,
+   "quote": "Tanks 0.64 0.64",
+   "page": 30,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Taxes",
+   "value": 0.9,
+   "quote": "Taxes 0.90 0.90",
+   "page": 30,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Water Supply",
+   "value": 0.88,
+   "quote": "Water Supply 0.03 0.85 0.88",
+   "page": 30,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Weighbridge",
+   "value": 0.06,
+   "quote": "Weighbridge 0.06 0.06",
+   "page": 30,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Civils",
+   "value": 6.26,
+   "quote": "Civils 0.001 6.25 6.26",
+   "page": 30,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Commissioning",
+   "value": 1.09,
+   "quote": "Commissioning 0.01 1.09 1.09",
+   "page": 30,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Crushing Area",
+   "value": 6.89,
+   "quote": "Crushing Area 6.89 6.89",
+   "page": 30,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contract Mining",
+   "value": 6.9,
+   "quote": "Contract Mining 6.90 6.90",
+   "page": 30,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Earth works",
+   "value": 9.66,
+   "quote": "Earth works 0.21 9.45 9.66",
+   "page": 30,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Engineering",
+   "value": 3.66,
+   "quote": "Engineering 2.86 0.80 3.66",
+   "page": 30,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Generators",
+   "value": 1.34,
+   "quote": "Generators 1.34 1.34",
+   "page": 30,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Installation",
+   "value": 12.15,
+   "quote": "Installation 12.15 12.15",
+   "page": 30,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners team OPS",
+   "value": 11.86,
+   "quote": "Owners team OPS 11.86 11.86",
+   "page": 30,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Developed",
+   "value": 3.66,
+   "quote": "Project Developed 3.66 3.66",
+   "page": 30,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Shipping",
+   "value": 4.57,
+   "quote": "Shipping 2.91 1.65 4.57",
+   "page": 30,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 4.84,
+   "quote": "Contingency 4.84 4.84",
+   "page": 30,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Insurance",
+   "value": 0.34,
+   "quote": "Insurance 0.34 0.34",
+   "page": 30,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total",
+   "value": 101.78,
+   "quote": "Total 30.04 71.73 101.78",
+   "page": 30,
+   "is_total": true,
+   "review_note": "Budget column (sunk 30.04 + estimate to complete 71.73). Text states total project capital $98.3M ($91.3M net of tax credits) and capital to completion $71.7M; table rows may not add due to rounding.",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining capital beyond commissioning",
+   "value": 26.6,
+   "quote": "Sustaining capital beyond project commissioning is estimated at $26.6M",
+   "page": 30,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 274,
+   "quote": "Mining 274 288.0 37.8",
+   "page": 31,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 288.0,
+   "quote": "Mining 274 288.0 37.8",
+   "page": 31,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 37.8,
+   "quote": "Mining 274 288.0 37.8",
+   "page": 31,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Crushing",
+   "value": 14,
+   "quote": "Crushing 14 14.6 1.9",
+   "page": 31,
+   "l1": "processing",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Crushing",
+   "value": 14.6,
+   "quote": "Crushing 14 14.6 1.9",
+   "page": 31,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Crushing",
+   "value": 1.9,
+   "quote": "Crushing 14 14.6 1.9",
+   "page": 31,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "DMS Plant Cost",
+   "value": 88,
+   "quote": "DMS Plant Cost 88 92.4 12.1",
+   "page": 31,
+   "l1": "processing",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "DMS Plant Cost",
+   "value": 92.4,
+   "quote": "DMS Plant Cost 88 92.4 12.1",
+   "page": 31,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "DMS Plant Cost",
+   "value": 12.1,
+   "quote": "DMS Plant Cost 88 92.4 12.1",
+   "page": 31,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 49,
+   "quote": "G&A 49 51.6 6.8",
+   "page": 31,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 51.6,
+   "quote": "G&A 49 51.6 6.8",
+   "page": 31,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 6.8,
+   "quote": "G&A 49 51.6 6.8",
+   "page": 31,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Freight & Port Cost",
+   "value": 40,
+   "quote": "Freight & Port Cost 40 41.9 5.5",
+   "page": 31,
+   "l1": "offsite",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Freight & Port Cost",
+   "value": 41.9,
+   "quote": "Freight & Port Cost 40 41.9 5.5",
+   "page": 31,
+   "l1": "offsite",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Freight & Port Cost",
+   "value": 5.5,
+   "quote": "Freight & Port Cost 40 41.9 5.5",
+   "page": 31,
+   "l1": "offsite",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 464.6,
+   "quote": "Total 464.6 488.5 64.1",
+   "page": 31,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 488.5,
+   "quote": "Total 464.6 488.5 64.1",
+   "page": 31,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 64.1,
+   "quote": "Total 464.6 488.5 64.1",
+   "page": 31,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  }
+ ]
+}
