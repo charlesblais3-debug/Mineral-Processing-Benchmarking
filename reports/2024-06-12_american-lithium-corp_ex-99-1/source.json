@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1699880/000106299324012453/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "American Lithium Corp.  (AMLI)",
+  "cik": "1699880",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2024-06-12",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "",
+  "commodity": "",
+  "report_id": "2024-06-12_american-lithium-corp_ex-99-1",
+  "sha256": "d883af621292fc68f2c36dbf6e9e2b7153ee67dd72788755c6b3ff8617ca9052",
+  "bytes": 2557074,
+  "format": "html",
+  "pages": 255,
+  "parsed_on": "2026-11-30"
+}

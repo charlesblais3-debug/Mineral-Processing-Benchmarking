@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1540684/000149315226038339/ex96-1.htm",
+  "source": "edgar",
+  "issuer": "Atlas Lithium Corp  (ATLX)",
+  "cik": "1540684",
+  "form": "10-K/A",
+  "exhibit": "EX-96.1",
+  "filed": "2026-08-14",
+  "standard": "S-K 1300",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2026-08-14_atlas-lithium-corp_ex-96-1",
+  "sha256": "8e5a3d2f94c83fa79c52b77f1cc0b717a32b8d5b6a17f402cf3218b9764547f2",
+  "bytes": 7194368,
+  "format": "html",
+  "pages": 226,
+  "parsed_on": "2026-11-30"
+}

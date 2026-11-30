@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1786909/000162828026008361/ss_edgarx31xdecx2025.htm",
+  "source": "edgar",
+  "issuer": "Sibanye Stillwater Ltd  (SBSW, SBYSF)",
+  "cik": "1786909",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2026-02-17",
+  "standard": "",
+  "study_level": "FS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2026-02-17_sibanye-stillwater-ltd_ex-99-1",
+  "sha256": "d0c5d282d007856b072f6e0ec8dc6d8eb6608a2c4f573cae0dadb85e1a2580ed",
+  "bytes": 2690441,
+  "format": "html",
+  "pages": 17,
+  "parsed_on": "2026-11-30"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1739016/000110465925090219/tm2526176d1_ex99-2.htm",
+  "source": "edgar",
+  "issuer": "Sayona Mining Ltd  (ELVR, SYAXF)",
+  "cik": "1739016",
+  "form": "6-K",
+  "exhibit": "EX-99.2",
+  "filed": "2025-09-16",
+  "standard": "",
+  "study_level": "PEA",
+  "project": "",
+  "commodity": "",
+  "report_id": "2025-09-16_sayona-mining-ltd_ex-99-2",
+  "sha256": "b80f3b5ad02f5b584c91dcecbed73005923fd55a8c5a0b43e8e7abaeec0cc3b2",
+  "bytes": 58347,
+  "format": "html",
+  "pages": 11,
+  "parsed_on": "2026-11-30"
+}

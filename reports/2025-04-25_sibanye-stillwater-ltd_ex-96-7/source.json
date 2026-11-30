@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690925000017/a20250425_kelibers-k1300.htm",
+  "source": "edgar",
+  "issuer": "Sibanye Stillwater Ltd  (SBSW, SBYSF)",
+  "cik": "1786909",
+  "form": "6-K",
+  "exhibit": "EX-96.7",
+  "filed": "2025-04-25",
+  "standard": "S-K 1300",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2025-04-25_sibanye-stillwater-ltd_ex-96-7",
+  "sha256": "df4d5e294e7965975999dd4c5b76cd1af3fcc6798a0fdf5956ce5239843c7293",
+  "bytes": 1080018,
+  "format": "html",
+  "pages": 118,
+  "parsed_on": "2026-11-30"
+}

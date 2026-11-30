@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1739016/000114036125015241/ny20043008x3_ex96-1.htm",
+  "source": "edgar",
+  "issuer": "Sayona Mining Ltd",
+  "cik": "1739016",
+  "form": "F-4",
+  "exhibit": "EX-96.1",
+  "filed": "2025-04-24",
+  "standard": "S-K 1300",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2025-04-24_sayona-mining-ltd_ex-96-1",
+  "sha256": "ef2a11637deca16d816633124cc9a0648f8144ba09b8e8eda8955a07fb6f1017",
+  "bytes": 6080598,
+  "format": "html",
+  "pages": 347,
+  "parsed_on": "2026-11-30"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1935418/000175392623000776/g083581_ex96-1.htm",
+  "source": "edgar",
+  "issuer": "Foremost Lithium Resources & Technology Ltd.  (FMST, FMSTW)",
+  "cik": "1935418",
+  "form": "F-1/A",
+  "exhibit": "EX-96.1",
+  "filed": "2023-06-06",
+  "standard": "S-K 1300",
+  "study_level": "resource",
+  "project": "",
+  "commodity": "",
+  "report_id": "2023-06-06_foremost-lithium-resources-tec_ex-96-1",
+  "sha256": "181b6b37fe9eb5868136eb0c3ff0bffe96063eb4efaf2144ddde03bc8826c774",
+  "bytes": 1869636,
+  "format": "html",
+  "pages": 192,
+  "parsed_on": "2026-11-30"
+}

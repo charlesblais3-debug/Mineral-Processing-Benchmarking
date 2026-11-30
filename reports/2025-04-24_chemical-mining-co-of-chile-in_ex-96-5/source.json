@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/909037/000090903725000012/exhibit965-technicalrepo.htm",
+  "source": "edgar",
+  "issuer": "CHEMICAL & MINING CO OF CHILE INC  (SQM)",
+  "cik": "909037",
+  "form": "6-K",
+  "exhibit": "EX-96.5",
+  "filed": "2025-04-24",
+  "standard": "S-K 1300",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2025-04-24_chemical-mining-co-of-chile-in_ex-96-5",
+  "sha256": "3610b41c490f48bfed5620890288cbe7a05f1110c0f6c293cd64089d10657b67",
+  "bytes": 279205,
+  "format": "html",
+  "pages": 40,
+  "parsed_on": "2026-11-30"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1440972/000106299323002213/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "LITHIUM AMERICAS CORP.  (LAAC)",
+  "cik": "1440972",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2023-02-06",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2023-02-06_lithium-americas-corp_ex-99-1",
+  "sha256": "f086b794f95684bf6ca2412d6317ac47cfb2d59e5baa72519b79884fcd71e295",
+  "bytes": 4581702,
+  "format": "html",
+  "pages": 335,
+  "parsed_on": "2026-11-30"
+}

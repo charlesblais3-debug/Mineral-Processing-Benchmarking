@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1883037/000110465922050459/filename2.htm",
+  "source": "edgar",
+  "issuer": "Sedibelo Platinum Mines Ltd",
+  "cik": "1883037",
+  "form": "DRS/A",
+  "exhibit": "EX-96.1",
+  "filed": "2022-04-26",
+  "standard": "S-K 1300",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2022-04-26_sedibelo-platinum-mines-ltd_ex-96-1",
+  "sha256": "124ecaf382150f31de9046396a235d6167fdff43487e625c173170e9d179abeb",
+  "bytes": 6215241,
+  "format": "html",
+  "pages": 283,
+  "parsed_on": "2026-11-30"
+}

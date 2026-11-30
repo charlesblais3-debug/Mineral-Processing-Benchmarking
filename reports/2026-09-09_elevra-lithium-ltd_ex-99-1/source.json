@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1739016/000114036126036060/ef20081740_ex99-1.htm",
+  "source": "edgar",
+  "issuer": "Elevra Lithium Ltd  (ELVR, SYAXF)",
+  "cik": "1739016",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2026-09-09",
+  "standard": "",
+  "study_level": "PFS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2026-09-09_elevra-lithium-ltd_ex-99-1",
+  "sha256": "31ffabbd86ce1dc84b35712005cc6c3d5edb6aa366626ab5c7e93a495ac97623",
+  "bytes": 4657652,
+  "format": "html",
+  "pages": 292,
+  "parsed_on": "2026-11-30"
+}

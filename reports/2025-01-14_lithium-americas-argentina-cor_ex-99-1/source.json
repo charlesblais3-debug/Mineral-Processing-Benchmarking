@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1440972/000110465925003307/tm252094d1_ex99-1.htm",
+  "source": "edgar",
+  "issuer": "Lithium Americas (Argentina) Corp.  (LAAC)",
+  "cik": "1440972",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2025-01-14",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2025-01-14_lithium-americas-argentina-cor_ex-99-1",
+  "sha256": "10c9d79eddbd263ff5037dde51657c662a3f09c8725bc5ed2568f98f3a00b2ca",
+  "bytes": 5054077,
+  "format": "html",
+  "pages": 230,
+  "parsed_on": "2026-11-30"
+}
