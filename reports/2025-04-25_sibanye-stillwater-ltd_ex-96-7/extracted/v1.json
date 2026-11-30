@@ -383,7 +383,7 @@
    "l1": "mining",
    "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "currency": "EUR"
   },
   {
@@ -395,7 +395,7 @@
    "l1": "processing",
    "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "currency": "EUR"
   },
   {
@@ -407,7 +407,7 @@
    "l1": "processing",
    "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "currency": "EUR"
   },
   {
@@ -419,7 +419,7 @@
    "l1": "processing",
    "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "currency": "EUR"
   },
   {
@@ -431,7 +431,7 @@
    "l1": "other",
    "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "currency": "EUR"
   },
   {
@@ -443,7 +443,7 @@
    "l1": "offsite",
    "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "currency": "EUR"
   },
   {
@@ -455,7 +455,7 @@
    "l1": "processing",
    "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "currency": "EUR"
   },
   {
@@ -467,7 +467,7 @@
    "l1": "other",
    "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "currency": "EUR"
   },
   {
@@ -479,7 +479,7 @@
    "l1": "other",
    "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "currency": "EUR"
   },
   {
@@ -491,7 +491,7 @@
    "l1": "other",
    "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "currency": "EUR"
   },
   {
@@ -503,7 +503,7 @@
    "l1": "ga",
    "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "currency": "EUR"
   },
   {
@@ -515,7 +515,7 @@
    "l1": "royalties_taxes",
    "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "currency": "EUR"
   },
   {
@@ -527,7 +527,7 @@
    "is_total": true,
    "review_note": "Per tonne of LiOH product (not per tonne of spodumene concentrate).",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "currency": "EUR"
   },
   {

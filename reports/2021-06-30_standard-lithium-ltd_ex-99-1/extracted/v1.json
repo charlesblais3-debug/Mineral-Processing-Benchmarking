@@ -416,7 +416,7 @@
    "page": 199,
    "is_total": true,
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "Li2CO3",
     "phase": "Phase 3"

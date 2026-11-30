@@ -256,6 +256,7 @@ const PRESETS = [
   { id: "plant", title: `Process plant CAPEX vs throughput`, x: "tpd", y: "plant_capex", ylab: `Process plant CAPEX (US$M, ${Y})`, fit: true, studiesOnly: true },
   { id: "siteopex", title: `Site OPEX per tonne vs throughput`, x: "tpd", y: "site_opex", ylab: `Site OPEX: mining + processing + G&A (US$/t milled, ${Y})`, fit: true },
   { id: "prodopex", title: `Site OPEX per tonne of product vs throughput (iron ore, lithium)`, tab: "OPEX per tonne product (iron ore, lithium)", only: ["Fe", "Li"], x: "tpd", y: "product_opex", ylab: `Site OPEX: mining + processing + G&A (US$/t concentrate, pellets or lithium product, ${Y})`, fit: true },
+  { id: "liopex", title: `Lithium chemical OPEX vs capacity`, tab: "Lithium chemical OPEX", only: ["Li"], x: "li_capacity", xlab: "Lithium chemical capacity (t/a LCE or LiOH)", xunit: "t/a", y: "chem_opex", ylab: `OPEX (US$/t lithium carbonate or hydroxide, ${Y})`, fit: true },
   { id: "procopex", title: `Process OPEX per tonne vs throughput`, x: "tpd", y: "process_opex", ylab: `Process OPEX (US$/t milled, ${Y})`, fit: true },
   { id: "bwi", title: `Bond ball mill work index vs throughput`, x: "tpd", y: "bwi", ylab: "Bond ball mill work index (kWh/t)", fit: false },
 ];
@@ -373,8 +374,8 @@ function renderChart(rows) {
   chart.setOption({
     animation: false, grid: { left: 64, right: 110, top: 18, bottom: 50 },
     tooltip: { trigger: "item", backgroundColor: css("--surface"), borderColor: line, textStyle: { color: ink, fontSize: 12 },
-      formatter: d => d.data && d.data.name ? `<b>${esc(d.data.name)}</b><br>${fmt(d.value[0], 0)} t/d<br>${esc(pr.ylab)}: ${fmt(d.value[1])}` : "" },
-    xAxis: { ...axis("Throughput (t/d)") }, yAxis: { ...axis(pr.ylab), nameGap: 48 }, series,
+      formatter: d => d.data && d.data.name ? `<b>${esc(d.data.name)}</b><br>${fmt(d.value[0], 0)} ${pr.xunit || "t/d"}<br>${esc(pr.ylab)}: ${fmt(d.value[1])}` : "" },
+    xAxis: { ...axis(pr.xlab || "Throughput (t/d)") }, yAxis: { ...axis(pr.ylab), nameGap: 48 }, series,
   }, true);
   $("#fitline").innerHTML = fit
     ? `Fit: <b>y = ${fmt(10 ** fit.a, 3)} · x<sup>${fmt(fit.b, 2)}</sup></b> · R² <b>${fmt(fit.r2, 2)}</b> · n = <b>${fit.n}</b> · dashed lines ±1 standard error of prediction`

@@ -119,7 +119,7 @@
    "quote": "US$7,423 per tonne of lithium hydroxide produced",
    "page": 4,
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "currency": "USD",
    "l1": "other",
    "is_total": true,

@@ -144,6 +144,8 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
             "plant_capex": category_sum("initial_capex", "process", "total"),
             "site_opex": site_opex(),
             "product_opex": site_sum("per_t_concentrate", ", per tonne of product"),
+            "chem_opex": site_sum("per_t_li_chemical", ", per tonne of lithium carbonate/hydroxide"),
+            "li_capacity": best_fact("payable_production", "Li"),
             "process_opex": category_sum("opex", "processing", "per_t_milled"),
             "bwi": best_fact("bwi_ball"),
             "axb": best_fact("axb"),

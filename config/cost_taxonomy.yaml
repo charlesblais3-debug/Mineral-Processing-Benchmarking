@@ -112,7 +112,7 @@ opex:
       unallocated:    { label: Unallocated, synonyms: [] }
 
 # Allowed bases for a cost value. USD/t milled is the primary comparison basis.
-basis_units: [total, per_year, per_t_milled, per_t_mined, per_t_moved, per_oz_payable, per_lb_payable, per_t_concentrate]
+basis_units: [total, per_year, per_t_milled, per_t_mined, per_t_moved, per_oz_payable, per_lb_payable, per_t_concentrate, per_t_li_chemical]
 
 # Summary metrics reported by the study (stored as-is, not summed).
 summary_metrics:

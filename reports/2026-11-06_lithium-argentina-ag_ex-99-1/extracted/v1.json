@@ -287,7 +287,7 @@
    "l1": "processing",
    "l2": "reagents",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "lithium carbonate (LCE)"
    }
@@ -301,7 +301,7 @@
    "l1": "processing",
    "l2": "maintenance",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "lithium carbonate (LCE)"
    }
@@ -315,7 +315,7 @@
    "l1": "processing",
    "l2": "power",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "lithium carbonate (LCE)"
    }
@@ -329,7 +329,7 @@
    "l1": "processing",
    "l2": "other",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "lithium carbonate (LCE)"
    }
@@ -342,7 +342,7 @@
    "page": 56,
    "l1": "tailings_water",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "lithium carbonate (LCE)"
    }
@@ -356,7 +356,7 @@
    "l1": "processing",
    "l2": "power",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "lithium carbonate (LCE)"
    }
@@ -370,7 +370,7 @@
    "l1": "processing",
    "l2": "labour",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "lithium carbonate (LCE)"
    }
@@ -384,7 +384,7 @@
    "l1": "processing",
    "l2": "labour",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "lithium carbonate (LCE)"
    }
@@ -397,7 +397,7 @@
    "page": 56,
    "l1": "ga",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "lithium carbonate (LCE)"
    }
@@ -411,7 +411,7 @@
    "l1": "processing",
    "l2": "maintenance",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "lithium carbonate (LCE)"
    }
@@ -425,7 +425,7 @@
    "l1": "processing",
    "l2": "power",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "lithium carbonate (LCE)"
    }
@@ -438,7 +438,7 @@
    "page": 56,
    "l1": "ga",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "lithium carbonate (LCE)"
    }
@@ -451,7 +451,7 @@
    "page": 56,
    "is_subtotal": true,
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "lithium carbonate (LCE)"
    }
@@ -464,7 +464,7 @@
    "page": 56,
    "l1": "ga",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "lithium carbonate (LCE)"
    }
@@ -477,7 +477,7 @@
    "page": 56,
    "is_total": true,
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "lithium carbonate (LCE)"
    }

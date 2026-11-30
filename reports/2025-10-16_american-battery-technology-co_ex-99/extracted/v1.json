@@ -184,7 +184,7 @@
    "page": 16,
    "l1": "mining",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "LHM (lithium hydroxide monohydrate)",
     "scope": "LOM average"
@@ -198,7 +198,7 @@
    "page": 16,
    "l1": "processing",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "LHM (lithium hydroxide monohydrate)",
     "scope": "LOM average"
@@ -212,7 +212,7 @@
    "page": 16,
    "l1": "ga",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "LHM (lithium hydroxide monohydrate)",
     "scope": "LOM average"
@@ -226,7 +226,7 @@
    "page": 16,
    "l1": "other",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "LHM (lithium hydroxide monohydrate)",
     "scope": "LOM average"
@@ -240,7 +240,7 @@
    "page": 16,
    "is_total": true,
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "LHM (lithium hydroxide monohydrate)",
     "scope": "LOM average"

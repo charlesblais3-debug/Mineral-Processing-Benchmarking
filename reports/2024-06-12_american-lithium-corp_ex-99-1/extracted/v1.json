@@ -276,7 +276,7 @@
    "page": 41,
    "l1": "ga",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "lithium carbonate (LC/LCE)",
     "scope": "LoM Base Case"
@@ -290,7 +290,7 @@
    "page": 41,
    "l1": "mining",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "lithium carbonate (LC/LCE)",
     "scope": "LoM Base Case"
@@ -304,7 +304,7 @@
    "page": 41,
    "l1": "processing",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "lithium carbonate (LC/LCE)",
     "scope": "LoM Base Case"
@@ -318,7 +318,7 @@
    "page": 41,
    "l1": "tailings_water",
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "lithium carbonate (LC/LCE)",
     "scope": "LoM Base Case"
@@ -332,7 +332,7 @@
    "page": 41,
    "is_total": true,
    "multiplier": "",
-   "basis_unit": "per_t_concentrate",
+   "basis_unit": "per_t_li_chemical",
    "context": {
     "product": "lithium carbonate (LC/LCE)",
     "scope": "LoM Base Case"
