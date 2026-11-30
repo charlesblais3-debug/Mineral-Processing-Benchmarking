@@ -96,6 +96,7 @@ NATIVE_FACTORS = {          # (stated unit, native unit) -> factor, for per-meta
     ("USD/lb", "USD/lb"): 1.0, ("US$/lb", "USD/lb"): 1.0, ("USD/t", "USD/lb"): 1 / 2204.62, ("USD/tonne", "USD/lb"): 1 / 2204.62,
     ("oz", "oz"): 1.0, ("koz", "oz"): 1e3, ("Moz", "oz"): 1e6, ("lb", "lb"): 1.0, ("Mlb", "lb"): 1e6, ("t", "lb"): 2204.62,
     ("kt", "lb"): 2.20462e6,
+    ("USD/t", "USD/t"): 1.0, ("USD/tonne", "USD/t"): 1.0, ("USD/dmt", "USD/t"): 1.0, ("t", "t"): 1.0, ("kt", "t"): 1e3,
 }
 NATIVE_KIND = {"native": "grade", "native_price": "price", "native_per_year": "production"}
 

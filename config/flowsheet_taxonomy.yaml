@@ -51,6 +51,14 @@ unit_ops:
   tails_filter:       { label: Tailings filtration (dry stack), group: dewatering }
   # Agglomeration
   pelletizing:        { label: Pelletizing / induration, group: agglomeration }
+  # lithium chemicals and PGM refining
+  calcination:        { label: Calcination (decrepitation), group: pyro }
+  acid_roast:         { label: Sulphuric acid roast / bake, group: pyro }
+  evaporation_ponds:  { label: Brine evaporation ponds, group: brine }
+  dle:                { label: Direct lithium extraction (DLE), group: brine }
+  li_refinery:        { label: Lithium carbonate / hydroxide refinery, group: refining }
+  matte_smelting:     { label: Matte smelting (electric furnace), group: pyro }
+  pgm_refinery:       { label: Base / precious metals refinery, group: refining }
 
 # Family rules: a report gets EVERY family whose rule matches; more specific tags then
 # replace the general ones they contain (see `replaces`).
@@ -94,6 +102,25 @@ families:
   - key: pelletizing
     label: Pelletizing
     rule: { any: [pelletizing] }
+  - key: dms_flotation
+    label: DMS + flotation
+    rule: { all: [dms, flotation] }
+    replaces: [dms, flotation]
+  - key: dms
+    label: Dense media separation
+    rule: { all: [dms] }
+  - key: brine
+    label: Brine evaporation / DLE
+    rule: { any: [evaporation_ponds, dle] }
+  - key: roast_leach
+    label: Calcination + acid roast + leach
+    rule: { any: [calcination, acid_roast] }
+  - key: chemical_refinery
+    label: Chemical refinery (carbonate / hydroxide)
+    rule: { any: [li_refinery] }
+  - key: matte_smelting
+    label: Flotation + matte smelting
+    rule: { any: [matte_smelting] }
 
 # Comminution circuit tag: first matching rule wins.
 comminution_circuits:

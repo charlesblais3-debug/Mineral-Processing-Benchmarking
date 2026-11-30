@@ -38,6 +38,12 @@ edgar:
     trs_gold_heap:       '"technical report summary" gold "heap leach"'
     ni43101_gold_heap:   '"NI 43-101" "technical report" gold "heap leach"'
     trs_copper_sxew:     '"technical report summary" copper "SX-EW"'
+    trs_lithium_spod:    '"technical report summary" lithium spodumene concentrate'
+    trs_lithium_brine:   '"technical report summary" lithium brine carbonate'
+    ni43101_lithium:     '"NI 43-101" "technical report" lithium spodumene'
+    ni43101_lithium_brine: '"NI 43-101" "technical report" lithium brine'
+    trs_pgm:             '"technical report summary" platinum palladium flotation'
+    ni43101_pgm:         '"NI 43-101" "technical report" platinum palladium concentrate'
 
 company_sites:
   enabled: true
@@ -57,6 +63,6 @@ inbox:
 
 # v1 scope (agreed): gold CIL/gravity first, then copper flotation, then nickel sulphide.
 scope_v1:
-  commodities: [Au, Cu, Ni, Fe, Ag, Zn, Pb]
+  commodities: [Au, Cu, Ni, Fe, Ag, Zn, Pb, Li, PGM]
   study_levels: [PEA, PFS, FS, operating]
   report_years_min: 2012

@@ -8,7 +8,7 @@
 :root {
   --bg: #eef2f3; --surface: #ffffff; --sunk: #e3e9eb; --ink: #15212a; --muted: #5a6872; --line: #d3dce0;
   --accent: #1d5fa6; --accent-ink: #ffffff; --accent-soft: #dbe7f5;
-  --au: #a87a12; --cu: #b0532a; --ni: #2f8461; --fe: #4a6a8f; --ag: #7a5fae; --zn: #b0457a; --ok: #2f8461; --warn: #a4660e;
+  --au: #a87a12; --cu: #b0532a; --ni: #2f8461; --fe: #4a6a8f; --ag: #7a5fae; --zn: #b0457a; --li: #2a8f9c; --pgm: #8a7d5a; --ok: #2f8461; --warn: #a4660e;
   --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
   --font-body: "IBM Plex Sans", "Segoe UI", Roboto, Arial, sans-serif;
   --font-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
@@ -17,11 +17,11 @@
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --bg: #0e1518; --surface: #152026; --sunk: #1b2a31; --ink: #e4ecef; --muted: #93a4ad; --line: #283840;
   --accent: #74a9ec; --accent-ink: #0e1518; --accent-soft: #1f3348;
-  --au: #dcb04a; --cu: #e5875c; --ni: #67c497; --fe: #92afd3; --ag: #b9a2e6; --zn: #e98ab6; --ok: #67c497; --warn: #e2a64b; color-scheme: dark } }
+  --au: #dcb04a; --cu: #e5875c; --ni: #67c497; --fe: #92afd3; --ag: #b9a2e6; --zn: #e98ab6; --li: #6cc9d4; --pgm: #c9bc93; --ok: #67c497; --warn: #e2a64b; color-scheme: dark } }
 :root[data-theme="dark"] {
   --bg: #0e1518; --surface: #152026; --sunk: #1b2a31; --ink: #e4ecef; --muted: #93a4ad; --line: #283840;
   --accent: #74a9ec; --accent-ink: #0e1518; --accent-soft: #1f3348;
-  --au: #dcb04a; --cu: #e5875c; --ni: #67c497; --fe: #92afd3; --ag: #b9a2e6; --zn: #e98ab6; --ok: #67c497; --warn: #e2a64b; color-scheme: dark }
+  --au: #dcb04a; --cu: #e5875c; --ni: #67c497; --fe: #92afd3; --ag: #b9a2e6; --zn: #e98ab6; --li: #6cc9d4; --pgm: #c9bc93; --ok: #67c497; --warn: #e2a64b; color-scheme: dark }
 
 * { box-sizing: border-box }
 [hidden] { display: none !important }
@@ -86,7 +86,7 @@ table.grid tbody tr { cursor: pointer }
 table.grid tbody tr:hover { background: var(--sunk) }
 .pill { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; padding: 1px 8px; border-radius: 999px; background: var(--sunk); white-space: nowrap }
 .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block }
-.Au { background: var(--au) } .Cu { background: var(--cu) } .Ni { background: var(--ni) } .Fe { background: var(--fe) } .Ag { background: var(--ag) } .Zn { background: var(--zn) }
+.Au { background: var(--au) } .Cu { background: var(--cu) } .Ni { background: var(--ni) } .Fe { background: var(--fe) } .Ag { background: var(--ag) } .Zn { background: var(--zn) } .Li { background: var(--li) } .PGM { background: var(--pgm) }
 .stage-op { color: var(--ok) } .stage-st { color: var(--accent) }
 
 /* estimator */
@@ -239,7 +239,7 @@ const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).
 const OPERATING = p => p.study_level === "operating";
 const STAGE = p => OPERATING(p) ? "Operating" : ({ FS: "Feasibility", PFS: "Pre-feasibility", PEA: "PEA", resource: "Resource only" }[p.study_level] || p.study_level);
 const famLabel = k => L.families[k] || k;
-const COMS = [["Au", "Gold"], ["Cu", "Copper"], ["Ni", "Nickel"], ["Fe", "Iron ore"], ["Ag", "Silver"], ["Zn", "Zinc/lead"]]
+const COMS = [["Au", "Gold"], ["Cu", "Copper"], ["Ni", "Nickel"], ["Fe", "Iron ore"], ["Ag", "Silver"], ["Zn", "Zinc/lead"], ["Li", "Lithium"], ["PGM", "PGM"]]
   .filter(([k]) => P.some(p => p.commodity === k));
 const comColors = () => Object.fromEntries(COMS.map(([k]) => [k, css("--" + k.toLowerCase())]));
 const comLegend = () => COMS.map(([k, n]) => `<span><i class="${k}"></i>${n}</span>`).join("");
@@ -255,7 +255,7 @@ const PRESETS = [
   { id: "capex", title: `Initial CAPEX vs throughput`, x: "tpd", y: "capex", ylab: `Initial CAPEX (US$M, ${Y})`, fit: true, studiesOnly: true },
   { id: "plant", title: `Process plant CAPEX vs throughput`, x: "tpd", y: "plant_capex", ylab: `Process plant CAPEX (US$M, ${Y})`, fit: true, studiesOnly: true },
   { id: "siteopex", title: `Site OPEX per tonne vs throughput`, x: "tpd", y: "site_opex", ylab: `Site OPEX: mining + processing + G&A (US$/t milled, ${Y})`, fit: true },
-  { id: "prodopex", title: `Iron ore: site OPEX per tonne of product vs throughput`, tab: "Iron ore: OPEX per tonne product", only: "Fe", x: "tpd", y: "product_opex", ylab: `Site OPEX: mining + processing + G&A (US$/t concentrate or pellets, ${Y})`, fit: true },
+  { id: "prodopex", title: `Site OPEX per tonne of product vs throughput (iron ore, lithium)`, tab: "OPEX per tonne product (iron ore, lithium)", only: ["Fe", "Li"], x: "tpd", y: "product_opex", ylab: `Site OPEX: mining + processing + G&A (US$/t concentrate, pellets or lithium product, ${Y})`, fit: true },
   { id: "procopex", title: `Process OPEX per tonne vs throughput`, x: "tpd", y: "process_opex", ylab: `Process OPEX (US$/t milled, ${Y})`, fit: true },
   { id: "bwi", title: `Bond ball mill work index vs throughput`, x: "tpd", y: "bwi", ylab: "Bond ball mill work index (kWh/t)", fit: false },
 ];
@@ -328,7 +328,7 @@ function renderFilters() {
 
 function renderPresets() {
   // presets for one commodity (iron ore's per-tonne-product OPEX) only show when that commodity can be in view
-  const avail = PRESETS.filter(p => !p.only || !state.com || state.com === p.only);
+  const avail = PRESETS.filter(p => !p.only || !state.com || p.only.includes(state.com));
   if (!avail.some(p => p.id === state.preset)) state.preset = "siteopex";
   $("#presets").innerHTML = avail.map(p => `<button role="tab" data-p="${p.id}" aria-selected="${state.preset === p.id}">${p.tab || p.title.replace(" vs throughput", "")}</button>`).join("");
   $("#presets").querySelectorAll("button").forEach(b => b.onclick = () => { state.preset = b.dataset.p; save(); renderExplore(); });

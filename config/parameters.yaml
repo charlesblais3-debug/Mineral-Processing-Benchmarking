@@ -78,3 +78,4 @@ native_units:
   Zn: { grade: "%", price: USD/lb, production: lb }
   Pb: { grade: "%", price: USD/lb, production: lb }
   PGM: { grade: g/t, price: USD/oz, production: oz }
+  Li: { grade: "%", price: USD/t, production: t }
