@@ -1,0 +1,386 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Cascabel (Alpala)",
+  "title": "NI 43-101 Technical Report on Pre-Feasibility Study for the Cascabel Project, Imbabura Province, Ecuador",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2023-12-31",
+  "effective_date_quote": "Effective Date of the report: 31 December 2023",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Au",
+   "Ag"
+  ],
+  "country": "Ecuador",
+  "region": "Imbabura",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2023,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation"
+  ],
+  "page": 34,
+  "quote": "recovering copper and gold using a conventional flotation process"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 12,
+   "unit": "Mt/a",
+   "quote": "each phase utilising a dedicated processing line suitable for a production rate of 12 Mtpa",
+   "page": 34,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 1 line; Phase 2 adds a second 12 Mtpa line"
+   }
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 24,
+   "unit": "Mt/a",
+   "quote": "giving a combined capacity of 24 Mtpa",
+   "page": 38,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 2, two modules combined"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 22,
+   "unit": "%",
+   "quote": "target a 22% Cu concentrate grade",
+   "page": 34,
+   "metal": "Cu",
+   "statistic": "design",
+   "context": {
+    "concentrate": "Cu-Au concentrate"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3.85,
+   "unit": "USD/lb",
+   "quote": "Copper US$/lb 3.85",
+   "page": 301,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1750,
+   "unit": "USD/oz",
+   "quote": "Gold US$/oz 1,750",
+   "page": 301,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 22.5,
+   "unit": "USD/oz",
+   "quote": "Silver US$/oz 22.50",
+   "page": 301,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 3221,
+   "unit": "MUSD",
+   "quote": "the post-tax NPV8 is $3,221 million",
+   "page": 39,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 24,
+   "unit": "%",
+   "quote": "Post-tax IRR is 24%",
+   "page": 39
+  },
+  {
+   "parameter": "payback_years",
+   "value": 4.1,
+   "unit": "years",
+   "quote": "Post-tax payback is achieved 4.1 years following the start of production",
+   "page": 39
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine",
+   "value": 403,
+   "quote": "Mine 403",
+   "page": 38,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process plant",
+   "value": 262,
+   "quote": "Process plant 262",
+   "page": 38,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings storage facility",
+   "value": 267,
+   "quote": "Tailings storage facility 267",
+   "page": 38,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Port facility",
+   "value": 17,
+   "quote": "Port facility 17",
+   "page": 38,
+   "l1": "offsite_infra",
+   "l2": "port_rail",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Surface infrastructure",
+   "value": 293,
+   "quote": "Surface infrastructure 293",
+   "page": 38,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners costs",
+   "value": 92,
+   "quote": "Owners costs 92",
+   "page": 38,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 221,
+   "quote": "Contingency 221",
+   "page": 38,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total initial capital",
+   "value": 1554,
+   "quote": "Total 1,554",
+   "page": 38,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining/Expansion Capital Cost",
+   "value": 2573,
+   "quote": "Sustaining/Expansion Capital Cost 2,573",
+   "page": 38,
+   "is_total": true,
+   "l1": "other",
+   "review_note": "Includes second process plant module (expansion to 24 Mtpa), TSF development and equipment replacement; not separable",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure Cost",
+   "value": 82,
+   "quote": "Closure Cost 82",
+   "page": 38,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 3319,
+   "quote": "Mine 3,319 6.15",
+   "page": 39,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 6.15,
+   "quote": "Mine 3,319 6.15",
+   "page": 39,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 3993,
+   "quote": "Processing 3,993 7.40",
+   "page": 39,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 7.4,
+   "quote": "Processing 3,993 7.40",
+   "page": 39,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TSF",
+   "value": 79,
+   "quote": "TSF 79 0.15",
+   "page": 39,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TSF",
+   "value": 0.15,
+   "quote": "TSF 79 0.15",
+   "page": 39,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Port",
+   "value": 103,
+   "quote": "Port 103 0.19",
+   "page": 39,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "offsite"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Port",
+   "value": 0.19,
+   "quote": "Port 103 0.19",
+   "page": 39,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "offsite"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface infrastructure",
+   "value": 182,
+   "quote": "Surface infrastructure 182 0.34",
+   "page": 39,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface infrastructure",
+   "value": 0.34,
+   "quote": "Surface infrastructure 182 0.34",
+   "page": 39,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 551,
+   "quote": "G&A 551 1.02",
+   "page": 39,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 1.02,
+   "quote": "G&A 551 1.02",
+   "page": 39,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 8227,
+   "quote": "Total 8,227 15.24",
+   "page": 39,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 15.24,
+   "quote": "Total 8,227 15.24",
+   "page": 39,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "is_total": true
+  }
+ ]
+}

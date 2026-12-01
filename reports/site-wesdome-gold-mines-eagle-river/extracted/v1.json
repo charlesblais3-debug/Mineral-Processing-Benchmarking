@@ -1,0 +1,600 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Eagle River",
+  "title": "Independent Technical Report for the Eagle River Mine, Ontario, Canada",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2025-12-31",
+  "effective_date_quote": "Effective 31 December 2025",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Canada",
+  "region": "Ontario",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "CAD",
+  "cost_base_year": 2026,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "gravity",
+   "tank_leach",
+   "merrill_crowe",
+   "tails_filter",
+   "cyanide_detox"
+  ],
+  "page": 27,
+  "quote": "gravity recovery, thickening, cyanide leaching, Merrill-Crowe precipitation, tailings ﬁltration, reﬁning, and cyanide detoxiﬁcation"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 1000,
+   "unit": "t/d",
+   "quote": "is planned around 1,000 t/d",
+   "page": 27,
+   "statistic": "design",
+   "context": {
+    "phase": "plan from 2028; permitted up to 1,200 t/d crushing basis"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 74,
+   "unit": "µm",
+   "quote": "a grinding product size of 74 µm",
+   "page": 27,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 96.5,
+   "unit": "%",
+   "quote": "overall average recovery of 96.5%",
+   "page": 27,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 7.12,
+   "unit": "g/t",
+   "quote": "The plan mines 2,798 kt at an average diluted grade of 7.12 g/t Au",
+   "page": 26,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1800,
+   "unit": "USD/oz",
+   "quote": "Gold: US$1,800/oz",
+   "page": 269,
+   "metal": "Au"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 1.35,
+   "unit": "CAD/USD",
+   "quote": "CAD/USD: CAD$1.35/US$1.00",
+   "page": 269,
+   "context": {
+    "pair": "CAD per USD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Underground Mobile Equipment",
+   "value": 29.4,
+   "quote": "Underground Mobile Equipment $M 29.4 15.7",
+   "page": 288,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Underground Infrastructure",
+   "value": 14.2,
+   "quote": "Underground Infrastructure $M 14.2 5.4",
+   "page": 288,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Hoisting",
+   "value": 7.7,
+   "quote": "Hoisting $M 7.7",
+   "page": 288,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Underground Electrical",
+   "value": 4.0,
+   "quote": "Underground Electrical $M 4.0 1.6",
+   "page": 288,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Surface Haulage",
+   "value": 1.0,
+   "quote": "Surface Haulage $M 1.0",
+   "page": 288,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Mill Facility",
+   "value": 14.1,
+   "quote": "Mill Facility $M 14.1 0.7",
+   "page": 288,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Surface Infrastructure",
+   "value": 22.6,
+   "quote": "Surface Infrastructure $M 22.6 16.6",
+   "page": 288,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Surface Water",
+   "value": 3.6,
+   "quote": "Surface Water $M 3.6",
+   "page": 288,
+   "l1": "tailings_water",
+   "l2": "water",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Tailings Facility",
+   "value": 30.6,
+   "quote": "Tailings Facility $M 30.6",
+   "page": 288,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Sub-Total (growth)",
+   "value": 127.1,
+   "quote": "Sub-Total $M 127.1 40.0",
+   "page": 288,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency (growth)",
+   "value": 22.6,
+   "quote": "Contingency $M 22.6 4.8",
+   "page": 288,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total growth capital",
+   "value": 149.7,
+   "quote": "Total $M 149.7 44.7",
+   "page": 288,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Capital Development",
+   "value": 130.5,
+   "quote": "Capital Development $M 130.5 11.2",
+   "page": 288,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Mobile Equipment",
+   "value": 26.7,
+   "quote": "Equipment $M 26.7",
+   "page": 288,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Infrastructure",
+   "value": 16.7,
+   "quote": "Infrastructure $M 16.7 0.5",
+   "page": 288,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Surface Haulage",
+   "value": 1.5,
+   "quote": "Surface Haulage $M 1.5",
+   "page": 288,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mill Facility",
+   "value": 31.1,
+   "quote": "Mill Facility $M 31.1 7.2",
+   "page": 288,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Surface Infrastructure",
+   "value": 9.1,
+   "quote": "Surface Infrastructure $M 9.1 3.6",
+   "page": 288,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Surface Water",
+   "value": 0.2,
+   "quote": "Surface Water $M 0.2 0.2",
+   "page": 288,
+   "l1": "tailings_water",
+   "l2": "water",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings Facility",
+   "value": 9.4,
+   "quote": "Tailings Facility $M 9.4 9.4",
+   "page": 288,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency (sustaining)",
+   "value": 17.1,
+   "quote": "Contingency $M 17.1 4.6",
+   "page": 288,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total sustaining capital (incl. closure 19.1)",
+   "value": 261.4,
+   "quote": "Total $M 261.4 36.6",
+   "page": 288,
+   "is_total": true,
+   "partial_breakdown": true,
+   "review_note": "Table 21.3 total includes the closure line of 19.1, recorded separately as closure",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure",
+   "value": 19.1,
+   "quote": "Total $M 19.1",
+   "page": 297,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Operating Development",
+   "value": 86.6,
+   "quote": "Underground Operating Development 86.6 29.92",
+   "page": 299,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Operating Development",
+   "value": 29.92,
+   "quote": "Underground Operating Development 86.6 29.92",
+   "page": 299,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining",
+   "value": 175.4,
+   "quote": "Underground Mining 175.4 60.58",
+   "page": 299,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining",
+   "value": 60.58,
+   "quote": "Underground Mining 175.4 60.58",
+   "page": 299,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mine Services",
+   "value": 342.3,
+   "quote": "Underground Mine Services 342.3 118.22",
+   "page": 299,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mine Services",
+   "value": 118.22,
+   "quote": "Underground Mine Services 342.3 118.22",
+   "page": 299,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface Haulage",
+   "value": 20.0,
+   "quote": "Surface Haulage 20.0 6.92",
+   "page": 299,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface Haulage",
+   "value": 6.92,
+   "quote": "Surface Haulage 20.0 6.92",
+   "page": 299,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sub-Total Mining",
+   "value": 624.3,
+   "quote": "Sub-Total Mining 624.3 215.64",
+   "page": 299,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sub-Total Mining",
+   "value": 215.64,
+   "quote": "Sub-Total Mining 624.3 215.64",
+   "page": 299,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mill",
+   "value": 207.4,
+   "quote": "Mill 207.4 71.62",
+   "page": 299,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mill",
+   "value": 71.62,
+   "quote": "Mill 207.4 71.62",
+   "page": 299,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface Water Management",
+   "value": 19.0,
+   "quote": "Surface Water Management 19.0 6.55",
+   "page": 299,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface Water Management",
+   "value": 6.55,
+   "quote": "Surface Water Management 19.0 6.55",
+   "page": 299,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Tailings Facility Management",
+   "value": 24.9,
+   "quote": "Tailings Facility Management 24.9 8.61",
+   "page": 299,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Tailings Facility Management",
+   "value": 8.61,
+   "quote": "Tailings Facility Management 24.9 8.61",
+   "page": 299,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sub-Total Processing",
+   "value": 251.3,
+   "quote": "Sub-Total Processing 251.3 86.78",
+   "page": 299,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sub-Total Processing",
+   "value": 86.78,
+   "quote": "Sub-Total Processing 251.3 86.78",
+   "page": 299,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administrative",
+   "value": 323.0,
+   "quote": "General & Administrative 323.0 111.55",
+   "page": 299,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administrative",
+   "value": 111.55,
+   "quote": "General & Administrative 323.0 111.55",
+   "page": 299,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 1198.6,
+   "quote": "Total 1198.6 413.99",
+   "page": 299,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 413.99,
+   "quote": "Total 1198.6 413.99",
+   "page": 299,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD",
+   "is_total": true
+  }
+ ]
+}

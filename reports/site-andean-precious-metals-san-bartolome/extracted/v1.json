@@ -108,8 +108,9 @@
    "page": 255,
    "basis_unit": "per_t_milled",
    "multiplier": "",
-   "l1": "processing",
-   "review_note": "Site/deposit-specific unit cost from the opex summary; no total given."
+   "l1": "other",
+   "review_note": "Processing cost for one ore source only (FDF, Manto, Pacas, Altavista are alternatives, not additive); the report gives no feed mix, so no combined process cost is derived.",
+   "l2": "unallocated"
   },
   {
    "cost_type": "opex",
@@ -119,8 +120,9 @@
    "page": 255,
    "basis_unit": "per_t_milled",
    "multiplier": "",
-   "l1": "processing",
-   "review_note": "Site/deposit-specific unit cost from the opex summary; no total given."
+   "l1": "other",
+   "review_note": "Processing cost for one ore source only (FDF, Manto, Pacas, Altavista are alternatives, not additive); the report gives no feed mix, so no combined process cost is derived.",
+   "l2": "unallocated"
   },
   {
    "cost_type": "opex",
@@ -130,8 +132,9 @@
    "page": 255,
    "basis_unit": "per_t_milled",
    "multiplier": "",
-   "l1": "processing",
-   "review_note": "Site/deposit-specific unit cost from the opex summary; no total given."
+   "l1": "other",
+   "review_note": "Processing cost for one ore source only (FDF, Manto, Pacas, Altavista are alternatives, not additive); the report gives no feed mix, so no combined process cost is derived.",
+   "l2": "unallocated"
   },
   {
    "cost_type": "opex",
@@ -141,8 +144,9 @@
    "page": 255,
    "basis_unit": "per_t_milled",
    "multiplier": "",
-   "l1": "processing",
-   "review_note": "Site/deposit-specific unit cost from the opex summary; no total given."
+   "l1": "other",
+   "review_note": "Processing cost for one ore source only (FDF, Manto, Pacas, Altavista are alternatives, not additive); the report gives no feed mix, so no combined process cost is derived.",
+   "l2": "unallocated"
   },
   {
    "cost_type": "opex",

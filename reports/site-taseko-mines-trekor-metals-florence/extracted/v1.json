@@ -1,0 +1,302 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Florence Copper",
+  "title": "NI 43-101 Technical Report, Florence Copper Project, Pinal County, Arizona",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2023-03-15",
+  "effective_date_quote": "Effective Date: March 15, 2023",
+  "primary_commodity": "Cu",
+  "by_products": [],
+  "country": "USA",
+  "region": "Arizona",
+  "mine_type": "open_pit",
+  "project_status": "construction",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sx_ew"
+  ],
+  "page": 6,
+  "quote": "supplying a solvent extraction and electrowinning (SX/EW) process plant"
+ },
+ "facts": [
+  {
+   "parameter": "payable_production",
+   "value": 85,
+   "unit": "Mlb/y",
+   "quote": "will produce an average of 85 million pounds per year of LME Grade A copper cathode",
+   "page": 6,
+   "metal": "Cu",
+   "statistic": "design",
+   "context": {
+    "period": "full capacity",
+    "note": "in-situ copper recovery (ISCR) well field + SX/EW; no ore mined or milled"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3.75,
+   "unit": "USD/lb",
+   "quote": "conservative long-term copper price of US$3.75/lb",
+   "page": 6,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 930,
+   "unit": "MUSD",
+   "quote": "After-Tax NPV at 8% US$930 million",
+   "page": 6,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 47,
+   "unit": "%",
+   "quote": "After-Tax IRR 47%",
+   "page": 6
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.6,
+   "unit": "years",
+   "quote": "After-Tax Payback Period 2.6 years",
+   "page": 6
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Initial ISCR Well Field",
+   "value": 53,
+   "quote": "Initial ISCR Well Field $53",
+   "page": 278,
+   "l1": "mining",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "SX/EW Plant",
+   "value": 67,
+   "quote": "SX/EW Plant $67",
+   "page": 278,
+   "l1": "process",
+   "l2": "recovery",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site Infrastructure",
+   "value": 33,
+   "quote": "Site Infrastructure $33",
+   "page": 278,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal Direct Costs",
+   "value": 153,
+   "quote": "Subtotal Direct Costs $153",
+   "page": 278,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction Indirects",
+   "value": 32,
+   "quote": "Construction Indirects $32",
+   "page": 278,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Costs",
+   "value": 21,
+   "quote": "Owner’s Costs $21",
+   "page": 278,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 26,
+   "quote": "Contingency $26",
+   "page": 278,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal Indirect Costs",
+   "value": 80,
+   "quote": "Subtotal Indirect Costs $80",
+   "page": 278,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total",
+   "value": 232,
+   "quote": "Total $232",
+   "page": 278,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Well Field Development",
+   "value": 867,
+   "quote": "Well Field Development $867",
+   "page": 283,
+   "l1": "mining",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Facilities",
+   "value": 28,
+   "quote": "Process Facilities $28",
+   "page": 283,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Water Management Systems",
+   "value": 30,
+   "quote": "Water Management Systems $30",
+   "page": 283,
+   "l1": "tailings_water",
+   "l2": "water",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total sustaining",
+   "value": 925,
+   "quote": "Total $925",
+   "page": 283,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "ISCR Well Field",
+   "value": 0.47,
+   "quote": "ISCR Well Field $ 0.47",
+   "page": 286,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "SX/EW",
+   "value": 0.19,
+   "quote": "SX/EW $ 0.19",
+   "page": 286,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Water Treatment",
+   "value": 0.1,
+   "quote": "Water Treatment $ 0.10",
+   "page": 286,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administrative",
+   "value": 0.27,
+   "quote": "General and Administrative $ 0.27",
+   "page": 286,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Reclamation",
+   "value": 0.06,
+   "quote": "Reclamation $ 0.06",
+   "page": 286,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Off Property",
+   "value": 0.02,
+   "quote": "Off Property $ 0.02",
+   "page": 286,
+   "l1": "offsite",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 1.11,
+   "quote": "Total $ 1.11",
+   "page": 286,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "currency": "USD"
+  }
+ ]
+}
