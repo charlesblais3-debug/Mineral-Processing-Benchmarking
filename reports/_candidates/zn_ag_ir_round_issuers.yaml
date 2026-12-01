@@ -1,0 +1,13 @@
+- { name: Southern Silver Exploration, site: https://southernsilverexploration.com/, commodity: Ag, projects: [Cerro Las Minitas], pages: [https://southernsilverexploration.com/investors/technical-reports/] }
+- { name: GoGold Resources, site: https://gogoldresources.com/, commodity: Ag, projects: [Los Ricos South, Los Ricos North], pages: [https://gogoldresources.com/properties/los-ricos/] }
+- { name: Andean Precious Metals, site: https://andeanpm.com/, commodity: Ag, projects: [San Bartolome], pages: [https://andeanpm.com/investors/] }
+- { name: Kootenay Silver, site: https://kootenaysilver.com/, commodity: Ag, projects: [La Cigarra, Columba], pages: [https://kootenaysilver.com/investors/links-downloads, https://kootenaysilver.com/projects/la-cigarra] }
+- { name: Santacruz Silver Mining, site: https://santacruzsilver.com/, commodity: Zn, projects: [Bolivar, Porco, Caballo Blanco Group, Zimapan], pages: [https://santacruzsilver.com/operations/producing/bolivia/bolivar-mine-bolivia/, https://santacruzsilver.com/operations/producing/bolivia/porco-mine-bolivia/, https://santacruzsilver.com/operations/producing/bolivia/caballo-blanco-bolivia/] }
+- { name: Silver Mountain Resources, site: https://agmr.ca/, commodity: Ag, projects: [Reliquias, El Milagro], pages: [https://agmr.ca/investors/] }
+- { name: Silver X Mining, site: https://www.silverxmining.com/, commodity: Ag, projects: [Nueva Recuperada], pages: [https://www.silverxmining.com/projects/technical-reports/] }
+- { name: ZincX Resources, site: https://zincxresources.com/, commodity: Zn, projects: [Akie], pages: [https://zincxresources.com/projects/akie-project/technical-report/] }
+- { name: Arizona Metals Corp, site: https://arizonametalscorp.com/, commodity: Zn, projects: [Kay Mine], pages: [https://arizonametalscorp.com/kay-mine] }
+- { name: Silver Bull Resources, site: https://silverbullresources.com/, commodity: Ag, projects: [Sierra Mojada (resource-only reports, 2018 NI 43-101 and 2022 S-K 1300)], pages: [https://silverbullresources.com/projects/technical-reports/] }
+- { name: Fireweed Metals, site: https://fireweedmetals.com/, commodity: Zn, projects: [Macpass], pages: [https://fireweedmetals.com/macpass-project/] }
+- { name: Discovery Silver, site: https://dsvmining.com/, commodity: Ag, projects: [Cordero], pages: [https://dsvmining.com/English/operations/cordero-project-minera-titan/default.aspx] }
+- { name: Trevali Mining, site: https://www.trevali.com/, commodity: Zn, projects: [Caribou], pages: [https://www.trevali.com/operations/caribou-mine/] }
