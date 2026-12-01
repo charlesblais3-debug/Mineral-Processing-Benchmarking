@@ -1,0 +1,357 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "PAK Lithium",
+  "title": "NI 43-101 Technical Report, Feasibility Study - PAK Lithium Project, Mine and Mill in Northwestern Ontario, Canada",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2025-05-28",
+  "effective_date_quote": "Effective Date: May 28, 2025",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "Canada",
+  "region": "Ontario",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "CAD",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ore_sorting",
+   "magnetic_sep",
+   "gravity",
+   "flotation",
+   "conc_thickener",
+   "conc_filter",
+   "tails_thickener"
+  ],
+  "page": 24,
+  "quote": "three-stage crushing, XRT ore sorting, grinding, magnetic separation, gravity concentration, flotation, concentrate thickening, filtration and handling, and tailings thickening"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1040,
+   "unit": "kt/a",
+   "quote": "Annual mill throughput (LOM average) ktpa 1,040",
+   "page": 32,
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 31,
+   "unit": "years",
+   "quote": "Mine life Years 31",
+   "page": 32
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.96,
+   "unit": "%",
+   "quote": "Grade mined, PAK (LOM average) % Li2O 1.96",
+   "page": 32,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "Li2O",
+    "note": "PAK deposit ore"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.44,
+   "unit": "%",
+   "quote": "Grade mined, Spark (LOM average) % Li2O 1.44",
+   "page": 32,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "Li2O",
+    "note": "Spark deposit ore"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 77.9,
+   "unit": "%",
+   "quote": "Lithium recovery, PAK (LOM average) % 77.9",
+   "page": 32,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "SC6",
+    "ore_type": "PAK",
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 77.5,
+   "unit": "%",
+   "quote": "Lithium recovery, Spark (LOM average) % 77.5",
+   "page": 32,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "SC6",
+    "ore_type": "Spark",
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 6.0,
+   "unit": "%",
+   "quote": "Concentrate grade % Li2O 6.0",
+   "page": 32,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "concentrate": "SC6"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1475,
+   "unit": "USD/t",
+   "quote": "SC6 Spodumene Concentrate price, Long-term US$ 1,475",
+   "page": 32,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "product": "SC6 spodumene concentrate, long-term"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 1.37,
+   "unit": "CAD/USD",
+   "quote": "Exchange rate (CAD$:US$), Long-term US$:CA$ 1.00:1.37",
+   "page": 32,
+   "context": {
+    "pair": "CAD per USD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 932,
+   "unit": "MCAD",
+   "quote": "NPV @ 8% CA$ M 1,480 932",
+   "page": 34,
+   "currency": "CAD",
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 17.9,
+   "unit": "%",
+   "quote": "IRR % 21.4 17.9",
+   "page": 34
+  },
+  {
+   "parameter": "payback_years",
+   "value": 4.0,
+   "unit": "years",
+   "quote": "Payback Period1 Years 3.6 4.0",
+   "page": 34
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 26326,
+   "quote": "Mining 26,326",
+   "page": 30,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Processing",
+   "value": 252773,
+   "quote": "Processing 252,773",
+   "page": 30,
+   "l1": "process",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site Infrastructure",
+   "value": 240210,
+   "quote": "Site Infrastructure 240,210",
+   "page": 30,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings Management Facility",
+   "value": 19526,
+   "quote": "Tailings Management Facility 19,526",
+   "page": 30,
+   "l1": "tailings_water",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirect Costs",
+   "value": 328405,
+   "quote": "Indirect Costs 328,405",
+   "page": 30,
+   "l1": "indirects",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Costs",
+   "value": 75993,
+   "quote": "Owner's Costs 75,993",
+   "page": 30,
+   "l1": "owners",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TOTAL",
+   "value": 943233,
+   "quote": "TOTAL 943,233",
+   "page": 30,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining capital (LOM)",
+   "value": 137,
+   "quote": "Sustaining capital CA$ M 137",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "is_total": true,
+   "l1": "other"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure capital",
+   "value": 60,
+   "quote": "Closure capital CA$ M 60",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "is_total": true,
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 28.7,
+   "quote": "Mining 893 29.55 28.70 33.08",
+   "page": 31,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 31.3,
+   "quote": "Processing 975 32.28 31.30 36.0",
+   "page": 31,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Power (Non-Process)",
+   "value": 1.2,
+   "quote": "Power (Non-Process) 37 1.24 1.20 1.4",
+   "page": 31,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 23.7,
+   "quote": "G&A 737 24.39 23.70 27.2",
+   "page": 31,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TMF",
+   "value": 1.2,
+   "quote": "TMF 38 1.25 1.20 1.4",
+   "page": 31,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Heating",
+   "value": 0.9,
+   "quote": "Heating 29 0.97 0.90 1.1",
+   "page": 31,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TOTAL",
+   "value": 87.0,
+   "quote": "TOTAL 2,709 89.69 87.00 100.0",
+   "page": 31,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Concentrate Transport Costs",
+   "value": 143,
+   "quote": "Concentrate Transport Costs CA$/t of concentrate sold (wet) 143",
+   "page": 32,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "CAD",
+   "l1": "offsite",
+   "l2": "transport",
+   "is_total": true,
+   "review_note": "Concentrate transport is listed under 'Other Costs', separate from total opex per t ore"
+  }
+ ]
+}

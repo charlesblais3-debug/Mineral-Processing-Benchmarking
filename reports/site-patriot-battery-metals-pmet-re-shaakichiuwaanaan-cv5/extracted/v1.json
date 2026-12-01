@@ -1,0 +1,665 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Shaakichiuwaanaan CV5",
+  "title": "NI 43-101 Technical Report, CV5 Pegmatite Lithium-Only FS, Shaakichiuwaanaan Project",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2025-10-20",
+  "effective_date_quote": "Effective Date: October 20, 2025",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "Canada",
+  "region": "Quebec",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "study",
+  "currency": "CAD",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "dms",
+   "gravity"
+  ],
+  "page": 78,
+  "quote": "gravity-based beneficiation circuit, consisting of a two-stage DMS process"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 5.0,
+   "unit": "Mt/a",
+   "quote": "nominally process 5,000,000 dry tonnes per year (tpa) of mineralized material",
+   "page": 78,
+   "statistic": "design",
+   "derived": true,
+   "context": {
+    "derived_note": "5,000,000 t/a stated; expressed as 5.0 Mt/a"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.31,
+   "unit": "%",
+   "quote": "1.31 wt.% Li2O, the concentrator can produce up to 827,530 tpa",
+   "page": 79,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "basis": "Li2O",
+    "note": "design feed grade"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 69.5,
+   "unit": "%",
+   "quote": "achieving 69.5% Li2O recovery",
+   "page": 79,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "to_product": "SC5.5",
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "strip_ratio",
+   "value": 3.4,
+   "unit": "t:t",
+   "quote": "resulting in an average stripping ratio of 3.4",
+   "page": 76,
+   "context": {
+    "note": "open pit"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1221,
+   "unit": "USD/t",
+   "quote": "Long-term Price Assumption 5.5% Li2O (Grande Anse POL) $/t 1,636 1,221",
+   "page": 701,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "product": "SC5.5 spodumene concentrate, long-term, Grande-Anse"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1594,
+   "unit": "MCAD",
+   "quote": "After-Tax NPV 8% $M 1,594 1,190",
+   "page": 701,
+   "currency": "CAD",
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 18.06,
+   "unit": "%",
+   "quote": "After-Tax IRR % 18.06%",
+   "page": 701
+  },
+  {
+   "parameter": "payback_years",
+   "value": 4.7,
+   "unit": "years",
+   "quote": "After-Tax Period year 4.7",
+   "page": 701
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 729.1,
+   "unit": "CAD/t",
+   "quote": "Total Cash Operating Cost (FOB Grande-Anse)(2) 729.1",
+   "page": 88,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "currency": "CAD",
+   "context": {
+    "basis": "per tonne SC5.5 concentrate, FOB Grande-Anse, incl. transport"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 799.8,
+   "unit": "CAD/t",
+   "quote": "All-in Sustaining Cost(3) 799.8",
+   "page": 88,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "currency": "CAD",
+   "context": {
+    "basis": "per tonne SC5.5 concentrate, excludes royalties"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "100 – Infrastructure",
+   "value": 124.9,
+   "quote": "100 – Infrastructure 124.9 - 124.9",
+   "page": 714,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "200 – Power and Electrical",
+   "value": 173.8,
+   "quote": "200 – Power and Electrical 173.8 - 173.8",
+   "page": 714,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "300 – Water Management",
+   "value": 128.2,
+   "quote": "300 – Water Management 128.2 - 128.2",
+   "page": 714,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "400 – Surface Operations",
+   "value": 18.6,
+   "quote": "400 – Surface Operations 18.6 - 18.6",
+   "page": 714,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "500 – Mining",
+   "value": 219.1,
+   "quote": "500 – Mining 120.0 99.1 219.1",
+   "page": 714,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "600 – Process Plant",
+   "value": 237.4,
+   "quote": "600 – Process Plant 217.3 20.1 237.4",
+   "page": 714,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "700 – Construction Indirect",
+   "value": 262.9,
+   "quote": "700 – Construction Indirect 262.8 0.1 262.9",
+   "page": 714,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "800 – General Services / Owner’s Cost",
+   "value": 104.5,
+   "quote": "800 – General Services / Owner’s Cost 99.8 4.7 104.5",
+   "page": 714,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "900 – Pre-production, Start-up, Comm.",
+   "value": 82.6,
+   "quote": "900 – Pre-production, Start-up, Comm. 73.3 9.3 82.6",
+   "page": 714,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Initial Capital Expenditures Excluding Contingency",
+   "value": 1352.0,
+   "quote": "1,218.7 133.3 1,352.0",
+   "page": 714,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "990 – Contingency",
+   "value": 145.7,
+   "quote": "990 – Contingency 130.7 15.0 145.7",
+   "page": 714,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Initial Capital Expenditures",
+   "value": 1497.7,
+   "quote": "1,349.4 148.3 1,497.7",
+   "page": 714,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "review_note": "Includes Phase 1 open pit and 23% of Phase 2 underground; stated gross of the pre-production net credit"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Less: Pre-Prod. Net Credit of TC / RC & Royalties",
+   "value": -101.7,
+   "quote": "(101.7) - (101.7)",
+   "page": 714,
+   "l1": "other",
+   "outside_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "review_note": "Pre-production revenue credit; net initial capex is 1,396.0"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "100 – Infrastructure (Phase 2 UG expansion)",
+   "value": 24.8,
+   "quote": "100 – Infrastructure 24.8 30.8 55.6",
+   "page": 716,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "200 – Power and Electrical (Phase 2 UG expansion)",
+   "value": 46.2,
+   "quote": "200 – Power and Electrical 46.2 25.0 71.3",
+   "page": 716,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "300 – Water Management (Phase 2 UG expansion)",
+   "value": 18.67,
+   "quote": "300 – Water Management 18.67 100.5 119.1",
+   "page": 716,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "500 – Mining (Phase 2 UG expansion)",
+   "value": 36.4,
+   "quote": "500 – Mining 36.4 550.5 586.9",
+   "page": 716,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "600 – Process Plant (Phase 2 UG expansion)",
+   "value": 167.0,
+   "quote": "600 – Process Plant 167.0 - 167.0",
+   "page": 716,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "700 – Construction Indirect (Phase 2 UG expansion)",
+   "value": 123.8,
+   "quote": "700 – Construction Indirect 123.8 - 123.8",
+   "page": 716,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "800 – General Services / Owner’s Cost (Phase 2 UG expansion)",
+   "value": 13.4,
+   "quote": "800 – General Services / Owner’s Cost 13.4 31.6 45.01",
+   "page": 716,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "900 – Pre-production, Start-up, Comm. (Phase 2 UG expansion)",
+   "value": 1.45,
+   "quote": "900 – Pre-production, Start-up, Comm. 1.45 186.1 187.6",
+   "page": 716,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Capital Expenditures Excluding Contingency (expansion)",
+   "value": 431.8,
+   "quote": "Total Capital Expenditures Excluding Contingency 431.8 936.4 1,368.3",
+   "page": 716,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "990 – Contingency (expansion)",
+   "value": 48.7,
+   "quote": "990 – Contingency 48.7 - 48.7",
+   "page": 716,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Expansion Capital",
+   "value": 480.5,
+   "quote": "Total Capital Expenditures 480.5 936.4 1,417.0",
+   "page": 716,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "review_note": "Phase 2 underground mine, camp expansion and second plant train, Years 1-2"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "100 – Infrastructure",
+   "value": 30.8,
+   "quote": "100 – Infrastructure 24.8 30.8 55.6",
+   "page": 716,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "200 – Power and Electrical",
+   "value": 25.0,
+   "quote": "200 – Power and Electrical 46.2 25.0 71.3",
+   "page": 716,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "300 – Water Management",
+   "value": 100.5,
+   "quote": "300 – Water Management 18.67 100.5 119.1",
+   "page": 716,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "400 – Surface Operations",
+   "value": 11.7,
+   "quote": "400 – Surface Operations - 11.7 11.7",
+   "page": 716,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "500 – Mining",
+   "value": 550.5,
+   "quote": "500 – Mining 36.4 550.5 586.9",
+   "page": 716,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "800 – General Services / Owner’s Cost",
+   "value": 31.6,
+   "quote": "800 – General Services / Owner’s Cost 13.4 31.6 45.01",
+   "page": 716,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "900 – Pre-production, Start-up, Comm.",
+   "value": 186.1,
+   "quote": "900 – Pre-production, Start-up, Comm. 1.45 186.1 187.6",
+   "page": 716,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total LOM Sustaining Capital",
+   "value": 936.4,
+   "quote": "Total Capital Expenditures 480.5 936.4 1,417.0",
+   "page": 716,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Reclamation and closure cost",
+   "value": 248.4,
+   "quote": "reclamation and closure cost of $248.4M",
+   "page": 85,
+   "is_total": true,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open Pit Mining Cost",
+   "value": 104.9,
+   "quote": "Open Pit Mining Cost 104.9 1,390.4",
+   "page": 652,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "CAD",
+   "context": {
+    "product": "SC5.5 spodumene concentrate, LOM"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining Cost",
+   "value": 215.2,
+   "quote": "Underground Mining Cost 215.2 2,852.2",
+   "page": 652,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "CAD",
+   "context": {
+    "product": "SC5.5 spodumene concentrate, LOM"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Cost",
+   "value": 91.2,
+   "quote": "Processing Cost 91.2 1,208.3",
+   "page": 652,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "CAD",
+   "context": {
+    "product": "SC5.5 spodumene concentrate, LOM"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administration Cost",
+   "value": 100.7,
+   "quote": "General & Administration Cost 100.7 1,334.7",
+   "page": 652,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "CAD",
+   "context": {
+    "product": "SC5.5 spodumene concentrate, LOM"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Site Cost",
+   "value": 511.9,
+   "quote": "Total Site Cost 511.9 6,785.5",
+   "page": 652,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "CAD",
+   "context": {
+    "product": "SC5.5 spodumene concentrate, LOM"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Concentrate Transport Cost",
+   "value": 217.2,
+   "quote": "Concentrate Transport Cost 217.2 2,878.8",
+   "page": 652,
+   "l1": "offsite",
+   "l2": "transport",
+   "outside_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "CAD",
+   "context": {
+    "product": "SC5.5 spodumene concentrate, LOM"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open Pit Mining Cost (LOM)",
+   "value": 1390.4,
+   "quote": "Open Pit Mining Cost 104.9 1,390.4",
+   "page": 652,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining Cost (LOM)",
+   "value": 2852.2,
+   "quote": "Underground Mining Cost 215.2 2,852.2",
+   "page": 652,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Cost (LOM)",
+   "value": 1208.3,
+   "quote": "Processing Cost 91.2 1,208.3",
+   "page": 652,
+   "l1": "processing",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administration Cost (LOM)",
+   "value": 1334.7,
+   "quote": "General & Administration Cost 100.7 1,334.7",
+   "page": 652,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Site Cost (LOM)",
+   "value": 6785.5,
+   "quote": "Total Site Cost 511.9 6,785.5",
+   "page": 652,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Concentrate Transport Cost (LOM)",
+   "value": 2878.8,
+   "quote": "Concentrate Transport Cost 217.2 2,878.8",
+   "page": 652,
+   "l1": "offsite",
+   "l2": "transport",
+   "outside_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  }
+ ]
+}
