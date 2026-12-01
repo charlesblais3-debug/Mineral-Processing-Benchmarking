@@ -65,6 +65,16 @@
    "context": {
     "pair": "CAD per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 46,
+   "quote": "S, INFRASTRUCTURE, AND PHYSIOGRAPHY 5.1 Accessibility The closest towns to the operations are Matagami and Chibougamau. The mine is accessed via a road that extends from the Sarcelle hydroelectric facility to the Éléonore site.",
+   "context": {
+    "evidence": "operating mine with existing road"
+   }
   }
  ],
  "costs": [

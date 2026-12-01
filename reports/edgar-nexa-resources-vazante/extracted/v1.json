@@ -147,6 +147,18 @@
    "context": {
     "discount_rate_pct": 9
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 97.0,
+   "unit": "%",
+   "page": 23,
+   "quote": "Zinc represents 97% of Vazante’s gross revenue, while lead and silver contribute 3% of the revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

@@ -279,6 +279,16 @@
     "derived_note": "share computed from LOM revenue by metal: Cu 7,055.0, Pb 334.8, Zn 2,580.3, Au 697.8, Ag 757.0 US$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 46,
+   "quote": "Arctic Project | Page 44 S-K 1300 Technical Report Summary | November 30, 2022 4 | ACESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE and PHYSIOGRAPHY 4.1 | Accessibility 4.1.1 | Air Primary access to the Property is by air, using both fixed wing aircraft and helicopters.",
+   "context": {
+    "evidence": "Air-only access, no road; isolated site"
+   }
   }
  ],
  "costs": [

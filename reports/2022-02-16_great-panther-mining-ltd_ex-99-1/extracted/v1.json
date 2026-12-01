@@ -36,6 +36,16 @@
    "quote": "A nominal 260tpd flotation concentrator",
    "page": 10,
    "statistic": "design"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 22,
+   "quote": "Exploration and mining work can be conducted year-round uninterrupted by weather. Accessibility, Climate, Local Resources, Infrastructure, and Physiography | 5- 1 | P a g e NI 43-101 Technical Report | February 11, 2022 Topia Figure 5.2: Historical Topia",
+   "context": {
+    "evidence": "operating mine, year-round work"
+   }
   }
  ],
  "costs": [

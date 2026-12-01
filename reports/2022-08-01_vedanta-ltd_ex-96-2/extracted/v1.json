@@ -160,6 +160,16 @@
     "derived_note": "share computed from LOM revenue by metal (sum of annual 2022-2033 revenues): Zn 13,034, Pb 1,143, Ag 1,384 US$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 33,
+   "quote": "The national highway from Delhi to Mumbai passes along the twin towns of Gulabpura and Vijaynagar.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": []

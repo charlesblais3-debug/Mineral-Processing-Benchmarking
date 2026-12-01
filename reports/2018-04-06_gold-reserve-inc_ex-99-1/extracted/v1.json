@@ -156,6 +156,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 49,
+   "quote": "The authority has also constructed a substation at Las Claritas located approximately 3.5 km from the Project, which has sufficient power to supply the Siembra Minera Project.",
+   "context": {
+    "evidence": "Highway 10 to 3.5 km, grid substation 3.5 km"
+   }
   }
  ],
  "costs": [

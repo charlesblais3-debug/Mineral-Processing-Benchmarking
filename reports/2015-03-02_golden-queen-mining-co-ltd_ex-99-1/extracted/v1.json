@@ -103,6 +103,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 50,
+   "quote": "Access to site is from State Route 14 and Silver Queen Road, an existing paved county road.",
+   "context": {
+    "evidence": "Paved county road access; small power supply capex"
+   }
   }
  ],
  "costs": [

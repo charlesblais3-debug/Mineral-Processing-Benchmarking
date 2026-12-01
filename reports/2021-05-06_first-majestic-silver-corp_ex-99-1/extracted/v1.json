@@ -102,6 +102,16 @@
    "quote": "All in Sustaining Cost $1037.85/oz Au",
    "page": 24,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 31,
+   "quote": "· Cooling pond · Water evaporation pond · Tailing Impoundment 1.3.9 Project Infrastructure The Mine has been in commercial production for approximately 39 years and the infrastructure to support a mining and milling operation is established. Surface rights to sustain mining operations on the Mine property are secured through curren",
+   "context": {
+    "evidence": "operating mine, 39 years established"
+   }
   }
  ],
  "costs": [

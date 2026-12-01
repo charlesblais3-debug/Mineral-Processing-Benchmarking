@@ -127,6 +127,16 @@
    "context": {
     "basis": "net of by-products"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 39,
+   "quote": "Access to the Kellogg Tunnel is via McKinley Avenue, a public road, then using the Bunker Mine Road to the Kellogg tunnel entrance.",
+   "context": {
+    "evidence": "Restart of existing Bunker Hill mine"
+   }
   }
  ],
  "costs": [

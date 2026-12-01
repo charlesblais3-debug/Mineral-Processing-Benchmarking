@@ -153,6 +153,16 @@
    "unit": "years",
    "quote": "Payback 3.4 years",
    "page": 33
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 45,
+   "quote": "There is no electricity from the national grid to this area of the country.",
+   "context": {
+    "evidence": "No national grid power; remote, own generation"
+   }
   }
  ],
  "costs": [

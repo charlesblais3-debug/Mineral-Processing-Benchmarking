@@ -131,6 +131,16 @@
    "unit": "years",
    "quote": "PAYBACK 3.5",
    "page": 25
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 39,
+   "quote": "The Del Toro Silver Mine is accessible by paved highways in the states of Zacatecas and Durango.",
+   "context": {
+    "evidence": "paved highway access, local roads and towns nearby"
+   }
   }
  ],
  "costs": [

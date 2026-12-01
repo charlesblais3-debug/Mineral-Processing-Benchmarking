@@ -94,6 +94,16 @@
    "quote": "Silver $/oz $25.00",
    "page": 56,
    "metal": "Ag"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 18,
+   "quote": "E, AND PHYSIOGRAPHY 4.1 Topography, Elevation, and Vegetation The property covers the hills and flatlands bordering the Nazas River valley, within the Mesa Central physiographic region, between the mountain ranges of the Sierra Madre Occidental and the Sierra Madre Oriental.",
+   "context": {
+    "evidence": "operating Rodeo mine"
+   }
   }
  ],
  "costs": [

@@ -38,6 +38,16 @@
    "quote": "nominal processing capacity of 2,000 dry metric tonnes (dmt) per day",
    "page": 61,
    "statistic": "design"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 40,
+   "quote": "Electrical power is obtained from the national grid.",
+   "context": {
+    "evidence": "Operating mining complex with existing plant"
+   }
   }
  ],
  "costs": [

@@ -68,6 +68,16 @@
    "page": 133,
    "metal": "Au",
    "statistic": "2014 actual"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 29,
+   "quote": "Power for the Mine is purchased from the national grid.",
+   "context": {
+    "evidence": "operating mine on national grid"
+   }
   }
  ],
  "costs": [

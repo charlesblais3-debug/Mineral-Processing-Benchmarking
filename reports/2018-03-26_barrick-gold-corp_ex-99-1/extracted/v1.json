@@ -80,6 +80,16 @@
    },
    "statistic": "single",
    "basis": "actual"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 45,
+   "quote": "Electric power is currently generated on site primarily using diesel generators.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

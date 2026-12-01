@@ -134,6 +134,16 @@
    "quote": "Metal prices used are $19.00 per ounce of silver and $1600 per ounce of gold.",
    "page": 81,
    "metal": "Ag"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 28,
+   "quote": "ECHNICAL REPORT FOR THE DOLORES PROPERTY, CHIHUAHUA, MEXICO 5 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE, AND PHYSIOGRAPHY 5.1 Accessibility, local resources, population centres, and transport The main road access to the Property is via 92 km of unpaved roads leading north from Federal Highway 16, near Yepachic, Chihuahua.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

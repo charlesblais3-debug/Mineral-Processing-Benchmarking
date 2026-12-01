@@ -128,6 +128,16 @@
    "unit": "%",
    "quote": "IRR After Tax (37.5%) % 34%",
    "page": 279
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 48,
+   "quote": "The Santa Elena mine can be easily accessed year-round by paved highways",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [

@@ -70,6 +70,16 @@
    "quote": "the primary grind size was increased from 106 µm to 155 µm (nominal)",
    "page": 97,
    "statistic": "design"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 56,
+   "quote": "The mine is accessible from Lima by air, via either Arequipa or Cusco, and then by vehicle over paved and gravel roads.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": []

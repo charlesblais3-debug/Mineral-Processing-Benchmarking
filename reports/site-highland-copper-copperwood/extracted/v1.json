@@ -169,6 +169,34 @@
    "unit": "years",
    "quote": "the after-tax NPV8% is estimated at US$167.6M with an 17.6% IRR and 3.5 y payback period",
    "page": 59
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 99.0,
+   "unit": "%",
+   "page": 59,
+   "quote": "Cu Revenue 2,656",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Cu 2,656, Ag 27 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 1.0,
+   "unit": "%",
+   "page": 59,
+   "quote": "Ag Credits 27",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Cu 2,656, Ag 27 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": [

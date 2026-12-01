@@ -73,6 +73,16 @@
    "context": {
     "note": "Jan-Sep 2022 actual mill feed"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 44,
+   "quote": "V EGETATION Northeastern Bahia is called the Sertão and can be characterized as having Caatinga - type vegetation, of low thorny plants and bushes adapted to the extreme arid climate .",
+   "context": {
+    "evidence": "operating Caraiba copper operations"
+   }
   }
  ],
  "costs": [

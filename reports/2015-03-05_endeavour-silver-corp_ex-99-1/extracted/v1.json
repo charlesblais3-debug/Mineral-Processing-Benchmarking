@@ -120,6 +120,16 @@
     "basis": "net of gold credits and royalties",
     "period": "2014 actual"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 19,
+   "quote": "Year-round access is available over a network of paved and unpaved roads.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

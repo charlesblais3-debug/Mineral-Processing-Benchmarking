@@ -48,6 +48,16 @@
    "quote": "A nominal 1,000tpd flotation concentrator",
    "page": 101,
    "statistic": "design"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 30,
+   "quote": "Most of the supplies and labour required for the exploration programs were sourced from the cities of Guanajuato or León.",
+   "context": {
+    "evidence": "care and maintenance operating complex"
+   }
   }
  ],
  "costs": [

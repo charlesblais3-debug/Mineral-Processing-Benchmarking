@@ -108,6 +108,16 @@
     "derived_note": "share computed from LOM revenue by metal: Au 350.3, Ag 297.0 US$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 53,
+   "quote": "E R A T E 53 4 ACCESSIBILITY, CLIMATE, PHYSIOGRAPHY, LOCAL RESOURCES, AND INFRASTRUCTURE 4.1 Accessibility The principal access route to the San José Mine comprises a good unsealed (gravel) road section of 29 km and then paved road to the port of Comodoro Rivadavia, a total distance of 350 km.",
+   "context": {
+    "evidence": "operating mine with gravel road"
+   }
   }
  ],
  "costs": [

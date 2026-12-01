@@ -69,6 +69,16 @@
    "context": {
     "note": "original plant design basis"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 53,
+   "quote": "The southern part is accessible via a secondary paved road that runs south from Hwy 117 towards Mourier Lake and cuts through the central area of the Property.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

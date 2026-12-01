@@ -77,6 +77,16 @@
    "quote": "corresponds to the in-situ marginal cut-off grade using a gold price of $1,700/oz",
    "page": 24,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 63,
+   "quote": "Local infrastructure is limited to small rural settlements connected by gravel roads and paths.",
+   "context": {
+    "evidence": "Operating mine complex"
+   }
   }
  ],
  "costs": [

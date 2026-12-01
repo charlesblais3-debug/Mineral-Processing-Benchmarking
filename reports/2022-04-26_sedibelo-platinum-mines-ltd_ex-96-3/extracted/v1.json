@@ -104,6 +104,16 @@
     "scenario": "UG2",
     "note": "Av. LoM unit cost incl royalty, per 6E oz"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 28,
+   "quote": "3.2 | Access [§229.601(b)(96)(iii)(B)(4)(ii)] [SR1.1(ii), SR5.4(i)(ii)] A sealed all-weather road from the R510 through the village of Moruleng (formerly Saulspoort) passes through the southern extremity of the project area, beyond which the property",
+   "context": {
+    "evidence": "Sealed all-weather road, South African grid area"
+   }
   }
  ],
  "costs": [

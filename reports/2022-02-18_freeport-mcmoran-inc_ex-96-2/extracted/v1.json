@@ -113,6 +113,16 @@
    "context": {
     "basis": "net of by-product credits at $1,200/oz Au"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 19,
+   "quote": "Infrastructure is in place to support mining operations.",
+   "context": {
+    "evidence": "operating mine with townsites"
+   }
   }
  ],
  "costs": [

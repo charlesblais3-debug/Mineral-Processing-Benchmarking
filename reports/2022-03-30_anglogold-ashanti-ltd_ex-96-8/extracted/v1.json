@@ -64,6 +64,16 @@
    "context": {
     "discount_rate_pct": 10
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 4,
+   "quote": "AngloGold Ashanti Córrego do Sítio Mineração S.A Lamego - 31 December 2021 _____________________________________________________________________________________ 30 March 2022 13 • BRL refers to Brazilian real • Group and company are used interchangeably •",
+   "context": {
+    "evidence": "operating Lamego underground mine"
+   }
   }
  ],
  "costs": []

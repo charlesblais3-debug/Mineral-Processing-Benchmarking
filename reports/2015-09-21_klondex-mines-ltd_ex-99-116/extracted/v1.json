@@ -147,6 +147,16 @@
     "derived_note": "share computed from LOM revenue by metal: Au 86,141.6, Ag 38,530.1 US$000"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 42,
+   "quote": "a proven processing facility with nameplate capacity of 1,200 tpd",
+   "context": {
+    "evidence": "operating mine with existing mill"
+   }
   }
  ],
  "costs": [

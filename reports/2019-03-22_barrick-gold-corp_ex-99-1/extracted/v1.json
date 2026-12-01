@@ -33,6 +33,16 @@
    "quote": "Mineral Reserves are estimated using an average long-term gold price of US$1,200 per ounce.",
    "page": 12,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 40,
+   "quote": "The roads are well-maintained and most are paved.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

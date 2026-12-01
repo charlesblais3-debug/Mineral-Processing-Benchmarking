@@ -54,6 +54,16 @@
    "quote": "Gold Price $1,200 per ounce",
    "page": 123,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 41,
+   "quote": "43-101F1 TECHNICAL REPORT 5 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE AND PHYSIOGRAPHY 5.1 ACCESSIBILITY Access to the La Arena is via a 165-kilometer paved national highway east from the coastal city of Trujillo.",
+   "context": {
+    "evidence": "operating mine, paved highway access"
+   }
   }
  ],
  "costs": [

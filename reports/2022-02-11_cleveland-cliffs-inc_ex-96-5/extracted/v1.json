@@ -93,6 +93,16 @@
    "context": {
     "product": "Hemflux pellet"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 24,
+   "quote": "• Power is supplied by Upper Michigan Energy Resources (UMERC) that supplies power through the existing power grid, which is interconnected to neighboring states and is received at its substation on transmission lines owned by American Transmission Company.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

@@ -81,6 +81,16 @@
    "context": {
     "pair": "KGS per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 30,
+   "quote": "Access to the Mine is by main roads that run between Bishkek and Balykchy",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [

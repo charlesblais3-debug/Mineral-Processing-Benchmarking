@@ -100,6 +100,16 @@
    "metal": "Au",
    "statistic": "lom_average",
    "currency": "USD"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 21,
+   "quote": "Macassa Property NI 43-101 Technical Report 5.0 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE AND PHYSIOGRAPHY The following section copied and updated from the previous Technical Report (Rocque an",
+   "context": {
+    "evidence": "operating mine complex in Ontario"
+   }
   }
  ],
  "costs": [

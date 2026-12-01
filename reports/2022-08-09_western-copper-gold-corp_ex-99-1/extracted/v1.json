@@ -157,6 +157,16 @@
    "unit": "years",
    "page": 219,
    "quote": "18.1% after taxes with a payback period of 3.3 years"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 11,
+   "quote": "The Property will require the construction of a power plant and will generate its own electrical power using LNG to fuel the generator drivers.",
+   "context": {
+    "evidence": "own LNG power plant, new 132 km access road"
+   }
   }
  ],
  "costs": [

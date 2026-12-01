@@ -177,6 +177,16 @@
    "context": {
     "discount_rate_pct": 8
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 24,
+   "quote": "The village is connected to the mine site via a 7 km gravel road maintained in good condition for year-round use.",
+   "context": {
+    "evidence": "Existing Velardena operation and plants"
+   }
   }
  ],
  "costs": [

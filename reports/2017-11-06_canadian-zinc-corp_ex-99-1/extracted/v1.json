@@ -191,6 +191,16 @@
     "derived_note": "share computed from LOM revenue by metal: Zn 1,735.8, Pb 1,576.8, Ag 665.3 US$M (Gross Revenue 3,977.9)"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 44,
+   "quote": "Year-round access to the Mine site is provided by charter aircraft",
+   "context": {
+    "evidence": "no road access, C$68.5M all-season road"
+   }
   }
  ],
  "costs": [

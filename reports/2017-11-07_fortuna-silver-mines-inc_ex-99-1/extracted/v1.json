@@ -77,6 +77,16 @@
    "unit": "years",
    "quote": "and a payback period of 3.6 years",
    "page": 37
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 56,
+   "quote": "Other planned on-site Project buildings include: ● Administration building ● Process shop ● Warehouse ● Truck shop ● ADR plant building ● SART filter building ● Refinery building ● Cyanide mix building ● Reagents storage building ● Assay and metallurgical laboratory ● Guard shack Power will be generated on-site by a contractor through an 8 MW capacity diesel oil plant.",
+   "context": {
+    "evidence": "450 km access, on-site diesel power plant"
+   }
   }
  ],
  "costs": [

@@ -183,6 +183,16 @@
    "context": {
     "ore_type": "San Gonzalo Vein, 2017"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 44,
+   "quote": "5.0 ACCESSIBILITY, CLIMATE, INFRASTRUCTURE, LOCAL RESOURCES, AND PHYSIOGRAPHY 5.1 TOPOGRAPHY, ELEVATION AND VEGETATION The average elevation of the Property is approximately 2,200 masl.",
+   "context": {
+    "evidence": "operating silver mine with existing infrastructure"
+   }
   }
  ],
  "costs": []

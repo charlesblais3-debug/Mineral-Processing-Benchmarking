@@ -167,6 +167,16 @@
    "context": {
     "phase": "Diesel-only option"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 73,
+   "quote": "From Beni, the Imbo Project is accessible via 322 km of lateritic road to Nia-Nia",
+   "context": {
+    "evidence": "322 km laterite road, new power plant and access road"
+   }
   }
  ],
  "costs": [

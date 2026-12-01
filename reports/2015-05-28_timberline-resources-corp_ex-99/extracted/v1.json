@@ -156,6 +156,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 45,
+   "quote": "Year-round access to the Talapoosa district from Reno is via Interstate 80, east approximately 30 miles to Fernley, then south on US Alternate 95 for 13 miles to Silver Springs, then west on US 50 for about two miles to Ruby Avenue, then north on an improved, gravel road for 3 to 4 miles to the appr",
+   "context": {
+    "evidence": "Year-round road, power line 2.5 miles"
+   }
   }
  ],
  "costs": [

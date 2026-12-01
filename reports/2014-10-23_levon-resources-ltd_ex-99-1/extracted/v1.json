@@ -176,6 +176,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 34,
+   "quote": "A two-tower electric transmission line crosses the southern part of the Cordero property and is within six kilometers of the Cordero resource.",
+   "context": {
+    "evidence": "grid line within 6 km, highway 10 km"
+   }
   }
  ],
  "costs": [

@@ -239,6 +239,48 @@
    "page": 52,
    "metal": "Cu",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 93.9,
+   "unit": "%",
+   "page": 381,
+   "quote": "Copper Revenue $mm $12,017",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Cu 12,017, Mo 586, Ag 194 US$mm"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Mo",
+   "value": 4.6,
+   "unit": "%",
+   "page": 381,
+   "quote": "Molybdenum Revenue $mm $586",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Cu 12,017, Mo 586, Ag 194 US$mm"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 1.5,
+   "unit": "%",
+   "page": 381,
+   "quote": "Silver Revenue $mm $194",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Cu 12,017, Mo 586, Ag 194 US$mm"
+   },
+   "derived": true
   }
  ],
  "costs": [

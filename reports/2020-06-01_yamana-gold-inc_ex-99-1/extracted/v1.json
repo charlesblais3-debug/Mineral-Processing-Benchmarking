@@ -57,6 +57,16 @@
    "quote": "Gold Price US$/oz 1,250",
    "page": 115,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 38,
+   "quote": "Well-maintained paved roads from the town of Jacobina provide access to the project.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

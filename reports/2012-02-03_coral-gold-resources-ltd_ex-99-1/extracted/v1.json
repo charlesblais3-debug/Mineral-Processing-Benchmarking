@@ -57,6 +57,16 @@
    "unit": "years",
    "quote": "Payback of initial capital can be achieved in 5.91 years",
    "page": 24
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 55,
+   "quote": "The property is reached by driving two miles west on a well maintained gravel road.",
+   "context": {
+    "evidence": "Paved highway then 2 mi gravel road; near Cortez mines"
+   }
   }
  ],
  "costs": [

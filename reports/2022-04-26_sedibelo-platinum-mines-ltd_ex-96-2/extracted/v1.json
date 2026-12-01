@@ -132,6 +132,16 @@
     "derived_note": "share computed from LOM gross revenue (ZARm): PGM(6E) 94,442 vs base metal (Ni+Cu combined) 2,480; Ni and Cu not separable"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 36,
+   "quote": "Sealed all weather roads provide access to within a few kilometres of the project area and link it directly to Polokwane and Mokopane.",
+   "context": {
+    "evidence": "All-weather sealed roads; modest surface services capex"
+   }
   }
  ],
  "costs": [

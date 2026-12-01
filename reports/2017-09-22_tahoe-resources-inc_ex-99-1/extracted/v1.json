@@ -80,6 +80,16 @@
    "context": {
     "discount_rate_pct": 5
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 48,
+   "quote": "All season road access to the property is provided by provincial Highways 101 and 144, and the site access road.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

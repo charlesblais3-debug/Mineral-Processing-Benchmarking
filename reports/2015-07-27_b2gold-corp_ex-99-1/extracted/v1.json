@@ -92,6 +92,16 @@
    "quote": "Gold Price (US$/oz) 1,300",
    "page": 425,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 335,
+   "quote": "Plant Consumption 17.3.1 Energy Consumption The power demand for the processing plant, along with the rest of the site and camp, will be provided by on-site power generation using heavy fuel oil (HFO) and diesel fuel.",
+   "context": {
+    "evidence": "on-site HFO power plant, new site access road"
+   }
   }
  ],
  "costs": [

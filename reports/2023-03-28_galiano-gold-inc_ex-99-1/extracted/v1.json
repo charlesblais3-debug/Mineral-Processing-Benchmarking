@@ -85,6 +85,16 @@
    "quote": "AISC 4 $/oz sold 1,143",
    "page": 52,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 64,
+   "quote": "5 Accessibility, Climate, Infrastructure, Local Resources and Physiography 5.1 Topography, Elevation and Vegetation The AGM lies in the Amansie West District of the western region of Ghana.",
+   "context": {
+    "evidence": "operating Asanko gold mine"
+   }
   }
  ],
  "costs": [

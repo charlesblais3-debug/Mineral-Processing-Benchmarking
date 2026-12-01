@@ -255,6 +255,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 22,
+   "quote": "Electricity is available on the Property from the national electricity grid that services nearby towns such as Santa Maria and Zacatepec",
+   "context": {
+    "evidence": "Road accessible; national grid on property"
+   }
   }
  ],
  "costs": [

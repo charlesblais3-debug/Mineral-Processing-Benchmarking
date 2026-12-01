@@ -111,6 +111,16 @@
    "context": {
     "discount_rate_pct": 8
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 23,
+   "quote": "4 Page 4-1 4.0 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE AND PHYSIOGRAPHY 4.1 Physiography The Project is situated in a wide valley bounded to the north by the Sierra El Mascaron and the south by the Sierra Las Bocas.",
+   "context": {
+    "evidence": "operating Penasquito mine"
+   }
   }
  ],
  "costs": [

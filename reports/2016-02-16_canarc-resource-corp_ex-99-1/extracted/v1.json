@@ -160,6 +160,16 @@
     "derived_note": "share computed from LOM revenue by metal: Au 126.09, Ag 12.40 US$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 43,
+   "quote": " | Accessibility, Climate, Local Resources, Infrastructure and Physiography 5.1 | Accessibility El Compas is accessed by an all-weather gravel road, one kilometre from the paved roads in the southern part of the city of Zacatecas.",
+   "context": {
+    "evidence": "All-weather road 1 km, power line at site"
+   }
   }
  ],
  "costs": [

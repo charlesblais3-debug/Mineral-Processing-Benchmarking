@@ -58,6 +58,16 @@
    "context": {
     "pair": "BRL per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 44,
+   "quote": "mate, Local Resources, Infrastructure and Physiography Accessibility The Pilar operations are located near the towns of Itapací and Pilar de Goiás on state highway GO154 approximately 320 km northwest of the federal capital of Brasilia, which is served by an international airport, and approximately 248 km north of the stat",
+   "context": {
+    "evidence": "operating Pilar mine near towns, state highway"
+   }
   }
  ],
  "costs": [

@@ -106,6 +106,16 @@
    "context": {
     "plant": "East plant (West plant 23.4%)"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 36,
+   "quote": "Access to the east area of the GSL Facility is considered excellent.",
+   "context": {
+    "evidence": "Expansion of operating Ogden facility"
+   }
   }
  ],
  "costs": [

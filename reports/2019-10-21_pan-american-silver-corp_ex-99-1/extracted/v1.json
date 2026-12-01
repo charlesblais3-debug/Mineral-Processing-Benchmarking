@@ -70,6 +70,16 @@
    "unit": "years",
    "quote": "payback period of 4.1 years after taxes",
    "page": 35
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 60,
+   "quote": "As the mine ramps up production, the site will be connected to the trans-national 220 kV transmission line which was recently completed and passes within 3 kilometers of the site.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

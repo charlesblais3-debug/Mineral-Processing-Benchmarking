@@ -95,6 +95,16 @@
    "context": {
     "note": "reserve price"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 35,
+   "quote": "Electrical power is provided by the Brazilian National Grid.",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [

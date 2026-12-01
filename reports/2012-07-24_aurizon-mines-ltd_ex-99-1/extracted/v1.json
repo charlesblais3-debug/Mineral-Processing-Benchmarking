@@ -70,6 +70,16 @@
    "page": 46,
    "metal": "Au",
    "review_note": "US dollar at par with CAD per report"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 67,
+   "quote": "The Property is well located regarding access (air, road, and train), electricity, water and manpower. 5.3 Climate The climatic data used to characterize the sector under study comes from the meteorological station of Val-d’Or, Québec.",
+   "context": {
+    "evidence": "near Rouyn-Noranda, Highway 117, grid power"
+   }
   }
  ],
  "costs": [

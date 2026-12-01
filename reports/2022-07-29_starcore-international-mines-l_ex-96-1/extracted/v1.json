@@ -71,6 +71,16 @@
    "quote": "The prices used are US$1750/troy ounce Au and US$22.00/troy ounce Ag",
    "page": 69,
    "metal": "Ag"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 21,
+   "quote": "The roads through which the San Martín mine is accessed are paved and they are in good condition all year long.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": []

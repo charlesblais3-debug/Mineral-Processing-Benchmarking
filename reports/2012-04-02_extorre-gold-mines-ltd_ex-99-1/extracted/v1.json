@@ -154,6 +154,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 39,
+   "quote": "The proposed routing for the power line was selected on the basis of representing one of the shortest routes (72 km) between the national power grid and the Project, and for crossing the least number of third-party surface rights owners.",
+   "context": {
+    "evidence": "72 km 132 kV power line to national grid"
+   }
   }
  ],
  "costs": [

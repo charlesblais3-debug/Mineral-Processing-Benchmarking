@@ -125,6 +125,16 @@
     "derived_note": "share computed from LOM revenue by metal: Cu 5,504, Au 671 US$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 44,
+   "quote": "Bor is integrated into the Serbian railway system and connects to Belgrade and the main lines.",
+   "context": {
+    "evidence": "5 km from Bor; 110/400 kV lines and rail nearby"
+   }
   }
  ],
  "costs": [

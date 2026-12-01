@@ -146,6 +146,16 @@
    "context": {
     "pair": "CAD per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 51,
+   "quote": "The 777 Mine is located adjacent to Provincial Highway #10 in Flin Flon",
+   "context": {
+    "evidence": "Operating mine in Flin Flon, grid power"
+   }
   }
  ],
  "costs": [

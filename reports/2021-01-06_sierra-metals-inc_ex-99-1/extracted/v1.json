@@ -167,6 +167,16 @@
    "context": {
     "discount_rate_pct": 8
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 7,
+   "quote": "The site has electric power from the Mexican power grid",
+   "context": {
+    "evidence": "operating mine and mill, grid power"
+   }
   }
  ],
  "costs": [

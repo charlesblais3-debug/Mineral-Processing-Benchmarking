@@ -139,6 +139,16 @@
    "unit": "years",
    "quote": "a 25.7% IRR and 2.4 years payback for the base case",
    "page": 47
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 65,
+   "quote": "Infrastructure on the Property includes a power line and paved road access, making it accessible throughout the year. Figure 4-1: Access Map to Back Forty Property 4.2 Climate Description The Back Forty Project is under the influence of a humid continental-style climate marked by cold, humid winters and warm, humid",
+   "context": {
+    "evidence": "existing power line and paved road access"
+   }
   }
  ],
  "costs": [

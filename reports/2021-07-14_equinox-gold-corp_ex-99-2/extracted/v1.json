@@ -58,6 +58,16 @@
    "quote": "Cut-off grade assumes a price of gold of US$1,350 per ounce",
    "page": 21,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 32,
+   "quote": "NI 43-101 – Technical Report on the Mercedes Gold-Silver Mine, Sonora State, Mexico Figure 4-1: Mercedes gold-silver mine location map (source: Altman, K.A., et al., 2018) June 2021 | 4- 4 Equinox Gold Corp.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

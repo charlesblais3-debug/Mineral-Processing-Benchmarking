@@ -84,6 +84,16 @@
    "context": {
     "discount_rate_pct": 10
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 39,
+   "quote": "4.0 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE AND PHYSIOGRAPHY 4.1 Accessibility The Property is easily accessed via paved roads from Virginia, Minnesota, approximately one mile to the west, or the towns of Gilbert and Biwabik, Minnesota, approximately one mile to the west and east, respectively.",
+   "context": {
+    "evidence": "operating mine, paved roads"
+   }
   }
  ],
  "costs": [

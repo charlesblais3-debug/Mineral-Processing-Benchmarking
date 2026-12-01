@@ -151,6 +151,16 @@
    "context": {
     "basis": "net of gold credits and royalties, 2021 actual"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 29,
+   "quote": "Primary access to the Bolañitos Project is provided by a newly constructed (2013) paved road from the city of Guanajuato.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

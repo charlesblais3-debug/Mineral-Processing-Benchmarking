@@ -87,6 +87,16 @@
    "context": {
     "discount_rate_pct": 5
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 23,
+   "quote": "The mine has good connections to the infrastructure of west-central Nevada",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [

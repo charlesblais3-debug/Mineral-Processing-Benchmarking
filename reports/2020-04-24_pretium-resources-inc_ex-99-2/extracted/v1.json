@@ -81,6 +81,16 @@
    "context": {
     "pair": "USD per CAD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 59,
+   "quote": "The access road from Highway 37 is complete and in use",
+   "context": {
+    "evidence": "operating mine, road built"
+   }
   }
  ],
  "costs": [

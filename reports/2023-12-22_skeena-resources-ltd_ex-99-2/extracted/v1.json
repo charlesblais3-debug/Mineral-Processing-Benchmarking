@@ -135,6 +135,16 @@
    "context": {
     "basis": "by-product"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 54,
+   "quote": "The previous mining operation was conducted on a year-round basis, and it is expected that any future operations will also be year-round.",
+   "context": {
+    "evidence": "Restart of former mine; all-season road; small offsite capex"
+   }
   }
  ],
  "costs": [

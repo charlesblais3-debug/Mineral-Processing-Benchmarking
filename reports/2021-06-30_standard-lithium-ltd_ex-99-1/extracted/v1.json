@@ -78,6 +78,16 @@
    "unit": "%",
    "quote": "Internal Rate of Return (IRR) Post-Tax % 36.0",
    "page": 203
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 46,
+   "quote": "the LANXESS Property can be accessed via plane, rail and an extensive road network.",
+   "context": {
+    "evidence": "Existing brine-field with road/rail; small pipeline capex"
+   }
   }
  ],
  "costs": [

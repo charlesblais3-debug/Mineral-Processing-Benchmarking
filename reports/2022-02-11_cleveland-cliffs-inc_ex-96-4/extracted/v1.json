@@ -82,6 +82,16 @@
    "context": {
     "discount_rate_pct": 10
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 37,
+   "quote": "The Thunderbird Mine is easily accessed via paved roads from Eveleth, Minnesota approximately one mile to the south",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

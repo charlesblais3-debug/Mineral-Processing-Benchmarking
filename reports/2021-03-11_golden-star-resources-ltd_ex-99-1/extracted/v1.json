@@ -70,6 +70,16 @@
    "quote": "All-in Sustaining Cost: $881 /oz; and",
    "page": 24,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 1,
+   "quote": "EX-99.1 2 ex991.htm NI 43-101 TECHNICAL REPORT ON THE WASSA GOLD MINE Exhibit 99.1 NI 43-101 Technical Report (March 2021) | Wassa Gold Mine Contents",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [

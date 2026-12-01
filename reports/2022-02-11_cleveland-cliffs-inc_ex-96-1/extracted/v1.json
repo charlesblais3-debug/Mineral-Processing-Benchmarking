@@ -127,6 +127,16 @@
    "context": {
     "discount_rate_pct": 10
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 19,
+   "quote": "1.3.2 Accessibility, Climate, Local Resources, Infrastructure, and Physiography The Property is easily accessed via paved roads from Hibbing, Minnesota by Highway 169, four miles north toward Chisholm to County Highway 5, then 2.3 mi north on Highway 5 to the mine access road, and two miles west to the facilities on the Hibbing Taconite complex road.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

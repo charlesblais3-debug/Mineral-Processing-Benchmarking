@@ -230,6 +230,16 @@
     "derived_note": "share computed from LOM revenue by metal: Cu 1,147.2, Pb 121.2, Zn 462.8, Ag 244.7, Au 32.9 US$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 34,
+   "quote": "5.2 | Accessibility and Transportation to the Property The principal access to the Mine is the main Lima – Huancayo – Yauricocha highway.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

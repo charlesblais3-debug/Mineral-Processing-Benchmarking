@@ -185,6 +185,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 69,
+   "quote": "5.4 Infrastructure Northwest Nevada has a well-developed network of paved highways and secondary roads.",
+   "context": {
+    "evidence": "Paved highways, rail 19 km, grid area"
+   }
   }
  ],
  "costs": [

@@ -41,6 +41,16 @@
    "quote": "Mineral Reserves are estimated using an average long-term gold price of US$1,300 per ounce",
    "page": 38,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 68,
+   "quote": "Access to the property is from California State Highway 78 and then north along a paved private road into the Mesquite site.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

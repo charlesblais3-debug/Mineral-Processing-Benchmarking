@@ -92,6 +92,16 @@
    "quote": "The operating cash cost for the Project is calculated at $1.84 per pound of copper",
    "page": 19,
    "metal": "Cu"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 45,
+   "quote": "The route from Tucson to Miguel Hidalgo is currently a 2 hour drive and utilizes a newly paved road from Nogales, Sonora to Miguel Hidalgo (30 km).",
+   "context": {
+    "evidence": "Paved road, 6.5 km gravel spur, grid power line ~$10M"
+   }
   }
  ],
  "costs": [

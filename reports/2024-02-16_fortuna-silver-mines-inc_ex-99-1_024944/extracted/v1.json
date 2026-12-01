@@ -162,6 +162,16 @@
    "context": {
     "pair": "PEN per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 28,
+   "quote": "Access to the Caylloma Mine is by a combination of sealed and gravel roads.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

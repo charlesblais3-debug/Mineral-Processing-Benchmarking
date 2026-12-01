@@ -205,6 +205,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 34,
+   "quote": "| El Porvenir Mine, SLR Project No: 233.03259.R0000 Technical Report Summary - January 15, 2021 3- 15 4.0 | Accessibility, Climate, Local Resources, Infrastructure and Physiography 4.1 | Accessibility El Porvenir is located 13 km northeast of Cerro de Pasco via an unpaved road.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

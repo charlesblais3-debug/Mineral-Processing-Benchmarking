@@ -63,6 +63,16 @@
    "context": {
     "mills": "4 ball 24 ft x 36.5 ft, each"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 9,
+   "quote": "rt Summary – 31 December 2022 Page 33 of 205 Oyu Tolgoi mine by 31 March 2021, commencing construction of a state owned power plant by no later than 1 July 2021, commissioning the state-owned power plant within four years thereafter, and reaching agreement with IMPIC on an extension to the existing power import arrangements by 1",
+   "context": {
+    "evidence": "operating Oyu Tolgoi mine"
+   }
   }
  ],
  "costs": [

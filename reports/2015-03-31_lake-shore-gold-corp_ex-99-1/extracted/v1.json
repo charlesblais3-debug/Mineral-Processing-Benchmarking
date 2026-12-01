@@ -61,6 +61,16 @@
    "context": {
     "pair": "USD per CAD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 32,
+   "quote": "5.0 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE AND PHYSIOGRAPHY 5.1 ACCESSIBILITY Year round access to the Bell Creek Mine is gained via Florence Street, a 6.7 km long all-weather asphalt and gravel road, north of Ontario Provincial Highway 101, approximately 20 km northeast of Timmins, Ontario.",
+   "context": {
+    "evidence": "operating mine, year-round road and grid"
+   }
   }
  ],
  "costs": [

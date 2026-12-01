@@ -69,6 +69,16 @@
    "context": {
     "pair": "BRL per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 5,
+   "quote": "All the Mineral Reserve declared in this report are within AGACSMs property and inside Mine Permit no’s 930.556/2000, 930.181/2008, 830.129/1982, 833.472/2003 and 830.943/1979 of AGACSM, issued by the Brazilian Mining Agency DNPM.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": []

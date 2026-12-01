@@ -202,6 +202,16 @@
     "derived_note": "share computed from LOM net sales by metal: Au 233,617, Ag 265,316, Cu 1,680,297 k$"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 5,
+   "quote": "The mineralized material is then loaded into rigid-frame, over-the-road trucks and hauled on a gravel road approximately 5 km south to the Piedras Verdes mill.",
+   "context": {
+    "evidence": "operating Bolivar mine, existing mill"
+   }
   }
  ],
  "costs": [

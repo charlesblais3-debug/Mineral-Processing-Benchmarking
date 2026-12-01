@@ -102,6 +102,16 @@
    "quote": "Assumed Silver Price $/oz 16.50",
    "page": 172,
    "metal": "Ag"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 13,
+   "quote": "tej Gold Project is ideally located to take advantage of the region’s highly developed infrastructure, in close proximity to the site, including: · | Power available within 14 km, from the national grid; · | Fresh water available within 10 km, from the Mures River; · | Fuel and lubrication bulk supply in Deva; · | Limestone available by quarrying within 13 km; · | Processing plant sites immediately east and south of the open",
+   "context": {
+    "evidence": "national road, grid power within 14 km"
+   }
   }
  ],
  "costs": [

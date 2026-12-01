@@ -213,6 +213,16 @@
     "derived_note": "share computed from LOM revenue by metal: Au 81.1 (4.3 conc + 76.8 doré), Ag 41.4 (38.1+3.3), Pb 13.3, Zn 36.2, Cu 6.7 US$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 58,
+   "quote": "The CMC plant and site office facilities are accessible year-round via a series of multilane paved roads.",
+   "context": {
+    "evidence": "existing mine complex and plant, paved access"
+   }
   }
  ],
  "costs": [

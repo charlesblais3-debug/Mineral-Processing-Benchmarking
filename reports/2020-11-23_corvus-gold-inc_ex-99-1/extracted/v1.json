@@ -152,6 +152,16 @@
    "page": 23,
    "metal": "Au",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 38,
+   "quote": "| MLP ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE AND PHYSIOGRAPHY The MLP is accessible from Beatty, Nevada, approximately 2.5 hours’ drive (193 kilometers, 120 miles) north of Las Vegas, Nevada via US Highway 95.",
+   "context": {
+    "evidence": "Highway 95 access, year-round operation"
+   }
   }
  ],
  "costs": [

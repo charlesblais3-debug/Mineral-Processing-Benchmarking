@@ -81,6 +81,30 @@
    "context": {
     "period": "2026-2030 operational period"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ni",
+   "value": 57,
+   "unit": "%",
+   "page": 32,
+   "quote": "Revenue breakdown over LOM % of gross revenue Nickel – 57%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 37,
+   "unit": "%",
+   "page": 32,
+   "quote": "Copper – 37%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

@@ -183,6 +183,16 @@
    "unit": "CAD/oz",
    "page": 295,
    "quote": "AISC/oz 803"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 48,
+   "quote": "he main part of the Brookbank property can be accessed via the Wendigokan Road, an all-weather gravel road which connects to Highway 11.",
+   "context": {
+    "evidence": "All-weather road to Hwy 11, Hydro One 115 kV grid"
+   }
   }
  ],
  "costs": [

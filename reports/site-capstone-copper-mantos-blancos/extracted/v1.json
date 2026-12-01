@@ -117,6 +117,34 @@
    "context": {
     "discount_rate_pct": 8
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 94.1,
+   "unit": "%",
+   "page": 215,
+   "quote": "Copper Revenue $M 5,463",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Cu 5,463, Ag 341 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 5.9,
+   "unit": "%",
+   "page": 215,
+   "quote": "Silver Revenue $M 341",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Cu 5,463, Ag 341 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": [

@@ -61,6 +61,16 @@
    "context": {
     "note": "flotation concentrate regrind, vertical tower mill"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 33,
+   "quote": "The site is connected by means of paved Highway 566 to the northern Ontario highway network.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

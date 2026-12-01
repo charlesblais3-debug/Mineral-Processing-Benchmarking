@@ -224,6 +224,16 @@
    "context": {
     "basis": "AgEq"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 34,
+   "quote": "approximately 150km by paved road",
+   "context": {
+    "evidence": "care and maintenance mine restart"
+   }
   }
  ],
  "costs": [

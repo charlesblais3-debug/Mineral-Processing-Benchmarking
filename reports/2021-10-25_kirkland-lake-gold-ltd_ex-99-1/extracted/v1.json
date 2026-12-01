@@ -162,6 +162,16 @@
    "context": {
     "pair": "CAD/USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 86,
+   "quote": "Mining and exploration activities are conducted year-round.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

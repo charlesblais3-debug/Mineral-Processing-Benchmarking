@@ -48,6 +48,16 @@
    "unit": "years",
    "page": 11,
    "quote": "supports 23 years of operation"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 20,
+   "quote": "Gibraltar has an established workforce with 96% of mine employees living locally.",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [
