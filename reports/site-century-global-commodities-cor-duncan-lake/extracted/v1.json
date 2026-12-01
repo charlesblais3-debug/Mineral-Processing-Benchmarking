@@ -119,6 +119,16 @@
    "unit": "years",
    "quote": "payback period of 4.8 years",
    "page": 206
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 17,
+   "quote": "conveyed by slurry pipeline to a pellet plant located at a James Bay shipping point.",
+   "context": {
+    "evidence": "Slurry pipeline to new James Bay shipping point"
+   }
   }
  ],
  "costs": [

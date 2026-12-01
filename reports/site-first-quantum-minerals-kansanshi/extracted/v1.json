@@ -137,6 +137,16 @@
     "derived_note": "share computed from LOM revenue by metal: Cu 35,852.1, Au 2,117.8 US$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 47,
+   "quote": "The T5 national highway provides the primary road access to the Kansanshi Operations site.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

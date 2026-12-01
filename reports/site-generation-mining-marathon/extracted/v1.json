@@ -153,6 +153,16 @@
    "context": {
     "basis": "payable metal value"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 2,
+   "quote": "With copper facing long-term supply constraints and persistent supply risks from the primary palladium producers in Russia and South Africa, the Marathon Project is well positioned to support North American and European smelters.",
+   "context": {
+    "evidence": "No access text in report; assumed connected"
+   }
   }
  ],
  "costs": [

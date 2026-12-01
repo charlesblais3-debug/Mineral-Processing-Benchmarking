@@ -96,6 +96,16 @@
    "unit": "%",
    "quote": "with an internal rate of return (IRR) of 40%",
    "page": 28
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 43,
+   "quote": "Sadiola is accessed via sealed road for 506 km from Bamako to Kayes and then 80 km along a single carriageway sealed road.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

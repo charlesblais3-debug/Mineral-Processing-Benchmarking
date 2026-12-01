@@ -82,6 +82,16 @@
    "context": {
     "pair": "USD per AUD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 6,
+   "quote": "5 | P a g e having access to a significant level of existing infrastructure not often available to exploration companies building projects.",
+   "context": {
+    "evidence": "restart of existing mine areas, existing infrastructure"
+   }
   }
  ],
  "costs": [

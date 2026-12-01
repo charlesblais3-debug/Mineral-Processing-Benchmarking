@@ -70,6 +70,16 @@
    "page": 36,
    "metal": "Ag",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 76,
+   "quote": "Vehicular access from Loja to the FDN site is via a 121 km long paved highway (Highway 45) to the town of Los Encuentros, followed by a 21 km long gravel road that connects FDN to the highway.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

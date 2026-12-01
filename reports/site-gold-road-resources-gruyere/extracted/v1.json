@@ -131,6 +131,16 @@
    "context": {
     "pair": "USD per AUD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 24,
+   "quote": "The site access road from Great Central Road will be 48 kilometres in length, comprising 19 kilometres on an upgraded section of the existing Mt Shenton-Yamarna Road, and 29 kilometres of the main Site Access Road (SAR) which is to be constructed to join the Mt Shenton-Yamarna Road to site.",
+   "context": {
+    "evidence": "48 km new access road, own power station, airstrip"
+   }
   }
  ],
  "costs": [

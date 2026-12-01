@@ -157,6 +157,16 @@
    "context": {
     "basis": "per tonne concentrate"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 11,
+   "quote": "Page 11 of 24 Figure 6: Arcadia site layout Power and water supply Power for the Arcadia site is to be sourced from the ZETDC Atlanta 132 kV substation, comprising 5 feeder bays in use with an equipped spare 20 MW bay, situated approximately 9.5 km from the Project site.",
+   "context": {
+    "evidence": "Grid substation 9.5 km, 33 kV spur line"
+   }
   }
  ],
  "costs": [

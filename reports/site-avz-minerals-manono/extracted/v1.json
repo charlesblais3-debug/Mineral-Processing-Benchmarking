@@ -103,6 +103,16 @@
    "context": {
     "basis": "per tonne SC6, includes transport, customs and royalties"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 5,
+   "quote": "Hydroelectric Plant Non-Process Infrastructure Roads and Product Transport Mobile Equipment Port Equipment",
+   "context": {
+    "evidence": "Own hydro plant, new roads and port equipment"
+   }
   }
  ],
  "costs": [

@@ -105,6 +105,34 @@
    "context": {
     "evidence": "Operating mine"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 84.2,
+   "unit": "%",
+   "page": 38,
+   "quote": "Recovered gold, ounces Moz 8.6",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM recovered production x base-case price (p.38 table 19-2; prices p.29/38): Au 8.6 Moz x 2,000 US$/oz; Cu 391 kt x 3.75 US$/lb"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 15.8,
+   "unit": "%",
+   "page": 38,
+   "quote": "Recovered copper, metric tonnes kt 391",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM recovered production x base-case price (p.38 table 19-2; prices p.29/38): Au 8.6 Moz x 2,000 US$/oz; Cu 391 kt x 3.75 US$/lb"
+   },
+   "derived": true
   }
  ],
  "costs": [

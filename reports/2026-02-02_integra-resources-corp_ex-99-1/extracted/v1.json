@@ -146,6 +146,16 @@
     "derived_note": "share computed from LOM revenue by metal: Au 2,729,663,400, Ag 608,723,185 US$"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 55,
+   "quote": "Automobile travel time via this route is approximately 35 minutes.",
+   "context": {
+    "evidence": "26 km road from highway, historic mine site"
+   }
   }
  ],
  "costs": [

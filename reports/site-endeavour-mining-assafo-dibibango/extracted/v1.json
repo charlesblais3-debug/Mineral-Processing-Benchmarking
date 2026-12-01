@@ -82,6 +82,16 @@
    "unit": "USD/oz",
    "quote": "with a LoM AISC of USD 1 062/oz",
    "page": 65
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 67,
+   "quote": "The ADP is accessible year-round via the A1 National Highway and a network of local access roads.",
+   "context": {
+    "evidence": "Year-round highway access; grid power"
+   }
   }
  ],
  "costs": [

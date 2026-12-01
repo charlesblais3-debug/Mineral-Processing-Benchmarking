@@ -109,6 +109,16 @@
    "unit": "years",
    "quote": "Post-tax payback is achieved 4.1 years following the start of production",
    "page": 39
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 55,
+   "quote": "Access is via paved highways through the closest major city of Ibarra, located approximately 90 km south of the property.",
+   "context": {
+    "evidence": "New port facility US$120M despite paved road access"
+   }
   }
  ],
  "costs": [

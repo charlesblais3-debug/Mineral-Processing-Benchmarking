@@ -101,6 +101,62 @@
    "context": {
     "evidence": "operating mine"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 49.3,
+   "unit": "%",
+   "page": 52,
+   "quote": "Recovered gold Moz 10.7",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM recovered production x base-case price (p.52 Table 19-2): Au 10.7 Moz x 2,000 US$/oz; Cu 2,447 kt x 3.75 US$/lb; Ag 13.2 Moz x 25 US$/oz; Mo 51 kt x 13 US$/lb"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 46.6,
+   "unit": "%",
+   "page": 52,
+   "quote": "Recovered copper kt 2,447",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM recovered production x base-case price (p.52 Table 19-2): Au 10.7 Moz x 2,000 US$/oz; Cu 2,447 kt x 3.75 US$/lb; Ag 13.2 Moz x 25 US$/oz; Mo 51 kt x 13 US$/lb"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 0.8,
+   "unit": "%",
+   "page": 52,
+   "quote": "Recovered silver Moz 13.2",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM recovered production x base-case price (p.52 Table 19-2): Au 10.7 Moz x 2,000 US$/oz; Cu 2,447 kt x 3.75 US$/lb; Ag 13.2 Moz x 25 US$/oz; Mo 51 kt x 13 US$/lb"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Mo",
+   "value": 3.4,
+   "unit": "%",
+   "page": 52,
+   "quote": "Recovered molybdenum kt 51",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM recovered production x base-case price (p.52 Table 19-2): Au 10.7 Moz x 2,000 US$/oz; Cu 2,447 kt x 3.75 US$/lb; Ag 13.2 Moz x 25 US$/oz; Mo 51 kt x 13 US$/lb"
+   },
+   "derived": true
   }
  ],
  "costs": [

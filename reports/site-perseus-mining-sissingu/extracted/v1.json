@@ -103,6 +103,16 @@
    "quote": "all-in sustaining costs are US$632/oz",
    "page": 44,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 64,
+   "quote": "Connection to the power grid is not a cost effective option at this stage and site generated power is proposed.",
+   "context": {
+    "evidence": "own power generation, gravel road"
+   }
   }
  ],
  "costs": [

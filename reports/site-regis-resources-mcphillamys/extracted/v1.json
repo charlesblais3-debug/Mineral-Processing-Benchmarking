@@ -134,6 +134,16 @@
     "derived_note": "share computed from LOM revenue by metal: Au 5,139, Ag 46 US$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 12,
+   "quote": "Power infrastructure will be provided under a build, own, operate and maintain arrangement.",
+   "context": {
+    "evidence": "new 132 kV line and US$163M pipeline"
+   }
   }
  ],
  "costs": [

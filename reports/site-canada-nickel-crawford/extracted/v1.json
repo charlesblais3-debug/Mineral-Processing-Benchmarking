@@ -201,6 +201,18 @@
    "context": {
     "evidence": "Highway 655 access; 500 kV line alongside"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ni",
+   "value": 63,
+   "unit": "%",
+   "page": 315,
+   "quote": "Ni generates 63% of total metal revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

@@ -162,6 +162,16 @@
    "context": {
     "basis": "net revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 33,
+   "quote": "Site access will be gravel roads from State Highways 21 and 55.",
+   "context": {
+    "evidence": "gravel spurs from state highways, utility transmission nearby"
+   }
   }
  ],
  "costs": [

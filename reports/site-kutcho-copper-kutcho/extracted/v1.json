@@ -224,6 +224,16 @@
     "basis": "per lb CuEq (copper equivalent)"
    },
    "review_note": "Expressed per lb of copper equivalent, not per lb Cu."
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 58,
+   "quote": "an unsurfaced and unmaintained seasonal access road",
+   "context": {
+    "evidence": "seasonal gravel road, airstrip, diesel power"
+   }
   }
  ],
  "costs": [

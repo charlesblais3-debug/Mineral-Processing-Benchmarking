@@ -102,6 +102,16 @@
    "quote": "AISC US$/oz 998",
    "page": 37,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 375,
+   "quote": "Power will be supplied by a 23 km 225 kV connection to the National Grid.",
+   "context": {
+    "evidence": "23 km grid line, haul road"
+   }
   }
  ],
  "costs": [

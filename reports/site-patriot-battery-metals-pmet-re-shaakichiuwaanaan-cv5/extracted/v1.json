@@ -136,6 +136,16 @@
    "context": {
     "basis": "per tonne SC5.5 concentrate, excludes royalties"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 124,
+   "quote": "iuwaanaan Project Section 5 November 2025 Page 5-1 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE AND PHYSIOGRAPHY 5.1 Access The Trans-Taiga all-season gravel road and Hydro-Québec’s 735 kV power line trends east-west through the region, within approximately 6 km of the northern border of the Company’s largest claim grouping (Figure 5.1).",
+   "context": {
+    "evidence": "Trans-Taiga all-season road and 735 kV line adjacent"
+   }
   }
  ],
  "costs": [

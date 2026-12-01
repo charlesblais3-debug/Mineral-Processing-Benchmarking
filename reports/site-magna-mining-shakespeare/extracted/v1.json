@@ -199,6 +199,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 62,
+   "quote": "The access road to the site is from the northeast via a secondary road branching north from the Trans Canadian Highway # 17 approximately 7.5 km east of Nairn Centre.",
+   "context": {
+    "evidence": "Short road from Hwy 17; no major offsite capex"
+   }
   }
  ],
  "costs": [

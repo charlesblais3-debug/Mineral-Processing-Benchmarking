@@ -164,6 +164,16 @@
     "derived_note": "share computed from LOM revenue by metal: Cu 39,402,294,610, Au 1,802,140,150, Ag 224,756,712 USD"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 75,
+   "quote": "It is a gravel road approximately 170 km in length that is suitable for exploration support.",
+   "context": {
+    "evidence": "Remote Andes site, 170 km gravel road"
+   }
   }
  ],
  "costs": [

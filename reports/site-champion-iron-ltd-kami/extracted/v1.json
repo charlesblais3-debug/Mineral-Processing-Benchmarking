@@ -133,6 +133,16 @@
    "context": {
     "pair": "CAD per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 108,
+   "quote": "The current Prefeasibility Study (“PFS”) is based on Champion building a new rail loop at the Kami site and a connecting railway to access existing rail infrastructure owned and operated by Québec, North Shore and Labrador (\"QNS&L”) for transportation of product to the port facility located in Pointe- Noire.",
+   "context": {
+    "evidence": "new connecting railway, US$205M; limited power"
+   }
   }
  ],
  "costs": [

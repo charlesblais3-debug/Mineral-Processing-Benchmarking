@@ -179,6 +179,16 @@
    "context": {
     "basis": "AgEq"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 39,
+   "quote": "Power to the El Tigre Property will be supplied by the national grid via a 72 km 34.5 kV overhead power line.",
+   "context": {
+    "evidence": "72 km power line, 46 km dirt road"
+   }
   }
  ],
  "costs": [

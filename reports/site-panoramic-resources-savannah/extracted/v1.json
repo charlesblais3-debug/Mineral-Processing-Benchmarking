@@ -119,6 +119,16 @@
    "context": {
     "pair": "USD per AUD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 4,
+   "quote": "The significant existing infrastructure on site, including the 1.0 Mtpa processing plant, diesel power station, underground mine services, accommodation camp and haul roads are being maintained throughout the current suspension period and will be utilised under a restart scenario.",
+   "context": {
+    "evidence": "Care and maintenance; restart of existing operation"
+   }
   }
  ],
  "costs": [

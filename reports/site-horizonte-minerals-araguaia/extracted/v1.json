@@ -112,6 +112,16 @@
    "context": {
     "pair": "BRL per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 54,
+   "quote": "approximately 122 km long, 230 kV transmission line from Xinguara II to the plant substation.",
+   "context": {
+    "evidence": "122 km 230 kV transmission line; unsealed roads"
+   }
   }
  ],
  "costs": [

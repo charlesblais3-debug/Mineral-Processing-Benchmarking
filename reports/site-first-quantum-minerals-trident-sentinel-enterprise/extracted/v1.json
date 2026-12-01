@@ -71,6 +71,16 @@
    "quote": "equivalent to 7.5% of the $3.00/lb copper price",
    "page": 257,
    "metal": "Cu"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 44,
+   "quote": "rident Project Technical Report March 2020 44 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, ITEM 5 INFRASTRUCTURE AND PHYSIOGRAPHY Accessibility 5.1 Access into the Trident Project is via a road of approximately 30 km length, sealed and leading from the national highway linking Solwezi to Mwinilunga.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

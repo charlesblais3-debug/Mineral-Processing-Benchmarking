@@ -74,6 +74,16 @@
    "unit": "%",
    "quote": "The results indicate a post-tax NPV @ 5% of $143 M and 5.8% IRR for the 19.1-year mine life.",
    "page": 42
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 89,
+   "quote": "Haines Junction is the current limit of the high-capacity grid and hydroelectric system of Yukon Energy Corporation (YEC), which is approximately 150 km from the Project along the Alaska Highway.",
+   "context": {
+    "evidence": "Grid 150 km away; gravel spur road"
+   }
   }
  ],
  "costs": [

@@ -71,6 +71,16 @@
    "context": {
     "pair": "USD per CAD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 33,
+   "quote": "The region in which the property is located is serviced by Highway 17",
+   "context": {
+    "evidence": "past-producing Sudbury mine, existing infrastructure"
+   }
   }
  ],
  "costs": [

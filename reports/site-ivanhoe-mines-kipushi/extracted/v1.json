@@ -128,6 +128,16 @@
    "context": {
     "basis": "payable Zn, LOM average, incl. royalties"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 94,
+   "quote": "Historical mining operations at the Kipushi Project operated year-round, and it is expected that any future mining activities at the Kipushi Project would also be operated on a year-round basis.",
+   "context": {
+    "evidence": "Restart of historic Kipushi mine; road rehabilitation only"
+   }
   }
  ],
  "costs": [

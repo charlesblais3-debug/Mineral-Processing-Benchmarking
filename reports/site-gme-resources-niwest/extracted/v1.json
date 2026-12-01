@@ -133,6 +133,16 @@
    "context": {
     "pair": "USD per AUD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 13,
+   "quote": "has a 20-year history of nickel and cobalt mining operations at the nearby Murrin Murrin Operation",
+   "context": {
+    "evidence": "existing rail, roads and nearby Murrin Murrin"
+   }
   }
  ],
  "costs": [

@@ -91,6 +91,16 @@
    "unit": "years",
    "quote": "Payback Period Years 4.25",
    "page": 111
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 15,
+   "quote": "GME was engaged to provide advisory services and perform technical and commercial reviews of the high voltage transmission line and on-site power island (solar + backup diesel).",
+   "context": {
+    "evidence": "US$246M off-site; new HV line, remote puna brine site"
+   }
   }
  ],
  "costs": [

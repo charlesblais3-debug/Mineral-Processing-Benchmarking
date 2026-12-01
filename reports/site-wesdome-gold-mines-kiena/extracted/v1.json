@@ -113,6 +113,16 @@
    "context": {
     "pair": "CAD per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 101,
+   "quote": "The Project is easily accessible via paved highways from local communities such as Val−d’Or.",
+   "context": {
+    "evidence": "Operating Kiena mine complex"
+   }
   }
  ],
  "costs": [

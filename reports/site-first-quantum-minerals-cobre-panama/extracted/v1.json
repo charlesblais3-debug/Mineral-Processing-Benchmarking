@@ -119,6 +119,62 @@
    "context": {
     "evidence": "own 300 MW power plant, port, 120 km line"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 90.5,
+   "unit": "%",
+   "page": 25,
+   "quote": "Cu $M $69,693.1",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM gross revenue by metal (p.25): Cu 69,693.1, Mo 1,680.9, Au 4,565.7, Ag 1,030.2 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Mo",
+   "value": 2.2,
+   "unit": "%",
+   "page": 25,
+   "quote": "Mo $M $1,680.9",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM gross revenue by metal (p.25): Cu 69,693.1, Mo 1,680.9, Au 4,565.7, Ag 1,030.2 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 5.9,
+   "unit": "%",
+   "page": 25,
+   "quote": "Au $M $4,565.7",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM gross revenue by metal (p.25): Cu 69,693.1, Mo 1,680.9, Au 4,565.7, Ag 1,030.2 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 1.3,
+   "unit": "%",
+   "page": 25,
+   "quote": "Ag $M $1,030.2",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM gross revenue by metal (p.25): Cu 69,693.1, Mo 1,680.9, Au 4,565.7, Ag 1,030.2 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": [

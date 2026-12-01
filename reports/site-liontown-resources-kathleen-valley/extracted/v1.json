@@ -157,6 +157,16 @@
    "context": {
     "basis": "per tonne SC6.0, Years 1-10"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 7,
+   "quote": "Other infrastructure located close to the Project includes a power line, a natural gas pipeline and existing mine camps with airstrips capable of accommodating large passenger aircraft (Figure 2).",
+   "context": {
+    "evidence": "sealed highway 0.8 km; power line, gas pipeline nearby"
+   }
   }
  ],
  "costs": [

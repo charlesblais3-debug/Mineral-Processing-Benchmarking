@@ -152,6 +152,16 @@
    "context": {
     "scope": "Phase 2 only (Table 1-10)"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 77,
+   "quote": "A 5-km access road has been constructed to connect the Bloom Lake mine with Highway 389.",
+   "context": {
+    "evidence": "Expansion of operating Bloom Lake mine"
+   }
   }
  ],
  "costs": [

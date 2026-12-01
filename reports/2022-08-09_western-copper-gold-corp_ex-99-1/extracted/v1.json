@@ -167,6 +167,62 @@
    "context": {
     "evidence": "own LNG power plant, new 132 km access road"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 46.8,
+   "unit": "%",
+   "page": 230,
+   "quote": "Copper Concentrates - Cu $ 19,075,857",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal (C$000, p.230 financial model): Cu conc 19,075,857 + precipitate 129,285; Au conc 11,795,549 + dore 2,972,090; Ag conc 900,517 + dore 91,897; Mo 6,058,050; total 41,023,245"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 36.0,
+   "unit": "%",
+   "page": 230,
+   "quote": "Copper Concentrates - Au $ 11,795,549",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal (C$000, p.230 financial model): Cu conc 19,075,857 + precipitate 129,285; Au conc 11,795,549 + dore 2,972,090; Ag conc 900,517 + dore 91,897; Mo 6,058,050; total 41,023,245"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 2.4,
+   "unit": "%",
+   "page": 230,
+   "quote": "Copper Concentrates - Ag $ 900,517",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal (C$000, p.230 financial model): Cu conc 19,075,857 + precipitate 129,285; Au conc 11,795,549 + dore 2,972,090; Ag conc 900,517 + dore 91,897; Mo 6,058,050; total 41,023,245"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Mo",
+   "value": 14.8,
+   "unit": "%",
+   "page": 230,
+   "quote": "Molybdenum Concentrates $ 6,058,050",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal (C$000, p.230 financial model): Cu conc 19,075,857 + precipitate 129,285; Au conc 11,795,549 + dore 2,972,090; Ag conc 900,517 + dore 91,897; Mo 6,058,050; total 41,023,245"
+   },
+   "derived": true
   }
  ],
  "costs": [

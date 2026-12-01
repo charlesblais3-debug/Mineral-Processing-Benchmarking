@@ -71,6 +71,16 @@
    "quote": "Gold Price1 $/oz 1,500",
    "page": 396,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 72,
+   "quote": "REPORT 5 Accessibility, Climate, Local Resources, Infrastructure and Physiography 5.1 Accessibility The Yaouré Gold Mine is accessed using the national paved road network.",
+   "context": {
+    "evidence": "operating Yaoure mine on paved roads"
+   }
   }
  ],
  "costs": [

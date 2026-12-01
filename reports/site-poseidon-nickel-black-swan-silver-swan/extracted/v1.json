@@ -79,6 +79,16 @@
    "context": {
     "pair": "USD per AUD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 5,
+   "quote": "The existing tailings facility maintains the capacity for the life of mine (LOM) plan.",
+   "context": {
+    "evidence": "Care and maintenance mine restart with existing facilities"
+   }
   }
  ],
  "costs": [

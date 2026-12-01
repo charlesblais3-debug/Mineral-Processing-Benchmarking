@@ -171,6 +171,16 @@
    "unit": "years",
    "quote": "After-Tax payback period years 1.8",
    "page": 34
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 46,
+   "quote": "Three high-voltage power transmission lines cross over the Property.",
+   "context": {
+    "evidence": "Year-round gravel road; HV lines cross property"
+   }
   }
  ],
  "costs": [

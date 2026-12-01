@@ -85,6 +85,16 @@
    "context": {
     "note": "after-tax payback"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 74,
+   "quote": "There is no road access to Schefferville but the town is serviced by an airport with daily flights to Sept-Îles and other communities.",
+   "context": {
+    "evidence": "No road access; fly-in; rail needed"
+   }
   }
  ],
  "costs": [

@@ -114,6 +114,16 @@
    "context": {
     "pair": "CAD per USD; US dollar at par with Canadian dollar"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 45,
+   "quote": "Connection to a new railway to be built between the FLN site and the Pointe-Noire  terminal; An access road connecting the Property to the Trans-Québec Labrador  Highway 389; The mine roads designed specifically for mine haul trucks and other mining  equipment connecting the pit to the crusher, w",
+   "context": {
+    "evidence": "New railway and port terminal required"
+   }
   }
  ],
  "costs": [

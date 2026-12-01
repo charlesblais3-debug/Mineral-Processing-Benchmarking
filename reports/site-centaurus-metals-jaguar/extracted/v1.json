@@ -155,6 +155,20 @@
    "context": {
     "evidence": "regional roads; 38 km extension of existing 230 kV line"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ni",
+   "value": 100,
+   "unit": "%",
+   "page": 63,
+   "quote": "Project revenue is derived from the sale of Nickel concentrate into the international marketplace.",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "report states analysis includes no revenue for copper or cobalt payables; all modelled revenue is from nickel concentrate"
+   },
+   "derived": true
   }
  ],
  "costs": [

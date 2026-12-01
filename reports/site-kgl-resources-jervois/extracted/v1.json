@@ -77,6 +77,16 @@
    "context": {
     "pair": "USD/AUD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 6,
+   "quote": "Copper concentrate to be transported by road to Alice Springs then by rail to Darwin for export.",
+   "context": {
+    "evidence": "existing road/rail route; A$23M infrastructure, no major off-site works"
+   }
   }
  ],
  "costs": [

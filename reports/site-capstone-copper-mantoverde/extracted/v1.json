@@ -122,6 +122,34 @@
    "context": {
     "evidence": "operating Mantoverde mine"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 91.2,
+   "unit": "%",
+   "page": 39,
+   "quote": "Total Copper Pounds Recovered M lb 3,714",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM recovered production x base-case price (p.39): Cu 3,714 Mlb x 4.13 US$/lb; Au 805 koz x 1,834 US$/oz"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 8.8,
+   "unit": "%",
+   "page": 39,
+   "quote": "Total Gold Ounces Recovered Koz 805",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM recovered production x base-case price (p.39): Cu 3,714 Mlb x 4.13 US$/lb; Au 805 koz x 1,834 US$/oz"
+   },
+   "derived": true
   }
  ],
  "costs": [

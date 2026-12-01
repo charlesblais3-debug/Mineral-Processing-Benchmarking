@@ -125,6 +125,16 @@
    "context": {
     "pair": "ZAR per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 11,
+   "quote": "Figure 7: Project Infrastructure Layout Power will be supplied to the Project through a 132 kV overhead lines connected to the national grid.",
+   "context": {
+    "evidence": "Paved road R555, 132 kV grid line"
+   }
   }
  ],
  "costs": [

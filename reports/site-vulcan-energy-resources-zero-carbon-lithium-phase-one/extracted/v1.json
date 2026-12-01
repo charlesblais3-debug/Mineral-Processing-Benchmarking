@@ -92,6 +92,16 @@
    "unit": "years",
    "quote": "Payback in years 6.5 2.5 3.5 (integrated)",
    "page": 58
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 15,
+   "quote": "The Phase One area is well located, close to existing road infrastructure and within relatively flat valley terrain.",
+   "context": {
+    "evidence": "Rhine valley, existing roads, grid"
+   }
   }
  ],
  "costs": [

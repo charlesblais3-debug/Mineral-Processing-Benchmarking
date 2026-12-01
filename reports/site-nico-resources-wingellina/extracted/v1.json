@@ -158,6 +158,16 @@
     "derived_note": "share computed from LOM revenue by metal (first case): Ni A$52.51bn, Co A$9.19bn"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 14,
+   "quote": "The elemental Sulphur is expected to be imported from through Darwin and hauled by Rail approximately 1,590 km to the Impadna siding (which is the siding closest to the Lasseter Highway) in the Northern Territory.",
+   "context": {
+    "evidence": "1,590 km rail haul, US$74M off-site road, remote WA"
+   }
   }
  ],
  "costs": [

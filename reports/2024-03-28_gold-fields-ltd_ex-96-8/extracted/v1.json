@@ -128,6 +128,34 @@
    "context": {
     "evidence": "Operating mine"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 42.4,
+   "unit": "%",
+   "page": 25,
+   "quote": "Total Produced (Gold) Koz 98.3 93.0 61.4 49.0 49.7 59.0 86.8 497.2",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production x base-case price: Au 497.2 koz Moz x US$/oz x 1400; Cu 278.1 Mlb x US$/lb x 3.4"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 57.6,
+   "unit": "%",
+   "page": 25,
+   "quote": "Total Produced (Copper) Mlb 52.9 49.7 38.0 33.1 33.4 37.1 33.9 278.1",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production x base-case price: Au 497.2 koz Moz x US$/oz x 1400; Cu 278.1 Mlb x US$/lb x 3.4"
+   },
+   "derived": true
   }
  ],
  "costs": [

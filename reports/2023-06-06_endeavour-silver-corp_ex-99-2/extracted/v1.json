@@ -124,6 +124,16 @@
    "unit": "years",
    "quote": "Payback period (from start of operations) years 3.6",
    "page": 18
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 12,
+   "quote": "The site can be accessed by unpaved public roads that will require upgrading to a single-lane road of crushed gravel material.",
+   "context": {
+    "evidence": "existing public roads, US$2.3M offsite infrastructure"
+   }
   }
  ],
  "costs": [

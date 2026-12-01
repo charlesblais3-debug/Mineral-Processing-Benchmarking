@@ -128,6 +128,16 @@
    "context": {
     "pair": "USD per AUD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 29,
+   "quote": "Co-processing of Havieron ore with feed from Telfer, utilising surplus Telfer processing plant capacity",
+   "context": {
+    "evidence": "Ore trucked to existing Telfer plant"
+   }
   }
  ],
  "costs": [

@@ -102,6 +102,16 @@
    "context": {
     "pair": "BRL per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 216,
+   "quote": "Table 21-7 Energy supply capital cost estimate (SM&A) Item Cost (BRL M) Cost (US$ M) Bay at SE-Integradora 6.02 1.58 15 km powerline to Project 11.64 3.06 Substation and transformers 26.59 7.00 Step-down transformers 4.66 1.23 Subtotal 48.91 12.87 Contingency (10%) 4.89 1.29 Total 53.80 14.16 ",
+   "context": {
+    "evidence": "15 km powerline, paved road to Canaa"
+   }
   }
  ],
  "costs": [

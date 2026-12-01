@@ -144,6 +144,16 @@
    "unit": "%",
    "quote": "After tax the NPV is $443 M with an IRR of 10.1%",
    "page": 49
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 66,
+   "quote": "ect can be accessed from Kalgoorlie-Boulder via the sealed Menzies Highway north for 130 km, then west from the town of Menzies for 120 km along the unsealed graded Evanston-Menzies Road (refer Figure 4-1).",
+   "context": {
+    "evidence": "120 km unsealed access road; ship loading build"
+   }
   }
  ],
  "costs": [

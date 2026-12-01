@@ -97,6 +97,16 @@
    "context": {
     "note": "discounted at 10%, from first production"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 37,
+   "quote": "Power supply to Nyanzaga Gold Project will be sourced from the TANESCO national grid.",
+   "context": {
+    "evidence": "Sealed highway; 220 kV grid from existing substation"
+   }
   }
  ],
  "costs": [

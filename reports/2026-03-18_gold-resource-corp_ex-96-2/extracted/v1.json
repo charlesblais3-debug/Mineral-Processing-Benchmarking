@@ -124,6 +124,76 @@
    "context": {
     "evidence": "operating mine"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 22.1,
+   "unit": "%",
+   "page": 211,
+   "quote": "Revenue from Gold ($) $42,235 $25,532 $67,767",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal ($000, p.211): Au 67,767; Ag 199,113; Cu 7,017; Pb 5,766; Zn 27,627; total sales 307,290"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 64.8,
+   "unit": "%",
+   "page": 211,
+   "quote": "Revenue from Silver ($) $125,413 $73,700 $199,113",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal ($000, p.211): Au 67,767; Ag 199,113; Cu 7,017; Pb 5,766; Zn 27,627; total sales 307,290"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 2.3,
+   "unit": "%",
+   "page": 211,
+   "quote": "Revenue from Cu ($) $2,650 $4,367 $7,017",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal ($000, p.211): Au 67,767; Ag 199,113; Cu 7,017; Pb 5,766; Zn 27,627; total sales 307,290"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 1.9,
+   "unit": "%",
+   "page": 211,
+   "quote": "Revenue from Pb ($) $2,172 $3,594 $5,766",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal ($000, p.211): Au 67,767; Ag 199,113; Cu 7,017; Pb 5,766; Zn 27,627; total sales 307,290"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 9.0,
+   "unit": "%",
+   "page": 211,
+   "quote": "Revenue from Zn ($) $10,566 $17,062 $27,627",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal ($000, p.211): Au 67,767; Ag 199,113; Cu 7,017; Pb 5,766; Zn 27,627; total sales 307,290"
+   },
+   "derived": true
   }
  ],
  "costs": [

@@ -69,6 +69,16 @@
    "unit": "years",
    "quote": "After-Tax Payback Period 2.6 years",
    "page": 6
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 47,
+   "quote": "The site entrance is 14 miles by paved highway from Interstate 10 or US Route 60 and can be accessed from the center of the Town of Florence via 4 miles of paved highway (AZ Route 79 and Hunt Highway).",
+   "context": {
+    "evidence": "Paved highway access, local power and rail"
+   }
   }
  ],
  "costs": [

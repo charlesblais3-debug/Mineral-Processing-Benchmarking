@@ -139,6 +139,44 @@
    "context": {
     "pair": "USD per AUD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 121,
+   "quote": "The project power basis is a 33 kV connection at the EVAMP substation battery limit",
+   "context": {
+    "evidence": "sealed road, 33 kV grid connection"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 93.7,
+   "unit": "%",
+   "page": 135,
+   "quote": "yielding approximately 852 kt of payable copper",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production x reserve base-case price (prices p.131/137): Cu 852 kt x 4.25 US$/lb; Au 275 koz x 1,941 US$/oz"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 6.3,
+   "unit": "%",
+   "page": 135,
+   "quote": "approximately 275 koz payable gold",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production x reserve base-case price (prices p.131/137): Cu 852 kt x 4.25 US$/lb; Au 275 koz x 1,941 US$/oz"
+   },
+   "derived": true
   }
  ],
  "costs": [

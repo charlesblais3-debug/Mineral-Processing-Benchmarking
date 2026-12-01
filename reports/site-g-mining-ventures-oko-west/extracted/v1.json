@@ -107,6 +107,16 @@
    "quote": "AISC $/oz 1,123",
    "page": 54,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 74,
+   "quote": "• Four-Wheel Drive Vehicle: An 8-hour journey from Georgetown to the project site, involving a paved drive to Linden, followed by laterite roads to Itaballi, including two ferry crossings.",
+   "context": {
+    "evidence": "laterite roads, ferries, helicopter; US$139M power"
+   }
   }
  ],
  "costs": [

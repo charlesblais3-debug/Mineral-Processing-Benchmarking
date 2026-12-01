@@ -135,9 +135,9 @@
    "value": "brownfield",
    "unit": "enum",
    "page": 9,
-   "quote": "| Seabee Gold Operation S-K 1300 Report February 12, 2024 SLR Project No.: 138.21581.00005 1.1.1.4 | Infrastructure · | SGO is a remote operation in northern Saskatchewan and is accessible by winter road and by air. · | The majority of annual supplies are transported to site via the 60 km winter road, which begins at Highway 102 near the commu",
+   "quote": "SGO is a remote operation in northern Saskatchewan and is accessible by winter road and by air.",
    "context": {
-    "evidence": "operating Seabee mine"
+    "evidence": "operating mine (remote, winter road and air access)"
    }
   }
  ],

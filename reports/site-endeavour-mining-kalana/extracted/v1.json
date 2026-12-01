@@ -80,6 +80,16 @@
    "quote": "all-in Sustaining Cost (ASIC) is $901/oz",
    "page": 65,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 23,
+   "quote": "electric power from the national grid",
+   "context": {
+    "evidence": "sealed highway, grid tie-in to Yanfolila"
+   }
   }
  ],
  "costs": [

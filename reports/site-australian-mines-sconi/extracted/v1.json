@@ -124,6 +124,16 @@
    "context": {
     "pair": "USD per AUD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 23,
+   "quote": "existing infrastructure near to the project including sealed road access, power",
+   "context": {
+    "evidence": "sealed road and power near project"
+   }
   }
  ],
  "costs": [

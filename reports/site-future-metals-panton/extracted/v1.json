@@ -206,6 +206,16 @@
     "pair": "USD per AUD"
    },
    "review_note": "Table labels the rate 'A$/US$' 0.65; read as US$ per A$"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 13,
+   "quote": "Figure Seven | Panton Scoping Study Flowsheet (summarised) Power will be supplied from a gas-fired power plant on site utilising trucked liquefied natural gas with variable renewable energy from a solar panel installation.",
+   "context": {
+    "evidence": "On-site LNG-fired power plant; trucked LNG"
+   }
   }
  ],
  "costs": [

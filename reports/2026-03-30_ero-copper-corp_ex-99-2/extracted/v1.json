@@ -74,6 +74,58 @@
    "unit": "%",
    "quote": "On a post - tax basis, the Project is expected to generate an NPV ( 8 % ) of US $ 2 , 040 million, an IRR of 27 %",
    "page": 27
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 37,
+   "quote": "a 35 km long unpaved road leads to the Furnas deposit",
+   "context": {
+    "evidence": "35 km road, Carajas region, year-round operation"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 65.3,
+   "unit": "%",
+   "page": 105,
+   "quote": "2,658 Mlbs Total payable copper",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production x base-case price: Cu 2658 Mlb x US$/lb x 4.6; Au 1,867 koz Moz x US$/oz x 3300; Ag 8,075 koz Moz x US$/oz x 40"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 32.9,
+   "unit": "%",
+   "page": 105,
+   "quote": "1,867 koz Total payable gold",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production x base-case price: Cu 2658 Mlb x US$/lb x 4.6; Au 1,867 koz Moz x US$/oz x 3300; Ag 8,075 koz Moz x US$/oz x 40"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 1.7,
+   "unit": "%",
+   "page": 105,
+   "quote": "8,075 koz Total payable silver",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production x base-case price: Cu 2658 Mlb x US$/lb x 4.6; Au 1,867 koz Moz x US$/oz x 3300; Ag 8,075 koz Moz x US$/oz x 40"
+   },
+   "derived": true
   }
  ],
  "costs": [

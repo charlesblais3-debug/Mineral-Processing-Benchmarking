@@ -112,6 +112,16 @@
     "pair": "USD per AUD",
     "derived_note": "stated as 75c, i.e. US$0.75 per A$1"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 36,
+   "quote": "In addition to Mt Magnet, locally there is existing infrastructure including a communication tower on site, excellent road access, existing haul roads, a plentiful good quality water supply and an existing TSF",
+   "context": {
+    "evidence": "Restart with existing pit, TSF and haul roads"
+   }
   }
  ],
  "costs": [

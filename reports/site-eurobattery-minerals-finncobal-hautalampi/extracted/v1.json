@@ -186,6 +186,16 @@
    "context": {
     "pair": "USD per EUR"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 38,
+   "quote": "The Hautalampi property can be accessed all year round by a tarred road, running through the centre of the claim.",
+   "context": {
+    "evidence": "Tarred road through claim; HV lines cross property"
+   }
   }
  ],
  "costs": [

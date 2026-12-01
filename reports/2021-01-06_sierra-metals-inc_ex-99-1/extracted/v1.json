@@ -177,6 +177,62 @@
    "context": {
     "evidence": "operating mine and mill, grid power"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 86.2,
+   "unit": "%",
+   "page": 109,
+   "quote": "Sales Silver k$ 554,557 688,252 710,172",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM sales by metal, 3,000 tpd case (highest NPV) Table 22-2 p.109: Ag 710,172, Au 23,369, Pb 52,666, Zn 37,828 k$"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 2.8,
+   "unit": "%",
+   "page": 109,
+   "quote": "Sales Gold k$ 18,733 22,671 23,369",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM sales by metal, 3,000 tpd case (highest NPV) Table 22-2 p.109: Ag 710,172, Au 23,369, Pb 52,666, Zn 37,828 k$"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 6.4,
+   "unit": "%",
+   "page": 109,
+   "quote": "Sales Lead k$ 41,041 50,736 52,666",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM sales by metal, 3,000 tpd case (highest NPV) Table 22-2 p.109: Ag 710,172, Au 23,369, Pb 52,666, Zn 37,828 k$"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 4.6,
+   "unit": "%",
+   "page": 109,
+   "quote": "Sales Zinc k$ 28,521 36,280 37,828",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM sales by metal, 3,000 tpd case (highest NPV) Table 22-2 p.109: Ag 710,172, Au 23,369, Pb 52,666, Zn 37,828 k$"
+   },
+   "derived": true
   }
  ],
  "costs": [

@@ -238,6 +238,52 @@
     "pair": "USD per AUD"
    },
    "review_note": "Table labels the rate 'A$/US$' 0.65; read as US$ per A$"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 21,
+   "quote": "The mine site will be connected to the South West Interconnected System (SWIS) electricity network to source power, via a new ~27km monopole dual-circuit high voltage transmission line from Muchea.",
+   "context": {
+    "evidence": "27 km grid line; road, rail, port nearby"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pd",
+   "value": 51,
+   "unit": "%",
+   "page": 1,
+   "quote": "Pd: 51%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ni",
+   "value": 22,
+   "unit": "%",
+   "page": 1,
+   "quote": "Ni: 22%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 17,
+   "unit": "%",
+   "page": 1,
+   "quote": "Cu: 17%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

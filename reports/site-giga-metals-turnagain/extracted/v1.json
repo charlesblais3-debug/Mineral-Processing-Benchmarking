@@ -191,6 +191,16 @@
     "derived_note": "share computed from LOM revenue by metal: Ni 16,476, Co 1,695, Pd 82, Pt 28 million $"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 49,
+   "quote": "The length of Boulder Trail plus the 7 km spur from Highway 37 to the Turnagain Camp is approximately 77 km (Figure 5-1, orange path).",
+   "context": {
+    "evidence": "77 km access road upgrade, US$180M off-site"
+   }
   }
  ],
  "costs": [

@@ -117,6 +117,16 @@
     "derived_note": "share computed from LOM gross revenue by metal: Cu 217,916, Au 118,279, Ag 28,538"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 120,
+   "quote": "Within Argentina, the Project area is currently accessed from San Juan city via Ruta Nacional 40 north to the town of Guandacol (La Rioja province), followed by approximately 220 km of unpaved regional roads through La Rioja and San Juan provinces (Figure 5-1).",
+   "context": {
+    "evidence": "220 km unpaved road, 500 kV lines, desalination pipeline"
+   }
   }
  ],
  "costs": [

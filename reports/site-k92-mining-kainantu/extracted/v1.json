@@ -122,6 +122,16 @@
    "context": {
     "pair": "USD per PGK"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 49,
+   "quote": "Source: K92ML (2021) Figure 5-1 Kainantu Project Topography 5.2 Access The property area is accessed by a two-hour drive along the sealed Lae-Madang Highway from Lae.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

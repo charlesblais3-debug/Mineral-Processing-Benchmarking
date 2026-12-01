@@ -101,6 +101,16 @@
    "context": {
     "pair": "USD per AUD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 27,
+   "quote": "agreement (LTPPA), with an Independent Power Producer who will establish a gas fired power station on site.",
+   "context": {
+    "evidence": "On-site gas power station and new 33 km access road"
+   }
   }
  ],
  "costs": [

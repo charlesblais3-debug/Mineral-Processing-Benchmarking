@@ -78,6 +78,16 @@
    "quote": "20+ year mine life",
    "page": 19,
    "statistic": "min"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 3,
+   "quote": "Page 3 of 6 • All-in sustaining cost of US$45-55/dmt including C1 cost of production (US$30-35/dmt inclusive of a fee to access Fortescue’s port infrastructure), sustaining capital expenditure (US$4-6/dmt) as well as royalties, administration costs and sea freight (subject to exchange rate, inflation and other market factors) • Mineral resource of 5.45 billion tonnes and a mine life greater than 20 yea",
+   "context": {
+    "evidence": "Stage 2 of Iron Bridge using Fortescue port"
+   }
   }
  ],
  "costs": [

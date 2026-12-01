@@ -147,6 +147,16 @@
    "context": {
     "pair": "CAD per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 7,
+   "quote": "The Project area is linked to Sudbury by a network of all-weather highways, roads and rail beds and is accessible year-round with hydro grid and natural gas power nearby.",
+   "context": {
+    "evidence": "All-weather road, grid nearby; 30M powerline"
+   }
   }
  ],
  "costs": [

@@ -125,6 +125,16 @@
    "context": {
     "pair": "USD per AUD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 6,
+   "quote": "meson Tailings Storage Facility Two cells with water recycled back to process Upstream raises with downstream buttressing with mine waste rock Village and Airstrip 400-person operations village and airstrip located at site Water 7GLpa.",
+   "context": {
+    "evidence": "remote WA: village, airstrip, own power supply"
+   }
   }
  ],
  "costs": [

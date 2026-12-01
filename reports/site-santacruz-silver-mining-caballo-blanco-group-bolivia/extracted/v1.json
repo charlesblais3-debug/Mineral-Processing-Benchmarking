@@ -85,6 +85,42 @@
    "context": {
     "evidence": "operating mines and plant"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 58,
+   "unit": "%",
+   "page": 247,
+   "quote": "Ag: 58%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 39,
+   "unit": "%",
+   "page": 247,
+   "quote": "Zn: 39%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 3,
+   "unit": "%",
+   "page": 247,
+   "quote": "Pb: 3%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

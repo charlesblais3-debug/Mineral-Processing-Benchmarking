@@ -44,6 +44,16 @@
    "context": {
     "note": "Esuajah South underground evaluation price"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 44,
+   "quote": "The Property lies along the sealed highway from Ghana’s second largest city Kumasi",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

@@ -111,6 +111,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 62,
+   "quote": "ATIONS | NI 43-101 TECHNICAL REPORT PAGE 5-1 5 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE AND PHYSIOGRAPHY 5.1 Accessibility Porco Mine is located in Bolivia, Potosi Department, Antonio Quijarro province, 50 km southwest of Potosí City.",
+   "context": {
+    "evidence": "operating Porco mine"
+   }
   }
  ],
  "costs": [

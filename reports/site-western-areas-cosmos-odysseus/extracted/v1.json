@@ -119,6 +119,16 @@
    "context": {
     "pair": "USD per AUD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 15,
+   "quote": "Infrastructure As Cosmos was previously a fully operational site, existing assets include site buildings and offices, a 520 room en‐suite village, airstrip, roads, powerlines, communications and water supply infrastructure.",
+   "context": {
+    "evidence": "Restart of former operating site"
+   }
   }
  ],
  "costs": [

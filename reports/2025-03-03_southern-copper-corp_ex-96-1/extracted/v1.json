@@ -109,6 +109,34 @@
    "context": {
     "evidence": "Operating mine"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 92.6,
+   "unit": "%",
+   "page": 229,
+   "quote": "Cu payable value $M 43,750.4",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "share computed from LOM payable metal value: Cu 43,750.4, Mo 3,483.5 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Mo",
+   "value": 7.4,
+   "unit": "%",
+   "page": 229,
+   "quote": "Mo payable value $M 3,483.5",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "share computed from LOM payable metal value: Cu 43,750.4, Mo 3,483.5 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": [

@@ -191,6 +191,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 292,
+   "quote": "Page 27-2  Investigation of all inputs for power, level of refinement for PFS, and PFS level of engineering for power plant supply and installation, with study on LNG supply, storage, transportation and powerplant (design / supply / installation costs), with supplier proposals;  Concentrate shipping and handling, with study and site visits for rail handling facilities, port handling facili",
+   "context": {
+    "evidence": "own LNG power plant, forest service road access"
+   }
   }
  ],
  "costs": [

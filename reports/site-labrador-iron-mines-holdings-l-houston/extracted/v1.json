@@ -100,6 +100,16 @@
    "context": {
     "note": "after-tax payback"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 20,
+   "quote": "there is no existing infrastructure at the Houston Project site.",
+   "context": {
+    "evidence": "No existing infrastructure; new haul road and rail siding, no external road"
+   }
   }
  ],
  "costs": [

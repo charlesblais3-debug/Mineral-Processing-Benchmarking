@@ -118,6 +118,16 @@
    "context": {
     "basis": "CuEq"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 34,
+   "quote": "Corridor haul and service road to the Tails Storage Facility;  Main Access road;  Construction of the Morris Creek diversion and dam;  Construction the Run of Mine (ROM) ore storage Pad;  Preparation of the Waste-rock dump areas;  Construction of the Water Storage Facility (WSF);  Construction",
+   "context": {
+    "evidence": "Existing Rocklands operation under construction restart"
+   }
   }
  ],
  "costs": [

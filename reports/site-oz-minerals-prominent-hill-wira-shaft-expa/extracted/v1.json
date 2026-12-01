@@ -42,6 +42,16 @@
    "context": {
     "scenario": "PHOX 2021"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 27,
+   "quote": "A recently completed new transmission line will enable supply of the required electricity via the South Australian electricity grid for the proposed Prominent Hill Expansion.",
+   "context": {
+    "evidence": "Expansion of operating mine"
+   }
   }
  ],
  "costs": [

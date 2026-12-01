@@ -152,6 +152,16 @@
     "derived_note": "share of total gross revenue 17,069 US$M (Cu 11,235, Au 171, magnetite concentrate 5,664)"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 90,
+   "quote": "Access to the planned mine and plant site areas is via the paved Route 5 North (Pan-American Highway) and a network of generally well-maintained gravel roads.",
+   "context": {
+    "evidence": "New port, desalination and external infrastructure US$434M"
+   }
   }
  ],
  "costs": [

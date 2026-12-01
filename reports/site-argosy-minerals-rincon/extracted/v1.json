@@ -56,6 +56,16 @@
    "unit": "years",
    "quote": "the base case of 10,000 tonnes per annum with a 16.5-year mine life",
    "page": 3
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 20,
+   "quote": "It is serviced by all-seasons roads, electrical power, a natural gas pipeline terminus, and road and railway access to the Chilean port facilities of Antofagasta.",
+   "context": {
+    "evidence": "All-season roads, power, gas and rail nearby"
+   }
   }
  ],
  "costs": [

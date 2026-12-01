@@ -137,6 +137,16 @@
    "context": {
     "pair": "USD per CAD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 39,
+   "quote": "Electricity will be provided from the planned approximately 25 km, single-circuit, wooden-pole 230 kV transmission line that would be constructed from Hydro One’s Porcupine Substation located near Timmins.",
+   "context": {
+    "evidence": "25 km 230 kV line from Hydro One; forestry road access"
+   }
   }
  ],
  "costs": [

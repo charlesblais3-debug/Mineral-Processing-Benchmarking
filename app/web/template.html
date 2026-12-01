@@ -8,7 +8,7 @@
 :root {
   --bg: #eef2f3; --surface: #ffffff; --sunk: #e3e9eb; --ink: #15212a; --muted: #5a6872; --line: #d3dce0;
   --accent: #1d5fa6; --accent-ink: #ffffff; --accent-soft: #dbe7f5;
-  --au: #a87a12; --cu: #b0532a; --ni: #2f8461; --fe: #4a6a8f; --ag: #7a5fae; --zn: #b0457a; --li: #2a8f9c; --pgm: #8a7d5a; --ok: #2f8461; --warn: #a4660e;
+  --au: #a87a12; --cu: #b0532a; --ni: #2f8461; --fe: #4a6a8f; --ag: #7a5fae; --zn: #b0457a; --li: #2a8f9c; --pgm: #8a7d5a; --s-remote: #c0462a; --s-connected: #2f6db5; --s-brownfield: #6c8a2e; --ok: #2f8461; --warn: #a4660e;
   --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
   --font-body: "IBM Plex Sans", "Segoe UI", Roboto, Arial, sans-serif;
   --font-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
@@ -17,11 +17,11 @@
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --bg: #0e1518; --surface: #152026; --sunk: #1b2a31; --ink: #e4ecef; --muted: #93a4ad; --line: #283840;
   --accent: #74a9ec; --accent-ink: #0e1518; --accent-soft: #1f3348;
-  --au: #dcb04a; --cu: #e5875c; --ni: #67c497; --fe: #92afd3; --ag: #b9a2e6; --zn: #e98ab6; --li: #6cc9d4; --pgm: #c9bc93; --ok: #67c497; --warn: #e2a64b; color-scheme: dark } }
+  --au: #dcb04a; --cu: #e5875c; --ni: #67c497; --fe: #92afd3; --ag: #b9a2e6; --zn: #e98ab6; --li: #6cc9d4; --pgm: #c9bc93; --s-remote: #ee8266; --s-connected: #7fb0ee; --s-brownfield: #a9c86a; --ok: #67c497; --warn: #e2a64b; color-scheme: dark } }
 :root[data-theme="dark"] {
   --bg: #0e1518; --surface: #152026; --sunk: #1b2a31; --ink: #e4ecef; --muted: #93a4ad; --line: #283840;
   --accent: #74a9ec; --accent-ink: #0e1518; --accent-soft: #1f3348;
-  --au: #dcb04a; --cu: #e5875c; --ni: #67c497; --fe: #92afd3; --ag: #b9a2e6; --zn: #e98ab6; --li: #6cc9d4; --pgm: #c9bc93; --ok: #67c497; --warn: #e2a64b; color-scheme: dark }
+  --au: #dcb04a; --cu: #e5875c; --ni: #67c497; --fe: #92afd3; --ag: #b9a2e6; --zn: #e98ab6; --li: #6cc9d4; --pgm: #c9bc93; --s-remote: #ee8266; --s-connected: #7fb0ee; --s-brownfield: #a9c86a; --ok: #67c497; --warn: #e2a64b; color-scheme: dark }
 
 * { box-sizing: border-box }
 [hidden] { display: none !important }
@@ -177,6 +177,7 @@ footer.foot { font-size: 12px; color: var(--muted); padding-block: 8px 24px }
         <div class="toggles">
           <label><input type="checkbox" id="opt-log" checked> Log scale</label>
           <label><input type="checkbox" id="opt-fit" checked> Fitted curve</label>
+          <label>Colour <select class="sel" id="opt-color"><option value="com">Metal</option><option value="site">Site setting</option></select></label>
         </div>
       </div>
       <div class="fit" id="fitline" style="padding: 2px 6px 0"></div>
@@ -191,6 +192,7 @@ footer.foot { font-size: 12px; color: var(--muted); padding-block: 8px 24px }
       <div class="chart-head">
         <h2 id="map-title">Project locations</h2>
         <div class="tools">
+          <select class="sel" id="map-color" aria-label="Colour markers by"><option value="com">Colour: metal</option><option value="site">Colour: site setting</option></select>
           <button class="tool" id="map-box" aria-pressed="false" title="Drag a rectangle on the map to pick projects">Select area</button>
           <button class="tool" id="map-clear">Clear selection</button>
           <button class="tool primary" id="map-use">Use in charts</button>
@@ -242,8 +244,12 @@ const famLabel = k => L.families[k] || k;
 const SITE_LABEL = { greenfield_remote: "Remote greenfield", greenfield_connected: "Connected greenfield", brownfield: "Brownfield" };
 const COMS = [["Au", "Gold"], ["Cu", "Copper"], ["Ni", "Nickel"], ["Fe", "Iron ore"], ["Ag", "Silver"], ["Zn", "Zinc/lead"], ["Li", "Lithium"], ["PGM", "PGM"]]
   .filter(([k]) => P.some(p => p.commodity === k));
-const comColors = () => Object.fromEntries(COMS.map(([k]) => [k, css("--" + k.toLowerCase())]));
-const comLegend = () => COMS.map(([k, n]) => `<span><i class="${k}"></i>${n}</span>`).join("");
+// colour groups for chart and map points: by metal, or by site setting
+const GROUPS = () => state.color === "site"
+  ? [...Object.entries(SITE_LABEL), ["none", "Not tagged"]].map(([k, n]) => ({ k, n, col: css(k === "none" ? "--muted" : "--s-" + k.split("_").pop()),
+      test: p => (p.site_setting?.value || "none") === k }))
+  : COMS.map(([k, n]) => ({ k, n, col: css("--" + k.toLowerCase()), test: p => p.commodity === k }));
+const groupLegend = gs => gs.map(g => `<span><i style="background:${g.col}"></i>${g.n}</span>`).join("");
 
 function fmt(v, d) {
   if (v == null || isNaN(v)) return "–";
@@ -261,7 +267,7 @@ const PRESETS = [
   { id: "procopex", title: `Process OPEX per tonne vs throughput`, x: "tpd", y: "process_opex", ylab: `Process OPEX (US$/t milled, ${Y})`, fit: true },
   { id: "bwi", title: `Bond ball mill work index vs throughput`, x: "tpd", y: "bwi", ylab: "Bond ball mill work index (kWh/t)", fit: false },
 ];
-const state = { com: "", bp: "", cop: true, site: "", stage: "", fam: "", cont: "", ctry: "", sel: [], preset: "capex", log: true, fit: true, sort: "name", dir: 1 };
+const state = { com: "", bp: "", cop: true, site: "", stage: "", fam: "", cont: "", ctry: "", sel: [], preset: "capex", log: true, fit: true, color: "com", sort: "name", dir: 1 };
 try { const s = JSON.parse(localStorage.getItem("mpb-state") || "{}"); Object.assign(state, s); } catch (e) {}
 const save = () => { try { localStorage.setItem("mpb-state", JSON.stringify(state)); } catch (e) {} };
 
@@ -372,12 +378,12 @@ function renderChart(rows) {
   const pts = pool.map(p => [p.metrics[pr.x].value, p.metrics[pr.y].value, p]);
   const fit = pr.fit && state.fit ? powerFit(pts) : null;
   const ink = css("--ink"), muted = css("--muted"), line = css("--line");
-  const colors = comColors();
-  const series = COMS.map(([c]) => c).map(c => ({
-    name: c, type: "scatter", symbolSize: 13,
-    data: pts.filter(p => p[2].commodity === c).map(p => ({ value: [p[0], p[1]], name: p[2].name, id: p[2].id,
-      itemStyle: OPERATING(p[2]) ? { color: "transparent", borderColor: colors[c], borderWidth: 2.5 } : { color: colors[c] } })),
-    itemStyle: { color: colors[c] }, emphasis: { scale: 1.4 },
+  const groups = GROUPS();
+  const series = groups.map(g => ({
+    name: g.k, type: "scatter", symbolSize: 13,
+    data: pts.filter(p => g.test(p[2])).map(p => ({ value: [p[0], p[1]], name: p[2].name, id: p[2].id,
+      itemStyle: OPERATING(p[2]) ? { color: "transparent", borderColor: g.col, borderWidth: 2.5 } : { color: g.col } })),
+    itemStyle: { color: g.col }, emphasis: { scale: 1.4 },
     label: { show: true, formatter: d => d.name, position: "right", color: muted, fontSize: 11, fontFamily: "IBM Plex Sans" },
     labelLayout: { hideOverlap: true },
   }));
@@ -406,7 +412,7 @@ function renderChart(rows) {
   $("#fitline").innerHTML = fit
     ? `Fit: <b>y = ${fmt(10 ** fit.a, 3)} · x<sup>${fmt(fit.b, 2)}</sup></b> · R² <b>${fmt(fit.r2, 2)}</b> · n = <b>${fit.n}</b> · dashed lines ±1 standard error of prediction`
     : pr.fit && state.fit ? `Not enough projects for a fit (${pts.length} with data; need 3).` : `${pts.length} projects with data.`;
-  const parts = [comLegend(),
+  const parts = [groupLegend(groups.filter(g => pts.some(p => g.test(p[2])))),
     `<span><i style="background:var(--muted)"></i>Study</span><span><i class="hollow"></i>Operating</span>`];
   if (hidden) parts.push(`<span>${hidden} operating mine${hidden > 1 ? "s" : ""} hidden: they report sustaining capital, not initial CAPEX</span>`);
   const viaYield = pool.filter(p => p.metrics[pr.y]?.parts?.some(q => q.yield)).length;
@@ -422,6 +428,7 @@ const COLS = [
   { k: "name", t: "Project", v: p => p.name, f: p => `<b>${esc(p.name)}</b>` },
   { k: "commodity", t: "Metal", v: p => p.commodity, f: p => `<span class="pill"><span class="dot ${p.commodity}"></span>${p.commodity}${p.by_products.length ? "<span class='muted'>·" + p.by_products.join(" ") + "</span>" : ""}</span>` },
   { k: "stage", t: "Stage", v: STAGE, f: p => `<span class="${OPERATING(p) ? "stage-op" : "stage-st"}">${STAGE(p)}</span>` },
+  { k: "site", t: "Site", v: p => p.site_setting?.value || "", f: p => p.site_setting ? `<span title="${esc(p.site_setting.evidence || "")}">${esc((SITE_LABEL[p.site_setting.value] || "").replace(" greenfield", ""))}</span>` : "–" },
   { k: "fam", t: "Flowsheet", v: p => famLabel(p.families[0] || ""), f: p => esc(p.families.map(famLabel).join(", ") || "–") },
   { k: "tpd", t: "t/d", r: 1, v: p => p.metrics.tpd?.value, f: p => fmt(p.metrics.tpd?.value, 0) },
   { k: "bwi", t: "BWi", r: 1, v: p => p.metrics.bwi?.value, f: p => p.metrics.bwi ? `${fmt(p.metrics.bwi.value, 1)} <span class="muted">${p.metrics.bwi.statistic || ""}</span>` : "–" },
@@ -442,7 +449,7 @@ function renderTable(rows, el = $("#ptable")) {
 function renderExplore() {
   renderFilters(); renderPresets();
   $("#presets").title = state.sel.length ? "Charts use the projects selected on the map" : "";
-  $("#opt-log").checked = state.log; $("#opt-fit").checked = state.fit;
+  $("#opt-log").checked = state.log; $("#opt-fit").checked = state.fit; $("#opt-color").value = state.color || "com";
   const rows = filtered();
   renderChart(rows); renderTable(rows);
 }
@@ -463,16 +470,16 @@ function renderMap(refit) {
   const base = filteredBase(), sel = new Set(state.sel);
   const shown = base.filter(p => mapPoint(p));
   const ink = css("--ink"), muted = css("--muted"), line = css("--line"), land = css("--sunk"), surf = css("--surface");
-  const colors = comColors();
+  const groups = GROUPS(); $("#map-color").value = state.color || "com";
   const approx = p => p.location.method === "region" || p.location.method === "country";
   const k = Math.max(.5, Math.min(1, map.getWidth() / 1100));       // smaller markers on narrow screens
-  const series = COMS.map(([c]) => c).map(c => ({
-    name: c, type: "scatter", coordinateSystem: "geo", geoIndex: 0,
+  const series = groups.map(g => ({
+    name: g.k, type: "scatter", coordinateSystem: "geo", geoIndex: 0,
     symbolSize: d => k * (d[2] ? Math.max(7, Math.min(20, 3.2 * Math.log10(d[2]))) : 8),
-    data: shown.filter(p => p.commodity === c).map(p => ({
+    data: shown.filter(g.test).map(p => ({
       value: [...mapPoint(p), p.metrics.tpd?.value || 0], name: p.name, id: p.id,
-      itemStyle: approx(p) ? { color: "transparent", borderColor: colors[c], borderWidth: 2, opacity: sel.size && !sel.has(p.id) ? .3 : 1 }
-                           : { color: colors[c], borderColor: surf, borderWidth: 1, opacity: sel.size && !sel.has(p.id) ? .3 : 1 } })),
+      itemStyle: approx(p) ? { color: "transparent", borderColor: g.col, borderWidth: 2, opacity: sel.size && !sel.has(p.id) ? .3 : 1 }
+                           : { color: g.col, borderColor: surf, borderWidth: 1, opacity: sel.size && !sel.has(p.id) ? .3 : 1 } })),
     emphasis: { scale: 1.5 }, z: 3,
   }));
   // fit the view to the filtered projects when the region filters change
@@ -511,7 +518,7 @@ function renderMap(refit) {
   $("#map-hint").textContent = state.sel.length
     ? `${state.sel.length} selected. Charts and tables in Explore use only these projects until you clear the selection.`
     : `Scroll or pinch to zoom, drag to pan. Use "Select area" and drag a box to pick projects for the charts.`;
-  $("#map-legend").innerHTML = `${comLegend()}
+  $("#map-legend").innerHTML = `${groupLegend(groups.filter(g => shown.some(g.test)))}
     <span><i style="background:var(--muted)"></i>Location stated in report (${nStated})</span><span><i class="hollow"></i>Approximate: region centre (${shown.length - nStated})</span>
     <span>Marker size: throughput</span>${noLoc ? `<span>${noLoc} without a location</span>` : ""}`;
   $("#map-use").disabled = !state.sel.length;
@@ -713,11 +720,13 @@ function init() {
   });
   $("#map-box").onclick = () => setBoxMode($("#map-box").getAttribute("aria-pressed") !== "true");
   $("#map-clear").onclick = () => { state.sel = []; save(); renderMap(); };
+  $("#map-color").onchange = e => { state.color = e.target.value; save(); renderMap(); };
   $("#map-use").onclick = () => { location.hash = "explore"; };
   window.addEventListener("resize", () => { chart.resize(); map.resize(); });
   window.rerender = refit => { const v = window.lastView || "explore"; if (v === "map") renderMap(refit); else renderExplore(); };
   $("#opt-log").onchange = e => { state.log = e.target.checked; save(); renderExplore(); };
   $("#opt-fit").onchange = e => { state.fit = e.target.checked; save(); renderExplore(); };
+  $("#opt-color").onchange = e => { state.color = e.target.value; save(); renderExplore(); };
   $("#est-form").addEventListener("input", renderEstimate);
   $("#est-form").addEventListener("submit", e => e.preventDefault());
   $("#sheet-bg").onclick = () => $("#close-sheet")?.click();

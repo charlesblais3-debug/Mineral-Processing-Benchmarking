@@ -149,6 +149,62 @@
    "context": {
     "evidence": "existing power line and paved road access"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 43.0,
+   "unit": "%",
+   "page": 342,
+   "quote": "Au koz 487.6",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production x base-case price: Au 487.6 koz Moz x US$/oz x 1800; Ag 4,800.9 koz Moz x US$/oz x 23.3; Cu 59.1 Mlb x US$/lb x 3.9; Zn 658.0 Mlb x US$/lb x 1.25"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 5.5,
+   "unit": "%",
+   "page": 342,
+   "quote": "Ag koz 4,800.9",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production x base-case price: Au 487.6 koz Moz x US$/oz x 1800; Ag 4,800.9 koz Moz x US$/oz x 23.3; Cu 59.1 Mlb x US$/lb x 3.9; Zn 658.0 Mlb x US$/lb x 1.25"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 11.3,
+   "unit": "%",
+   "page": 342,
+   "quote": "Cu Mlb 59.1",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production x base-case price: Au 487.6 koz Moz x US$/oz x 1800; Ag 4,800.9 koz Moz x US$/oz x 23.3; Cu 59.1 Mlb x US$/lb x 3.9; Zn 658.0 Mlb x US$/lb x 1.25"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 40.3,
+   "unit": "%",
+   "page": 342,
+   "quote": "Zn Mlb 658.0",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production x base-case price: Au 487.6 koz Moz x US$/oz x 1800; Ag 4,800.9 koz Moz x US$/oz x 23.3; Cu 59.1 Mlb x US$/lb x 3.9; Zn 658.0 Mlb x US$/lb x 1.25"
+   },
+   "derived": true
   }
  ],
  "costs": [

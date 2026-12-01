@@ -153,6 +153,16 @@
    "context": {
     "basis": "AgEq"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 65,
+   "quote": "There are various power lines in the area.",
+   "context": {
+    "evidence": "power line 3 km away, roads"
+   }
   }
  ],
  "costs": [

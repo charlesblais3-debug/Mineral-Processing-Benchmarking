@@ -110,6 +110,16 @@
    "context": {
     "pair": "USD per AUD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 8,
+   "quote": "OTHER INTRASTRUCTURE AND LOGISTICS Power for the site will be generated from an onsite 16 megawatt diesel-fired power station provided by a specialist power generation contractor.",
+   "context": {
+    "evidence": "own diesel power station, 38 km new road, village"
+   }
   }
  ],
  "costs": [

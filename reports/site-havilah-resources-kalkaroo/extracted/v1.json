@@ -135,6 +135,44 @@
     "basis": "C1 per lb Cu payable, gold expressed as copper equivalent"
    },
    "review_note": "Report states costs are per lb of copper-equivalent metal sold (gold converted to Cu at the stated prices)."
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 34,
+   "quote": "• Power will be gained from a grid connection to Broken Hill.",
+   "context": {
+    "evidence": "Grid line from Broken Hill, 50 km road train to rail"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 69.0,
+   "unit": "%",
+   "page": 10,
+   "quote": "Copper Recovered K t 392",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "computed from stated LOM payable production x base-case price: Cu 392 kt recovered (=864.2 Mlb) Mlb x US$/lb x 2.89; Au 935 koz recovered Moz x US$/oz x 1200"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 31.0,
+   "unit": "%",
+   "page": 10,
+   "quote": "Gold Recovered K Oz 935",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "computed from stated LOM payable production x base-case price: Cu 392 kt recovered (=864.2 Mlb) Mlb x US$/lb x 2.89; Au 935 koz recovered Moz x US$/oz x 1200"
+   },
+   "derived": true
   }
  ],
  "costs": [

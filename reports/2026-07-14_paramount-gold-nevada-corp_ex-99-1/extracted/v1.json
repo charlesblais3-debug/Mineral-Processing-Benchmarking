@@ -169,6 +169,16 @@
     "derived_note": "share computed from LOM revenue by metal: Au 1,387.6, Ag 22.9 US$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 59,
+   "quote": "on-site travel is generally possible year-round",
+   "context": {
+    "evidence": "county road access, 25 mile powerline"
+   }
   }
  ],
  "costs": [

@@ -108,6 +108,16 @@
     "basis": "per dry tonne concentrate"
    },
    "currency": "AUD"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 11,
+   "quote": "mbah, approximately 90km south of the Project site. Transgrid 220kV transmission line is approximately 35km east of the Project site. There will be a new rail spur line of approximately 43km long, connecting the Project to the existing Australian Rail Track Corporation (ARTC) network at Cockburn and rail to Port Adelaide for export. Location of the Project site and the infrastructure can be referred to in Figu",
+   "context": {
+    "evidence": "43 km rail spur, 35 km power line, 90 km borefield"
+   }
   }
  ],
  "costs": [

@@ -69,6 +69,16 @@
    "context": {
     "pair": "USD/AUD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 19,
+   "quote": "0 Registered Office: 34a Alexander Street, Burnie, Tasmania 7320 ASX RELEASE Processing The ore from underground will be processed through the existing plant at Savage River.",
+   "context": {
+    "evidence": "ore to existing Savage River plant"
+   }
   }
  ],
  "costs": [

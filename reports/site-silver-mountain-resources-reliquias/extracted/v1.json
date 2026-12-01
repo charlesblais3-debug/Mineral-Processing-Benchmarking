@@ -240,6 +240,16 @@
     "derived_note": "share computed from LOM revenue by metal: Ag 183.88, Au 29.56, Zn 111.06, Pb 66.28, Cu 22.39 US$MM"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 23,
+   "quote": "There is a good existing road network from the Project to the Peruvian coast.",
+   "context": {
+    "evidence": "Existing Reliquias mine and plant; road to coast"
+   }
   }
  ],
  "costs": [

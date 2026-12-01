@@ -85,6 +85,16 @@
    "quote": "unit cash costs and AISC of US$591/oz and US$793/oz",
    "page": 386,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 43,
+   "quote": "The project site is accessible via paved road from Abidjan, passing through the capital Yamoussoukro to Daloa and Duekoué.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

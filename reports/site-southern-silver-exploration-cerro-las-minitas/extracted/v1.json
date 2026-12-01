@@ -304,6 +304,16 @@
     "derived_note": "share computed from LOM revenue by metal: Ag 1,930, Au 87, Cu 333, Pb 570, Zn 1,549 $mm"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 59,
+   "quote": "eliminary Economic Assessment June 04, 2024 5 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE AND PHYSIOGRAPHY 5.1 Accessibility The Cerro Las Minitas property is located in the Minitas mining district, approximately 6 km northwest of the town of Guadalupe Victoria, Durango and 70 km northeast of the City of Durango, the capital of the state of Durango.",
+   "context": {
+    "evidence": "mining district, existing roads, offsite only US$16M"
+   }
   }
  ],
  "costs": [

@@ -91,6 +91,16 @@
    "quote": "LoM AISC of USD 871/oz",
    "page": 116,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 46,
+   "quote": "0 11/30/2022 Page | 1-46 1.4.7 Project/Mine Enabling Infrastructure and Services The project, being along the A3 infrastructure corridor between the Port of Abidjan and Burkina Faso, has excellent enabling infrastructure in close proximity to PE 58, as described more fully herein. Port The Lafigue Project/mine will be serviced by the Autonomous Port of Abidjan (APA).",
+   "context": {
+    "evidence": "on A3 corridor between Abidjan and Bouake"
+   }
   }
  ],
  "costs": [

@@ -171,6 +171,16 @@
    "quote": "After-tax IRR 48.3% 31.9% 45.6%",
    "page": 26,
    "review_note": "Ni Concentrate Scenario"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 63,
+   "quote": "The Tamarack North Project is easily accessible from Tamarack by paved road, with the current known mineralization located approximately 500 m laterally from a paved all-weather road.",
+   "context": {
+    "evidence": "Paved all-weather road 500 m away"
+   }
   }
  ],
  "costs": [

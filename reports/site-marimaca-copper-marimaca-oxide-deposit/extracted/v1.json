@@ -121,6 +121,16 @@
    "quote": "All-in Sustaining Cost (AISC)** US$/lb Cu $2.29",
    "page": 55,
    "metal": "Cu"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 74,
+   "quote": "easibility Study August 25, 2025 5 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE AND PHYSIOGRAPHY 5.1 Accessibility The project is connected to the well-maintained Chilean public road system (Figure 5-1) and is easily accessed from Mejillones (25 km west) and Antofagasta (45 km south) through paved highway Route 1.",
+   "context": {
+    "evidence": "public road, US$10M power supply"
+   }
   }
  ],
  "costs": [

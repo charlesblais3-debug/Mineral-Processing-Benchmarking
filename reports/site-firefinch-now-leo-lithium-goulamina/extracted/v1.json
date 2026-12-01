@@ -164,6 +164,16 @@
    "context": {
     "basis": "per tonne spodumene concentrate"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 10,
+   "quote": "Power The original DFS envisaged that power would be supplied from a 15 megawatts on-site power station fuelled by diesel or LNG.",
+   "context": {
+    "evidence": "on-site diesel/LNG power station, Mali"
+   }
   }
  ],
  "costs": [

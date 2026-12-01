@@ -158,6 +158,16 @@
    "unit": "years",
    "quote": "Payback Period1 Years 3.6 4.0",
    "page": 34
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 55,
+   "quote": "The Project is located in northwestern Ontario where infrastructure is limited except for a winter road.",
+   "context": {
+    "evidence": "Winter road only access"
+   }
   }
  ],
  "costs": [
