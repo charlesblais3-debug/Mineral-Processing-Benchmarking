@@ -55,6 +55,7 @@ parameters:
 
   # ---------- Economics (context for costs) ----------
   metal_price:         { group: economics, label: Base case metal price, unit: native_price, per_metal: true, module: economics, v1: true }
+  revenue_share_pct:   { group: economics, label: Share of LOM revenue / NSR, unit: "%", range: [0, 100], per_metal: true, module: economics, v1: true, context: [basis] }
   npv_after_tax:       { group: economics, label: After-tax NPV, unit: MUSD, module: economics, v1: true, context: [discount_rate_pct] }
   irr_after_tax:       { group: economics, label: After-tax IRR, unit: "%", range: [-50, 300], module: economics, v1: true }
   payback_years:       { group: economics, label: Payback period, unit: years, range: [0, 40], module: economics, v1: true }

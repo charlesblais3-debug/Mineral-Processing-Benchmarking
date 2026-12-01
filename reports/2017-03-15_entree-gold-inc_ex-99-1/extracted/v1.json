@@ -137,6 +137,54 @@
    "context": {
     "basis": "LOM, pre-tax, with by-product credits"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 92.6,
+   "unit": "%",
+   "page": 319,
+   "quote": "copper as the dominant value from the Project at $14.2 billion or 92.6% of the total revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 3.3,
+   "unit": "%",
+   "page": 319,
+   "quote": "gold at $509 million for 3.3% of the revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Mo",
+   "value": 3.0,
+   "unit": "%",
+   "page": 319,
+   "quote": "molybdenum at $453 million for 3.0% of the revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 1.1,
+   "unit": "%",
+   "page": 319,
+   "quote": "silver at $168 million (1.1%)",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

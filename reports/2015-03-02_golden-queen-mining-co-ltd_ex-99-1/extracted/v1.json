@@ -79,6 +79,30 @@
    "page": 266,
    "metal": "Au",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 88,
+   "unit": "%",
+   "page": 266,
+   "quote": "gold and silver to gross revenues is 88%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 12,
+   "unit": "%",
+   "page": 266,
+   "quote": "and 12% respectively",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

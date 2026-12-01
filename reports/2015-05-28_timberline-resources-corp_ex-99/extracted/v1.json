@@ -132,6 +132,30 @@
    "page": 29,
    "metal": "Au",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 85,
+   "unit": "%",
+   "page": 284,
+   "quote": "85% of the gross revenue is derived from the gold production",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 15,
+   "unit": "%",
+   "page": 284,
+   "quote": "the remaining 15% is derived from the silver production",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [
