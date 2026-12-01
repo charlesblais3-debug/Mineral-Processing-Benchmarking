@@ -79,7 +79,7 @@ families:
     label: CIL/CIP
     rule: { any: [cil, cip] }
   - key: leach_ccd
-    label: Leach + CCD / Merrill-Crowe
+    label: Tank leach (CCD / Merrill-Crowe / acid leach)
     rule: { any: [tank_leach, merrill_crowe], none: [cil, cip, pox, albion, biox] }
   - key: heap_leach
     label: Heap leach
