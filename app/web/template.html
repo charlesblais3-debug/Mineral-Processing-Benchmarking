@@ -261,7 +261,7 @@ const PRESETS = [
   { id: "procopex", title: `Process OPEX per tonne vs throughput`, x: "tpd", y: "process_opex", ylab: `Process OPEX (US$/t milled, ${Y})`, fit: true },
   { id: "bwi", title: `Bond ball mill work index vs throughput`, x: "tpd", y: "bwi", ylab: "Bond ball mill work index (kWh/t)", fit: false },
 ];
-const state = { com: "", bp: "", cop: true, stage: "", fam: "", cont: "", ctry: "", sel: [], preset: "capex", log: true, fit: true, sort: "name", dir: 1 };
+const state = { com: "", bp: "", cop: true, site: "", stage: "", fam: "", cont: "", ctry: "", sel: [], preset: "capex", log: true, fit: true, sort: "name", dir: 1 };
 try { const s = JSON.parse(localStorage.getItem("mpb-state") || "{}"); Object.assign(state, s); } catch (e) {}
 const save = () => { try { localStorage.setItem("mpb-state", JSON.stringify(state)); } catch (e) {} };
 
@@ -272,7 +272,8 @@ function filteredBase() {
     && (!state.fam || p.families.includes(state.fam))
     && (!state.cont || p.continent === state.cont)
     && (!state.ctry || p.country_std === state.ctry)
-    && (!state.bp || (state.cop ? coOf(p).has(state.bp) : bpOf(p).has(state.bp))));
+    && (!state.bp || (state.cop ? coOf(p).has(state.bp) : bpOf(p).has(state.bp)))
+    && (!state.site || (p.site_setting && p.site_setting.value === state.site)));
 }
 function filtered() {
   const rows = filteredBase();
@@ -337,6 +338,7 @@ function renderFilters() {
       <label class="muted" style="font-size:12px; margin-left:6px" title="Co-product: at least 10 % of LOM revenue (molybdenum 5 %), from the report's revenue split or an estimate from grade x recovery x price. Unchecked: every payable metal the report lists."><input type="checkbox" id="f-cop" ${state.cop ? "checked" : ""}> Co-products only</label>
       ${state.cop ? `<span class="muted" style="font-size:12px">${P.filter(p => p.commodity === state.com && p.by_products.length && !p.shares).length} without a revenue split</span>` : ""}</div>` : ""}
     <div class="group"><span class="lab">Stage</span>${chip("stage", "", "All")}${chip("stage", "st", "Studies")}${chip("stage", "op", "Operating")}</div>
+    ${P.some(p => p.site_setting) ? `<div class="group"><span class="lab" title="Remote greenfield: new site building its own access, power or port. Connected: road and grid nearby. Brownfield: expansion, restart, operating mine or ore to an existing plant.">Site</span>${chip("site", "", "All")}${Object.entries(SITE_LABEL).map(([k, n]) => chip("site", k, `${n} <span class="muted">${P.filter(p => p.site_setting && p.site_setting.value === k).length}</span>`)).join("")}</div>` : ""}
     <div class="group"><span class="lab">Flowsheet</span><select class="sel" id="f-fam" aria-label="Flowsheet"><option value="">All flowsheets</option>${fams.map(f => `<option value="${f}" ${state.fam === f ? "selected" : ""}>${esc(famLabel(f))}</option>`).join("")}</select></div>
     <div class="group"><span class="lab">Region</span>
       <select class="sel" id="f-cont" aria-label="Continent"><option value="">All continents</option>${conts.map(c => `<option ${state.cont === c ? "selected" : ""}>${esc(c)}</option>`).join("")}</select>
