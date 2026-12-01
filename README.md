@@ -81,3 +81,9 @@ This rebuilds `app/web/dist/index.html` from the database. Open that file in any
   The "Iron ore: OPEX per tonne product" chart sums the same site lines as Site OPEX (mining, processing, G&A,
   tailings/water; rail, port, shipping and royalties excluded). Where a report states a mass yield, those lines are
   also converted to per tonne milled (US$/t product × yield) so iron ore appears on the shared Site OPEX chart.
+
+- **By-products.** Each project has one primary commodity (largest revenue share as stated, or the report's
+  metal-equivalent basis) and a list of by-product metals from the report. Selecting a commodity shows a
+  "By-product" filter listing only the by-products that occur for it (at least 3 projects), e.g. Copper:
+  Gold, Silver, Molybdenum, Zinc. Picking one narrows charts, map and table to that combination (Cu-Mo, Cu-Au).
+  The list is the report's payable metals, so it does not distinguish a major co-product from a minor credit.

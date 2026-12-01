@@ -262,7 +262,7 @@ const PRESETS = [
   { id: "procopex", title: `Process OPEX per tonne vs throughput`, x: "tpd", y: "process_opex", ylab: `Process OPEX (US$/t milled, ${Y})`, fit: true },
   { id: "bwi", title: `Bond ball mill work index vs throughput`, x: "tpd", y: "bwi", ylab: "Bond ball mill work index (kWh/t)", fit: false },
 ];
-const state = { com: "", stage: "", fam: "", cont: "", ctry: "", sel: [], preset: "capex", log: true, fit: true, sort: "name", dir: 1 };
+const state = { com: "", bp: "", stage: "", fam: "", cont: "", ctry: "", sel: [], preset: "capex", log: true, fit: true, sort: "name", dir: 1 };
 try { const s = JSON.parse(localStorage.getItem("mpb-state") || "{}"); Object.assign(state, s); } catch (e) {}
 const save = () => { try { localStorage.setItem("mpb-state", JSON.stringify(state)); } catch (e) {} };
 
@@ -272,7 +272,8 @@ function filteredBase() {
     && (!state.stage || (state.stage === "op" ? OPERATING(p) : !OPERATING(p)))
     && (!state.fam || p.families.includes(state.fam))
     && (!state.cont || p.continent === state.cont)
-    && (!state.ctry || p.country_std === state.ctry));
+    && (!state.ctry || p.country_std === state.ctry)
+    && (!state.bp || bpOf(p).has(state.bp)));
 }
 function filtered() {
   const rows = filteredBase();
@@ -304,6 +305,20 @@ function powerFit(pts) {
   return { a, b, r2, n, se, predict, xmin: 10 ** Math.min(...v.map(p => p[0])), xmax: 10 ** Math.max(...v.map(p => p[0])) };
 }
 
+/* ---------- by-products ---------- */
+// By-product metals as reported (payable metals besides the primary). Pt/Pd/Rh fold into PGM; non-metal
+// products (acid, salts) are ignored. Offered as a filter only for the selected commodity, with counts.
+const BP_NAMES = { Au: "Gold", Ag: "Silver", Cu: "Copper", Mo: "Molybdenum", Zn: "Zinc", Pb: "Lead", Co: "Cobalt", Ni: "Nickel",
+  PGM: "PGM", Fe: "Iron", U: "Uranium", Sb: "Antimony", Ta: "Tantalum", Sn: "Tin", Cr: "Chromium", Sc: "Scandium", Re: "Rhenium", W: "Tungsten", Bi: "Bismuth" };
+const bpOf = p => new Set((p.by_products || []).map(b => ["Pt", "Pd", "Rh", "Ru", "Ir", "Os"].includes(b) ? "PGM" : b)
+  .filter(b => BP_NAMES[b] && b !== p.commodity));
+function bpOptions(com) {
+  if (!com) return [];
+  const n = {};
+  P.filter(p => p.commodity === com).forEach(p => bpOf(p).forEach(b => { n[b] = (n[b] || 0) + 1; }));
+  return Object.entries(n).filter(([, c]) => c >= 3).sort((a, b) => b[1] - a[1]);
+}
+
 /* ---------- filters ---------- */
 function renderFilters() {
   if ($("#e-com").options.length === 1) $("#e-com").insertAdjacentHTML("beforeend", COMS.map(([k, n]) => `<option value="${k}">${n}</option>`).join(""));
@@ -312,9 +327,12 @@ function renderFilters() {
   const counts = {};
   P.filter(p => !state.cont || p.continent === state.cont).forEach(p => { if (p.country_std) counts[p.country_std] = (counts[p.country_std] || 0) + 1; });
   const ctrys = Object.keys(counts).sort((a, b) => (COUNTRY_LABEL[a] || a).localeCompare(COUNTRY_LABEL[b] || b));
+  const bps = bpOptions(state.com);
+  if (state.bp && !bps.some(([k]) => k === state.bp)) state.bp = "";
   const chip = (grp, val, text) => `<button class="chip" data-g="${grp}" data-v="${val}" aria-pressed="${state[grp] === val}">${text}</button>`;
   $("#filters").innerHTML = `
     <div class="group"><span class="lab">Commodity</span>${chip("com", "", "All")}${COMS.map(([k, n]) => chip("com", k, `<span class="dot ${k}"></span> ${n}`)).join("")}</div>
+    ${bps.length ? `<div class="group"><span class="lab">By-product</span>${chip("bp", "", "Any")}${bps.map(([k, c]) => chip("bp", k, `${BP_NAMES[k]} <span class="muted">${c}</span>`)).join("")}</div>` : ""}
     <div class="group"><span class="lab">Stage</span>${chip("stage", "", "All")}${chip("stage", "st", "Studies")}${chip("stage", "op", "Operating")}</div>
     <div class="group"><span class="lab">Flowsheet</span><select class="sel" id="f-fam" aria-label="Flowsheet"><option value="">All flowsheets</option>${fams.map(f => `<option value="${f}" ${state.fam === f ? "selected" : ""}>${esc(famLabel(f))}</option>`).join("")}</select></div>
     <div class="group"><span class="lab">Region</span>
