@@ -1,0 +1,574 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Kansanshi",
+  "title": "Kansanshi Operations, North West Province, Zambia, NI 43-101 Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2023-12-31",
+  "effective_date_quote": "Effective Date: 31st December 2023",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Au"
+  ],
+  "country": "Zambia",
+  "region": "North West Province",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation",
+   "sx_ew"
+  ],
+  "page": 243,
+  "quote": "crushing, milling, flotation, leaching and SX activities for the oxide circuit"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 54.6,
+   "unit": "Mt/a",
+   "quote": "Total plant feed Mt 1,104.8 231.8 272.8 279.7",
+   "page": 36,
+   "statistic": "lom_average",
+   "derived": true,
+   "context": {
+    "phase": "2029-2033 (272.8 Mt over five years)",
+    "derived_note": "272.8 Mt total plant feed for 2029-2033 divided by 5 years; per-circuit capacities 7.3 + 7.8 + 13.5 + 27.5 Mtpa are stated on p28"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.52,
+   "unit": "%",
+   "quote": "%TCu 0.52 0.57 0.59",
+   "page": 36,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.11,
+   "unit": "g/t",
+   "quote": "g/tAu 0.11 0.12 0.11",
+   "page": 36,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 82.8,
+   "unit": "%",
+   "quote": "Overall average % 82.8% 82.0% 83.1%",
+   "page": 36,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 35.1,
+   "unit": "%",
+   "quote": "% 35.1% 33.8% 34.7%",
+   "page": 36,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3.5,
+   "unit": "USD/lb",
+   "quote": "$3.50/lb Cu (or $7,717/t Cu)",
+   "page": 35,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1805,
+   "unit": "USD/oz",
+   "quote": "$1,805/oz Au in the optimisation",
+   "page": 35,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 2223.1,
+   "unit": "MUSD",
+   "quote": "NPV10 (from 2024) $M $2,223.1",
+   "page": 36,
+   "context": {
+    "discount_rate_pct": 10
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 42,
+   "unit": "%",
+   "quote": "The corresponding internal rate of return (IRR) from 2024 is 42%.",
+   "page": 35
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "S3 Mining fleet",
+   "value": 241.3,
+   "quote": "S3 Mining fleet $63.0 $178.3 $241.3",
+   "page": 31,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "S3 expansion",
+   "value": 775.0,
+   "quote": "S3 expansion $151.1 $623.9 $775.0",
+   "page": 31,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Smelter expansion / upgrade",
+   "value": 115.0,
+   "quote": "Smelter expansion / upgrade $40.0 $75.0 $115.0",
+   "page": 31,
+   "l1": "process",
+   "l2": "recovery",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Process plant upgrade",
+   "value": 13.2,
+   "quote": "Process plant upgrade $0.0 $13.2 $13.2",
+   "page": 31,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "TSF expansion",
+   "value": 116.0,
+   "quote": "TSF expansion $0.0 $116.0 $116.0",
+   "page": 31,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Other site infrastructure and ancillary equipment",
+   "value": 27.8,
+   "quote": "Other site infrastructure and ancillary equipment $0.0 $27.8 $27.8",
+   "page": 31,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "TSF 3",
+   "value": 94.0,
+   "quote": "TSF 3 $0.0 $94.0 $94.0",
+   "page": 31,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "SE Dome pre-strip",
+   "value": 236.0,
+   "quote": "SE Dome pre-strip $0.0 $236.0 $236.0",
+   "page": 31,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Other stripping",
+   "value": 182.9,
+   "quote": "Other stripping $0.0 $182.9 $182.9",
+   "page": 31,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Dewatering shaft & associated development",
+   "value": 21.6,
+   "quote": "Dewatering shaft & associated development $0.0 $21.6 $21.6",
+   "page": 31,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Trolley line Installations",
+   "value": 30.7,
+   "quote": "Trolley line Installations $0.0 $30.7 $30.7",
+   "page": 31,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Second primary crusher",
+   "value": 70.0,
+   "quote": "Second primary crusher $0.0 $70.0 $70.0",
+   "page": 31,
+   "l1": "process",
+   "l2": "comminution",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Other (aggregate crusher, HPL oxygen upgrade, and other)",
+   "value": 18.5,
+   "quote": "Other (aggregate crusher, HPL oxygen upgrade, and other) $0.0 $18.5 $18.5",
+   "page": 31,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total capital (Table 1-7)",
+   "value": 1942.5,
+   "quote": "Total ($M) $254.4 $1,688.0 $1,942.5",
+   "page": 31,
+   "is_total": true,
+   "partial_breakdown": true,
+   "l1": "other",
+   "review_note": "Gravity gold line (0.3) omitted; amounts include $254.4 M spent before 2024",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining",
+   "value": 1694.2,
+   "quote": "TOTAL $1,694.2 $248.3 $230.7 $146.4 $2,319.6",
+   "page": 32,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Processing",
+   "value": 248.3,
+   "quote": "TOTAL $1,694.2 $248.3 $230.7 $146.4 $2,319.6",
+   "page": 32,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Smelting",
+   "value": 230.7,
+   "quote": "TOTAL $1,694.2 $248.3 $230.7 $146.4 $2,319.6",
+   "page": 32,
+   "l1": "process",
+   "l2": "recovery",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Infrastructure and other",
+   "value": 146.4,
+   "quote": "TOTAL $1,694.2 $248.3 $230.7 $146.4 $2,319.6",
+   "page": 32,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total sustaining",
+   "value": 2319.6,
+   "quote": "TOTAL $1,694.2 $248.3 $230.7 $146.4 $2,319.6",
+   "page": 32,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Total scheduled closure costs",
+   "value": 128.2,
+   "quote": "Total scheduled closure costs $128.2",
+   "page": 33,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Subtotal mining costs",
+   "value": 9077.6,
+   "quote": "Subtotal mining costs $M $9,077.6",
+   "page": 36,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Ore mined to direct feed and to s/pile",
+   "value": 2157.0,
+   "quote": "Ore mined to direct feed and to s/pile $M $2,157.0",
+   "page": 36,
+   "part_of": "Subtotal mining costs",
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Ore reclaimed from stockpile",
+   "value": 796.4,
+   "quote": "Ore reclaimed from stockpile $M $796.4",
+   "page": 36,
+   "part_of": "Subtotal mining costs",
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Waste mined to dump",
+   "value": 6478.3,
+   "quote": "Waste mined to dump $M $6,478.3",
+   "page": 36,
+   "part_of": "Subtotal mining costs",
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Stockpile relocation",
+   "value": 64.8,
+   "quote": "Stockpile relocation $M $64.8",
+   "page": 36,
+   "part_of": "Subtotal mining costs",
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Deduct SED pre-strip and stripping",
+   "value": -418.9,
+   "quote": "Deduct SED pre-strip and stripping $M -$418.9",
+   "page": 36,
+   "part_of": "Subtotal mining costs",
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Oxide feed",
+   "value": 1190.1,
+   "quote": "Oxide feed $M $1,190.1",
+   "page": 36,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mixed feed",
+   "value": 1020.5,
+   "quote": "Mixed feed $M $1,020.5",
+   "page": 36,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "S2 feed",
+   "value": 1462.1,
+   "quote": "S2 feed $M $1,462.1",
+   "page": 36,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "S3 feed",
+   "value": 4586.4,
+   "quote": "S3 feed $M $4,586.4",
+   "page": 36,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 1708.5,
+   "quote": "G&A $M $1,708.5",
+   "page": 36,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Subtotal processing costs",
+   "value": 9967.6,
+   "quote": "Subtotal processing costs $M $9,967.6",
+   "page": 36,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total operating costs",
+   "value": 19045.2,
+   "quote": "Total operating costs $M $19,045.2",
+   "page": 36,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Cathode costs",
+   "value": 175.7,
+   "quote": "Cathode costs $M $175.7",
+   "page": 36,
+   "l1": "offsite",
+   "outside_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "KCS smelting/refining costs",
+   "value": 3219.9,
+   "quote": "KCS smelting/refining costs $M $3,219.9",
+   "page": 36,
+   "l1": "offsite",
+   "outside_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Gold refining costs",
+   "value": 5.9,
+   "quote": "Gold refining costs $M $5.9",
+   "page": 36,
+   "l1": "offsite",
+   "outside_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Copper royalty (net)",
+   "value": 1908.9,
+   "quote": "Copper royalty (net) $M $1,908.9",
+   "page": 36,
+   "l1": "royalties_taxes",
+   "outside_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Gold royalty (net)",
+   "value": 112.6,
+   "quote": "Gold royalty (net) $M $112.6",
+   "page": 36,
+   "l1": "royalties_taxes",
+   "outside_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "ZCCM royalty",
+   "value": 1177.1,
+   "quote": "ZCCM royalty $M $1,177.1",
+   "page": 36,
+   "l1": "royalties_taxes",
+   "outside_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  }
+ ]
+}

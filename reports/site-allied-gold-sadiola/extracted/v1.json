@@ -1,0 +1,271 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Sadiola",
+  "title": "NI 43-101 Technical Report for the Sadiola Gold Project, Mali",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2023-06-12",
+  "effective_date_quote": "The effective date of this Technical Report is 12 June 2023.",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Mali",
+  "region": "Kayes",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 13
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "cil"
+  ],
+  "quote": "New grinding area, using an available pre-purchased SAG mill and a newly procured ball mill.",
+  "page": 105
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 8.0,
+   "unit": "Mt/a",
+   "quote": "Primary Mt/a 8.0",
+   "page": 106,
+   "statistic": "design",
+   "context": {
+    "note": "new expansion plant, primary ore; 10.0 Mt/a with 30% oxide"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 75,
+   "unit": "µm",
+   "quote": "grinding to 80% passing (P80) 75 µm",
+   "page": 106,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.84,
+   "unit": "g/t",
+   "quote": "Head grade Gold/Silver g/t 1.84 / 1.0",
+   "page": 106,
+   "metal": "Au",
+   "statistic": "design",
+   "context": {
+    "note": "new plant design, primary ore"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 76.0,
+   "unit": "%",
+   "quote": "Recovery Gold/silver % 76.0 / 60.0",
+   "page": 106,
+   "metal": "Au",
+   "statistic": "design",
+   "context": {
+    "note": "new plant design, primary ore"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1568,
+   "unit": "USD/oz",
+   "quote": "long-term gold price assumption of $1,568/oz",
+   "page": 28,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1271,
+   "unit": "MUSD",
+   "quote": "The NPV (100% basis, post-tax) has been estimated at $1,271 million",
+   "page": 28,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 40,
+   "unit": "%",
+   "quote": "with an internal rate of return (IRR) of 40%",
+   "page": 28
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Plant direct costs",
+   "value": 143.25,
+   "quote": "Plant direct costs 143.25",
+   "page": 131,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Plant indirect costs",
+   "value": 79.36,
+   "quote": "Plant Indirect costs 79.36",
+   "page": 131,
+   "l1": "indirects",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Power supply",
+   "value": 68.53,
+   "quote": "Power supply 68.53",
+   "page": 131,
+   "l1": "offsite_infra",
+   "l2": "power",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "General infrastructure",
+   "value": 8.15,
+   "quote": "General infrastructure 8.15",
+   "page": 131,
+   "l1": "onsite_infra",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Client costs",
+   "value": 57.4,
+   "quote": "Client costs 57.40",
+   "page": 131,
+   "l1": "owners",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency",
+   "value": 21.45,
+   "quote": "Contingency 21.45",
+   "page": 131,
+   "l1": "contingency",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Plant upgrade subtotal",
+   "value": 378.14,
+   "quote": "Plant upgrade subtotal 378.14",
+   "page": 131,
+   "is_total": true,
+   "review_note": "Sadiola Expansion (new plant at existing mine); excludes $13.43 million sunk capital",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining mobilisation-demobilisation",
+   "value": 15.7,
+   "quote": "Mining mobilisation-demobilisation 15.70",
+   "page": 131,
+   "l1": "mining",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining capital",
+   "value": 218.99,
+   "quote": "Sustaining capital 218.99",
+   "page": 131,
+   "l1": "other",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure and rehabilitation costs",
+   "value": 89.61,
+   "quote": "Closure and rehabilitation costs 89.61",
+   "page": 131,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 1895.07,
+   "quote": "Mining 1,895.07",
+   "page": 133,
+   "l1": "mining",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 2081.42,
+   "quote": "Processing 2,081.42",
+   "page": 133,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site administration",
+   "value": 553.99,
+   "quote": "Site administration 553.99",
+   "page": 133,
+   "l1": "ga",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Selling cost",
+   "value": 24.68,
+   "quote": "Selling cost 24.68",
+   "page": 133,
+   "l1": "offsite",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalty",
+   "value": 538.22,
+   "quote": "Royalty 538.22",
+   "page": 133,
+   "l1": "royalties_taxes",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 5093.38,
+   "quote": "Total 5,093.38",
+   "page": 133,
+   "is_total": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Unit mining cost",
+   "value": 3.09,
+   "quote": "Mining costs total $3.09/t rock mined",
+   "page": 27,
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 13.93,
+   "quote": "Process ($/t ore) 13.93",
+   "page": 134,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other"
+  }
+ ]
+}

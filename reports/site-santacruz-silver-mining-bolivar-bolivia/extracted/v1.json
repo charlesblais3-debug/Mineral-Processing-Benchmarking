@@ -1,0 +1,148 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Bolivar (Bolivia)",
+  "title": "NI 43-101 Technical Report, Bolivar Mining Operations, Antequera, Bolivia",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2024-01-01",
+  "effective_date_quote": "EFFECTIVE DATE –  JANUARY 1, 2024",
+  "primary_commodity": "Zn",
+  "by_products": [
+   "Pb",
+   "Ag"
+  ],
+  "country": "Bolivia",
+  "region": "Oruro",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation"
+  ],
+  "page": 27,
+  "quote": "The mill uses a crushing, grinding, and flotation flowsheet to recover a lead concentrate and a separate zinc concentrate"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 1150,
+   "unit": "t/d",
+   "quote": "The processing plant is designed to process 1,150 t/d of company feed",
+   "page": 210,
+   "statistic": "design",
+   "context": {
+    "phase": "company feed"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 92,
+   "unit": "%",
+   "quote": "Zn Recovery % N/A N/A 92 86.091",
+   "page": 20,
+   "metal": "Zn",
+   "statistic": "design",
+   "context": {
+    "to_product": "Zn concentrate",
+    "feed": "company feed"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 53,
+   "unit": "%",
+   "quote": "Zn % 12 11 53 44",
+   "page": 20,
+   "metal": "Zn",
+   "context": {
+    "concentrate": "Zn concentrate, company feed"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 32,
+   "unit": "%",
+   "quote": "Pb % 32 20 0.91 1.25",
+   "page": 20,
+   "metal": "Pb",
+   "context": {
+    "concentrate": "Pb concentrate, company feed"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 21.0,
+   "unit": "USD/oz",
+   "quote": "Silver 23.39 22.96 20.48 21.00",
+   "page": 219,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.15,
+   "unit": "USD/lb",
+   "quote": "Zinc 1.20 1.27 1.14 1.15",
+   "page": 219,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.0,
+   "unit": "USD/lb",
+   "quote": "Lead 0.97 0.94 0.88 1.00",
+   "page": 219,
+   "metal": "Pb"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 87.46,
+   "quote": "Mining 87.46",
+   "page": 186,
+   "l1": "mining",
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "review_note": "Actual 2022 unit costs stated in $/t (assumed per tonne of mill feed)."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 18.28,
+   "quote": "Processing 18.28",
+   "page": 186,
+   "l1": "processing",
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "review_note": "Actual 2022 unit costs stated in $/t (assumed per tonne of mill feed)."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 14.48,
+   "quote": "G&A 14.48",
+   "page": 186,
+   "l1": "ga",
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "review_note": "Actual 2022 unit costs stated in $/t (assumed per tonne of mill feed)."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 120.22,
+   "quote": "Total 120.22",
+   "page": 186,
+   "is_total": true,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "review_note": "Actual 2022 unit costs stated in $/t (assumed per tonne of mill feed)."
+  }
+ ]
+}

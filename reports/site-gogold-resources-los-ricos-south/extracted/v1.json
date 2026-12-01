@@ -1,0 +1,433 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Los Ricos South",
+  "title": "Feasibility Study and Updated Mineral Resource Estimate of the Los Ricos South Project, Jalisco, Mexico",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2025-01-14",
+  "effective_date_quote": "Effective Date: January 14, 2025",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Au",
+   "Cu"
+  ],
+  "country": "Mexico",
+  "region": "Jalisco",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "tank_leach",
+   "merrill_crowe",
+   "cyanide_detox"
+  ],
+  "page": 40,
+  "quote": "semi-autogenous grinding (“SAG”), pre-leach thickening, cyanide leaching, a five-stage counter-current decantation (“CCD”) circuit for pregnant solution recovery, a Merrill Crowe circuit, precipitate acid digestion, smelting, a sulphidization, acidification, recycle and thickening (“SART” process) circuit, tailings cyanide detoxification"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 2000,
+   "unit": "t/d",
+   "quote": "designed for a nominal throughput of 2,000 tpd",
+   "page": 40,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 145,
+   "unit": "g/t",
+   "quote": "Silver Grade g/t 145",
+   "page": 46,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.39,
+   "unit": "g/t",
+   "quote": "Gold Grade g/t 1.39",
+   "page": 46,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.1,
+   "unit": "%",
+   "quote": "Copper Grade % 0.10",
+   "page": 46,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 86,
+   "unit": "%",
+   "quote": "Silver Recovery % 86",
+   "page": 46,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 93,
+   "unit": "%",
+   "quote": "Gold Recovery % 93",
+   "page": 46,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 68,
+   "unit": "%",
+   "quote": "Copper Recovery % 68",
+   "page": 46,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 74,
+   "unit": "um",
+   "quote": "k80 of 74 µm",
+   "page": 399,
+   "statistic": "design"
+  },
+  {
+   "parameter": "axb",
+   "value": 37.8,
+   "unit": "-",
+   "quote": "Axb via SMC ore hardness characteristics of 37.8",
+   "page": 40,
+   "statistic": "design",
+   "context": {
+    "test": "SMC"
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 19.0,
+   "unit": "kWh/t",
+   "quote": "Bond ball mill work index of 19.0 kWh/t",
+   "page": 40,
+   "statistic": "design",
+   "context": {
+    "test": "Bond ball mill"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 26.8,
+   "unit": "USD/oz",
+   "quote": "Silver (US$/oz) 26.80",
+   "page": 43,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2330,
+   "unit": "USD/oz",
+   "quote": "Gold (US$/oz) 2,330",
+   "page": 43,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.0,
+   "unit": "USD/lb",
+   "quote": "Copper (US$/lb) 4.00",
+   "page": 43,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 20,
+   "unit": "MXN/USD",
+   "quote": "Exchange Rate (MXN:US$) 20",
+   "page": 43,
+   "context": {
+    "pair": "MXN:USD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 355,
+   "unit": "MUSD",
+   "quote": "NPV5% ($M) 553 355",
+   "page": 46,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 28,
+   "unit": "%",
+   "quote": "IRR (%) 39 28",
+   "page": 46
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.6,
+   "unit": "years",
+   "quote": "Payback period (years) 1.8 2.6",
+   "page": 46
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 11.59,
+   "unit": "USD/oz",
+   "quote": "average operating cash cost over the LOM is estimated at US$11.59/oz AgEq",
+   "page": 45,
+   "metal": "Ag",
+   "context": {
+    "basis": "AgEq"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 12.78,
+   "unit": "USD/oz",
+   "quote": "all-in sustaining cost (“AISC”) is estimated to average US$12.78/oz AgEq",
+   "page": 45,
+   "metal": "Ag",
+   "context": {
+    "basis": "AgEq"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant Directs & Tailings",
+   "value": 83.54,
+   "quote": "Process Plant Directs & Tailings 83.54 10.22 93.77",
+   "page": 44,
+   "l1": "process",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Underground Mine Development",
+   "value": 51.05,
+   "quote": "Underground Mine Development 51.05 62.76 113.82",
+   "page": 44,
+   "l1": "mining",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Open Pit Pre-Stripping",
+   "value": 0.0,
+   "quote": "Open Pit Pre-Stripping 0.00 17.66 17.66",
+   "page": 44,
+   "l1": "mining",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure",
+   "value": 38.56,
+   "quote": "Infrastructure 38.56 0.00 38.56",
+   "page": 44,
+   "l1": "onsite_infra",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM",
+   "value": 17.97,
+   "quote": "EPCM 17.97 0.00 17.97",
+   "page": 44,
+   "l1": "indirects",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Indirects",
+   "value": 14.58,
+   "quote": "Project Indirects 14.58 0.00 14.58",
+   "page": 44,
+   "l1": "indirects",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingencies (~10%)",
+   "value": 20.99,
+   "quote": "Contingencies (~10%) 20.99 9.07 30.05",
+   "page": 44,
+   "l1": "contingency",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal",
+   "value": 205.7,
+   "quote": "Subtotal 205.70 90.65 296.35",
+   "page": 44,
+   "l1": "other",
+   "is_subtotal": true,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total",
+   "value": 226.69,
+   "quote": "Total 226.69 99.71 326.40",
+   "page": 44,
+   "l1": "other",
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Plant Directs & Tailings (sustaining)",
+   "value": 10.22,
+   "quote": "Process Plant Directs & Tailings 83.54 10.22 93.77",
+   "page": 44,
+   "l1": "process",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Mine Development (sustaining)",
+   "value": 62.76,
+   "quote": "Underground Mine Development 51.05 62.76 113.82",
+   "page": 44,
+   "l1": "mining",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Open Pit Pre-Stripping (sustaining)",
+   "value": 17.66,
+   "quote": "Open Pit Pre-Stripping 0.00 17.66 17.66",
+   "page": 44,
+   "l1": "mining",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingencies (sustaining)",
+   "value": 9.07,
+   "quote": "Contingencies (~10%) 20.99 9.07 30.05",
+   "page": 44,
+   "l1": "contingency",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Subtotal (sustaining)",
+   "value": 90.65,
+   "quote": "Subtotal 205.70 90.65 296.35",
+   "page": 44,
+   "l1": "other",
+   "is_subtotal": true,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total (sustaining)",
+   "value": 99.71,
+   "quote": "Total 226.69 99.71 326.40",
+   "page": 44,
+   "l1": "other",
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Subtotal Average LOM Mining",
+   "value": 42.92,
+   "quote": "Subtotal Average LOM Mining 42.92",
+   "page": 45,
+   "l1": "mining",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 33.36,
+   "quote": "Processing 33.36",
+   "page": 45,
+   "l1": "processing",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "SART Plant",
+   "value": 4.13,
+   "quote": "SART Plant 4.13",
+   "page": 45,
+   "l1": "processing",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Dry Stack Tailings Facility",
+   "value": 2.13,
+   "quote": "Dry Stack Tailings Facility 2.13",
+   "page": 45,
+   "l1": "tailings_water",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 6.88,
+   "quote": "G&A 6.88",
+   "page": 45,
+   "l1": "ga",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total cost per tonne processed",
+   "value": 89.43,
+   "quote": "Total cost per tonne processed 89.43",
+   "page": 45,
+   "is_total": true,
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open Pit Mining",
+   "value": 2.64,
+   "quote": "Open Pit Mining 18.46 2.64",
+   "page": 45,
+   "l1": "mining",
+   "basis_unit": "per_t_mined",
+   "multiplier": ""
+  }
+ ]
+}

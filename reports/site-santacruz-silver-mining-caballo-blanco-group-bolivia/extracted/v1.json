@@ -1,0 +1,126 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Caballo Blanco Group (Bolivia)",
+  "title": "NI 43-101 Technical Report, Caballo Blanco Mining Operations, near Potosi, Bolivia",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2024-01-01",
+  "effective_date_quote": "EFFECTIVE DATE – JANUARY 1, 2024",
+  "primary_commodity": "Zn",
+  "by_products": [
+   "Pb",
+   "Ag"
+  ],
+  "country": "Bolivia",
+  "region": "Potosi",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation"
+  ],
+  "page": 234,
+  "quote": "The mill uses a crushing, grinding, and flotation flowsheet to recover a lead concentrate and a"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 1100,
+   "unit": "t/d",
+   "quote": "The processing plant is designed to process 1,100 tonnes/day of company feed",
+   "page": 237,
+   "statistic": "design",
+   "context": {
+    "phase": "company feed"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 94,
+   "unit": "%",
+   "quote": "Zn Recovery % N/A N/A 94 1.0753*(zinc feed",
+   "page": 23,
+   "metal": "Zn",
+   "statistic": "design",
+   "context": {
+    "to_product": "Zn concentrate",
+    "feed": "company feed"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 21.0,
+   "unit": "USD/oz",
+   "quote": "Silver 23.39 22.96 20.48 21.00",
+   "page": 249,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.15,
+   "unit": "USD/lb",
+   "quote": "Zinc 1.20 1.27 1.14 1.15",
+   "page": 249,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.0,
+   "unit": "USD/lb",
+   "quote": "Lead 0.97 0.94 0.88 1.00",
+   "page": 249,
+   "metal": "Pb"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 75.66,
+   "quote": "Mining 75.66",
+   "page": 209,
+   "l1": "mining",
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "review_note": "Actual 2022 unit costs stated in $/t (assumed per tonne of mill feed)."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 17.1,
+   "quote": "Processing 17.10",
+   "page": 209,
+   "l1": "processing",
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "review_note": "Actual 2022 unit costs stated in $/t (assumed per tonne of mill feed)."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 14.17,
+   "quote": "G&A 14.17",
+   "page": 209,
+   "l1": "ga",
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "review_note": "Actual 2022 unit costs stated in $/t (assumed per tonne of mill feed)."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 106.94,
+   "quote": "Total 106.94",
+   "page": 209,
+   "is_total": true,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "review_note": "Actual 2022 unit costs stated in $/t (assumed per tonne of mill feed)."
+  }
+ ]
+}

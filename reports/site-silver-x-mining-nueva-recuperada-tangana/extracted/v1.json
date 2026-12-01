@@ -1,0 +1,275 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Nueva Recuperada (Tangana)",
+  "title": "Silver X Mining Corp. Nueva Recuperada Project (Tangana), Huancavelica, Peru, Preliminary Economic Assessment",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2022-10-31",
+  "effective_date_quote": "Effective Date: 31 October 2022",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Pb",
+   "Zn",
+   "Au",
+   "Cu"
+  ],
+  "country": "Peru",
+  "region": "Huancavelica",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation",
+   "conc_thickener",
+   "conc_filter"
+  ],
+  "page": 247,
+  "quote": "Flotation 2,870 Thickening and filtering 757"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 1500,
+   "unit": "t/d",
+   "quote": "a capacity of 1,500 tonnes per day",
+   "page": 267,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 85.0,
+   "unit": "%",
+   "quote": "Ag % 85.0%",
+   "page": 260,
+   "metal": "Ag",
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 76.0,
+   "unit": "%",
+   "quote": "Au % 76.0%",
+   "page": 260,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 89.0,
+   "unit": "%",
+   "quote": "Pb % 89.0%",
+   "page": 260,
+   "metal": "Pb",
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 84.0,
+   "unit": "%",
+   "quote": "Zn % 84.0%",
+   "page": 260,
+   "metal": "Zn",
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 22.56,
+   "unit": "USD/oz",
+   "quote": "Silver $/oz 22.56",
+   "page": 267,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1746,
+   "unit": "USD/oz",
+   "quote": "Gold $/oz 1,746",
+   "page": 267,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 0.93,
+   "unit": "USD/lb",
+   "quote": "Lead $/lb 0.93",
+   "page": 267,
+   "metal": "Pb"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.25,
+   "unit": "USD/lb",
+   "quote": "Zinc $/lb 1.25",
+   "page": 267,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 175.2,
+   "unit": "MUSD",
+   "quote": "After- Tax $ Million 175.2",
+   "page": 267,
+   "context": {
+    "discount_rate_pct": 10
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 39,
+   "unit": "%",
+   "quote": "After- Tax % 39",
+   "page": 267
+  },
+  {
+   "parameter": "payback_years",
+   "value": 4,
+   "unit": "years",
+   "quote": "After-Tax Payback Years 4",
+   "page": 267
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 8.66,
+   "unit": "USD/oz",
+   "quote": "Cash Cost USD/oz Ag Eq 8.66",
+   "page": 264,
+   "metal": "Ag",
+   "context": {
+    "basis": "AgEq"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 16.01,
+   "unit": "USD/oz",
+   "quote": "AISC USD/oz Ag Eq 16.01",
+   "page": 264,
+   "metal": "Ag",
+   "context": {
+    "basis": "AgEq"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine",
+   "value": 10.9,
+   "quote": "Mine $10.9",
+   "page": 269,
+   "l1": "mining",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Processing plant",
+   "value": 29.8,
+   "quote": "Processing plant $29.8",
+   "page": 269,
+   "l1": "process",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings and facilities",
+   "value": 6.9,
+   "quote": "Tailings and facilities $6.9",
+   "page": 269,
+   "l1": "tailings_water",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Camps and roads",
+   "value": 0.8,
+   "quote": "Camps and roads $0.8",
+   "page": 269,
+   "l1": "onsite_infra",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM & Owner's cost and studies",
+   "value": 2.8,
+   "quote": "EPCM & Owner's cost and studies $2.8",
+   "page": 269,
+   "l1": "indirects",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 9.7,
+   "quote": "Contingency $9.7",
+   "page": 269,
+   "l1": "contingency",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total pre-contingency",
+   "value": 51.2,
+   "quote": "Total pre-contingency $51.2",
+   "page": 269,
+   "l1": "other",
+   "is_subtotal": true,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total",
+   "value": 60.9,
+   "quote": "Contingency $9.7 Total $60.9",
+   "page": 269,
+   "l1": "other",
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Cash Operating Cost",
+   "value": 53,
+   "quote": "Total Cash Operating Cost $/t 53",
+   "page": 267,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "is_total": true,
+   "review_note": "Stated as $/t; assumed per tonne processed."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "OPEX LOM total",
+   "value": 307445,
+   "quote": "OPEX USD'000 13,127 26,815 28,297 27,462 307,445",
+   "page": 269,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "is_total": true,
+   "partial_breakdown": true,
+   "review_note": "Sub-lines in the same table do not sum to this total, so no breakdown is recorded."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Plant",
+   "value": 92223,
+   "quote": "Processing Plant USD'000 3,946 8,661 8,661 8,519 92,223",
+   "page": 269,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "l1": "processing"
+  }
+ ]
+}

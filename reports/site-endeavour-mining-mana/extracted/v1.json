@@ -1,0 +1,224 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Mana",
+  "title": "Mana Property, Burkina Faso NI 43-101 Technical Report Disclosing the Results of the Siou Underground Prefeasibility Study",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2017-12-31",
+  "effective_date_quote": "Effective Date of this Technical Report, 31 December, 2017",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Burkina Faso",
+  "region": "Mouhoun",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2018,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "sag_mill",
+   "ball_mill"
+  ],
+  "page": 173,
+  "quote": "The comminution circuit consists of an open primary jaw crusher circuit followed by SAG and ball mills."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 7200,
+   "unit": "t/d",
+   "quote": "current throughput capacity of up to 7,200 t/d for bedrock (sulphide) ore",
+   "page": 173,
+   "statistic": "design",
+   "context": {
+    "note": "8,000 t/d for blended saprolite/bedrock ore"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 86.1,
+   "unit": "%",
+   "quote": "Recovery 86.5% 88.8% 88.4% 88.0% 88.6% 88.6% 75.1% 81.1% 86.1%",
+   "page": 24,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.94,
+   "unit": "g/t",
+   "quote": "g/t Au 2.74 3.04 3.25 3.16 3.13 3.12 2.78 1.97 2.94",
+   "page": 24,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1200,
+   "unit": "USD/oz",
+   "quote": "static gold price in real terms of USD 1,200/oz",
+   "page": 29,
+   "metal": "Au"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Underground Mine",
+   "value": 26.5,
+   "quote": "Underground Mine 26.5 10.8 37.3",
+   "page": 28,
+   "l1": "mining",
+   "l2": "ug_development",
+   "review_note": "Siou underground project at operating Mana mine; pre-production column",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Maintenance and Infrastructure",
+   "value": 13.2,
+   "quote": "Maintenance and Infrastructure 13.2 2.9 16.1",
+   "page": 28,
+   "l1": "onsite_infra",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Technical Services",
+   "value": 2.9,
+   "quote": "Technical Services 2.9 0.5 3.4",
+   "page": 28,
+   "l1": "indirects",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Administration",
+   "value": 1.5,
+   "quote": "Administration 1.5 0.2 1.7",
+   "page": 28,
+   "l1": "owners",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency (15%)",
+   "value": 6.6,
+   "quote": "Contingency (15%) 6.6 2.2 8.8",
+   "page": 28,
+   "l1": "contingency",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Operation Readiness Plan",
+   "value": 1.0,
+   "quote": "Operation Readiness Plan 1.0 1.0",
+   "page": 28,
+   "l1": "owners",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total pre-production",
+   "value": 51.7,
+   "quote": "Total 51.7 16.5 68.2",
+   "page": 28,
+   "is_total": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Mine",
+   "value": 10.8,
+   "quote": "Underground Mine 26.5 10.8 37.3",
+   "page": 28,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Maintenance and Infrastructure",
+   "value": 2.9,
+   "quote": "Maintenance and Infrastructure 13.2 2.9 16.1",
+   "page": 28,
+   "l1": "onsite_infra",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Technical Services",
+   "value": 0.5,
+   "quote": "Technical Services 2.9 0.5 3.4",
+   "page": 28,
+   "l1": "indirects",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Administration",
+   "value": 0.2,
+   "quote": "Administration 1.5 0.2 1.7",
+   "page": 28,
+   "l1": "owners",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency (15%)",
+   "value": 2.2,
+   "quote": "Contingency (15%) 6.6 2.2 8.8",
+   "page": 28,
+   "l1": "contingency",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total sustaining",
+   "value": 16.5,
+   "quote": "Total 51.7 16.5 68.2",
+   "page": 28,
+   "is_total": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground mining",
+   "value": 70,
+   "quote": "approximately USD 70/t milled",
+   "page": 29,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "mining",
+   "review_note": "Stated as approximate LOM average for the Siou underground project"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 17.11,
+   "quote": "USD 17.11/t and USD 3.60/t",
+   "page": 29,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other",
+   "review_note": "Siou underground project LOM average"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 3.6,
+   "quote": "USD 17.11/t and USD 3.60/t",
+   "page": 29,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "review_note": "Siou underground project LOM average"
+  }
+ ]
+}

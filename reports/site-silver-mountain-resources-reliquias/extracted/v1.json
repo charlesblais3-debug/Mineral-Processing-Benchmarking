@@ -1,0 +1,384 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Reliquias",
+  "title": "Amended and Restated NI 43-101 Technical Report: Preliminary Economic Assessment, Reliquias Mine, Huancavelica, Peru",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2024-05-15",
+  "effective_date_quote": "Effective Date:  May 15,2024",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Pb",
+   "Zn",
+   "Cu",
+   "Au"
+  ],
+  "country": "Peru",
+  "region": "Huancavelica",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation"
+  ],
+  "page": 237,
+  "quote": "Flotation US$ 340k"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 1000,
+   "unit": "t/d",
+   "quote": "Processing plant throughput Bulk and Zn 800tpd to 1000tpd",
+   "page": 243,
+   "statistic": "design",
+   "context": {
+    "phase": "upper end of 800-1000 tpd range"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 120,
+   "unit": "um",
+   "quote": "final reduction of P80  = 120 μ",
+   "page": 203,
+   "statistic": "design"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 10.5,
+   "unit": "kWh/t",
+   "quote": "An operational Work Index of 10.5 Kw-hr/ton",
+   "page": 203,
+   "statistic": "design",
+   "context": {
+    "test": "operational work index (metallurgical testing)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 91.35,
+   "unit": "%",
+   "quote": "Ag (%) 91.35 5.79",
+   "page": 19,
+   "metal": "Ag",
+   "statistic": "design",
+   "context": {
+    "to_product": "Bulk concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 93.09,
+   "unit": "%",
+   "quote": "Pb (%) 93.09 2.49",
+   "page": 19,
+   "metal": "Pb",
+   "statistic": "design",
+   "context": {
+    "to_product": "Bulk concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 84.64,
+   "unit": "%",
+   "quote": "Zn (%) 12.73 84.64",
+   "page": 19,
+   "metal": "Zn",
+   "statistic": "design",
+   "context": {
+    "to_product": "Zn concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 91.06,
+   "unit": "%",
+   "quote": "Cu (%) 91.06 6.82",
+   "page": 19,
+   "metal": "Cu",
+   "statistic": "design",
+   "context": {
+    "to_product": "Bulk concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 78.88,
+   "unit": "%",
+   "quote": "Au (%) 78.88 9.85",
+   "page": 19,
+   "metal": "Au",
+   "statistic": "design",
+   "context": {
+    "to_product": "Bulk concentrate"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 24.0,
+   "unit": "USD/oz",
+   "quote": "Silver US$/oz 24.00",
+   "page": 193,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1921,
+   "unit": "USD/oz",
+   "quote": "Gold US$/oz 1,921",
+   "page": 193,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.06,
+   "unit": "USD/lb",
+   "quote": "Cu US$/lb 4.06",
+   "page": 193,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 0.94,
+   "unit": "USD/lb",
+   "quote": "Pb US$/lb 0.94",
+   "page": 193,
+   "metal": "Pb"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.22,
+   "unit": "USD/lb",
+   "quote": "Zinc US$/lb 1.22",
+   "page": 193,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 63,
+   "unit": "MUSD",
+   "quote": "Attributable NPV (5.0%) (US$ MM) $63",
+   "page": 29,
+   "context": {
+    "discount_rate_pct": 5
+   },
+   "review_note": "Labelled 'Attributable NPV (5.0%)' in an unlevered free cash flow table that deducts tax payable; taken as after-tax."
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Mining and Mine Development",
+   "value": 21.51,
+   "quote": "Mining and Mine Development 21.51 12.58 34.09",
+   "page": 235,
+   "l1": "mining",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "review_note": "Restart of a previously operated mine and 2,000 tpd plant (refurbishment); classified growth rather than greenfield initial capital."
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Process Plant",
+   "value": 2.11,
+   "quote": "Process Plant 2.11 0.39 2.50",
+   "page": 235,
+   "l1": "process",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "review_note": "Restart of a previously operated mine and 2,000 tpd plant (refurbishment); classified growth rather than greenfield initial capital."
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Tailings Storage Facility",
+   "value": 0.68,
+   "quote": "Tailings Storage Facility 0.68 4.69 5.37",
+   "page": 235,
+   "l1": "tailings_water",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "review_note": "Restart of a previously operated mine and 2,000 tpd plant (refurbishment); classified growth rather than greenfield initial capital."
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Waste Rock Storage",
+   "value": 0.46,
+   "quote": "Waste Rock Storage 0.46 0.00 0.46",
+   "page": 235,
+   "l1": "mining",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "review_note": "Restart of a previously operated mine and 2,000 tpd plant (refurbishment); classified growth rather than greenfield initial capital."
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Capex (initial)",
+   "value": 24.75,
+   "quote": "Total Capex 24.75 32.31 57.06",
+   "page": 235,
+   "l1": "other",
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "review_note": "Restart of a previously operated mine and 2,000 tpd plant (refurbishment); classified growth rather than greenfield initial capital."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining and Mine Development (sustaining)",
+   "value": 12.58,
+   "quote": "Mining and Mine Development 21.51 12.58 34.09",
+   "page": 235,
+   "l1": "mining",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Plant (sustaining)",
+   "value": 0.39,
+   "quote": "Process Plant 2.11 0.39 2.50",
+   "page": 235,
+   "l1": "process",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings Storage Facility (sustaining)",
+   "value": 4.69,
+   "quote": "Tailings Storage Facility 0.68 4.69 5.37",
+   "page": 235,
+   "l1": "tailings_water",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Equipment (Sustaining)",
+   "value": 14.65,
+   "quote": "Equipment (Sustaining) 0.00 14.65 14.65",
+   "page": 235,
+   "l1": "mining",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Capex (LOM sustaining)",
+   "value": 32.31,
+   "quote": "Total Capex 24.75 32.31 57.06",
+   "page": 235,
+   "l1": "other",
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 149.1,
+   "quote": "Mine US$ 149.1M US$ 64.4/t",
+   "page": 238,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 64.4,
+   "quote": "Mine US$ 149.1M US$ 64.4/t",
+   "page": 238,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Plant",
+   "value": 26.6,
+   "quote": "Process Plant US$ 26.6M US$ 11.3/t",
+   "page": 238,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "l1": "processing"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Plant",
+   "value": 11.3,
+   "quote": "Process Plant US$ 26.6M US$ 11.3/t",
+   "page": 238,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "processing"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Tailing",
+   "value": 1.4,
+   "quote": "Tailing US$ 1.4M",
+   "page": 238,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Tailing",
+   "value": 0.6,
+   "quote": "US$ 0.6/t",
+   "page": 238,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G & A",
+   "value": 30.8,
+   "quote": "G & A US$ 30.8M",
+   "page": 238,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G & A",
+   "value": 13.1,
+   "quote": "US$13.1/t",
+   "page": 238,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 207.9,
+   "quote": "Total US$ 207.9M US$ 88.4/t",
+   "page": 238,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 88.4,
+   "quote": "Total US$ 207.9M US$ 88.4/t",
+   "page": 238,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "is_total": true
+  }
+ ]
+}

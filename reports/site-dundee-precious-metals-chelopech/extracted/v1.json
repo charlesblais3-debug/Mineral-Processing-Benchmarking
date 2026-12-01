@@ -1,0 +1,395 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Chelopech",
+  "title": "Mineral Resource and Mineral Reserve Update - Chelopech Mine, Bulgaria, Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2026-01-05",
+  "effective_date_quote": "Effective Date: 5th January 2026",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Cu",
+   "Ag"
+  ],
+  "country": "Bulgaria",
+  "region": "",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2026,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "sag_mill",
+   "flotation"
+  ],
+  "page": 198,
+  "quote": "conventional crushing of ROM ore in a primary jaw crushing circuit, grinding in a SAG milling circuit, rougher/scavenger flotation, followed by three-stage cleaning"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 2.2,
+   "unit": "Mt/a",
+   "quote": "Chelopech has been operating at 2.2 Mtpa (the mining concession upper limit) since 2016",
+   "page": 217,
+   "statistic": "design",
+   "review_note": "Table 22-1 states 2.0 Mtpa average 2026-2036, but 21.9 Mt over 10 years is about 2.2 Mtpa"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.11,
+   "unit": "g/t",
+   "quote": "Average grades Gold g/t 2.11",
+   "page": 221,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.59,
+   "unit": "%",
+   "quote": "Copper % 0.59",
+   "page": 221,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 8.44,
+   "unit": "g/t",
+   "quote": "Silver g/t 8.44",
+   "page": 221,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 59.24,
+   "unit": "%",
+   "quote": "Gold % 59.24 Copper % 81.61",
+   "page": 221,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Cu-Au concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 81.61,
+   "unit": "%",
+   "quote": "Gold % 59.24 Copper % 81.61",
+   "page": 221,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Cu-Au concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 41.03,
+   "unit": "%",
+   "quote": "Silver % 41.03",
+   "page": 222,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Cu-Au concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 21.07,
+   "unit": "%",
+   "quote": "Pyrite concentrate Gold % 21.07",
+   "page": 222,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Pyrite concentrate"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2750,
+   "unit": "USD/oz",
+   "quote": "Gold US$/oz 2750",
+   "page": 221,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.9,
+   "unit": "USD/lb",
+   "quote": "Copper US$/lb 4.90",
+   "page": 221,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 34.4,
+   "unit": "USD/oz",
+   "quote": "Silver US$/oz 34.40",
+   "page": 221,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1281,
+   "unit": "MUSD",
+   "quote": "NPV at a discount rate of 5.0% US$ M 1,281",
+   "page": 221,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground capital development",
+   "value": 31.4,
+   "quote": "Underground capital development US$ M 31.4",
+   "page": 217,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mobile equipment",
+   "value": 49.1,
+   "quote": "Mobile equipment US$ M 49.1",
+   "page": 217,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining general",
+   "value": 19.9,
+   "quote": "Mining general US$ M 19.9",
+   "page": 217,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Plant",
+   "value": 32.7,
+   "quote": "Process Plant US$ M 32.7",
+   "page": 217,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Information technology",
+   "value": 10.6,
+   "quote": "Information technology US$ M 10.6",
+   "page": 217,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Other sustaining capital",
+   "value": 3.9,
+   "quote": "Other sustaining capital US$ M 3.9",
+   "page": 217,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total sustaining costs inclusive of contingency",
+   "value": 147.6,
+   "quote": "Total sustaining costs inclusive of contingency US$ M 147.6",
+   "page": 217,
+   "is_total": true,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Exploration drilling and development (growth capital)",
+   "value": 32.0,
+   "quote": "Exploration drilling and development (growth capital) US$ M 32.0",
+   "page": 217,
+   "is_total": true,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure costs",
+   "value": 27.8,
+   "quote": "Closure costs US$ M 27.8",
+   "page": 217,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 762,
+   "quote": "Mining 762 34.85 914",
+   "page": 218,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 34.85,
+   "quote": "Mining 762 34.85 914",
+   "page": 218,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 397,
+   "quote": "Processing 397 18.19 477",
+   "page": 218,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 18.19,
+   "quote": "Processing 397 18.19 477",
+   "page": 218,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and administration",
+   "value": 268,
+   "quote": "General and administration 268 12.25 321",
+   "page": 218,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and administration",
+   "value": 12.25,
+   "quote": "General and administration 268 12.25 321",
+   "page": 218,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalty",
+   "value": 130,
+   "quote": "Royalty 130 5.96 156",
+   "page": 218,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "royalties_taxes"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalty",
+   "value": 5.96,
+   "quote": "Royalty 130 5.96 156",
+   "page": 218,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "royalties_taxes"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total operating costs (Au-Cu concentrate)",
+   "value": 71.25,
+   "quote": "Total operating costs 1,557 71.25 1,869",
+   "page": 218,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total operating costs (Au-Cu concentrate)",
+   "value": 1557,
+   "quote": "Total operating costs 1,557 71.25 1,869",
+   "page": 218,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "review_note": "Excludes pyrite concentrate processing (US$31 M, 1.41 US$/t) shown in Table 21-3"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TCs, RCs, penalties, freight, & other selling costs",
+   "value": 323,
+   "quote": "TCs, RCs, penalties, freight, & other selling costs 323 14.79 388",
+   "page": 218,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "offsite",
+   "outside_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TCs, RCs, penalties, freight, & other selling costs",
+   "value": 14.79,
+   "quote": "TCs, RCs, penalties, freight, & other selling costs 323 14.79 388",
+   "page": 218,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "offsite",
+   "outside_total": true
+  }
+ ]
+}

@@ -1,0 +1,430 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Kay Mine",
+  "title": "Kay Mine Project, Arizona, USA, NI 43-101 Preliminary Economic Assessment",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2026-04-30",
+  "effective_date_quote": "Effective Date: April 30, 2026",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Au",
+   "Zn",
+   "Ag"
+  ],
+  "country": "USA",
+  "region": "Arizona",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2026,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "secondary_crush",
+   "ball_mill",
+   "flotation",
+   "regrind",
+   "conc_thickener",
+   "conc_filter",
+   "albion",
+   "cil",
+   "elution_ew"
+  ],
+  "page": 51,
+  "quote": "Comminution circuit (primary jaw crusher, secondary cone crusher and ball mill) to produce a primary grind size of P80 of 60 μm."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 1918,
+   "unit": "t/d",
+   "quote": "Average Daily Throughput tpd 1,918",
+   "page": 400,
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 60,
+   "unit": "µm",
+   "quote": "Grinding Circuit Product Size (P80) μm 60",
+   "page": 313,
+   "statistic": "design"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 12.2,
+   "unit": "kWh/t",
+   "quote": "Bond Ball Mill Work Index (85th percentile) kWh/t 12.2",
+   "page": 313,
+   "statistic": "design",
+   "context": {
+    "test": "Bond ball mill (design, 85th percentile)",
+    "statistic_note": "85th percentile"
+   }
+  },
+  {
+   "parameter": "cwi",
+   "value": 10.7,
+   "unit": "kWh/t",
+   "quote": "Crusher Work Index kWh/t 10.7",
+   "page": 313,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.01,
+   "unit": "%",
+   "quote": "Copper Head Grade % 1.01",
+   "page": 400,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.67,
+   "unit": "%",
+   "quote": "Zinc Head Grade % 2.67",
+   "page": 400,
+   "metal": "Zn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.6,
+   "unit": "g/t",
+   "quote": "Gold Head Grade g/t 1.60",
+   "page": 400,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 29.07,
+   "unit": "g/t",
+   "quote": "Silver Head Grade g/t 29.07",
+   "page": 400,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 92,
+   "unit": "%",
+   "quote": "Average Copper Recovery (%) % 92",
+   "page": 400,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 80,
+   "unit": "%",
+   "quote": "Average Zinc Recovery (%) % 80",
+   "page": 400,
+   "metal": "Zn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 86,
+   "unit": "%",
+   "quote": "Average Gold Recovery (%) % 86",
+   "page": 400,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 85,
+   "unit": "%",
+   "quote": "Average Silver Recovery (%) % 85",
+   "page": 400,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.7,
+   "unit": "USD/lb",
+   "quote": "Copper Price $/lb 4.70",
+   "page": 399,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.27,
+   "unit": "USD/lb",
+   "quote": "Zinc Price $/lb 1.27",
+   "page": 399,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3100,
+   "unit": "USD/oz",
+   "quote": "Gold Price $/oz 3,100",
+   "page": 399,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 38.0,
+   "unit": "USD/oz",
+   "quote": "Silver Price $/oz 38.00",
+   "page": 399,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 1.34,
+   "unit": "CAD/USD",
+   "quote": "Exchange Rate USD : CAD 1.34",
+   "page": 399,
+   "context": {
+    "pair": "CAD per USD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": -6,
+   "unit": "MUSD",
+   "quote": "NPV 5% is $40M pre-tax and $-6M after-tax",
+   "page": 399,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 4.9,
+   "unit": "%",
+   "quote": "IRR of 6.0% pre-tax and 4.9% after-tax",
+   "page": 399
+  },
+  {
+   "parameter": "payback_years",
+   "value": 7.5,
+   "unit": "years",
+   "quote": "in a 7.5-year payback period",
+   "page": 399
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "100 - Infrastructure",
+   "value": 41953,
+   "quote": "100 – Infrastructure 41,953",
+   "page": 56,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "200 - Power and Electrical",
+   "value": 23192,
+   "quote": "200 – Power and Electrical 23,192",
+   "page": 56,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "300 - Water Management",
+   "value": 20619,
+   "quote": "300 – Water Management 20,619",
+   "page": 56,
+   "l1": "tailings_water",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "400 - Surface Operations",
+   "value": 21691,
+   "quote": "400 – Surface Operations 21,691",
+   "page": 56,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "500 - Mining",
+   "value": 84023,
+   "quote": "500 – Mining 84,023",
+   "page": 56,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "600 - Process Plant",
+   "value": 185059,
+   "quote": "600 – Process Plant 185,059",
+   "page": 56,
+   "l1": "process",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "700 - Construction Indirect",
+   "value": 87754,
+   "quote": "700 – Construction Indirect 87,754",
+   "page": 56,
+   "l1": "indirects",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "800 - General Services / Owner's Cost",
+   "value": 15131,
+   "quote": "800 – General Services / Owner’s Cost 15,131",
+   "page": 56,
+   "l1": "owners",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "900 - Pre-production, Start-up, Comm.",
+   "value": 45130,
+   "quote": "900 – Pre-production, Start-up, Comm. 45,130",
+   "page": 56,
+   "l1": "indirects",
+   "l2": "commissioning",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "990 - Contingency",
+   "value": 84126,
+   "quote": "990 – Contingency 84,126",
+   "page": 56,
+   "l1": "contingency",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Initial Capital",
+   "value": 608678,
+   "quote": "Total 608,678",
+   "page": 56,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Sustaining Capital (mining)",
+   "value": 87205,
+   "quote": "Total Sustaining Capital Costs 87,205",
+   "page": 376,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "is_total": true
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure Cost & Monitoring",
+   "value": 35,
+   "quote": "Closure Cost & Monitoring M$ (35)",
+   "page": 402,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining Cost",
+   "value": 60.24,
+   "quote": "Underground Mining Cost 60.24",
+   "page": 56,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 48.36,
+   "quote": "Processing 48.36",
+   "page": 56,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General Services & Administration",
+   "value": 11.49,
+   "quote": "General Services & Administration 11.49",
+   "page": 56,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Direct Cost",
+   "value": 120.09,
+   "quote": "Total Direct Cost 120.09",
+   "page": 56,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transport and Refining",
+   "value": 18.38,
+   "quote": "Transport and Refining 18.38",
+   "page": 57,
+   "l1": "offsite",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total OPEX Cost",
+   "value": 138.47,
+   "quote": "Total OPEX Cost 138.47",
+   "page": 57,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  }
+ ]
+}

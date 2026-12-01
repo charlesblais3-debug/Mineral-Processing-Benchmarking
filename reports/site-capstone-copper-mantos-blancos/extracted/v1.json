@@ -1,0 +1,286 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Mantos Blancos",
+  "title": "Mantos Blancos Mine NI 43-101 Technical Report, Antofagasta Region, Chile",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2021-11-29",
+  "effective_date_quote": "Effective Date: 29 November 2021",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Chile",
+  "region": "Antofagasta",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2021,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "secondary_crush",
+   "tertiary_crush",
+   "ball_mill",
+   "flotation",
+   "regrind",
+   "conc_thickener",
+   "sx_ew"
+  ],
+  "page": 21,
+  "quote": "primary, secondary and tertiary crushing and screening, followed by conventional ball milling and flotation (rougher flotation, concentrate regrinding, cleaner and scavenger flotation)"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 7.3,
+   "unit": "Mt/a",
+   "quote": "The Debottlenecking Project will use Lines 1 and 2 to treat 7.3 Mt per year of sulphide feed.",
+   "page": 21,
+   "statistic": "design",
+   "context": {
+    "phase": "after debottlenecking; sulphide concentrator (currently 4.2 Mt/a)"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 250,
+   "unit": "µm",
+   "quote": "product size P80 of 250 µm",
+   "page": 21,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.69,
+   "unit": "%",
+   "quote": "0.52 0.33 0.25 0.69",
+   "page": 91,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "note": "total copper grade, LOM column of Table 13-1"
+   },
+   "review_note": "Value is the last (Total LOM) entry of the TCu Mill Grade row; table is flattened in parsed text"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 83.0,
+   "unit": "%",
+   "quote": "84.7 83.9 84.2 83.0",
+   "page": 91,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Cu concentrate"
+   },
+   "review_note": "Value is the last (Total LOM) entry of the Cu Metallurgical Recovery row; table is flattened in parsed text"
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 29.8,
+   "unit": "%",
+   "quote": "29.0 29.0 29.8",
+   "page": 91,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "concentrate": "Cu concentrate"
+   },
+   "review_note": "Last (LOM) entry of the Cu concentrate grade row"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3.45,
+   "unit": "USD/lb",
+   "quote": "Copper (Long Term after fifth year) Silver (Long Term after fifth year) US$/lb US$/oz 3.45 21.55",
+   "page": 26,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 21.55,
+   "unit": "USD/oz",
+   "quote": "Copper (Long Term after fifth year) Silver (Long Term after fifth year) US$/lb US$/oz 3.45 21.55",
+   "page": 26,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 670,
+   "unit": "MUSD",
+   "quote": "The after-tax NPV is US$670 M.",
+   "page": 25,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine equipment (SIB)",
+   "value": 36.5,
+   "quote": "LOM 36.5 184.1 220.6",
+   "page": 199,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Other fixed assets (SIB)",
+   "value": 184.1,
+   "quote": "LOM 36.5 184.1 220.6",
+   "page": 199,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total SIB capital",
+   "value": 220.6,
+   "quote": "LOM 36.5 184.1 220.6",
+   "page": 199,
+   "is_total": true,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Other fixed assets (expansion)",
+   "value": 59.3,
+   "quote": "Other fixed assets US$M 57.8 1.5 59.3",
+   "page": 200,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Pre-stripping (expansion)",
+   "value": 11.9,
+   "quote": "Pre-stripping US$M 11.9 - 11.9",
+   "page": 200,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Expansion Capex",
+   "value": 71.2,
+   "quote": "Total US$M 69.7 1.5 71.2",
+   "page": 200,
+   "is_total": true,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 1436,
+   "quote": "Mining 1,436 1.65 US$/t-moved",
+   "page": 24,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (Oxides)",
+   "value": 74,
+   "quote": "Processing (Oxides) 74 257.6",
+   "page": 24,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (Sulphides)",
+   "value": 1306,
+   "quote": "Processing (Sulphides) 1,306 10.7 US$/t-milled",
+   "page": 24,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 243,
+   "quote": "G&A 243 15.9",
+   "page": 24,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Other Operating Expenses",
+   "value": 14,
+   "quote": "Other Operating Expenses 14 0.9",
+   "page": 24,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TOTAL",
+   "value": 3074,
+   "quote": "TOTAL 3,074 200.5",
+   "page": 24,
+   "is_total": true,
+   "tolerance_pct": 3,
+   "review_note": "Report text says total opex US$3,016 M; table total 3,074 used",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 1.65,
+   "quote": "Mining 1,436 1.65 US$/t-moved",
+   "page": 24,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (Sulphides)",
+   "value": 10.7,
+   "quote": "Processing (Sulphides) 1,306 10.7 US$/t-milled",
+   "page": 24,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "San Bartolome",
+  "title": "Preliminary Feasibility Study Technical Report, San Bartolomé Mine, Bolivia",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2023-12-01",
+  "effective_date_quote": "Effective Date: December 1, 2023",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Au"
+  ],
+  "country": "Bolivia",
+  "region": "Potosi",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2023,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "merrill_crowe"
+  ],
+  "page": 30,
+  "quote": "conventional Merrill Crowe cyanidation plant at about 4,800 t/d"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 4800,
+   "unit": "t/d",
+   "quote": "conventional Merrill Crowe cyanidation plant at about 4,800 t/d",
+   "page": 30,
+   "statistic": "design",
+   "context": {
+    "phase": "San Bartolome process plant"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 80.5,
+   "unit": "%",
+   "quote": "Average 3,702,725 115.9 80.5",
+   "page": 227,
+   "metal": "Ag",
+   "statistic": "historical_average",
+   "context": {
+    "period": "2021-2023 plant actual"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 23.0,
+   "unit": "USD/oz",
+   "quote": "Silver 23.00 US$/oz",
+   "page": 244,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1800,
+   "unit": "USD/oz",
+   "quote": "Gold 1,800.00 US$/oz",
+   "page": 244,
+   "metal": "Au"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Hydraulic mining and pre-concentration",
+   "value": 6700000,
+   "quote": "Hydraulic mining and pre-concentration US$ 6,700,000",
+   "page": 254,
+   "l1": "mining",
+   "review_note": "FDF recovery project capital, listed under the 'Sustaining Capex' table heading; classified growth.",
+   "basis_unit": "total",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital",
+   "value": 11200000,
+   "quote": "Sustaining Capital US$ 11,200,000",
+   "page": 254,
+   "l1": "other",
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure",
+   "value": 2250000,
+   "quote": "Closure US$ 2,250,000",
+   "page": 254,
+   "l1": "other",
+   "basis_unit": "total",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing FDF",
+   "value": 16.13,
+   "quote": "Processing FDF US$/t-Milled 16.13",
+   "page": 255,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "processing",
+   "review_note": "Site/deposit-specific unit cost from the opex summary; no total given."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Manto",
+   "value": 23.49,
+   "quote": "Processing Manto US$/t-Milled 23.49",
+   "page": 255,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "processing",
+   "review_note": "Site/deposit-specific unit cost from the opex summary; no total given."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Pacas",
+   "value": 20.29,
+   "quote": "Processing Pacas US$/t-Milled 20.29",
+   "page": 255,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "processing",
+   "review_note": "Site/deposit-specific unit cost from the opex summary; no total given."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Altavista",
+   "value": 24.69,
+   "quote": "Processing Altavista US$/t-Milled 24.69",
+   "page": 255,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "processing",
+   "review_note": "Site/deposit-specific unit cost from the opex summary; no total given."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TSF FDF",
+   "value": 1.76,
+   "quote": "TSF FDF US$/t-Milled 1.76",
+   "page": 255,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "tailings_water",
+   "review_note": "Site/deposit-specific unit cost from the opex summary; no total given."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 0.91,
+   "quote": "G&A US$/t-Milled 0.91",
+   "page": 255,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "ga",
+   "review_note": "Site/deposit-specific unit cost from the opex summary; no total given."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Indirect",
+   "value": 2.8,
+   "quote": "Indirect US$/t-Milled 2.80",
+   "page": 255,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "ga",
+   "review_note": "Site/deposit-specific unit cost from the opex summary; no total given."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Administrative",
+   "value": 3.8,
+   "quote": "Administrative US$/t-Milled 3.80",
+   "page": 255,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "ga",
+   "review_note": "Site/deposit-specific unit cost from the opex summary; no total given."
+  }
+ ]
+}

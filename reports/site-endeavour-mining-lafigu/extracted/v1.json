@@ -1,0 +1,247 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Lafigué",
+  "title": "Lafigué Project, Côte d'Ivoire NI 43-101 Technical Report Definitive Feasibility Study (DFS)",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2022-06-01",
+  "effective_date_quote": "Effective Date: 1 June 2022",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Côte d'Ivoire",
+  "region": "Hambol",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "hpgr"
+  ],
+  "page": 89,
+  "quote": "a two-stage crushing/HPGR circuit was selected on the basis that the ore is essentially 95%"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 4,
+   "unit": "Mt/a",
+   "quote": "The capital estimate presented is based on a 4 Mt/a (db)",
+   "page": 115,
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 106,
+   "unit": "µm",
+   "quote": "to produce a grind size of 80% passing (P80) 106 micron (µm)",
+   "page": 90,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.68,
+   "unit": "g/t",
+   "quote": "1.25 0.33 1.68",
+   "page": 114,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1500,
+   "unit": "USD/oz",
+   "quote": "long-term gold price of USD 1500/oz",
+   "page": 116,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 477,
+   "unit": "MUSD",
+   "quote": "after-tax NPV5% of USD 477 M on a 100% basis",
+   "page": 116,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 21,
+   "unit": "%",
+   "quote": "an IRR of 21%",
+   "page": 116
+  },
+  {
+   "parameter": "payback_years",
+   "value": 4.2,
+   "unit": "years",
+   "quote": "4.2-year project pay-back period",
+   "page": 116
+  },
+  {
+   "parameter": "aisc",
+   "value": 871,
+   "unit": "USD/oz",
+   "quote": "LoM AISC of USD 871/oz",
+   "page": 116,
+   "metal": "Au"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction Distributables",
+   "value": 37.38,
+   "quote": "000 Construction Distributables 37.38",
+   "page": 115,
+   "l1": "indirects",
+   "l2": "construction",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Treatment Plant Costs",
+   "value": 96.61,
+   "quote": "100 Treatment Plant Costs 96.61",
+   "page": 115,
+   "l1": "process",
+   "l2": "recovery",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Reagents and Plant Services",
+   "value": 23.79,
+   "quote": "200 Reagents and Plant Services 23.79",
+   "page": 115,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure",
+   "value": 84.52,
+   "quote": "300 Infrastructure 84.52",
+   "page": 115,
+   "l1": "onsite_infra",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 60.36,
+   "quote": "400 Mining 60.36",
+   "page": 115,
+   "l1": "mining",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Management Costs",
+   "value": 33.97,
+   "quote": "500 Management Costs 33.97",
+   "page": 115,
+   "l1": "indirects",
+   "l2": "epcm",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Project Costs",
+   "value": 79.93,
+   "quote": "600 Owner’s Project Costs 79.93",
+   "page": 115,
+   "l1": "owners",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal",
+   "value": 416.56,
+   "quote": "Subtotal 416.56",
+   "page": 115,
+   "is_subtotal": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 43.03,
+   "quote": "Contingency 43.03",
+   "page": 115,
+   "l1": "contingency",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Taxes & Duties",
+   "value": 5.64,
+   "quote": "Taxes & Duties 5.64",
+   "page": 115,
+   "l1": "other",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Estimated Total",
+   "value": 465.23,
+   "quote": "Estimated Total 465.23",
+   "page": 115,
+   "is_total": true,
+   "review_note": "Revised CAPEX total applied in the financial model is 448.14 (Table 1-30: transport savings -8.70, spares -2.20, sunk costs -6.19)",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Mine closure total (excl. retrenchment)",
+   "value": 24.39,
+   "quote": "Total 24.39",
+   "page": 111,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 1262.9,
+   "quote": "Mining Cost (USD M) 106.4 129.1 131.8 141.1 143.6 142.0 135.4 123.0 94.4 60.2 33.3 22.5 0.1 1262.9",
+   "page": 114,
+   "multiplier": "M",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Cost (Incl. Rehandle)",
+   "value": 577.8,
+   "quote": "46.7 46.6 45.2 31.0 577.8",
+   "page": 114,
+   "multiplier": "M",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A Cost",
+   "value": 235.4,
+   "quote": "18.7 18.7 14.0 235.4",
+   "page": 114,
+   "multiplier": "M",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Cost",
+   "value": 2076.1,
+   "quote": "45.1 2076.1",
+   "page": 114,
+   "multiplier": "M",
+   "is_total": true
+  }
+ ]
+}

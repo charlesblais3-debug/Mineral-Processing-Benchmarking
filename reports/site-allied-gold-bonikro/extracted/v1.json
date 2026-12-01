@@ -1,0 +1,188 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Bonikro",
+  "title": "NI 43-101 Technical Report for the Bonikro Gold Project, Republic of Côte d'Ivoire",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2023-07-05",
+  "effective_date_quote": "The effective date of this Technical Report is 5 July 2023.",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Côte d'Ivoire",
+  "region": "Gôh-Djiboua",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 11
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "secondary_crush",
+   "sag_mill",
+   "gravity",
+   "cil"
+  ],
+  "quote": "The flowsheet consists of primary and secondary crushing, single stage semi-autogenous grinding (SAG), gravity recovery, primary leach followed",
+  "page": 18
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 2.5,
+   "unit": "Mt/a",
+   "quote": "production rate of 2.5 Mt/a until the Mineral Reserves are depleted",
+   "page": 19,
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 190,
+   "unit": "µm",
+   "quote": "free milling at a grind size of P80 190 µm",
+   "page": 18,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1568,
+   "unit": "USD/oz",
+   "quote": "$1,568/oz from 2026 onwards",
+   "page": 20,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 178,
+   "unit": "MUSD",
+   "quote": "$178 million on a net present value (NPV) basis using a 5% (real) discount rate",
+   "page": 20,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TSF raise",
+   "value": 16.0,
+   "quote": "TSF raise 16.00",
+   "page": 19,
+   "multiplier": "M",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "External relations",
+   "value": 0.5,
+   "quote": "External relations 0.50",
+   "page": 19,
+   "multiplier": "M",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining capital",
+   "value": 15.0,
+   "quote": "Sustaining capital 15.00",
+   "page": 19,
+   "multiplier": "M",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining – PB5 dewatering",
+   "value": 2.0,
+   "quote": "Mining – PB5 dewatering 2.00",
+   "page": 19,
+   "multiplier": "M",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure and redundancy",
+   "value": 27.7,
+   "quote": "Closure and redundancy 27.70",
+   "page": 19,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 275.47,
+   "quote": "Mining 275.47",
+   "page": 19,
+   "multiplier": "M",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 180.41,
+   "quote": "Processing 180.41",
+   "page": 19,
+   "multiplier": "M",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 107.67,
+   "quote": "G&A 107.67",
+   "page": 19,
+   "multiplier": "M",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 91.3,
+   "quote": "Royalties 91.30",
+   "page": 19,
+   "multiplier": "M",
+   "l1": "royalties_taxes"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Selling",
+   "value": 2.66,
+   "quote": "Selling 2.66",
+   "page": 19,
+   "multiplier": "M",
+   "l1": "offsite"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 657.51,
+   "quote": "Total 657.51",
+   "page": 19,
+   "multiplier": "M",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 11.7,
+   "quote": "the processing costs are estimated at $11.70/t",
+   "page": 20,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 4.21,
+   "quote": "Mining costs at $4.21/t rock",
+   "page": 20,
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "l1": "mining"
+  }
+ ]
+}

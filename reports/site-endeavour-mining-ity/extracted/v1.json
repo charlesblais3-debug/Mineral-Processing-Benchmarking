@@ -1,0 +1,227 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Ity",
+  "title": "Technical Report on the Ity Gold Mine, Republic of Côte d'Ivoire",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2019-12-31",
+  "effective_date_quote": "Effective date: 31 December 2019",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Côte d'Ivoire",
+  "region": "Montagnes",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2020,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill"
+  ],
+  "page": 310,
+  "quote": "Two stage SAG / Ball milling in closed circuit with hydrocyclones to produce a P80 grind"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 5,
+   "unit": "Mt/a",
+   "quote": "5Mtpa throughput",
+   "page": 315,
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 75,
+   "unit": "µm",
+   "quote": "to produce a P80 grind size of 75µm",
+   "page": 310,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 81.4,
+   "unit": "%",
+   "quote": "Metallurgical Recovery (%) 81.4",
+   "page": 380,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.57,
+   "unit": "g/t",
+   "quote": "Grade (g/tAu) 1.57",
+   "page": 380,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1300,
+   "unit": "USD/oz",
+   "quote": "gold price of US$1,300/oz",
+   "page": 386,
+   "metal": "Au"
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 591,
+   "unit": "USD/oz",
+   "quote": "unit cash costs and AISC of US$591/oz and US$793/oz",
+   "page": 386,
+   "metal": "Au"
+  },
+  {
+   "parameter": "aisc",
+   "value": 793,
+   "unit": "USD/oz",
+   "quote": "unit cash costs and AISC of US$591/oz and US$793/oz",
+   "page": 386,
+   "metal": "Au"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining – Fleet Replacement (LOM)",
+   "value": 90.0,
+   "quote": "Mining – Fleet Replacement (LOM) 90.0",
+   "page": 370,
+   "multiplier": "M",
+   "l1": "mining",
+   "l2": "equipment"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Plant – LOM CAPEX",
+   "value": 82.5,
+   "quote": "Process Plant – LOM CAPEX (based on U$1.45/tproc) 82.5*",
+   "page": 370,
+   "multiplier": "M",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TSF – Stages",
+   "value": 120.6,
+   "quote": "TSF – Stages (Lift Engineering, Construction and Over haulage) 120.6",
+   "page": 370,
+   "multiplier": "M",
+   "l1": "tailings_water",
+   "l2": "tailings"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Environmental liabilities: closure and post-closure monitoring",
+   "value": 10005,
+   "quote": "Total 10,005 7,140",
+   "page": 368,
+   "multiplier": "k",
+   "review_note": "Table 20-2 total incl. contingency, US$k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 586273,
+   "quote": "Mining (US$k) 586,273",
+   "page": 380,
+   "l1": "mining",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 708759,
+   "quote": "Processing (US$k) 708,759",
+   "page": 380,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 265846,
+   "quote": "G&A (US$k) 265,846",
+   "page": 380,
+   "l1": "ga",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Refining",
+   "value": 6400,
+   "quote": "Refining (US$k) 6,400",
+   "page": 380,
+   "l1": "offsite",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalty",
+   "value": 149615,
+   "quote": "Royalty (US$k) 149,615",
+   "page": 380,
+   "l1": "royalties_taxes",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Capitalised",
+   "value": -83783,
+   "quote": "Capitalised (US$k) (83,783)",
+   "page": 380,
+   "l1": "other",
+   "review_note": "Operating expenditure capitalised, deducted in the stated total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 1633110,
+   "quote": "Total (US$k) 1,633,110",
+   "page": 380,
+   "is_total": true,
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 2.67,
+   "quote": "Mining (US$/tmined) 2.67",
+   "page": 380,
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 11.41,
+   "quote": "Processing (US$/tmilled) 11.41",
+   "page": 380,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 4.28,
+   "quote": "G&A (US$/tmilled) 4.28",
+   "page": 380,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga"
+  }
+ ]
+}

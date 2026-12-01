@@ -1,0 +1,268 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Kalana",
+  "title": "Kalana Gold Project, Republic of Mali Pre-Feasibility Study NI 43-101 Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2020-12-31",
+  "effective_date_quote": "Effective Date: 31 December 2020",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Mali",
+  "region": "Sikasso",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2020,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "pebble_crush",
+   "ball_mill"
+  ],
+  "page": 299,
+  "quote": "A SABC milling circuit comprising a SAG mill in closed circuit with a pebble crusher and a ball mill in closed circuit with hydrocyclones"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 3.0,
+   "unit": "Mt/a",
+   "quote": "developed for 3.0 Mtpa primary ore throughput",
+   "page": 205,
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 90,
+   "unit": "µm",
+   "quote": "to produce an 80% passing (P80) 90 µm grind",
+   "page": 299,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 90,
+   "unit": "%",
+   "quote": "Design Overall Gold Recovery % 90 90",
+   "page": 304,
+   "metal": "Au",
+   "statistic": "design",
+   "context": {
+    "note": "design value for oxide and primary ore"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1500,
+   "unit": "USD/oz",
+   "quote": "long term gold price of $1,500/oz",
+   "page": 65,
+   "metal": "Au"
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 785,
+   "unit": "USD/oz",
+   "quote": "life of mine average cash cost per ounce is $785",
+   "page": 65,
+   "metal": "Au"
+  },
+  {
+   "parameter": "aisc",
+   "value": 901,
+   "unit": "USD/oz",
+   "quote": "all-in Sustaining Cost (ASIC) is $901/oz",
+   "page": 65,
+   "metal": "Au"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Treatment Plant",
+   "value": 68.3,
+   "quote": "Treatment Plant 68.3",
+   "page": 358,
+   "l1": "process",
+   "l2": "recovery",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Reagents & Plant Services",
+   "value": 16.1,
+   "quote": "Reagents & Plant Services 16.1",
+   "page": 358,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure",
+   "value": 43.1,
+   "quote": "Infrastructure 43.1",
+   "page": 358,
+   "l1": "onsite_infra",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 16.9,
+   "quote": "Mining 16.9",
+   "page": 358,
+   "l1": "mining",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction Distributables",
+   "value": 18.6,
+   "quote": "Construction Distributables 18.6",
+   "page": 358,
+   "l1": "indirects",
+   "l2": "construction",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal",
+   "value": 163.0,
+   "quote": "Subtotal 163.0",
+   "page": 358,
+   "is_subtotal": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Management Costs",
+   "value": 21.7,
+   "quote": "Management Costs 21.7",
+   "page": 358,
+   "l1": "indirects",
+   "l2": "epcm",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners Project Costs",
+   "value": 67.5,
+   "quote": "Owners Project Costs 67.5",
+   "page": 358,
+   "l1": "owners",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Working Capital",
+   "value": 5.7,
+   "quote": "Working Capital 5.7",
+   "page": 358,
+   "l1": "other",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal (2)",
+   "value": 257.9,
+   "quote": "Subtotal 257.9",
+   "page": 358,
+   "is_subtotal": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 35.8,
+   "quote": "*Contingency Definitive Feasibility Study 35.8 3.3",
+   "page": 358,
+   "l1": "contingency",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Definitive Feasibility Study",
+   "value": 3.3,
+   "quote": "*Contingency Definitive Feasibility Study 35.8 3.3",
+   "page": 358,
+   "l1": "other",
+   "review_note": "Table layout is ambiguous: the 35.8 and 3.3 values sit beside 'Contingency' and 'Definitive Feasibility Study'; 257.9+35.8+3.3 = 297.0",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Total",
+   "value": 297.0,
+   "quote": "Project Total 297.0",
+   "page": 358,
+   "is_total": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 766.2,
+   "quote": "Total 7.1 56.4 63.7 73.9 79.4 84.2 82.9 79.6 86.1 89.6 45.3 18.1 766.2",
+   "page": 382,
+   "multiplier": "M",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Processing",
+   "value": 472.8,
+   "quote": "Total Processing* 35.0 41.5 42.3 43.2 44.9 44.3 43.2 45.0 44.5 44.5 44.4 472.8",
+   "page": 369,
+   "multiplier": "M",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total G&A",
+   "value": 141.2,
+   "quote": "Total G&A 12.8 12.8 12.8 12.8 12.8 12.8 12.8 12.8 12.8 12.8 12.8 141.2",
+   "page": 369,
+   "multiplier": "M",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 2.78,
+   "quote": "Unit cost ($/t ex-pit) 1.90 1.98 2.08 2.47 2.58 2.88 3.10 2.62 3.14 3.44 3.99 13.28 2.78",
+   "page": 382,
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Processing",
+   "value": 13.29,
+   "quote": "Total Processing 42,976,879 13.29",
+   "page": 368,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Subtotal G&A",
+   "value": 3.97,
+   "quote": "Subtotal G&A 12,835,212 3.97",
+   "page": 368,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga"
+  }
+ ]
+}

@@ -1,0 +1,648 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Touro",
+  "title": "Technical Report on the Mineral Resources and Reserves of the Touro Copper Project, Galicia, Spain",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2017-09-01",
+  "effective_date_quote": "The effective date of the mineral reserve estimate is 1 September 2017.",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Spain",
+  "region": "Galicia",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2018,
+  "effective_date_page": 31
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "flotation",
+   "regrind",
+   "conc_thickener",
+   "conc_filter"
+  ],
+  "page": 32,
+  "quote": "The proposed process flowsheet uses a conventional SAG mill - ball mill (SAB) grinding circuit followed by a copper flotation recovery circuit. The initial concentrator includes:  Primary crushing.  Primary and secondary grinding.  Rougher flotation.  Regrinding.  Three stages of cleaner flotation.  Concentrate thickening and filtration."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 6,
+   "unit": "Mt/a",
+   "quote": "Design 6.0 Mt/y 10 Mt/y Annual feed rate",
+   "page": 234,
+   "statistic": "design",
+   "context": {
+    "phase": "initial concentrator 6.0 Mt/y; expansion to 10 Mt/y in year 8"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.431,
+   "unit": "%",
+   "quote": "Grade Cu 0.431 %",
+   "page": 38,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 92.51,
+   "unit": "%",
+   "quote": "Cu recovery % 92.510 89.0",
+   "page": 234,
+   "metal": "Cu",
+   "statistic": "design",
+   "context": {
+    "note": "6.0 Mt/y design case at design head grade 0.66% Cu; 89.0% for the 10 Mt/y case at 0.44% Cu; report footnote says it is not an estimate of average recovery"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 27.0,
+   "unit": "%",
+   "quote": "Concentrate grade % Cu 27.0 27.0",
+   "page": 234,
+   "metal": "Cu",
+   "statistic": "design",
+   "context": {
+    "concentrate": "Cu concentrate"
+   }
+  },
+  {
+   "parameter": "mass_yield_pct",
+   "value": 2.2,
+   "unit": "%",
+   "quote": "Mass recovery (% new feed) % 2.2 1.4",
+   "page": 234,
+   "statistic": "design",
+   "context": {
+    "product": "Cu concentrate, 6.0 Mt/y case"
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 16.5,
+   "unit": "kWh/t",
+   "quote": "Design 16.5",
+   "page": 144,
+   "statistic": "design",
+   "context": {
+    "test": "Bond ball mill (design = 75th percentile plus allowance per report)",
+    "closing_screen_um": 150,
+    "n_samples": 12
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 15.5,
+   "unit": "kWh/t",
+   "quote": "Average 15.5",
+   "page": 144,
+   "statistic": "mean",
+   "context": {
+    "test": "Bond ball mill",
+    "closing_screen_um": 150,
+    "n_samples": 12
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3.0,
+   "unit": "USD/lb",
+   "quote": "Copper price US$/lb 3.00",
+   "page": 39,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 179.9,
+   "unit": "MUSD",
+   "quote": "NPV after tax @ 8 % US$M 179.9",
+   "page": 39,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 20.5,
+   "unit": "%",
+   "quote": "IRR % 20.5",
+   "page": 39
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 1.73,
+   "unit": "USD/lb",
+   "quote": "C1 Cash Costs (net silver credits) 1.73",
+   "page": 307,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "aisc",
+   "value": 1.85,
+   "unit": "USD/lb",
+   "quote": "AISC (net silver credits) 1.85",
+   "page": 307,
+   "metal": "Cu"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 3.88,
+   "quote": "Mining $3.88 M $0.00 M $3.88 M",
+   "page": 306,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Ore Processing",
+   "value": 61.91,
+   "quote": "Ore Processing $61.91 M $18.73 M $80.64 M",
+   "page": 306,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings & Waste",
+   "value": 20.15,
+   "quote": "Tailings & Waste $20.15 M $0.00 M $20.15 M",
+   "page": 306,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "On Site Infrastructure",
+   "value": 13.36,
+   "quote": "On Site Infrastructure $13.36 M $0.00 M $13.36 M",
+   "page": 306,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirects",
+   "value": 20.89,
+   "quote": "Indirects $20.89 M $4.94 M $25.83 M",
+   "page": 306,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Costs",
+   "value": 19.42,
+   "quote": "Owner's Costs $19.42 M $2.90 M $22.32 M",
+   "page": 306,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Miscellaneous",
+   "value": 25.3,
+   "quote": "Miscellaneous $25.30 M $3.62 M $28.92 M",
+   "page": 306,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Development Capex",
+   "value": 164.91,
+   "quote": "Total LOM Capex $164.91 M $30.19 M $259.54 M",
+   "page": 306,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Expansion - Ore Processing",
+   "value": 18.73,
+   "quote": "Ore Processing $61.91 M $18.73 M $80.64 M",
+   "page": 306,
+   "l1": "process",
+   "review_note": "Year 8 expansion to 10 Mtpa",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Expansion - Indirects",
+   "value": 4.94,
+   "quote": "Indirects $20.89 M $4.94 M $25.83 M",
+   "page": 306,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Expansion - Owner's Costs",
+   "value": 2.9,
+   "quote": "Owner's Costs $19.42 M $2.90 M $22.32 M",
+   "page": 306,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Expansion - Miscellaneous",
+   "value": 3.62,
+   "quote": "Miscellaneous $25.30 M $3.62 M $28.92 M",
+   "page": 306,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Expansion Capex",
+   "value": 30.19,
+   "quote": "Total LOM Capex $164.91 M $30.19 M $259.54 M",
+   "page": 306,
+   "is_total": true,
+   "review_note": "Report text says 30.91M; table lines sum to 30.19M",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capex",
+   "value": 55.22,
+   "quote": "Sustaining Capex $55.22 M",
+   "page": 306,
+   "is_total": true,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure Capex",
+   "value": 9.22,
+   "quote": "Closure Capex $9.22 M",
+   "page": 306,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Exploration",
+   "value": 13.49,
+   "quote": "Exploration $13.49 M 0.15 0.02",
+   "page": 307,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Exploration",
+   "value": 0.15,
+   "quote": "Exploration $13.49 M 0.15 0.02",
+   "page": 307,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Costs",
+   "value": 541.37,
+   "quote": "Mining Costs $541.37 M 5.96 0.71",
+   "page": 307,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Costs",
+   "value": 5.96,
+   "quote": "Mining Costs $541.37 M 5.96 0.71",
+   "page": 307,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Labor",
+   "value": 69.79,
+   "quote": "Labor $69.79 M 0.77 0.09",
+   "page": 307,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Labor",
+   "value": 0.77,
+   "quote": "Labor $69.79 M 0.77 0.09",
+   "page": 307,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Power",
+   "value": 194.3,
+   "quote": "Power $194.30 M 2.14 0.25",
+   "page": 307,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Power",
+   "value": 2.14,
+   "quote": "Power $194.30 M 2.14 0.25",
+   "page": 307,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Maintenance Materials",
+   "value": 38.58,
+   "quote": "Maintenance Materials $38.58 M 0.42 0.05",
+   "page": 307,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Maintenance Materials",
+   "value": 0.42,
+   "quote": "Maintenance Materials $38.58 M 0.42 0.05",
+   "page": 307,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Reagents",
+   "value": 24.54,
+   "quote": "Reagents $24.54 M 0.27 0.03",
+   "page": 307,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Reagents",
+   "value": 0.27,
+   "quote": "Reagents $24.54 M 0.27 0.03",
+   "page": 307,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Consumables",
+   "value": 102.72,
+   "quote": "Consumables $102.72 M 1.13 0.13",
+   "page": 307,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Consumables",
+   "value": 1.13,
+   "quote": "Consumables $102.72 M 1.13 0.13",
+   "page": 307,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Miscellaneous",
+   "value": 35.71,
+   "quote": "Miscellaneous $35.71 M 0.39 0.05",
+   "page": 307,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Miscellaneous",
+   "value": 0.39,
+   "quote": "Miscellaneous $35.71 M 0.39 0.05",
+   "page": 307,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TSF Management",
+   "value": 11.62,
+   "quote": "TSF Management $11.62 M 0.13 0.02",
+   "page": 307,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TSF Management",
+   "value": 0.13,
+   "quote": "TSF Management $11.62 M 0.13 0.02",
+   "page": 307,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Water Treatments",
+   "value": 36.01,
+   "quote": "Water Treatments $36.01 M 0.40 0.05",
+   "page": 307,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Water Treatments",
+   "value": 0.4,
+   "quote": "Water Treatments $36.01 M 0.40 0.05",
+   "page": 307,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 72.85,
+   "quote": "G&A $72.85 M 0.80 0.10",
+   "page": 307,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 0.8,
+   "quote": "G&A $72.85 M 0.80 0.10",
+   "page": 307,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Site Operating Costs",
+   "value": 1141.0,
+   "quote": "Total Site Operating Costs $1,141.00 M 12.55 1.49",
+   "page": 307,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Site Operating Costs",
+   "value": 12.55,
+   "quote": "Total Site Operating Costs $1,141.00 M 12.55 1.49",
+   "page": 307,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Off-Site Operating Costs",
+   "value": 230.65,
+   "quote": "Total Off-Site Operating Costs $230.65 M 2.54 0.30",
+   "page": 307,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "offsite"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Off-Site Operating Costs",
+   "value": 2.54,
+   "quote": "Total Off-Site Operating Costs $230.65 M 2.54 0.30",
+   "page": 307,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "offsite"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 1371.65,
+   "quote": "Total Operating Costs $1,371.65 M 15.09 1.79",
+   "page": 307,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 15.09,
+   "quote": "Total Operating Costs $1,371.65 M 15.09 1.79",
+   "page": 307,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "is_total": true
+  }
+ ]
+}

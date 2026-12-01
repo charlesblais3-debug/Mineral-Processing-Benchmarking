@@ -1,0 +1,466 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Cerro Las Minitas",
+  "title": "Cerro Las Minitas Project NI 43-101 Technical Report Preliminary Economic Assessment, Durango State, Mexico",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2024-06-04",
+  "effective_date_quote": "Effective Date: June 04, 2024",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Zn",
+   "Pb",
+   "Cu",
+   "Au"
+  ],
+  "country": "Mexico",
+  "region": "Durango",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation"
+  ],
+  "page": 39,
+  "quote": "Conventional mineral processing technologies were selected to produce copper, lead/silver, and zinc concentrates as well as a pyrite concentrate for concentrate leaching"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 5300,
+   "unit": "t/d",
+   "quote": "nameplate capacity throughput of 5,300 t/d (1,934,500 t/a)",
+   "page": 39,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 104.1,
+   "unit": "g/t",
+   "quote": "Avg. Head Grade – Ag g/t 104.1",
+   "page": 35,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.11,
+   "unit": "g/t",
+   "quote": "Avg. Head Grade – Au g/t 0.11",
+   "page": 35,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.19,
+   "unit": "%",
+   "quote": "Avg. Head Grade – Cu % 0.19",
+   "page": 35,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.06,
+   "unit": "%",
+   "quote": "Avg. Head Grade – Pb % 1.06",
+   "page": 35,
+   "metal": "Pb",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.41,
+   "unit": "%",
+   "quote": "Avg. Head Grade – Zn % 2.41",
+   "page": 35,
+   "metal": "Zn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 93.3,
+   "unit": "%",
+   "quote": "Avg. Recovery Rate – Ag % 93.3",
+   "page": 35,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 48.6,
+   "unit": "%",
+   "quote": "Avg. Recovery Rate – Au % 48.6",
+   "page": 35,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 70.0,
+   "unit": "%",
+   "quote": "Avg. Recovery Rate – Cu % 70.0",
+   "page": 35,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Cu concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 87.0,
+   "unit": "%",
+   "quote": "Avg. Recovery Rate – Pb % 87.0",
+   "page": 35,
+   "metal": "Pb",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Pb concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 93.2,
+   "unit": "%",
+   "quote": "Avg. Recovery Rate – Zn % 93.2",
+   "page": 35,
+   "metal": "Zn",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Zn concentrate"
+   }
+  },
+  {
+   "parameter": "payable_production",
+   "value": 4.9,
+   "unit": "Moz/y",
+   "quote": "Annual Payable Metal – Ag M oz/a 4.9",
+   "page": 35,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "period": "annual average"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 23.0,
+   "unit": "USD/oz",
+   "quote": "Silver Price US$/oz 23.00",
+   "page": 35,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1850,
+   "unit": "USD/oz",
+   "quote": "Gold Price US$/oz 1,850",
+   "page": 35,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.0,
+   "unit": "USD/lb",
+   "quote": "Copper Price US$/lb 4.00",
+   "page": 35,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.0,
+   "unit": "USD/lb",
+   "quote": "Lead Price US$/lb 1.00",
+   "page": 35,
+   "metal": "Pb"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.25,
+   "unit": "USD/lb",
+   "quote": "Zinc Price US$/lb 1.25",
+   "page": 35,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 501.1,
+   "unit": "MUSD",
+   "quote": "NPV (Discounted at 5%) US$M 887.5 501.1",
+   "page": 35,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 21.2,
+   "unit": "%",
+   "quote": "IRR % 30.0 21.2",
+   "page": 35
+  },
+  {
+   "parameter": "payback_years",
+   "value": 4.0,
+   "unit": "years",
+   "quote": "Payback Years 3.2 4.0",
+   "page": 35
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 12.32,
+   "unit": "USD/oz",
+   "quote": "Total Cash Costs**, co-product basis US$/oz AgEq 12.32",
+   "page": 35,
+   "metal": "Ag",
+   "context": {
+    "basis": "AgEq"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 13.23,
+   "unit": "USD/oz",
+   "quote": "(AISC)***, co-product basis US$/oz AgEq 13.23",
+   "page": 35,
+   "metal": "Ag",
+   "context": {
+    "basis": "AgEq"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 131.0,
+   "quote": "Mining 131.0 160.1 291.1",
+   "page": 34,
+   "l1": "mining",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant",
+   "value": 117.9,
+   "quote": "Process Plant 117.9 - 117.9",
+   "page": 34,
+   "l1": "process",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Additional Process Facilities",
+   "value": 13.6,
+   "quote": "Additional Process Facilities 13.6 - 13.6",
+   "page": 34,
+   "l1": "process",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "On Site Infrastructure",
+   "value": 11.9,
+   "quote": "On Site Infrastructure 11.9 - 11.9",
+   "page": 34,
+   "l1": "onsite_infra",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Off Site Infrastructure",
+   "value": 16.3,
+   "quote": "Off Site Infrastructure 16.3 - 16.3",
+   "page": 34,
+   "l1": "offsite_infra",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Preliminaries",
+   "value": 13.1,
+   "quote": "Project Preliminaries 13.1 - 13.1",
+   "page": 34,
+   "l1": "indirects",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM",
+   "value": 25.9,
+   "quote": "EPCM 25.9 - 25.9",
+   "page": 34,
+   "l1": "indirects",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Costs",
+   "value": 8.0,
+   "quote": "Owner's Costs 8.0 - 8.0",
+   "page": 34,
+   "l1": "owners",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 50.1,
+   "quote": "Contingency 50.1 - 50.1",
+   "page": 34,
+   "l1": "contingency",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Directs",
+   "value": 290.7,
+   "quote": "Total Directs 290.7 160.1 450.8",
+   "page": 34,
+   "l1": "other",
+   "is_subtotal": true,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Indirects",
+   "value": 38.9,
+   "quote": "Total Indirects 38.9 - 38.9",
+   "page": 34,
+   "l1": "other",
+   "is_subtotal": true,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Total",
+   "value": 387.8,
+   "quote": "Project Total 387.8 176.7 564.5",
+   "page": 34,
+   "l1": "other",
+   "is_total": true,
+   "review_note": "Initial capital includes capitalized opex per Table 1-9.",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining (sustaining)",
+   "value": 160.1,
+   "quote": "Mining 131.0 160.1 291.1",
+   "page": 34,
+   "l1": "mining",
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure and Reclamation",
+   "value": 16.6,
+   "quote": "Closure and Reclamation - 16.6 16.6",
+   "page": 34,
+   "l1": "other",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 41.22,
+   "quote": "Mine $67.5 $41.22 $1,214",
+   "page": 34,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 1214,
+   "quote": "Mine $67.5 $41.22 $1,214",
+   "page": 34,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process",
+   "value": 15.82,
+   "quote": "Process $28.9 $15.82 $466",
+   "page": 34,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "processing"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process",
+   "value": 466,
+   "quote": "Process $28.9 $15.82 $466",
+   "page": 34,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "l1": "processing"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administration",
+   "value": 4.33,
+   "quote": "General & Administration $8.2 $4.33 $128",
+   "page": 34,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administration",
+   "value": 128,
+   "quote": "General & Administration $8.2 $4.33 $128",
+   "page": 34,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total (US$)",
+   "value": 61.37,
+   "quote": "Total (US$) $104.6 $61.37 $1,808",
+   "page": 34,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total (US$)",
+   "value": 1808,
+   "quote": "Total (US$) $104.6 $61.37 $1,808",
+   "page": 34,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "is_total": true
+  }
+ ]
+}

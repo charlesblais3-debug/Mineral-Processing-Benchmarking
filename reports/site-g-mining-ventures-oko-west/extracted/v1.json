@@ -1,0 +1,426 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Oko West",
+  "title": "Oko West Project Feasibility Study NI 43-101 Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2025-04-28",
+  "effective_date_quote": "Effective Date: April 28, 2025",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Guyana",
+  "region": "",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_gyratory",
+   "sag_mill",
+   "ball_mill",
+   "gravity",
+   "cip",
+   "elution_ew",
+   "cyanide_detox"
+  ],
+  "page": 45,
+  "quote": "Comminution circuit (primary gyratory crusher, SAG and ball mill) to produce a primary grind size of P80 of 75 μm."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 16911,
+   "unit": "t/d",
+   "quote": "Average Milling Throughput tpd 16,911",
+   "page": 54,
+   "statistic": "lom_average",
+   "context": {
+    "phase": "plant nominally 6 Mtpa fresh rock (7 Mtpa with saprolite blend)"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 75,
+   "unit": "µm",
+   "quote": "to produce a primary grind size of P80 of 75 μm",
+   "page": 45,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.89,
+   "unit": "g/t",
+   "quote": "Gold Head Grade g/t 1.89",
+   "page": 54,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 93.5,
+   "unit": "%",
+   "quote": "Average Gold Recovery (%) % 93.5%",
+   "page": 54,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2500,
+   "unit": "USD/oz",
+   "quote": "Gold Price – Base Case $/oz 2,500",
+   "page": 54,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 2163,
+   "unit": "MUSD",
+   "quote": "the after-tax NPV 5% is $2,163M",
+   "page": 53,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 27.1,
+   "unit": "%",
+   "quote": "IRR of 31.1% before tax and 27.1% after tax",
+   "page": 53
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.9,
+   "unit": "years",
+   "quote": "results in a 2.9-year payback period",
+   "page": 53
+  },
+  {
+   "parameter": "aisc",
+   "value": 1123,
+   "unit": "USD/oz",
+   "quote": "AISC $/oz 1,123",
+   "page": 54,
+   "metal": "Au"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "100 – Infrastructure",
+   "value": 105889,
+   "quote": "100 – Infrastructure 105,889 13,404 119,293",
+   "page": 52,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "100 – Infrastructure",
+   "value": 13404,
+   "quote": "100 – Infrastructure 105,889 13,404 119,293",
+   "page": 52,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "200 – Power and Electrical",
+   "value": 110797,
+   "quote": "200 – Power and Electrical 110,797 28,258 139,054",
+   "page": 52,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "200 – Power and Electrical",
+   "value": 28258,
+   "quote": "200 – Power and Electrical 110,797 28,258 139,054",
+   "page": 52,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "300 – Water Management",
+   "value": 22882,
+   "quote": "300 – Water Management 22,882 14,012 36,893",
+   "page": 52,
+   "l1": "tailings_water",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "300 – Water Management",
+   "value": 14012,
+   "quote": "300 – Water Management 22,882 14,012 36,893",
+   "page": 52,
+   "l1": "tailings_water",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "400 – Surface Operations",
+   "value": 41051,
+   "quote": "400 – Surface Operations 41,051 - 41,051",
+   "page": 52,
+   "l1": "onsite_infra",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "500 – Mining",
+   "value": 104078,
+   "quote": "500 – Mining 104,078 575,085 679,162",
+   "page": 52,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "500 – Mining",
+   "value": 575085,
+   "quote": "500 – Mining 104,078 575,085 679,162",
+   "page": 52,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "600 – Process Plant",
+   "value": 191639,
+   "quote": "600 – Process Plant 191,639 1,655 193,295",
+   "page": 52,
+   "l1": "process",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "600 – Process Plant",
+   "value": 1655,
+   "quote": "600 – Process Plant 191,639 1,655 193,295",
+   "page": 52,
+   "l1": "process",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "700 – Construction Indirect",
+   "value": 134534,
+   "quote": "700 – Construction Indirect 134,534 - 134,534",
+   "page": 52,
+   "l1": "indirects",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "800 – General Services / Owner’s Cost",
+   "value": 137385,
+   "quote": "800 – General Services / Owner’s Cost 137,385 - 137,385",
+   "page": 52,
+   "l1": "owners",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "900 – Pre-production, Start-up, Comm.",
+   "value": 108173,
+   "quote": "900 – Pre-production, Start-up, Comm. 108,173 17,589 125,762",
+   "page": 52,
+   "l1": "indirects",
+   "l2": "commissioning",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "900 – Pre-production, Start-up, Comm.",
+   "value": 17589,
+   "quote": "900 – Pre-production, Start-up, Comm. 108,173 17,589 125,762",
+   "page": 52,
+   "l1": "indirects",
+   "l2": "commissioning",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "990 – Contingency",
+   "value": 84962,
+   "quote": "990 – Contingency 84,962 - 84,962",
+   "page": 52,
+   "l1": "contingency",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total initial capital",
+   "value": 1041389,
+   "quote": "Total 1,041,389 650,003 38,696 1,730,088",
+   "page": 52,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total sustaining capital",
+   "value": 650003,
+   "quote": "Total 1,041,389 650,003 38,696 1,730,088",
+   "page": 52,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure Cost",
+   "value": 38696,
+   "quote": "Closure Cost 38,696 38,696",
+   "page": 52,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open Pit Mining Cost",
+   "value": 13.81,
+   "quote": "Open Pit Mining Cost 13.81 243",
+   "page": 53,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining Cost",
+   "value": 10.34,
+   "quote": "Underground Mining Cost 10.34 182",
+   "page": 53,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Cost",
+   "value": 7.24,
+   "quote": "Processing Cost 7.24 128",
+   "page": 53,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Power Cost",
+   "value": 7.95,
+   "quote": "Power Cost 7.95 140",
+   "page": 53,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administration Cost",
+   "value": 5.49,
+   "quote": "General & Administration Cost 5.49 97",
+   "page": 53,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Refining Cost",
+   "value": 0.45,
+   "quote": "Refining Cost 0.45 8",
+   "page": 53,
+   "l1": "offsite",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Site Cost",
+   "value": 45.29,
+   "quote": "Total Site Cost 45.29 798",
+   "page": 53,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalty Cost",
+   "value": 9.05,
+   "quote": "Royalty Cost 9.05 160",
+   "page": 53,
+   "l1": "royalties_taxes",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 54.34,
+   "quote": "Total Operating Costs 54.34 958",
+   "page": 53,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  }
+ ]
+}

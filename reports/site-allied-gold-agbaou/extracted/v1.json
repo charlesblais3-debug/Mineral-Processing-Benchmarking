@@ -1,0 +1,215 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Agbaou",
+  "title": "NI 43-101 Technical Report for the Agbaou Gold Project, Republic of Côte d'Ivoire",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2023-07-05",
+  "effective_date_quote": "The effective date of this Technical Report is 5 July 2023.",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Côte d'Ivoire",
+  "region": "Gôh-Djiboua",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 10
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "secondary_crush",
+   "gravity",
+   "cil",
+   "elution_ew"
+  ],
+  "quote": "The flowsheet consists of secondary crushing, two stage grinding, gravity recovery and CIL.",
+  "page": 15
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 2.3,
+   "unit": "Mt/a",
+   "quote": "at a production rate of 2.3 Mt/a for three years",
+   "page": 16,
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 75,
+   "unit": "µm",
+   "quote": "(P80) a grind size of 75 µm",
+   "page": 15,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 93.3,
+   "unit": "%",
+   "quote": "Recovery % 93.3 93.3 93.1 93.4 93.2",
+   "page": 83,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.57,
+   "unit": "g/t",
+   "quote": "Feed grade g/t 1.57",
+   "page": 83,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1568,
+   "unit": "USD/oz",
+   "quote": "a flat price of $1,568/oz from 2026 onwards",
+   "page": 17,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 47,
+   "unit": "MUSD",
+   "quote": "net present value (NPV) at a 5% (real) discount rate (NPV5%) of $47 million",
+   "page": 17,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 1411,
+   "unit": "USD/oz",
+   "quote": "all-in sustaining cost (AISC) of $1,411/oz over the LOM",
+   "page": 17
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining",
+   "value": 4.7,
+   "quote": "Mining 4.70 1.65 2.52",
+   "page": 80,
+   "multiplier": "M",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Plant",
+   "value": 5.82,
+   "quote": "Plant 5.82 0.78 3.34",
+   "page": 80,
+   "multiplier": "M",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Infrastructure",
+   "value": 5.19,
+   "quote": "Infrastructure 5.19 0.55 0.86",
+   "page": 80,
+   "multiplier": "M",
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TSF",
+   "value": 8.4,
+   "quote": "TSF 8.40 4.50 0.00",
+   "page": 80,
+   "multiplier": "M",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Mine closure",
+   "value": 22.6,
+   "quote": "Mine closure 22.60 0.00",
+   "page": 80,
+   "multiplier": "M",
+   "review_note": "Table total 43.50 also includes closure credits (-8.20) and retrenchment (5.00); not split by cost_type here."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 292.99,
+   "quote": "Mining $ M 292.99",
+   "page": 81,
+   "multiplier": "M",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 85.04,
+   "quote": "Processing $ M 85.04",
+   "page": 81,
+   "multiplier": "M",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 54.67,
+   "quote": "G&A $ M 54.67",
+   "page": 81,
+   "multiplier": "M",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 46.98,
+   "quote": "Royalties $ M 46.98",
+   "page": 81,
+   "multiplier": "M",
+   "l1": "royalties_taxes"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Selling",
+   "value": 1.31,
+   "quote": "Selling $ M 1.31",
+   "page": 81,
+   "multiplier": "M",
+   "l1": "offsite"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 480.98,
+   "quote": "Total $ M 480.98",
+   "page": 81,
+   "multiplier": "M",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 11.15,
+   "quote": "LOM processing costs of $11.15/t",
+   "page": 81,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 3.31,
+   "quote": "LOM mining costs are equivalent to $3.31/t rock",
+   "page": 81,
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "l1": "mining"
+  }
+ ]
+}

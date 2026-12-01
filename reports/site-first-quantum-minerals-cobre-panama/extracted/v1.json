@@ -1,0 +1,229 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Cobre Panama",
+  "title": "Cobre Panama Project, Colon Province, Republic of Panama, NI 43-101 Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2018-12-31",
+  "effective_date_quote": "The effective date for the Mineral Resource and Mineral Reserve estimates is 31st December 2018.",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Mo",
+   "Au",
+   "Ag"
+  ],
+  "country": "Panama",
+  "region": "Colon Province",
+  "mine_type": "open_pit",
+  "project_status": "construction",
+  "currency": "USD",
+  "cost_base_year": 2018,
+  "effective_date_page": 13
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "flotation"
+  ],
+  "page": 14,
+  "quote": "construction and assembly on three semi autogenous (SAG) mills and two ball mills was also completed by year end."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 85,
+   "unit": "Mt/a",
+   "quote": "continue to ramp-up during 2019 towards 85 Mtpa capacity",
+   "page": 14,
+   "statistic": "design",
+   "context": {
+    "phase": "85 Mtpa plant; expansion to 100 Mtpa planned from 2023"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 90.2,
+   "unit": "%",
+   "quote": "copper = 90.2%",
+   "page": 24,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 53.4,
+   "unit": "%",
+   "quote": "molybdenum = 53.4%",
+   "page": 24,
+   "metal": "Mo",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 55.9,
+   "unit": "%",
+   "quote": "gold = 55.9%",
+   "page": 24,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 45.0,
+   "unit": "%",
+   "quote": "silver = 45.0%",
+   "page": 24,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3.07,
+   "unit": "USD/lb",
+   "quote": "copper = $3.07/lb ($6,768/t)",
+   "page": 24,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 8.83,
+   "unit": "USD/lb",
+   "quote": "molybdenum = $8.83/lb ($19,467/t)",
+   "page": 24,
+   "metal": "Mo"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1310,
+   "unit": "USD/oz",
+   "quote": "gold = $1,310/oz",
+   "page": 24,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 18.87,
+   "unit": "USD/oz",
+   "quote": "silver = $18.87/oz",
+   "page": 24,
+   "metal": "Ag"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project capital for 85 Mtpa plant",
+   "value": 6300,
+   "quote": "Project capital for 85 Mtpa plant USD$M $6,070.0 $230.0 $6,300.0",
+   "page": 23,
+   "l1": "other",
+   "is_total": true,
+   "review_note": "Single line for the whole 85 Mtpa project ($6,070 M already spent to end-2018 plus $230 M remaining); no area breakdown given",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "100 Mtpa plant upgrades",
+   "value": 327,
+   "quote": "100 Mtpa plant upgrades USD$M $90.0 $87.0 $110.0 $40.0 $327.0",
+   "page": 23,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Colina pioneering, access, engineering, IPC and OVC",
+   "value": 112,
+   "quote": "Colina pioneering, access, engineering, IPC and OVC USD$M $45.0 $6.0 $45.0 $16.0 $112.0",
+   "page": 23,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "River diversion works for Colina",
+   "value": 100,
+   "quote": "River diversion works for Colina USD$M $33.0 $33.0 $34.0 $100.0",
+   "page": 23,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Site and other capital",
+   "value": 130,
+   "quote": "Site and other capital USD$M $105.0 $7.0 $12.0 $4.0 $2.0 $130.0",
+   "page": 23,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure cost provision",
+   "value": 124.2,
+   "quote": "A cashflow model closure cost provision for $124.2 M",
+   "page": 23,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Ore mining",
+   "value": 1.94,
+   "quote": "overall average ore mining cost = $1.94/t",
+   "page": 23,
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Waste mining",
+   "value": 1.76,
+   "quote": "overall average waste mining cost = $1.76/t",
+   "page": 23,
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (inclusive of port fixed cost)",
+   "value": 3.84,
+   "quote": "overall average processing operating cost (inclusive of port fixed cost) = $3.84/t processed",
+   "page": 23,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine and plant fixed cost (G&A equivalent)",
+   "value": 0.62,
+   "quote": "overall mine and plant fixed cost (equivalent G&A cost in variable terms) = $0.62/t processed",
+   "page": 23,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "l1": "ga"
+  }
+ ]
+}
