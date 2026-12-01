@@ -1,0 +1,400 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Kişladağ",
+  "title": "Kişladağ Gold Mine Turkey Technical Report (Blueprint)",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2020-01-17",
+  "effective_date_quote": "Effective Date: January 17, 2020",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Turkey",
+  "region": "Uşak",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2020,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "heap_leach",
+   "hpgr"
+  ],
+  "quote": "The ore is processed in a conventional heap leach facility which consists of a three-stage crushing plant. The process plant will be modified with the construction of an HPGR unit to replace the tertiary crushing circuit.",
+  "page": 20
+ },
+ "facts": [
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The project does not have to upgrade the existing access road, power or water supplies.",
+   "page": 20,
+   "context": {
+    "evidence": "operating mine, existing road, power and water"
+   }
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 12.6,
+   "unit": "Mt/a",
+   "quote": "The mine is an open pit delivering 12.6 Mtpa ore to the three-stage crushing circuit followed by heap leaching.",
+   "page": 19,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.72,
+   "unit": "g/t",
+   "quote": "The average LOM gold grade of all ore is forecast to be 0.72 g/t Au.",
+   "page": 138,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 56,
+   "unit": "%",
+   "quote": "for a LOM recovery of 56%",
+   "page": 138,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1400,
+   "unit": "USD/oz",
+   "quote": "The Kişladağ economics were analyzed using US$1,400/oz Au and a discount rate of 5%.",
+   "page": 23,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 582,
+   "unit": "MUSD",
+   "quote": "The after-tax net present value (NPV) of Kişladağ is estimated to be US$582 M using a gold price of US$1,400/oz and a discount rate of 5%.",
+   "page": 23,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Waste Stripping",
+   "value": 254970,
+   "quote": "Stripping 254,970",
+   "page": 124,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "pre_production"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "HPGR",
+   "value": 13468,
+   "quote": "HPGR 13,468",
+   "page": 124,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "comminution"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Plant Equipment and Platework",
+   "value": 4577,
+   "quote": "Plant Equipment and Platework 4,577",
+   "page": 124,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Civil Site Services",
+   "value": 25,
+   "quote": "Civil Site Services 25",
+   "page": 124,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Concrete and Structural Steel",
+   "value": 2791,
+   "quote": "Concrete and Structural Steel 2,791",
+   "page": 124,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Electrical & Instrumentation",
+   "value": 826,
+   "quote": "Electrical & Instrumentation 826",
+   "page": 124,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Sub-Total Direct Costs",
+   "value": 276657,
+   "quote": "Sub-Total Direct Costs 276,657",
+   "page": 124,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Indirects and Owners",
+   "value": 4504,
+   "quote": "Indirects and Owners 4,504",
+   "page": 124,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "other"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "EPCM",
+   "value": 2386,
+   "quote": "EPCM 2,386",
+   "page": 124,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "other"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency",
+   "value": 7253,
+   "quote": "Contingency 7,253",
+   "page": 124,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "other"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Installed Cost",
+   "value": 290800,
+   "quote": "Total Installed Cost 290,800",
+   "page": 124,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining Equipment Rebuild",
+   "value": 58379,
+   "quote": "Equipment Rebuild 58,379",
+   "page": 23,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "equipment"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Miscellaneous Mining Capital",
+   "value": 3030,
+   "quote": "Miscellaneous Mining Capital 3,030",
+   "page": 23,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "North Rock Dump",
+   "value": 5117,
+   "quote": "North Rock Dump 5,117",
+   "page": 23,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "North Leach Pad",
+   "value": 116976,
+   "quote": "North Leach Pad 116,976",
+   "page": 23,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "recovery"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Interlift Liners",
+   "value": 25260,
+   "quote": "Interlift Liners 25,260",
+   "page": 23,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "recovery"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Other Process Capital",
+   "value": 32487,
+   "quote": "Other Process Capital 32,487",
+   "page": 23,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "General and Administrative",
+   "value": 1101,
+   "quote": "General and Administrative 1,101",
+   "page": 23,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Other Sustaining Construction",
+   "value": 2898,
+   "quote": "Other Sustaining Construction 2,898",
+   "page": 23,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Cost",
+   "value": 245247,
+   "quote": "Total Cost 245,247",
+   "page": 23,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "is_total": true,
+   "tolerance_pct": 2
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 2.76,
+   "quote": "Mining 2.76 477,592",
+   "page": 23,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 4.92,
+   "quote": "Processing 4.92 851,359",
+   "page": 23,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administration",
+   "value": 1.43,
+   "quote": "General and Administration 1.43 247,794",
+   "page": 23,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transport and Refining",
+   "value": 0.05,
+   "quote": "Transport and Refining 0.05 8,891",
+   "page": 23,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "offsite"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Cost",
+   "value": 9.16,
+   "quote": "Operating Cost 9.16 1,585,727",
+   "page": 23,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (LOM)",
+   "value": 477592,
+   "quote": "Mining 2.76 477,592",
+   "page": 23,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (LOM)",
+   "value": 851359,
+   "quote": "Processing 4.92 851,359",
+   "page": 23,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administration (LOM)",
+   "value": 247794,
+   "quote": "General and Administration 1.43 247,794",
+   "page": 23,
+   "l1": "ga",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transport and Refining (LOM)",
+   "value": 8891,
+   "quote": "Transport and Refining 0.05 8,891",
+   "page": 23,
+   "l1": "offsite",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Cost (LOM)",
+   "value": 1585727,
+   "quote": "Operating Cost 9.16 1,585,727",
+   "page": 23,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total"
+  }
+ ]
+}

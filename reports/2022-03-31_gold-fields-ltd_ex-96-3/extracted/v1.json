@@ -1,0 +1,95 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Damang",
+  "title": "Technical Report Summary of Mineral reserves and Mineral resources 31 December 2021 For Gold Fields Limited – Damang Gold Mine – Ghana",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2021-12-31",
+  "effective_date_quote": "The effective date of this technical report summary is 31 December 2021",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Ghana",
+  "region": "Western Region",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 8
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "gravity",
+   "ilr",
+   "cil"
+  ],
+  "quote": "consists of a semi-autogenous grinding (SAG) mill (8 m high by 5.1 m long) and a ball mill (6.1 m high by 9 m long). Both mills have an installed power rating of 5.8 MW. The gravity circuit comprises two XD48” Knelson concentrators with dedicated InLine Leach Reactor for intensive cyanidation of the gravity concentrate. The gravity circuit recovers approximately 30 % of the gold. The leach circuit comprises eight tanks in series, each with a nominal capacity of 3,000 m³ providing a retention time of 3.7 hours per tank. Each tank is fitted with two cylindrical inter tank screens (Kemix MPS 750P type 1 mm apertures) with mechanical wiper blades to keep carbon away from the screen surface and dual open impellers. The loaded carbon is recovered from CIL tank 1",
+  "page": 94
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 4.5,
+   "unit": "Mt/a",
+   "quote": "The 4.5 Mt per annum (approximate) Damang process plant",
+   "page": 92,
+   "statistic": "name_plate"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 92.2,
+   "unit": "%",
+   "quote": "The approximate metallurgical recovery factor is 92.2 %",
+   "page": 12,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 106,
+   "unit": "µm",
+   "quote": "The milling section produces leach feed at approximately P80 106 µm",
+   "page": 94,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1300,
+   "unit": "USD/oz",
+   "quote": "the reserve gold price of $1,300/oz",
+   "page": 13,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 33.3,
+   "unit": "MUSD",
+   "quote": "Damang’s NPV based on discounting the cash flow in Table 19.1.1 at 8.3 % discount rate is $33.3 million (90 % attributable to Gold Fields)",
+   "page": 115,
+   "context": {
+    "discount_rate_pct": 8.3,
+    "note": "attributable 90 % basis, post-tax pre-finance; LOM 4 years to 2025"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 4,
+   "unit": "years",
+   "quote": "support a 4-year life of mine plan to 2025",
+   "page": 15
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "Damang is a production stage property located in Ghana",
+   "page": 8,
+   "context": {
+    "evidence": "operating mine with existing CIL plant, grid, asphalt road"
+   }
+  }
+ ],
+ "costs": []
+}

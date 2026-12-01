@@ -1,0 +1,402 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Escobal",
+  "title": "Escobal Mine Guatemala Form 43-101F1 Technical Report - Feasibility Study",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2014-11-05",
+  "effective_date_quote": "The effective date of this report is 5 November 2014.",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Pb",
+   "Zn",
+   "Au"
+  ],
+  "country": "Guatemala",
+  "region": "Santa Rosa",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2014,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "secondary_crush",
+   "tertiary_crush",
+   "flotation",
+   "conc_thickener",
+   "tails_filter"
+  ],
+  "quote": "Primary Crushing $ 649,900 Secondary/Tertiary Crushing $ 137,000 Grinding $ 473,300 Flotation $ 2,108,800 Concentrate Thickener $ 178,600 Tailings Filtration",
+  "page": 33
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 4500,
+   "unit": "t/d",
+   "quote": "preparing to increase the production rate to 4,500 t/d",
+   "page": 19,
+   "statistic": "design",
+   "context": {
+    "phase": "expanded rate; currently 3,500 t/d"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 347,
+   "unit": "g/t",
+   "quote": "average grades of 347 g/t silver, 0.33 g/t gold, 0.74% lead and 1.21% zinc",
+   "page": 23,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.33,
+   "unit": "g/t",
+   "quote": "average grades of 347 g/t silver, 0.33 g/t gold, 0.74% lead and 1.21% zinc",
+   "page": 23,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.74,
+   "unit": "%",
+   "quote": "average grades of 347 g/t silver, 0.33 g/t gold, 0.74% lead and 1.21% zinc",
+   "page": 23,
+   "metal": "Pb",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.21,
+   "unit": "%",
+   "quote": "average grades of 347 g/t silver, 0.33 g/t gold, 0.74% lead and 1.21% zinc",
+   "page": 23,
+   "metal": "Zn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 84.6,
+   "unit": "%",
+   "quote": "Ag 84.6 81.3 3.3",
+   "page": 26,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "total (Pb + Zn concentrates)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 60.9,
+   "unit": "%",
+   "quote": "Au 60.9 58.3 2.5",
+   "page": 26,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "total (Pb + Zn concentrates)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 91.4,
+   "unit": "%",
+   "quote": "Pb 91.4 89.8",
+   "page": 26,
+   "metal": "Pb",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "total (Pb + Zn concentrates)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 87.9,
+   "unit": "%",
+   "quote": "Zn 87.9 — 75.7",
+   "page": 26,
+   "metal": "Zn",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "total (Pb + Zn concentrates)"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 105,
+   "unit": "µm",
+   "quote": "primary grind size of 80% passing 105 µm in the rougher flotation circuits",
+   "page": 22,
+   "statistic": "design"
+  },
+  {
+   "parameter": "regrind_p80_um",
+   "value": 37,
+   "unit": "µm",
+   "quote": "regrind size of 80% passing 37 µm in the cleaner flotation circuits",
+   "page": 22,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 18.0,
+   "unit": "USD/oz",
+   "quote": "base case metal prices of $18.00/oz silver, $1,300.00/oz gold, $0.95/lb lead and $0.90/lb zinc",
+   "page": 36,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1300,
+   "unit": "USD/oz",
+   "quote": "base case metal prices of $18.00/oz silver, $1,300.00/oz gold, $0.95/lb lead and $0.90/lb zinc",
+   "page": 36,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 0.95,
+   "unit": "USD/lb",
+   "quote": "base case metal prices of $18.00/oz silver, $1,300.00/oz gold, $0.95/lb lead and $0.90/lb zinc",
+   "page": 36,
+   "metal": "Pb"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 0.9,
+   "unit": "USD/lb",
+   "quote": "base case metal prices of $18.00/oz silver, $1,300.00/oz gold, $0.95/lb lead and $0.90/lb zinc",
+   "page": 36,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1.52,
+   "unit": "BUSD",
+   "quote": "The Escobal mine economic analysis indicates the mine has an NPV 5% of $1.52 billion",
+   "page": 36,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "through its wholly owned subsidiary, Minera San Rafael, S.A. (MSR), owns and operates the Escobal mine in Guatemala",
+   "page": 19,
+   "context": {
+    "evidence": "operating mine and plant since 2013; expansion to 4,500 t/d"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 81.7,
+   "unit": "%",
+   "quote": "Lead Concentrate - Ag $ 4,926,041",
+   "page": 239,
+   "metal": "Ag",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Ag revenue 140,243 (Zn conc.) + 4,926,041 (Pb conc.) = 5,066,284 of total LOM revenues US$ 6,198,816k (Base Case column, detailed financial model)"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 3.9,
+   "unit": "%",
+   "quote": "Lead Concentrate - Au $ 234,866",
+   "page": 239,
+   "metal": "Au",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Au revenue 6,214 (Zn conc.) + 234,866 (Pb conc.) = 241,080 of total LOM revenues US$ 6,198,816k (Base Case column, detailed financial model)"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 6.6,
+   "unit": "%",
+   "quote": "Lead Concentrate - Pb $ 410,296",
+   "page": 239,
+   "metal": "Pb",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Pb revenue 410,296 of total LOM revenues US$ 6,198,816k (Base Case column, detailed financial model)"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 7.8,
+   "unit": "%",
+   "quote": "Zinc Concentrate - Zn $ 481,155",
+   "page": 239,
+   "metal": "Zn",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Zn revenue 481,155 of total LOM revenues US$ 6,198,816k (Base Case column, detailed financial model)"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Mine Expansion Capital",
+   "value": 12779,
+   "quote": "Total Mine Expansion Capital 12,779",
+   "page": 222,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Processing Expansion Capital",
+   "value": 11535,
+   "quote": "Total Processing Expansion Capital 11,535",
+   "page": 222,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Expansion Capital",
+   "value": 24314,
+   "quote": "Total Expansion Capital 24,314",
+   "page": 222,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Mine Sustaining Capital",
+   "value": 247786,
+   "quote": "Total Mine Sustaining Capital 247,786",
+   "page": 223,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Processing Sustaining Capital",
+   "value": 31531,
+   "quote": "Total Processing Sustaining Capital 31,531",
+   "page": 223,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Surface Operations Sustaining Capital",
+   "value": 14952,
+   "quote": "Total Surface Operations Sustaining Capital 14,952",
+   "page": 223,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Site G&A Sustaining Capital",
+   "value": 6910,
+   "quote": "Total Site G&A Sustaining Capital 6,910",
+   "page": 223,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Life of Mine Sustaining Capital",
+   "value": 301179,
+   "quote": "Total Life of Mine Sustaining Capital 301,179",
+   "page": 223,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 37.23,
+   "quote": "Mine 37.23",
+   "page": 226,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 20.36,
+   "quote": "Processing 20.36",
+   "page": 226,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface Operations",
+   "value": 2.47,
+   "quote": "Surface Operations* 2.47",
+   "page": 226,
+   "l1": "other",
+   "l2": "unallocated",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administrative",
+   "value": 15.06,
+   "quote": "General & Administrative 15.06",
+   "page": 226,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Mine Operating Costs",
+   "value": 75.13,
+   "quote": "Total Mine Operating Costs 75.13",
+   "page": 226,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Smelting/Refining Treatment",
+   "value": 26.64,
+   "quote": "Smelting/Refining Treatment $ 26.64",
+   "page": 30,
+   "l1": "offsite",
+   "l2": "tc_rc",
+   "outside_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

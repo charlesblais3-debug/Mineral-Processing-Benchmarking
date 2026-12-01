@@ -1,0 +1,206 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Puna Operations (Chinchillas)",
+  "title": "Puna 2021 Technical Report Summary",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2021-12-31",
+  "effective_date_quote": "Effective Date of Technical Report Summary: | 31 December 2021",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Pb",
+   "Zn"
+  ],
+  "country": "Argentina",
+  "region": "Jujuy",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 3
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ball_mill",
+   "flotation"
+  ],
+  "quote": "The ball mill circuit grinds crushed ore to the optimum size at a rate of 4,500 tpd. The ball mill is 4.8 m in diameter by 6.25 m long with 2,400 kW of installed power. Mill discharge is pumped to a cyclone nest where the underflow is returned to milling operations and the overflow reports to flotation.",
+  "page": 137
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 4500,
+   "unit": "t/d",
+   "quote": "The ball mill circuit grinds crushed ore to the optimum size at a rate of 4,500 tpd.",
+   "page": 137,
+   "statistic": "design",
+   "context": {
+    "phase": "Pirquitas plant rate achieved in 2021"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 160,
+   "unit": "g/t",
+   "quote": "Ag Feed Grade | g/t | 160",
+   "page": 169,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.32,
+   "unit": "%",
+   "quote": "Pb Feed grade | % | 1.32",
+   "page": 169,
+   "metal": "Pb",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.29,
+   "unit": "%",
+   "quote": "Zn Feed grade | % | 0.29",
+   "page": 169,
+   "metal": "Zn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 95.5,
+   "unit": "%",
+   "quote": "Silver Recovery | % | 95.5",
+   "page": 169,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 22.38,
+   "unit": "USD/oz",
+   "quote": "Average Silver Price | $/oz | 22.38",
+   "page": 32,
+   "metal": "Ag",
+   "context": {
+    "note": "LOM average of annual price deck"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 228,
+   "unit": "MUSD",
+   "quote": "After-tax NPV at an 5% real discount rate is $228M.",
+   "page": 31,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 11.63,
+   "unit": "USD/oz",
+   "quote": "Total Cash Costs (after credits) 1 | $/oz payable Silver | 11.63",
+   "page": 32,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "by-product credits (Pb, Zn)"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 13.57,
+   "unit": "USD/oz",
+   "quote": "AISC | $/oz payable Silver | 13.57",
+   "page": 32,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "Chinchillas material is processed at a rate of up to 1.7 Mtpa through the existing Pirquitas Operation process plant.",
+   "page": 136,
+   "context": {
+    "evidence": "ore trucked to existing Pirquitas plant and infrastructure"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Exploration and Development",
+   "value": 21,
+   "quote": "Exploration & Development | 21",
+   "page": 173,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "review_note": "Chinchillas ore is treated at the existing Pirquitas plant: new-mine development capital shown as growth. Report also labels this line 'Exploration and Development'."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capex",
+   "value": 47,
+   "quote": "Sustaining Capex | 47",
+   "page": 173,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure & Reclamation",
+   "value": 31,
+   "quote": "Closure & Reclamation | 31",
+   "page": 173,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Costs",
+   "value": 15.01,
+   "quote": "Mining Costs | 110 | 15.01",
+   "page": 167,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Costs",
+   "value": 24.95,
+   "quote": "Processing Costs | 183 | 24.95",
+   "page": 167,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A Costs",
+   "value": 12.71,
+   "quote": "G&A Costs | 93 | 12.71",
+   "page": 167,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 52.67,
+   "quote": "Total | 387 | 52.67",
+   "page": 167,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

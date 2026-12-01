@@ -1,0 +1,721 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Cariboo Gold",
+  "title": "NI 43-101 Technical Report Preliminary Economic Assessment for the Cariboo Gold Project",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2022-05-24",
+  "effective_date_quote": "effective as of the 24 th day of May 2022",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Canada",
+  "region": "British Columbia",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "CAD",
+  "cost_base_year": 2022,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ore_sorting",
+   "flotation"
+  ],
+  "quote": "where mineral sorting, grinding and flotation will be conducted in a Services Building at the Mine Site Complex",
+  "page": 55
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 8000,
+   "unit": "t/d",
+   "quote": "Average Daily LOM Tonnage (after expansion) tpd 8,000",
+   "page": 447,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase II (after expansion)"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 12,
+   "unit": "years",
+   "quote": "Years of operations Years 12",
+   "page": 447
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 3.4,
+   "unit": "g/t",
+   "quote": "LOM gold grade Au g/t 3.40",
+   "page": 447,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 92.1,
+   "unit": "%",
+   "quote": "Overall Au Recovery 92.1",
+   "page": 480,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "plant_availability",
+   "value": 92,
+   "unit": "%",
+   "quote": "Mill availability % - 92",
+   "page": 365,
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 100,
+   "unit": "µm",
+   "quote": "Grind size to flotation µm - 100",
+   "page": 365,
+   "statistic": "design"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 12.1,
+   "unit": "kWh/t",
+   "quote": "Fine mineralized material bond ball mill work index kWh/t - 12.1",
+   "page": 365,
+   "statistic": "design",
+   "context": {
+    "test": "Bond ball mill (design value)",
+    "ore_type": "fine mineralized material (crushing fines)"
+   },
+   "review_note": "Design criteria give two BWi values (fines 12.1, mineral sorter concentrate 15.9); both recorded with ore_type"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 15.9,
+   "unit": "kWh/t",
+   "quote": "Mineral sorter concentrate bond ball mill work index kWh/t - 15.9",
+   "page": 365,
+   "statistic": "design",
+   "context": {
+    "test": "Bond ball mill (design value)",
+    "ore_type": "mineral sorter concentrate"
+   },
+   "review_note": "Design criteria give two BWi values (fines 12.1, mineral sorter concentrate 15.9); both recorded with ore_type"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1750,
+   "unit": "USD/oz",
+   "quote": "The base case gold price is USD $1,750/oz.",
+   "page": 61,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 763.8,
+   "unit": "MCAD",
+   "quote": "After-Tax NPV (@ 5% Discount Rate) $M 763.8",
+   "page": 63,
+   "currency": "CAD",
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 21.4,
+   "unit": "%",
+   "quote": "After-Tax IRR % 21.4",
+   "page": 63
+  },
+  {
+   "parameter": "payback_years",
+   "value": 6.0,
+   "unit": "years",
+   "quote": "After-Tax Payback (after start of operations) year 6.0",
+   "page": 63
+  },
+  {
+   "parameter": "aisc",
+   "value": 961.6,
+   "unit": "USD/oz",
+   "quote": "All-in Sustaining Costs (AISC) USD/oz 961.6",
+   "page": 63,
+   "metal": "Au"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.79,
+   "unit": "USD/CAD",
+   "quote": "Exchange Rate USD:CAD 0.79",
+   "page": 460,
+   "context": {
+    "pair": "USD per CAD"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The QR Mill will be upgraded to process the pre-concentrated material from both the Bonanza Ledge Site and Mine Site Complex concentrators.",
+   "page": 368,
+   "context": {
+    "evidence": "ore to existing QR Mill plant (operating since 1990s)"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mobile Equipment (non- mining)",
+   "value": 3.2,
+   "quote": "Mobile Equipment (non- mining) 3.2 1.8 5.6 10.6",
+   "page": 440,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Mobile Equipment (non- mining) (expansion)",
+   "value": 1.8,
+   "quote": "Mobile Equipment (non- mining) 3.2 1.8 5.6 10.6",
+   "page": 440,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mobile Equipment (non- mining)",
+   "value": 5.6,
+   "quote": "Mobile Equipment (non- mining) 3.2 1.8 5.6 10.6",
+   "page": 440,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Underground Mine",
+   "value": 16.2,
+   "quote": "Underground Mine 16.2 114.9 375.9 507.0",
+   "page": 440,
+   "l1": "mining",
+   "l2": "ug_development",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Underground Mine (expansion)",
+   "value": 114.9,
+   "quote": "Underground Mine 16.2 114.9 375.9 507.0",
+   "page": 440,
+   "l1": "mining",
+   "l2": "ug_development",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Mine",
+   "value": 375.9,
+   "quote": "Underground Mine 16.2 114.9 375.9 507.0",
+   "page": 440,
+   "l1": "mining",
+   "l2": "ug_development",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Water & Waste Management",
+   "value": 2.6,
+   "quote": "Water & Waste Management 2.6 88.6 9.9 101.1",
+   "page": 440,
+   "l1": "tailings_water",
+   "l2": "water",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Water & Waste Management (expansion)",
+   "value": 88.6,
+   "quote": "Water & Waste Management 2.6 88.6 9.9 101.1",
+   "page": 440,
+   "l1": "tailings_water",
+   "l2": "water",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Water & Waste Management",
+   "value": 9.9,
+   "quote": "Water & Waste Management 2.6 88.6 9.9 101.1",
+   "page": 440,
+   "l1": "tailings_water",
+   "l2": "water",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Electrical & Communication",
+   "value": 13.1,
+   "quote": "Electrical & Communication 13.1 57.4 67.0 137.5",
+   "page": 440,
+   "l1": "onsite_infra",
+   "l2": "power",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Electrical & Communication (expansion)",
+   "value": 57.4,
+   "quote": "Electrical & Communication 13.1 57.4 67.0 137.5",
+   "page": 440,
+   "l1": "onsite_infra",
+   "l2": "power",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Electrical & Communication",
+   "value": 67.0,
+   "quote": "Electrical & Communication 13.1 57.4 67.0 137.5",
+   "page": 440,
+   "l1": "onsite_infra",
+   "l2": "power",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Surface Infrastructure",
+   "value": 3.8,
+   "quote": "Surface Infrastructure 3.8 53.3 60.6 117.7",
+   "page": 440,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Surface Infrastructure (expansion)",
+   "value": 53.3,
+   "quote": "Surface Infrastructure 3.8 53.3 60.6 117.7",
+   "page": 440,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Surface Infrastructure",
+   "value": 60.6,
+   "quote": "Surface Infrastructure 3.8 53.3 60.6 117.7",
+   "page": 440,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine Surface Infrastructure",
+   "value": 2.1,
+   "quote": "Mine Surface Infrastructure 2.1 2.5 5.7 10.4",
+   "page": 440,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Mine Surface Infrastructure (expansion)",
+   "value": 2.5,
+   "quote": "Mine Surface Infrastructure 2.1 2.5 5.7 10.4",
+   "page": 440,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Surface Infrastructure",
+   "value": 5.7,
+   "quote": "Mine Surface Infrastructure 2.1 2.5 5.7 10.4",
+   "page": 440,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant - Wells",
+   "value": 1.5,
+   "quote": "Process Plant - Wells 1.5 189.1 - 190.6",
+   "page": 440,
+   "l1": "process",
+   "l2": "general",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Process Plant - Wells (expansion)",
+   "value": 189.1,
+   "quote": "Process Plant - Wells 1.5 189.1 - 190.6",
+   "page": 440,
+   "l1": "process",
+   "l2": "general",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant - QR Mill",
+   "value": 37.6,
+   "quote": "Process Plant - QR Mill 37.6 17.1 2.4 57.0",
+   "page": 440,
+   "l1": "process",
+   "l2": "general",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Process Plant - QR Mill (expansion)",
+   "value": 17.1,
+   "quote": "Process Plant - QR Mill 37.6 17.1 2.4 57.0",
+   "page": 440,
+   "l1": "process",
+   "l2": "general",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Plant - QR Mill",
+   "value": 2.4,
+   "quote": "Process Plant - QR Mill 37.6 17.1 2.4 57.0",
+   "page": 440,
+   "l1": "process",
+   "l2": "general",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction Indirect Costs",
+   "value": 20.8,
+   "quote": "Construction Indirect Costs 20.8 66.1 0 86.9",
+   "page": 440,
+   "l1": "indirects",
+   "l2": "construction",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Construction Indirect Costs (expansion)",
+   "value": 66.1,
+   "quote": "Construction Indirect Costs 20.8 66.1 0 86.9",
+   "page": 440,
+   "l1": "indirects",
+   "l2": "construction",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Construction Indirect Costs",
+   "value": 0,
+   "quote": "Construction Indirect Costs 20.8 66.1 0 86.9",
+   "page": 440,
+   "l1": "indirects",
+   "l2": "construction",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Costs",
+   "value": 3.7,
+   "quote": "Owner's Costs 3.7 27.2 0.1 31.0",
+   "page": 440,
+   "l1": "owners",
+   "l2": "owners",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Owner's Costs (expansion)",
+   "value": 27.2,
+   "quote": "Owner's Costs 3.7 27.2 0.1 31.0",
+   "page": 440,
+   "l1": "owners",
+   "l2": "owners",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Owner's Costs",
+   "value": 0.1,
+   "quote": "Owner's Costs 3.7 27.2 0.1 31.0",
+   "page": 440,
+   "l1": "owners",
+   "l2": "owners",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 0.5,
+   "quote": "Contingency 0.5 98.1 - 98.7",
+   "page": 440,
+   "l1": "contingency",
+   "l2": "contingency",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency (expansion)",
+   "value": 98.1,
+   "quote": "Contingency 0.5 98.1 - 98.7",
+   "page": 440,
+   "l1": "contingency",
+   "l2": "contingency",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Capitalized Operating Costs",
+   "value": 16.4,
+   "quote": "Capitalized Operating Costs 16.4 - - 16.4",
+   "page": 440,
+   "l1": "other",
+   "l2": "unallocated",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total (initial capital)",
+   "value": 121.5,
+   "quote": "Total 121.5 716.1 527.2 1,364.8",
+   "page": 440,
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "review_note": "Initial capital covers Phase I (2,000 tpd, QR Mill upgrade + Bonanza Ledge pre-concentrator) ; Phase II expansion is separate (growth). Ore is treated partly at the existing QR Mill."
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total (expansion capital)",
+   "value": 716.1,
+   "quote": "Total 121.5 716.1 527.2 1,364.8",
+   "page": 440,
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total (sustaining capital)",
+   "value": 527.2,
+   "quote": "Total 121.5 716.1 527.2 1,364.8",
+   "page": 440,
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Site Reclamation and Closure",
+   "value": 18.5,
+   "quote": "Site Reclamation and Closure - - 18.5 18.5",
+   "page": 440,
+   "l1": "other",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mineralized material transport (LOM)",
+   "value": 108.5,
+   "quote": "Mineralized material transport 108.5 9.0 3.9 38.2 4.1",
+   "page": 445,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "l1": "mining",
+   "l2": "mining",
+   "review_note": "Ore transport from Mine Site Complex to QR Mill; kept in stated total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mineralized material transport",
+   "value": 3.9,
+   "quote": "Mineralized material transport 108.5 9.0 3.9 38.2 4.1",
+   "page": 445,
+   "basis_unit": "per_t_mined",
+   "multiplier": "",
+   "l1": "mining",
+   "l2": "mining",
+   "review_note": "Ore transport from Mine Site Complex to QR Mill; kept in stated total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground mining (LOM)",
+   "value": 1499.9,
+   "quote": "Underground mining 1,499.9 125.0 53.3 528.8 56.7",
+   "page": 445,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "l1": "mining",
+   "l2": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground mining",
+   "value": 53.3,
+   "quote": "Underground mining 1,499.9 125.0 53.3 528.8 56.7",
+   "page": 445,
+   "basis_unit": "per_t_mined",
+   "multiplier": "",
+   "l1": "mining",
+   "l2": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Water and Waste Management (LOM)",
+   "value": 163.5,
+   "quote": "Water and Waste Management 163.5 13.6 5.8 57.6 6.2",
+   "page": 445,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "l1": "tailings_water",
+   "l2": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Water and Waste Management",
+   "value": 5.8,
+   "quote": "Water and Waste Management 163.5 13.6 5.8 57.6 6.2",
+   "page": 445,
+   "basis_unit": "per_t_mined",
+   "multiplier": "",
+   "l1": "tailings_water",
+   "l2": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Mine Site Complex and QR Mill (LOM)",
+   "value": 675.8,
+   "quote": "Processing - Mine Site Complex and QR Mill 675.8 56.3 24.0 238.2 25.5",
+   "page": 445,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Mine Site Complex and QR Mill",
+   "value": 24.0,
+   "quote": "Processing - Mine Site Complex and QR Mill 675.8 56.3 24.0 238.2 25.5",
+   "page": 445,
+   "basis_unit": "per_t_mined",
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Owner's Costs (G&A) (LOM)",
+   "value": 216.0,
+   "quote": "Owner's Costs (G&A) 216.0 18.0 7.7 76.2 8.2",
+   "page": 445,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "l1": "ga",
+   "l2": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Owner's Costs (G&A)",
+   "value": 7.7,
+   "quote": "Owner's Costs (G&A) 216.0 18.0 7.7 76.2 8.2",
+   "page": 445,
+   "basis_unit": "per_t_mined",
+   "multiplier": "",
+   "l1": "ga",
+   "l2": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Capitalized Operating Costs (LOM)",
+   "value": -16.4,
+   "quote": "Capitalized Operating Costs -16.4 -1.4 -0.6 -5.8 -0.6",
+   "page": 445,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "l1": "other",
+   "l2": "unallocated",
+   "review_note": "Negative adjustment (operating costs capitalized) included in stated total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Capitalized Operating Costs",
+   "value": -0.6,
+   "quote": "Capitalized Operating Costs -16.4 -1.4 -0.6 -5.8 -0.6",
+   "page": 445,
+   "basis_unit": "per_t_mined",
+   "multiplier": "",
+   "l1": "other",
+   "l2": "unallocated",
+   "review_note": "Negative adjustment (operating costs capitalized) included in stated total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total (LOM)",
+   "value": 2647.3,
+   "quote": "Total 2,647.3 220.6 94.0 933.3 100",
+   "page": 445,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 94.0,
+   "quote": "Total 2,647.3 220.6 94.0 933.3 100",
+   "page": 445,
+   "basis_unit": "per_t_mined",
+   "multiplier": "",
+   "is_total": true
+  }
+ ]
+}
