@@ -1,0 +1,19 @@
+{
+  "url": "https://capstonecopper.com/wp-content/uploads/2023/01/MB-Technical-Report-Final-Jan-5-2022.pdf",
+  "source": "agent_search",
+  "issuer": "Capstone Copper",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "Operating",
+  "project": "Mantos Blancos",
+  "commodity": "Cu",
+  "report_id": "site-capstone-copper-mantos-blancos",
+  "sha256": "aa10dc8f1e0edc20119cd56c43c193a45d7093f8eb40b9bd4796530cd04dec9e",
+  "bytes": 10779297,
+  "format": "pdf",
+  "pages": 237,
+  "parsed_on": "2026-12-01"
+}

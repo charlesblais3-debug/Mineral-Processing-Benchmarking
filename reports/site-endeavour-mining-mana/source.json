@@ -1,0 +1,19 @@
+{
+  "url": "https://edv-14806-s3.s3.eu-west-2.amazonaws.com/files/9817/1760/1670/mana-technical-report.pdf",
+  "source": "agent_search",
+  "issuer": "Endeavour Mining",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "Operating",
+  "project": "Mana",
+  "commodity": "Au",
+  "report_id": "site-endeavour-mining-mana",
+  "sha256": "2859f77298257277b62bd62f6ce2adae7926840661e7d6c7c64d47f5f5289211",
+  "bytes": 8790389,
+  "format": "pdf",
+  "pages": 260,
+  "parsed_on": "2026-12-01"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.dpmmetals.com/site/assets/files/18881/mineral_resource_and_mineral_reserve_update-_chelopech_mine-_bulgaria-_technical_report_in_accordance_with_ni_43-101.pdf",
+  "source": "agent_search",
+  "issuer": "Dundee Precious Metals",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "Operating",
+  "project": "Chelopech",
+  "commodity": "Cu",
+  "report_id": "site-dundee-precious-metals-chelopech",
+  "sha256": "b987c0e10858d2d75457692f641899b594a060731279b6bb6946881bd97e380e",
+  "bytes": 12153862,
+  "format": "pdf",
+  "pages": 241,
+  "parsed_on": "2026-12-01"
+}

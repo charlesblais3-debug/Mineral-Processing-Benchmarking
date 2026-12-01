@@ -1,0 +1,19 @@
+{
+  "url": "https://wp-santacruzsilver-2023.s3.us-west-2.amazonaws.com/media/2024/08/BOLIVAR-NI-43-101-Technical-Report_FINAL-2024.08.21.pdf",
+  "source": "agent_search",
+  "issuer": "Santacruz Silver Mining",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "operating mine (reserves)",
+  "project": "Bolivar (Bolivia)",
+  "commodity": "Zn",
+  "report_id": "site-santacruz-silver-mining-bolivar-bolivia",
+  "sha256": "097d45a9fb5342b37df3ee83d3ebe84c2d0122d3bee0c9dfbe2114d5f551a9c1",
+  "bytes": 12313118,
+  "format": "pdf",
+  "pages": 265,
+  "parsed_on": "2026-12-01"
+}

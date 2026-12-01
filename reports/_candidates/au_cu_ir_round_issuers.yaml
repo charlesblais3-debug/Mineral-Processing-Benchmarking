@@ -1,0 +1,20 @@
+- { name: Lundin Gold, site: https://lundingold.com/, commodity: Au, projects: [Fruta del Norte], pages: [https://lundingold.com/fruta-del-norte/technical-report/] }
+- { name: Wesdome Gold Mines, site: https://www.wesdome.com/, commodity: Au, projects: [Eagle River, Kiena], pages: [https://www.wesdome.com/operations/eagle-river/, https://www.wesdome.com/operations/kiena/] }
+- { name: Endeavour Mining, site: https://www.endeavourmining.com/, commodity: Au, projects: [Houndé, Ity, Mana, Kalana, Assafo-Dibibango, Lafigué], pages: [https://www.endeavourmining.com/our-portfolio/hounde-mine/, https://www.endeavourmining.com/our-portfolio/ity-mine/, https://www.endeavourmining.com/our-portfolio/mana-mine/, https://www.endeavourmining.com/our-portfolio/projects/kalana/, https://www.endeavourmining.com/our-portfolio/projects/assafou/, https://www.endeavourmining.com/our-portfolio/lafigue-mine/] }
+- { name: Allied Gold, site: https://alliedgold.com/, commodity: Au, projects: [Sadiola, Kurmuk, Bonikro, Agbaou], pages: [https://alliedgold.com/our-portfolio/sadiola-mine/, https://alliedgold.com/our-portfolio/kurmuk-project/default.aspx, https://alliedgold.com/our-portfolio/c-te-d-ivoire-complex/default.aspx] }
+- { name: Perseus Mining, site: https://perseusmining.com/, commodity: Au, projects: [Yaouré, Edikan, Sissingué], pages: [https://perseusmining.com/reports/] }
+- { name: G Mining Ventures, site: https://gmin.gold/, commodity: Au, projects: [Tocantinzinho, Oko West], pages: [https://gmin.gold/assets/tz/, https://gmin.gold/assets/oko/] }
+- { name: Snowline Gold, site: https://snowlinegold.com/, commodity: Au, projects: [Rogue], pages: [https://snowlinegold.com/rogue] }
+- { name: Montage Gold, site: https://www.montagegold.com/, commodity: Au, projects: [Koné], pages: [https://www.montagegold.com/projects/kone-gold-project/] }
+- { name: K92 Mining, site: https://k92mining.com/, commodity: Au, projects: [Kainantu], pages: [https://k92mining.com/investors/] }
+- { name: OceanaGold, site: https://oceanagold.com/, commodity: Au, projects: [Waihi District], pages: [https://oceanagold.com/operations/technical-reports] }
+- { name: PDI Gold (Predictive Discovery), site: https://pdigold.com/, commodity: Au, projects: [Kiniéro, Bankan, Nampala], pages: [https://pdigold.com/assets/technical-reports/] }
+- { name: Capstone Copper, site: https://capstonecopper.com/, commodity: Cu, projects: [Mantos Blancos], pages: [https://capstonecopper.com/operations/mantos-blancos/] }
+- { name: First Quantum Minerals, site: https://www.first-quantum.com/, commodity: Cu, projects: [Kansanshi, Cobre Panama], pages: [https://www.first-quantum.com/?p=1177, https://www.first-quantum.com/?p=471] }
+- { name: Taseko Mines (Trekor Metals), site: https://trekormetals.com/, commodity: Cu, projects: [Florence], pages: [https://trekormetals.com/investors/documents-and-reports/technical-reports/] }
+- { name: SolGold, site: https://solgold.com.au/, commodity: Cu, projects: [Cascabel], pages: [https://solgold.com.au/projects/ecuador/cascabel-project/] }
+- { name: Dundee Precious Metals, site: https://www.dpmmetals.com/, commodity: Cu, projects: [Chelopech], pages: [http://dpmmetals.com/es/assets/producing/chelopech-mine/] }
+- { name: Atalaya Mining, site: https://atalayamining.com/, commodity: Cu, projects: [Touro], pages: [https://atalayamining.com/investors/other-documents/, https://atalayamining.com/operations/proyecto-touro/] }
+- { name: Imperial Metals, site: https://imperialmetals.com/, commodity: Cu, projects: [Red Chris], pages: [https://imperialmetals.com/operations/red-chris-mine/technical-reports/] }
+- { name: Solaris Resources, site: https://www.solarisresources.com/, commodity: Cu, projects: [Warintza], pages: [https://www.solarisresources.com/warintza] }
+- { name: Lundin Mining, site: https://lundinmining.com/, commodity: Cu, projects: [Candelaria], pages: [https://lundinmining.com/our-portfolio/reserves-resources/] }

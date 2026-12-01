@@ -1,0 +1,19 @@
+{
+  "url": "https://wp-andeanpm-2023.s3.ca-central-1.amazonaws.com/media/2024/02/28203753/San-Bartolome-PFS-Report-FINAL.pdf",
+  "source": "agent_search",
+  "issuer": "Andean Precious Metals",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "project": "San Bartolome",
+  "commodity": "Ag",
+  "report_id": "site-andean-precious-metals-san-bartolome",
+  "sha256": "e1dabdd57abd82a6ee1f16f15e628d8779d98f5f04fd283d72b554810f79040b",
+  "bytes": 16534500,
+  "format": "pdf",
+  "pages": 288,
+  "parsed_on": "2026-12-01"
+}

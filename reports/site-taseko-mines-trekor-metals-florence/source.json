@@ -1,0 +1,19 @@
+{
+  "url": "https://trekormetals.com/_resources/investors/technical_report_florence_copper_march_2023.pdf",
+  "source": "agent_search",
+  "issuer": "Taseko Mines (Trekor Metals)",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "project": "Florence",
+  "commodity": "Cu",
+  "report_id": "site-taseko-mines-trekor-metals-florence",
+  "sha256": "a7501aaf1c29087bd31c761a0ed0b2103669310ce20fffc203d8e21853d34ed8",
+  "bytes": 10711149,
+  "format": "pdf",
+  "pages": 325,
+  "parsed_on": "2026-12-01"
+}

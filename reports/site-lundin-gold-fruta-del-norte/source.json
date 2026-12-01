@@ -1,0 +1,19 @@
+{
+  "url": "https://lundingold.com/site/assets/files/110903/amended-fdn-43101-technical-report-2023-03-29.pdf",
+  "source": "agent_search",
+  "issuer": "Lundin Gold",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "Operating",
+  "project": "Fruta del Norte",
+  "commodity": "Au",
+  "report_id": "site-lundin-gold-fruta-del-norte",
+  "sha256": "bb59fe50a9ce06dbf617ff7978370cc20831571335c9b7b93c035128f6521870",
+  "bytes": 10276455,
+  "format": "pdf",
+  "pages": 274,
+  "parsed_on": "2026-12-01"
+}

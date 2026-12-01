@@ -1,0 +1,19 @@
+{
+  "url": "https://kootenaysilver.com/assets/docs/NI_43-101_-_La_Cigarra_Project_-_FINAL_REPORT_July_21,_2026.pdf",
+  "source": "agent_search",
+  "issuer": "Kootenay Silver",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "La Cigarra",
+  "commodity": "Ag",
+  "report_id": "site-kootenay-silver-la-cigarra",
+  "sha256": "5c0ae9ae9063893f3a056bb1d5b56a94e237cf7b11f390cf4d15aa450a9ce16d",
+  "bytes": 15026955,
+  "format": "pdf",
+  "pages": 311,
+  "parsed_on": "2026-12-01"
+}

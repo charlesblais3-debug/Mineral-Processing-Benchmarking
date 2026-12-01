@@ -1,0 +1,19 @@
+{
+  "url": "https://wp-imperialmetals-2024.s3.ca-central-1.amazonaws.com/media/2024/07/04171355/2021-06-30-RedChris-43-101.pdf",
+  "source": "agent_search",
+  "issuer": "Imperial Metals",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "Operating",
+  "project": "Red Chris",
+  "commodity": "Cu",
+  "report_id": "site-imperial-metals-red-chris",
+  "sha256": "36f288e26fb3cbd08c9f91b7ff5a9ea02c24bba8c9d182022c90d6eed181455a",
+  "bytes": 19270777,
+  "format": "pdf",
+  "pages": 285,
+  "parsed_on": "2026-12-01"
+}

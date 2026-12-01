@@ -1,0 +1,19 @@
+{
+  "url": "https://zincxresources.com/_resources/presentations/NI-43-101-Technical-Report.pdf",
+  "source": "agent_search",
+  "issuer": "ZincX Resources",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "Akie (Cardiac Creek)",
+  "commodity": "Zn",
+  "report_id": "site-zincx-resources-akie-cardiac-creek",
+  "sha256": "a51522383c5172b298d89c1bbffa90b6f18ddb613f13a8b6a037c371a0c28a8e",
+  "bytes": 7721828,
+  "format": "pdf",
+  "pages": 304,
+  "parsed_on": "2026-12-01"
+}

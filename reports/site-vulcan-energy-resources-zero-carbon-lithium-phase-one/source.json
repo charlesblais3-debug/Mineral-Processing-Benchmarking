@@ -1,0 +1,19 @@
+{
+  "url": "https://www.asx.com.au/asxpdf/20230213/pdf/45ljfy3ycb8t4t.pdf",
+  "source": "agent_search",
+  "issuer": "Vulcan Energy Resources",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "JORC",
+  "study_level": "DFS",
+  "project": "Zero Carbon Lithium (Phase One Lionheart)",
+  "commodity": "Li",
+  "report_id": "site-vulcan-energy-resources-zero-carbon-lithium-phase-one",
+  "sha256": "4ee2d09165d7fe6fb97846c478ea1c73fc949238e1c20ee012be3075528d65f9",
+  "bytes": 5077278,
+  "format": "pdf",
+  "pages": 110,
+  "parsed_on": "2026-12-01"
+}

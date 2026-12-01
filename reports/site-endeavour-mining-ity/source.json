@@ -1,0 +1,19 @@
+{
+  "url": "https://edv-14806-s3.s3.eu-west-2.amazonaws.com/files/5017/1758/8205/ity-technical-report.pdf",
+  "source": "agent_search",
+  "issuer": "Endeavour Mining",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "Operating",
+  "project": "Ity",
+  "commodity": "Au",
+  "report_id": "site-endeavour-mining-ity",
+  "sha256": "55cae814be94a859dacb7791185d9a22efea00c5036aa8faef9d4d0e5a878068",
+  "bytes": 16797195,
+  "format": "pdf",
+  "pages": 406,
+  "parsed_on": "2026-12-01"
+}

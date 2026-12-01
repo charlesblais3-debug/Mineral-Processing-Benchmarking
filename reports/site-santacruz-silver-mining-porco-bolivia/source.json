@@ -1,0 +1,19 @@
+{
+  "url": "https://wp-santacruzsilver-2023.s3.us-west-2.amazonaws.com/media/2024/08/PORCO-NI-43-101-Technical-Report-FINAL_2024.08.21.pdf",
+  "source": "agent_search",
+  "issuer": "Santacruz Silver Mining",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "operating mine (reserves)",
+  "project": "Porco (Bolivia)",
+  "commodity": "Zn",
+  "report_id": "site-santacruz-silver-mining-porco-bolivia",
+  "sha256": "753068da4c178bca6655c1f7347cd4ed6807245c4503bd9408269a87623ebf73",
+  "bytes": 12657510,
+  "format": "pdf",
+  "pages": 273,
+  "parsed_on": "2026-12-01"
+}

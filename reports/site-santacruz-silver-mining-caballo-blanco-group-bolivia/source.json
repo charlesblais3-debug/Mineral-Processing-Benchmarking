@@ -1,0 +1,19 @@
+{
+  "url": "https://wp-santacruzsilver-2023.s3.us-west-2.amazonaws.com/media/2024/08/CABALLO-BLANCO-NI-43-101-Technical-Report_FINAL-2024.08.21.pdf",
+  "source": "agent_search",
+  "issuer": "Santacruz Silver Mining",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "operating mine (reserves)",
+  "project": "Caballo Blanco Group (Bolivia)",
+  "commodity": "Ag",
+  "report_id": "site-santacruz-silver-mining-caballo-blanco-group-bolivia",
+  "sha256": "5118457ede394a8ad531afa68c6e235dbb025287d0f541dda1d849f3c11faa85",
+  "bytes": 9368424,
+  "format": "pdf",
+  "pages": 299,
+  "parsed_on": "2026-12-01"
+}

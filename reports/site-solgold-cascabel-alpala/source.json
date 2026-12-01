@@ -1,0 +1,19 @@
+{
+  "url": "https://wp-solgold-2023.s3.ca-central-1.amazonaws.com/media/2024/03/CAPR2807_Cascabel_PFS-report_V20240309_v2.pdf",
+  "source": "agent_search",
+  "issuer": "SolGold",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "project": "Cascabel (Alpala)",
+  "commodity": "Cu",
+  "report_id": "site-solgold-cascabel-alpala",
+  "sha256": "82ce1183304f728723feac4ec92acfe811de895dd9749c745f2ce14ddae7ba2a",
+  "bytes": 17245055,
+  "format": "pdf",
+  "pages": 344,
+  "parsed_on": "2026-12-01"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://irp.cdn-website.com/5b880b80/files/uploaded/USKM-PEA+NI+43-101+Technical+Report_Final.pdf",
+  "source": "agent_search",
+  "issuer": "Arizona Metals Corp",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "Kay Mine",
+  "commodity": "Cu",
+  "report_id": "site-arizona-metals-corp-kay-mine",
+  "sha256": "183306bc6659ddd822a92ee805843cb379eb27c6cc55bc0fb01b63b10014f2f1",
+  "bytes": 19981394,
+  "format": "pdf",
+  "pages": 439,
+  "parsed_on": "2026-12-01"
+}

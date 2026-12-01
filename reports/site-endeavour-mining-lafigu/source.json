@@ -1,0 +1,19 @@
+{
+  "url": "https://edv-14806-s3.s3.eu-west-2.amazonaws.com/files/5217/1774/8130/2022_Lafigue_Technical_Report.pdf",
+  "source": "agent_search",
+  "issuer": "Endeavour Mining",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "DFS",
+  "project": "Lafigué",
+  "commodity": "Au",
+  "report_id": "site-endeavour-mining-lafigu",
+  "sha256": "ef6a01979b56d5b690eed8ef57952a4070080520f36984949a5b4ad8449a2270",
+  "bytes": 90097332,
+  "format": "pdf",
+  "pages": 1013,
+  "parsed_on": "2026-12-01"
+}

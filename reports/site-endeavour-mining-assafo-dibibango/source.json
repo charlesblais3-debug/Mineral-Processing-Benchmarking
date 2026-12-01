@@ -1,0 +1,19 @@
+{
+  "url": "https://edv-14806-s3.s3.eu-west-2.amazonaws.com/files/9017/8093/4696/Assafo-Dibibango_Project_NI_43-101_Technical_Report.pdf",
+  "source": "agent_search",
+  "issuer": "Endeavour Mining",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "Assafo-Dibibango",
+  "commodity": "Au",
+  "report_id": "site-endeavour-mining-assafo-dibibango",
+  "sha256": "518868583864a71945c39eed5ee2b0fb6f4f7ad50b8c0cc5a15626d7a264d66b",
+  "bytes": 25564863,
+  "format": "pdf",
+  "pages": 542,
+  "parsed_on": "2026-12-01"
+}
