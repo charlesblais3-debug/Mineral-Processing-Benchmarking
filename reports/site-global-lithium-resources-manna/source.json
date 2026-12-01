@@ -1,0 +1,19 @@
+{
+  "url": "https://announcements.asx.com.au/asxpdf/20251204/pdf/06sxzr35wb32x1.pdf",
+  "source": "agent_search",
+  "issuer": "Global Lithium Resources",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "JORC",
+  "study_level": "DFS",
+  "project": "Manna",
+  "commodity": "Li",
+  "report_id": "site-global-lithium-resources-manna",
+  "sha256": "370e70bc1bbc78aab42468b33d15b28764255a1aec076c168f6412b1aba8c5d0",
+  "bytes": 13828505,
+  "format": "pdf",
+  "pages": 92,
+  "parsed_on": "2026-12-01"
+}

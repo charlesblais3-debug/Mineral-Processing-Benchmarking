@@ -1,0 +1,19 @@
+{
+  "url": "https://lakeresources.com.au/wp-content/uploads/2023/12/lke_kachi-dfs_19-dec-23.pdf",
+  "source": "agent_search",
+  "issuer": "Lake Resources",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "JORC",
+  "study_level": "DFS",
+  "project": "Kachi",
+  "commodity": "Li",
+  "report_id": "site-lake-resources-kachi",
+  "sha256": "53d7106d6f56cda22f122beb7d0149101f15f5ac296ed821c7633dabcd06f392",
+  "bytes": 7883569,
+  "format": "pdf",
+  "pages": 174,
+  "parsed_on": "2026-12-01"
+}

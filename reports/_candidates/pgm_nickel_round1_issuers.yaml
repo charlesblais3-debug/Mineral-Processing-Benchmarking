@@ -1,0 +1,12 @@
+- { name: Ivanhoe Mines, site: https://www.ivanhoemines.com/, commodity: PGM, projects: [Platreef], pages: [https://www.ivanhoemines.com/operations/platreef-development-project/] }
+- { name: Generation Mining, site: https://genmining.com/, commodity: PGM, projects: [Marathon], pages: [https://genmining.com/projects/feasibility-study] }
+- { name: RNC Minerals (Magneto / Nion Nickel), site: https://www.rncminerals.com/, commodity: Ni, projects: [Dumont], pages: [http://www.rncminerals.com/dumont-project-studies-and-reports, https://www.dumontnickel.com/accueil/] }
+- { name: Australian Mines, site: https://australianmines.com.au/, commodity: Ni, projects: [Sconi], pages: [https://australianmines.com.au/projects/sconi] }
+- { name: New Age Metals, site: https://newagemetals.com/, commodity: PGM, projects: [River Valley], pages: [https://newagemetals.com/river-valley-pgm-project] }
+- { name: Southern Palladium, site: https://www.southernpalladium.com/, commodity: PGM, projects: [Bengwenyama], pages: [https://www.southernpalladium.com/operations/bengwenyama/] }
+- { name: Chalice Mining, site: https://www.chalicemining.com/, commodity: PGM, projects: [Gonneville], pages: [https://www.chalicemining.com/gonneville-pgm-nickel-copper-cobalt-project/] }
+- { name: Talon Metals, site: https://talonmetals.com/, commodity: Ni, projects: [Tamarack], pages: [https://talonmetals.com/wp-content/uploads/2020/08/Talon-Tamarack-PEA-Final.pdf] }
+- { name: Future Metals, site: https://future-metals.com.au/, commodity: PGM, projects: [Panton], pages: [https://future-metals.com.au/panton-pgm-project/scoping-study/] }
+- { name: North American Palladium (Impala Canada), site: https://www.napalladium.com/, commodity: PGM, projects: [Lac des Iles], pages: [https://www.napalladium.com/operations/lac-des-iles-mine/default.aspx] }
+- { name: African Rainbow Minerals, site: https://arm.co.za/, commodity: PGM, projects: [Bokoni, Nkomati, Modikwa, Two Rivers], pages: [https://arm.co.za/wp-content/uploads/2024/10/2024-Mineral-Resources-and-Mineral-Reserves-Report-1.pdf] }
+- { name: Panoramic Resources, site: https://panoramicresources.com/, commodity: Ni, projects: [Savannah], pages: [http://panoramicresources.com/savannah/, https://panoramicresources.com/asx-announcements/] }

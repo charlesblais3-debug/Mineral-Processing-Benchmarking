@@ -1,0 +1,19 @@
+{
+  "url": "https://www.rns-pdf.londonstockexchange.com/rns/4554M_1-2020-5-11.pdf",
+  "source": "agent_search",
+  "issuer": "Kodal Minerals",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "JORC",
+  "study_level": "FS",
+  "project": "Bougouni",
+  "commodity": "Li",
+  "report_id": "site-kodal-minerals-bougouni",
+  "sha256": "dc01d8e8a693a9a83abd5123d8c65c80c229bb4af779fa6a24384c8b829042f2",
+  "bytes": 344299,
+  "format": "pdf",
+  "pages": 4,
+  "parsed_on": "2026-12-01"
+}

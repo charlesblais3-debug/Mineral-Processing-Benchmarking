@@ -1,0 +1,19 @@
+{
+  "url": "https://talonmetals.com/wp-content/uploads/2021/02/Talon-Tamarack-PEA3_2021.pdf",
+  "source": "agent_search",
+  "issuer": "Talon Metals",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "Tamarack",
+  "commodity": "Ni",
+  "report_id": "site-talon-metals-tamarack",
+  "sha256": "e5ab62e65c4c90c244ceefcca8953d29e6eb6a216d447cb9071f9e174a2026e7",
+  "bytes": 13066448,
+  "format": "pdf",
+  "pages": 359,
+  "parsed_on": "2026-12-01"
+}

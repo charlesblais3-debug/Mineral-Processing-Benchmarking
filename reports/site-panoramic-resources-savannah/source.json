@@ -1,0 +1,19 @@
+{
+  "url": "https://announcements.asx.com.au/asxpdf/20200731/pdf/44l1gwtfgjvbv0.pdf",
+  "source": "agent_search",
+  "issuer": "Panoramic Resources",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "JORC",
+  "study_level": "FS",
+  "project": "Savannah",
+  "commodity": "Ni",
+  "report_id": "site-panoramic-resources-savannah",
+  "sha256": "c795a53bfedddd1e3ba86d9ea41b6a14f45adc91a2bc2c88f7d1924a93f9c1a6",
+  "bytes": 10295940,
+  "format": "pdf",
+  "pages": 145,
+  "parsed_on": "2026-12-01"
+}

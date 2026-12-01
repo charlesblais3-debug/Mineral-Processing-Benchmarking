@@ -91,3 +91,27 @@ issuers:
   - { name: NorZinc, site: https://norzinc.com/, commodity: Zn, projects: [Prairie Creek], pages: [https://norzinc.com/] }
   - { name: BMC Minerals, site: https://bmcminerals.com/, commodity: Zn, projects: [Kudz Ze Kayah], pages: [https://emrlibrary.gov.yk.ca/minerals/MajorMines/kudz-ze-kayah/] }
   - { name: Discovery Silver, site: https://dsvmining.com/, commodity: Ag, projects: [Cordero], pages: [https://dsvmining.com/] }
+  # added from search-agent candidates
+  - { name: Liontown Resources, site: https://www.ltresources.com.au/, commodity: Li, projects: [Kathleen Valley], pages: [https://announcements.asx.com.au/] }
+  - { name: Pilbara Minerals (PLS), site: https://pilbaraminerals.com.au/, commodity: Li, projects: [Pilgangoora], pages: [https://pilbaraminerals.com.au/investors/] }
+  - { name: Firefinch / Leo Lithium, site: https://announcements.asx.com.au/, commodity: Li, projects: [Goulamina], pages: [https://announcements.asx.com.au/] }
+  - { name: AVZ Minerals, site: https://avzminerals.com.au/, commodity: Li, projects: [Manono], pages: [https://announcements.asx.com.au/] }
+  - { name: Vulcan Energy Resources, site: https://v-er.eu/, commodity: Li, projects: [Zero Carbon Lithium], pages: [https://v-er.eu/news] }
+  - { name: Argosy Minerals, site: https://argosyminerals.com.au/, commodity: Li, projects: [Rincon], pages: [https://announcements.asx.com.au/] }
+  - { name: Lake Resources, site: https://lakeresources.com.au/, commodity: Li, projects: [Kachi], pages: [https://lakeresources.com.au/] }
+  - { name: Patriot Battery Metals, site: https://www.pmet.ca/, commodity: Li, projects: [Shaakichiuwaanaan], pages: [https://www.pmet.ca/resource-centre/] }
+  - { name: Frontier Lithium, site: https://www.frontierlithium.com/, commodity: Li, projects: [PAK], pages: [https://www.frontierlithium.com/investors-1] }
+  - { name: Critical Elements Lithium, site: https://www.cecorp.ca/, commodity: Li, projects: [Rose], pages: [https://www.cecorp.ca/en/investors/technical-reports/] }
+  - { name: Savannah Resources, site: https://savannahresources.com/, commodity: Li, projects: [Barroso], pages: [https://savannahresources.com/media/press-releases/] }
+  - { name: Global Lithium Resources, site: https://globallithium.com.au/, commodity: Li, projects: [Manna], pages: [https://announcements.asx.com.au/] }
+  - { name: Prospect Resources, site: https://prospectresources.com.au/, commodity: Li, projects: [Arcadia], pages: [https://prospectresources.com.au/] }
+  - { name: Core Lithium, site: https://corelithium.com.au/, commodity: Li, projects: [Finniss], pages: [https://corelithium.com.au/announcements/] }
+  - { name: Kodal Minerals, site: https://kodalminerals.com/, commodity: Li, projects: [Bougouni], pages: [https://kodalminerals.com/] }
+  - { name: Generation Mining, site: https://genmining.com/, commodity: PGM, projects: [Marathon], pages: [https://genmining.com/projects/feasibility-study] }
+  - { name: RNC Minerals (Magneto / Nion Nickel), site: https://www.rncminerals.com/, commodity: Ni, projects: [Dumont], pages: [http://www.rncminerals.com/dumont-project-studies-and-reports, https://www.dumontnickel.com/accueil/] }
+  - { name: New Age Metals, site: https://newagemetals.com/, commodity: PGM, projects: [River Valley], pages: [https://newagemetals.com/river-valley-pgm-project] }
+  - { name: Southern Palladium, site: https://www.southernpalladium.com/, commodity: PGM, projects: [Bengwenyama], pages: [https://www.southernpalladium.com/operations/bengwenyama/] }
+  - { name: Chalice Mining, site: https://www.chalicemining.com/, commodity: PGM, projects: [Gonneville], pages: [https://www.chalicemining.com/gonneville-pgm-nickel-copper-cobalt-project/] }
+  - { name: Future Metals, site: https://future-metals.com.au/, commodity: PGM, projects: [Panton], pages: [https://future-metals.com.au/panton-pgm-project/scoping-study/] }
+  - { name: North American Palladium (Impala Canada), site: https://www.napalladium.com/, commodity: PGM, projects: [Lac des Iles], pages: [https://www.napalladium.com/operations/lac-des-iles-mine/default.aspx] }
+  - { name: African Rainbow Minerals, site: https://arm.co.za/, commodity: PGM, projects: [Bokoni, Nkomati, Modikwa, Two Rivers], pages: [https://arm.co.za/wp-content/uploads/2024/10/2024-Mineral-Resources-and-Mineral-Reserves-Report-1.pdf] }

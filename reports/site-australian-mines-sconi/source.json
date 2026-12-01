@@ -1,0 +1,19 @@
+{
+  "url": "https://announcements.asx.com.au/asxpdf/20190613/pdf/445t8y9vl29prx.pdf",
+  "source": "agent_search",
+  "issuer": "Australian Mines",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "JORC",
+  "study_level": "FS",
+  "project": "Sconi",
+  "commodity": "Ni",
+  "report_id": "site-australian-mines-sconi",
+  "sha256": "a69ef756302677c9cd922bdaec30444c0dfa50c5362258070b8ba987ecd243c7",
+  "bytes": 2503239,
+  "format": "pdf",
+  "pages": 81,
+  "parsed_on": "2026-12-01"
+}

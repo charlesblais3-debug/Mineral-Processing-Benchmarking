@@ -1,0 +1,19 @@
+{
+  "url": "https://www.asx.com.au/asxpdf/20200421/pdf/44h3pd39fp2zrz.pdf",
+  "source": "agent_search",
+  "issuer": "AVZ Minerals",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "JORC",
+  "study_level": "DFS",
+  "project": "Manono",
+  "commodity": "Li",
+  "report_id": "site-avz-minerals-manono",
+  "sha256": "68822e8722498ef8f12fad99412d66ae638ef450a93955f89f489eb344cec85c",
+  "bytes": 4783639,
+  "format": "pdf",
+  "pages": 163,
+  "parsed_on": "2026-12-01"
+}

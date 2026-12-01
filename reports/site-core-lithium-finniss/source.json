@@ -1,0 +1,19 @@
+{
+  "url": "https://announcements.asx.com.au/asxpdf/20190417/pdf/444d8yjrgkjslb.pdf",
+  "source": "agent_search",
+  "issuer": "Core Lithium",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "JORC",
+  "study_level": "DFS",
+  "project": "Finniss",
+  "commodity": "Li",
+  "report_id": "site-core-lithium-finniss",
+  "sha256": "d0681338893aa1e5df02a1bf334455362505a7d8513261200a75a5b5207dd393",
+  "bytes": 2997752,
+  "format": "pdf",
+  "pages": 122,
+  "parsed_on": "2026-12-01"
+}
