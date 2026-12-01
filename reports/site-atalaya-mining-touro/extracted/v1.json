@@ -153,6 +153,16 @@
    "quote": "AISC (net silver credits) 1.85",
    "page": 307,
    "metal": "Cu"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 34,
+   "quote": "A new 12 km 6.3 kV overhead power line will be constructed from the Municipality of Vila de Cruces (A Coruña) to the Project site.",
+   "context": {
+    "evidence": "66 kV grid nearby; 12 km new power line"
+   }
   }
  ],
  "costs": [

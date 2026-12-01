@@ -107,6 +107,16 @@
     "discount_rate_pct": 7,
     "currency": "AUD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 9,
+   "quote": "isted to surface, and milled and processed through the CSA concentrator. 1.3 Accessibility, Climate, Local Resources, Infrastructure and Physiography All-weather access to the CSA is provided via sealed highways and public roads, and the mine is linked by rail to the ports of Newcastle and Port Kembla (a suburb of Wollongong) from where the copper concentrate product is exported.",
+   "context": {
+    "evidence": "operating CSA mine, sealed highways"
+   }
   }
  ],
  "costs": [

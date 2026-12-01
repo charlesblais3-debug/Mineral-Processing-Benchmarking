@@ -182,6 +182,16 @@
     "derived_note": "share computed from LOM revenue by metal: Au 19,859, Ag 245, Cu 1,105 US$M (gold revenue plus by-product credits)"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 60,
+   "quote": "ned before implementation of the revised Project activities. Aris Toroparu will need to secure further authorizations to support the operation of the power generation facilities, including modification of its existing fuel permits required for construction and operations together with ancillary permits for the construction and operation phases of the Project which are expected to be received when and as needed, in the ordin",
+   "context": {
+    "evidence": "own power plant, road, wharf; US$125M power"
+   }
   }
  ],
  "costs": [

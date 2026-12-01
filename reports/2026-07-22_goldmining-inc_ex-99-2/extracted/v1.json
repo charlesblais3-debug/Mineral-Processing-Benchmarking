@@ -89,6 +89,16 @@
    "unit": "%",
    "quote": "discounted at 5%, of approximately US$ 532 million and an after-tax IRR of 42.3%",
    "page": 90
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 114,
+   "quote": "e via unpaved secondary roads. The highway and secondary road access conditions may be affected seasonally during periods of heavy rainfall; however, access is maintained year round. The cities of Santarém and Itaituba offer regular commercial flights, and both have seaports that can accommodate large ships and barges.",
+   "context": {
+    "evidence": "2 km from BR-163 highway, year-round access"
+   }
   }
  ],
  "costs": [

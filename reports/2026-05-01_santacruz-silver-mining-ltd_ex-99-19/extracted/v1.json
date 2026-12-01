@@ -203,6 +203,16 @@
    "quote": "Copper $/lb 4.94 5.34 5.41 5.37 4.87",
    "page": 58,
    "metal": "Cu"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 25,
+   "quote": "The Project is accessible year-round via established federal highway infrastructure",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [

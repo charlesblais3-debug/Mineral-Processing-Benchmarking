@@ -110,6 +110,16 @@
    "unit": "years",
    "quote": "After Tax Payback Period years 6.5",
    "page": 22
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 48,
+   "quote": "Donlin Gold Project Alaska, USA S-K 1300 Technical Report Summary 4.0 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE, AND PHYSIOGRAPHY 4.1 Accessibility The Project site is approximately 450 km west of Anchorage and 250 km northeast of Bethel up the Kuskokwim River.",
+   "context": {
+    "evidence": "remote Kuskokwim site; large off-site facilities capex"
+   }
   }
  ],
  "costs": [

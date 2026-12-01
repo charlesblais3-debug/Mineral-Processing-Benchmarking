@@ -205,6 +205,16 @@
    "context": {
     "scenario": "Scenario 1"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 50,
+   "quote": ": (Intergovernmental Panel on Climate Change 2007)14)* *Notes: DJF = December-February average, JJA = June-August average 5.3 Infrastructure The Ajaure hydroelectric power plant, rated for 85 MW, is located upstream of Lake Gardiken, approximately 12 km from the Project site by gravel road (Figure 5-8).",
+   "context": {
+    "evidence": "hydro plant 12 km, E12 road 14 km"
+   }
   }
  ],
  "costs": [

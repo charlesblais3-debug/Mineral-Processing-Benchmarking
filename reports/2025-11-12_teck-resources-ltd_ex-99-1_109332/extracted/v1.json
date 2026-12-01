@@ -82,6 +82,16 @@
    "unit": "µm",
    "quote": "the overflow at P80 120 µm reports to the desliming plant",
    "page": 97
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 33,
+   "quote": "4.7 | Permits The mine (Phase I), beneficiation plant and associated 529 km slurry pipeline to the Port of Açu are all licensed and operating in compliance with Brazilian environmental and mining legislation.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

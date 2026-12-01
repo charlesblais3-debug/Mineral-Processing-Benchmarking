@@ -199,6 +199,16 @@
    "context": {
     "basis": "ZnEq"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 45,
+   "quote": "Overhead transmission lines from the Exchequer hydro dam pass close to the Property (Figure 5.2) and it is anticipated that a connection to this grid will provide power for the Project.",
+   "context": {
+    "evidence": "Paved road, transmission lines pass close to site"
+   }
   }
  ],
  "costs": [

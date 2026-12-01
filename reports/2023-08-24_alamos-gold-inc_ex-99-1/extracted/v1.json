@@ -341,6 +341,16 @@
    },
    "page": 340,
    "quote": "Mine Site All-In Sustaining Cost | US$/oz | 814"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 19,
+   "quote": "This site currently consists of an all-weather gravel access road, a bridge over the Keewatin River, a power transmission line (abandoned pole line), and infrastructure from the former underground mine, such as a head frame, hoist house, shaft, access ramp, maintenance and other storage buildings, core shack and r",
+   "context": {
+    "evidence": "all-weather road, existing line, Hydro upgrade"
+   }
   }
  ],
  "costs": [

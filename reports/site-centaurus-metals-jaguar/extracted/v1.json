@@ -145,6 +145,16 @@
    "context": {
     "pair": "BRL per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 31,
+   "quote": "Centaurus has costed in the Study to extend this transmission line the 38km to connect the Project and has received the necessary approvals.",
+   "context": {
+    "evidence": "regional roads; 38 km extension of existing 230 kV line"
+   }
   }
  ],
  "costs": [

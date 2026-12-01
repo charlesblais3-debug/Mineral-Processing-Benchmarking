@@ -252,6 +252,16 @@
     "derived_note": "share computed from LOM gross revenue by metal: Cu 1,722,389, Zn 1,395,966 + 262,660 (add Zn Intgr CJM) = 1,658,626, Pb 140,299, Ag stream revenue 196,913 (US$000); total 3,718,228. Ag is only the stream revenue line; payable Ag in Cu concentrate is within Cu revenue"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 3,
+   "quote": "nd Tenure 3-1 3.3 Surface Rights and Easements 3-12 3.4 Tax Stability Agreement and Mining Special Tax 3-16 3.5 Material Government Consents 3-16 4.0 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE AND PHYSIOGRAPHY 4-1 4.1 Accessibility 4-1 4.2 Climate 4-1 4.3 Local Resources 4-1 4.4 Infrastructure 4-1 4.5 Physiography 4-2 5.0 HISTORY 5-1 5.1 Exploration and Development History 5-1 5.2 Past Production",
+   "context": {
+    "evidence": "operating Cerro Lindo mine"
+   }
   }
  ],
  "costs": [

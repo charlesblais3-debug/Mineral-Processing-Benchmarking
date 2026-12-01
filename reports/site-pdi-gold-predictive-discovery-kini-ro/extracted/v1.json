@@ -45,6 +45,16 @@
    "quote": "using a gold price of US$2,200/oz",
    "page": 44,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 67,
+   "quote": "5.6 Local infrastructure The Project contains various existing infrastructure that had been constructed in support of the previous Kiniero Gold Mine.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

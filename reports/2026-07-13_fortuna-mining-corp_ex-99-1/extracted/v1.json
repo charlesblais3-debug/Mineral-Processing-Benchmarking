@@ -152,6 +152,16 @@
    "quote": "LOM $/oz 1,332",
    "page": 29,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 26,
+   "quote": "Senegal does not currently have a feasible grid connection within proximity of the Project.",
+   "context": {
+    "evidence": "no grid connection; own HFO and solar power plant"
+   }
   }
  ],
  "costs": [

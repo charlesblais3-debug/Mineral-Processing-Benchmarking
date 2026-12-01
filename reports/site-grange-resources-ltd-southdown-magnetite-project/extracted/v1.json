@@ -109,6 +109,16 @@
     "basis": "per tonne of concentrate"
    },
    "currency": "AUD"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 9,
+   "quote": "Figure 5: Proposed Transmission Line Route for the 5mtpa PFS 2022 For personal use only",
+   "context": {
+    "evidence": "pipeline to port, 269M capex, transmission line"
+   }
   }
  ],
  "costs": [

@@ -142,6 +142,16 @@
    "context": {
     "pair": "MXN/USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 32,
+   "quote": "Page 23 5.0 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE, AND PHYSIOGRAPHY 5.1 Access The San Rafael resource area is accessible from the town of Cosalá via a rural paved and then dirt road for a total of 15km.",
+   "context": {
+    "evidence": "15 km rural road to town; standard vehicle access"
+   }
   }
  ],
  "costs": [

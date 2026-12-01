@@ -47,6 +47,16 @@
    "context": {
     "note": "approximate historical heap leach extraction 2010-2020"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 32,
+   "quote": "Exploration and operations can be conducted on a year-round basis.",
+   "context": {
+    "evidence": "Care and maintenance site, restart"
+   }
   }
  ],
  "costs": []

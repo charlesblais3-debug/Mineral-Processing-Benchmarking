@@ -59,6 +59,16 @@
    "quote": "Mineral Reserves are reported at a gold price of US$1,400/oz.",
    "page": 20,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 61,
+   "quote": "NI 43-101 Technical Report on the Carlin Complex 5 Accessibility, Climate, Local Resources, Infrastructure and Physiography 5.1 Accessibility Primary access to the Carlin Complex is from Elko, Nevada, approximately 46 kilometers west on Interstate I-80 to Carlin, Nevada, which is the closest town to the mine sites and is located just off the I-80.",
+   "context": {
+    "evidence": "operating Carlin complex on I-80"
+   }
   }
  ],
  "costs": [

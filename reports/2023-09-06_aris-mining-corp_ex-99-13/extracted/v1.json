@@ -208,6 +208,16 @@
     "derived_note": "share computed from LOM revenue by metal: Au 4,385.7, Ag 13.6 US$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 36,
+   "quote": "During the site visit, Fredy conducted specific geotechnical core logging at the core yard and performed traverse mapping in the existing mine excavation.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

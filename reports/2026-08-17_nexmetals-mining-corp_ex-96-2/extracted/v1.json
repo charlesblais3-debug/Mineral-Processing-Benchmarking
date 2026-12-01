@@ -65,6 +65,16 @@
    "context": {
     "statistic_note": "recovery assumption used for Mineral Resource NSR, two-concentrate scenario"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 24,
+   "quote": "From Francistown, site access is made via an all-weather tarred surface road to Matsiloje that passes 7 km north of the Selkirk deposit, with the main access to Selkirk being a well maintained and graded unsurfaced road.",
+   "context": {
+    "evidence": "All-weather road, 30 km from Francistown rail/highway"
+   }
   }
  ],
  "costs": []

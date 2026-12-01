@@ -127,6 +127,16 @@
    "unit": "years",
    "quote": "Post-Tax Payback 1.9 Years",
    "page": 65
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 68,
+   "quote": "However, the environmental and community requirements related to its route of approximately 100 km to the plant should be resolved early.",
+   "context": {
+    "evidence": "100 km seawater pipeline to plant; no road/grid info"
+   }
   }
  ],
  "costs": [

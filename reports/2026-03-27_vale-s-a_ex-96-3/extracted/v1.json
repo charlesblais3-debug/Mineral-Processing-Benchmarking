@@ -104,6 +104,16 @@
    "context": {
     "discount_rate_pct": 6.3
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 60,
+   "quote": "ary Ontario Operations Ontario, Canada 46 46 4 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE AND PHYSIOGRAPHY 4.1 ACCESSIBILITY Well-established transportation routes access the Sudbury Area.",
+   "context": {
+    "evidence": "operating Sudbury operations"
+   }
   }
  ],
  "costs": [

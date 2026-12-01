@@ -140,6 +140,16 @@
     "derived_note": "share computed from LOM revenue by metal: Au 252,174, Ag 3,295 US$000"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 220,
+   "quote": "The proximity of designed reserve excavations and existing mine workings is illustrated in Figure 15-1.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

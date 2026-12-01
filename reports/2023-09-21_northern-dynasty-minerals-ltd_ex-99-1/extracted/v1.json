@@ -132,6 +132,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 86,
+   "quote": "ccess to the project is typically via air from the city of Anchorage to the airport serving the villages of Iliamna and Newhalen.",
+   "context": {
+    "evidence": "Air access; new power, gas pipeline, port, access road"
+   }
   }
  ],
  "costs": [

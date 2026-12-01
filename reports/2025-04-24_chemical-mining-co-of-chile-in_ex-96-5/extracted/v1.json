@@ -95,6 +95,16 @@
    "context": {
     "pair": "USD per AUD (2025-2027)"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 30,
+   "quote": "Mine Site and access roads: All roads are maintained to a standard that minimizes the wear on the heavy road vehicles using it and to keep dust to a minimum.",
+   "context": {
+    "evidence": "Operating mine and refinery"
+   }
   }
  ],
  "costs": [

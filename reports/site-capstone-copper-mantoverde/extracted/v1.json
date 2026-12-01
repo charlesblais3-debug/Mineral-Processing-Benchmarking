@@ -112,6 +112,16 @@
    "quote": "Product Size (P80) µm 38",
    "page": 253,
    "statistic": "design"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 65,
+   "quote": "and Feasibility Study July 1, 2024 5 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE AND PHYSIOGRAPHY 5.1 Accessibility 5.1.1 Roads The mine is situated 176 km by paved road from the major city of Copiapó.",
+   "context": {
+    "evidence": "operating Mantoverde mine"
+   }
   }
  ],
  "costs": [

@@ -220,6 +220,16 @@
     "ore_type": "La Cantera low grade",
     "lab": "RDi"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 54,
+   "quote": "La Mina is accessed on a paved highway 30 km southwest of Medellin to the junction with a gravel road that leads 11 km to the Property.",
+   "context": {
+    "evidence": "Paved highway plus 11 km gravel road"
+   }
   }
  ],
  "costs": [

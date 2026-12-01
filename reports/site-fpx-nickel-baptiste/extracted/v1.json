@@ -95,6 +95,16 @@
    "unit": "years",
    "quote": "Post-Tax Payback years 3.7",
    "page": 58
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 88,
+   "quote": "BC Hydro’s Glenannan Substation connects to a 500 kV trunk line and is located 90 km south-southeast of the property.",
+   "context": {
+    "evidence": "grid 90 km away; forest roads and seasonal barge"
+   }
   }
  ],
  "costs": [

@@ -103,6 +103,16 @@
    "unit": "years",
    "quote": "Mine Life Years 12",
    "page": 42
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 83,
+   "quote": "4.0 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE, AND PHYSIOGRAPHY 4.1 ACCESSIBILITY The Project is located adjacent to the town of Yerington, Nevada.",
+   "context": {
+    "evidence": "adjacent to Yerington town on paved highway"
+   }
   }
  ],
  "costs": [

@@ -151,6 +151,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 189,
+   "quote": "The power supply to the San Gabriel Substation will be via one 50.3 km long 220 kV overhead transmission line from the Chilota Substation to the 220 kV/23 kV San Gabriel Substation.",
+   "context": {
+    "evidence": "50 km transmission line, 138 km gravel access"
+   }
   }
  ],
  "costs": [

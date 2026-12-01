@@ -109,6 +109,16 @@
    "unit": "years",
    "quote": "IRR 77.4% 70.7% Payback (years) 1.4 1.4",
    "page": 22
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 47,
+   "quote": "0 A 69 Kv transmission line supplies power to communities, and internal power is supplied by a 12.47 Kv line to the Project site.",
+   "context": {
+    "evidence": "Highway access and 69 kV line to site"
+   }
   }
  ],
  "costs": [

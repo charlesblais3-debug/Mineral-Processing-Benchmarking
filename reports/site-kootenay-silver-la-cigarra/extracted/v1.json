@@ -255,6 +255,16 @@
     "derived_note": "share computed from LOM revenue by metal: Ag 3,183.19, Au 98.70, Pb 41.24, Zn 60.60 $M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 52,
+   "quote": "The road is intended for year-round use by personnel, equipment, fuel, reagents, consumables, and concentrate transport, but is not intended for production haulage from the pit.",
+   "context": {
+    "evidence": "year-round access road to project"
+   }
   }
  ],
  "costs": [

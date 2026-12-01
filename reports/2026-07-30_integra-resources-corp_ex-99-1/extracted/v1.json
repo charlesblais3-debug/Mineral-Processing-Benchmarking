@@ -91,6 +91,16 @@
    "context": {
     "discount_rate_pct": 5
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 33,
+   "quote": "The Mineral Reserve mine plan utilizes existing infrastructure, with certain planned expansions and sustaining capital projects incorporated into the LOM plan and economic analysis.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

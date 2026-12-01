@@ -152,6 +152,16 @@
    "unit": "years",
    "quote": "Payback Period (undiscounted) years 3.0",
    "page": 43
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 67,
+   "quote": "5.5 Infrastructure The San Gaban II hydro generation station is approximately 40 kms (88 km via the IH) to the north of the MPA and high voltage power lines run adjacent to the MPA.",
+   "context": {
+    "evidence": "paved highway access; grid line extension needed nearby"
+   }
   }
  ],
  "costs": [

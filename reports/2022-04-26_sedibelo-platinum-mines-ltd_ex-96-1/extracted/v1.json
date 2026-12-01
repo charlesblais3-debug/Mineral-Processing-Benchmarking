@@ -91,6 +91,16 @@
     "basis": "4E",
     "note": "LOM average, per payable 4E oz; incl. SIB, closure, corporate overheads and contingency"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 46,
+   "quote": "Existing infrastructure such as roads, change houses, offices, sewage and electrical supply situated at PPM are required for the Project and will be upgraded to accommodate the additional requirements.",
+   "context": {
+    "evidence": "uses existing PPM roads, substation, services"
+   }
   }
  ],
  "costs": [

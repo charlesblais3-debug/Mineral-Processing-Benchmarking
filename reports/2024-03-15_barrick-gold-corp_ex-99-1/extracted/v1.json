@@ -46,6 +46,16 @@
    "quote": "Mineral Reserves are reported at a gold price of US$1,300/oz",
    "page": 24,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 70,
+   "quote": "The site is accessible from Interstate 80 (I-80), turning off the highway at Golconda approximately 24 km east of Winnemucca, then following a paved road for 24 km, and thereafter by an improved gravel road to the mine gates.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

@@ -98,6 +98,16 @@
    "quote": "Mineral Reserves are estimated using an average long-term gold price of US$1,600 per ounce",
    "page": 6,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 20,
+   "quote": "The Tasiast Lands are accessed from Nouakchott by using the paved Nouakchott to Nouadhibou highway for 370 km and then via 66 km of graded mine access road",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

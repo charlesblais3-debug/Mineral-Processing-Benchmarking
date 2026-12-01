@@ -115,6 +115,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 65,
+   "quote": "In some years it has been accessed by a seasonal (January – March) winter road constructed over a distance of 40 km, commencing from the 85 km mark of the South Bay Mine Road located east of Ear Falls, Ontario.",
+   "context": {
+    "evidence": "fly-in/winter road; closest road 15 km, no infrastructure"
+   }
   }
  ],
  "costs": [

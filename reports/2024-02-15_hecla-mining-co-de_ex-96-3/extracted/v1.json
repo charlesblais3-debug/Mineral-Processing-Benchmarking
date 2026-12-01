@@ -85,6 +85,16 @@
    "context": {
     "discount_rate_pct": 5
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 48,
+   "quote": "A gravel road connects the East and West mine areas and production and staff roads.",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [

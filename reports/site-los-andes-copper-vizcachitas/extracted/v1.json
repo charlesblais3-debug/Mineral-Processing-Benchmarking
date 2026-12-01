@@ -171,6 +171,16 @@
    "context": {
     "basis": "NSR"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 61,
+   "quote": "This TR considers that the power for the Project will be provided from the national power grid through a connection to the Los Maquis substation, 61 km from the Project site.",
+   "context": {
+    "evidence": "year-round road access; national grid connection"
+   }
   }
  ],
  "costs": [

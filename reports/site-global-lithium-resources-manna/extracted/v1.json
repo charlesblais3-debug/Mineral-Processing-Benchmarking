@@ -157,6 +157,16 @@
    "context": {
     "basis": "per tonne SC5.5 concentrate, FOB, incl. royalties"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 33,
+   "quote": "The MLP is well served by existing infrastructure with the Trans Access Road and Trans Australian Railway running adjacent to the Project.",
+   "context": {
+    "evidence": "adjacent to Trans Access Road and railway"
+   }
   }
  ],
  "costs": [

@@ -217,6 +217,16 @@
    "context": {
     "pair": "ZAR per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 26,
+   "quote": "on-site electrical substation, which is connected to the Eskom-operated grid",
+   "context": {
+    "evidence": "Eskom grid connected, under construction"
+   }
   }
  ],
  "costs": [

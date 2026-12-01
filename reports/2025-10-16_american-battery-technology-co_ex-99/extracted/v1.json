@@ -118,6 +118,16 @@
    "unit": "years",
    "quote": "7.5-year payback of initial capital",
    "page": 17
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 22,
+   "quote": "Highways 6 and 95, (US 6/95) which bisects the central portion of the property from southeast to northwest.",
+   "context": {
+    "evidence": "US 6/95 crosses property, Nevada grid area"
+   }
   }
  ],
  "costs": [

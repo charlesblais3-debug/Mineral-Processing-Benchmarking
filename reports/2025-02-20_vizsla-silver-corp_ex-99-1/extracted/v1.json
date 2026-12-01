@@ -277,6 +277,16 @@
     "derived_note": "share computed from LOM revenue by metal: Ag 2,566, Au 1,649 US$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 58,
+   "quote": "Highway 40 crosscuts the Project area and most of the vein structures.",
+   "context": {
+    "evidence": "highways cross project, CFE grid, tiny offsite capex"
+   }
   }
  ],
  "costs": [

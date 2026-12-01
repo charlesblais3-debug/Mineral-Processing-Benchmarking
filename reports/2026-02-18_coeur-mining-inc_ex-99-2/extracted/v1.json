@@ -46,6 +46,16 @@
    "context": {
     "discount_rate_pct": 5
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 57,
+   "quote": "kota S-K 1300 Technical Report Summary Annual temperature averages indicate a median high of 55.3°F and a median low of 33.5°F. Mining operations are conducted year-round. 4.4 Infrastructure The town of Lead provides most of the services required to support the Wharf Operations. The Wharf Operations have a well-developed mine infrastructure and a local workforce with extensive experience in mining operations. Electri",
+   "context": {
+    "evidence": "operating Wharf mine"
+   }
   }
  ],
  "costs": [

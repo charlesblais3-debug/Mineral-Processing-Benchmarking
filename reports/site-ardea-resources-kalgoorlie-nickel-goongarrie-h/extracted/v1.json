@@ -119,6 +119,16 @@
     "derived_note": "share computed from LOM revenue by metal: Ni 44,429, Co 7,880 A$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 38,
+   "quote": "Engineering Development Reagents In addition to the sulphur for the sulphuric acid plant the other main reagents for the process plant are: • e main neutralising agent for the process plant is magnesite, which is uniquely sourced from the KNP ore deposits (photo right).",
+   "context": {
+    "evidence": "own power and acid plant plus borefield"
+   }
   }
  ],
  "costs": [

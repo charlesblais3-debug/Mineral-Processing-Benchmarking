@@ -77,6 +77,16 @@
    "unit": "years",
    "quote": "The payback period is 5.0 years",
    "page": 24
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 42,
+   "quote": "eatment Plant o | Process Water Treatment Plant o | Reagents ● | Infrastructure including: o | Main Access Road o | Haul Roads o | Internal Roads o | 220kV Transmission Line o | Trapiche Main Electrical Substation o | Fresh Water Intake Structure Construction of a fresh water take-off (FWT) in the Rio Seguiña is planned to supplement the fresh water supply to the project during both construction and operation by up to 7",
+   "context": {
+    "evidence": "new 220 kV transmission line and external road"
+   }
   }
  ],
  "costs": [

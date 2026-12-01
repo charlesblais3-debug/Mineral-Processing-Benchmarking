@@ -81,6 +81,16 @@
    "context": {
     "pair": "BRL per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 9,
+   "quote": "Since 2014, the main operational restrictions of the RDM plant were the lack of available water and power supply;",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

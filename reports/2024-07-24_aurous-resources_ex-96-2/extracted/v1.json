@@ -120,6 +120,16 @@
    "context": {
     "pair": "ZAR/USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 9,
+   "quote": "Grid power is available to the Project Area via a 22 kV overhead line running past the Project site and feeds from an Eskom consumer substation located 2.7 km east of the Project.",
+   "context": {
+    "evidence": "Paved roads, 22 kV grid line near site"
+   }
   }
  ],
  "costs": [

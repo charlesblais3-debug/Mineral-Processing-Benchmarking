@@ -105,6 +105,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 54,
+   "quote": "The closest full-service community to the Eagle Mine is Marquette, Michigan, 53 km away",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [

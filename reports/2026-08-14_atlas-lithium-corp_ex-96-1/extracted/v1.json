@@ -150,6 +150,16 @@
    "context": {
     "pair": "BRL per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 45,
+   "quote": "There is a network of unpaved (dirt) roads that connect the area to highway BR-367.",
+   "context": {
+    "evidence": "Dirt roads to BR-367; hydro power nearby"
+   }
   }
  ],
  "costs": [

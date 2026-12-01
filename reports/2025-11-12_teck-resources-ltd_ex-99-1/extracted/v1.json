@@ -141,6 +141,16 @@
     "derived_note": "share computed from LOM revenue by metal: Cu 227,793, Mo 5,312 USDm"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 50,
+   "quote": "The site can be accessed by national roads or via air.",
+   "context": {
+    "evidence": "Operating mine with 203 km slurry pipelines"
+   }
   }
  ],
  "costs": [

@@ -112,6 +112,16 @@
    "unit": "years",
    "quote": "Payback Years 3.8 4.8",
    "page": 62
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 112,
+   "quote": "t Gold Project 5 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE AND PHYSIOGRAPHY 5.1 Accessibility The Project can easily be reached via the all-season, paved, two-lane provincial road 101 from Rouyn-Noranda, which heads north to La Sarre over approximately 30 km, then turns westward onto provincial road 393 for approximately 15 km to Duparquet.",
+   "context": {
+    "evidence": "paved road, 14.5 km grid line"
+   }
   }
  ],
  "costs": [

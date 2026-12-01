@@ -104,6 +104,16 @@
    "context": {
     "basis": "2023 budget, Mulatos + La Yaqui Grande combined"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 25,
+   "quote": "The location of all known mineralized zones, mineral resources, mineral reserves and mine workings, existing infrastructure and important natural features and improvements, relative to the property boundaries, have also been surveyed and are properly located.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

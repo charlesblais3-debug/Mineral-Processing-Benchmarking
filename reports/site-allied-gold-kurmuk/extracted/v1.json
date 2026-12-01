@@ -81,6 +81,16 @@
    "context": {
     "derived_note": "34 months converted to years"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 19,
+   "quote": "Electrical grid power is to be supplied to the operation via a 72 km, 132 kV powerline with substations at Asosa and the Kurmuk mine.",
+   "context": {
+    "evidence": "72 km 132 kV powerline and 110 km access road"
+   }
   }
  ],
  "costs": [

@@ -74,6 +74,16 @@
    "context": {
     "pair": "CLP/USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 14,
+   "quote": "OFFICIAL - Median 2.79 US$/lb 1.12 Qualified Person's Conclusions and Recommendations MEL has mineral resources and mineral reserves supported by drilling programmes, all within the boundaries of MEL’s mining concessions and surface rights and close to existing infrastructure.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

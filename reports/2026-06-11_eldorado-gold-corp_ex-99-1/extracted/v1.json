@@ -214,6 +214,16 @@
    "context": {
     "pair": "USD/CAD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 66,
+   "quote": "Electrical power would be available from SaskPower at Creighton and/or Island Falls, Saskatchewan. In addition to the various highways that connect the towns of Flin Flon, Manitoba / Creighton, Saskatchewan to various other parts of Manitoba and Saskatchewan, Flin Flon has daily commercial flights t",
+   "context": {
+    "evidence": "Highway 106 access; SaskPower grid available"
+   }
   }
  ],
  "costs": [

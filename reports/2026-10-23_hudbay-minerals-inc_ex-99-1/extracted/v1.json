@@ -147,6 +147,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 72,
+   "quote": "5.4 Infrastructure The state and interstate highway systems allow access to the Project site for all major truck deliveries.",
+   "context": {
+    "evidence": "highway access near Tucson; adjacent existing infrastructure"
+   }
   }
  ],
  "costs": [

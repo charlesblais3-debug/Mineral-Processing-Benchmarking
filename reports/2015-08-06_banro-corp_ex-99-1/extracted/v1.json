@@ -45,6 +45,16 @@
    "quote": "results for a gold price of $1,200 per ounce",
    "page": 101,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 129,
+   "quote": "17.2 Process Plant Design Overview of modifications completed to increase throughput from 1.3 Mtpa to 1.7 Mtpa The initial evaluation of the processing capacity of the existing plant indicated that an annual tonnage of 1.3 Mtpa was possible.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

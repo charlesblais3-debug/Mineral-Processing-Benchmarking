@@ -101,6 +101,16 @@
    "context": {
     "pair": "BRL per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 33,
+   "quote": "The Almas town site is accessed by state highways TO - 010, TO - 070, and TO - 050 from the state capital of Palmas",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

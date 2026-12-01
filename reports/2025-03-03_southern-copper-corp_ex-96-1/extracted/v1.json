@@ -99,6 +99,16 @@
    "context": {
     "discount_rate_pct": 10
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 23,
+   "quote": "Power is sourced for process needs from the Peruvian grid.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

@@ -127,6 +127,16 @@
    "quote": "Gold Price $/oz 650",
    "page": 3,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 3,
+   "quote": "The project is situated in a very favourable location within a short distance of infrastructure, including a deep-sea port facility, located 38 km west of the deposit.",
+   "context": {
+    "evidence": "10 km from Pan-American Highway; port 38 km away"
+   }
   }
  ],
  "costs": [

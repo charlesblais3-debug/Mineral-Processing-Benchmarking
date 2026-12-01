@@ -154,6 +154,16 @@
    "context": {
     "pair": "USD per CAD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 34,
+   "quote": "re variations require that heating systems be used for water transportation systems (i.e., drilling hose line) during the winter and late fall. Power Hydroelectric power lines follow Highway 105 and cross the northeastern corner of the Property and run parallel to the northeastern boundary. 5.4 | Infrastructure and Community Services Red Lake is the closest community to the Project.",
+   "context": {
+    "evidence": "highway access, hydro lines at property"
+   }
   }
  ],
  "costs": [

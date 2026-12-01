@@ -204,6 +204,16 @@
     "derived_note": "share computed from LOM revenue by metal: Au 5,650, Ag 29 US$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 68,
+   "quote": "The Project site is accessible via a well-maintained paved road from Medellin (approximately 2 hours by car) and Bogota (approximately 8– 10 hours by car).",
+   "context": {
+    "evidence": "Paved road, national grid area"
+   }
   }
  ],
  "costs": [

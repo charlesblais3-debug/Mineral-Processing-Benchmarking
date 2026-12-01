@@ -61,6 +61,16 @@
    "quote": "gold price of US$2,300/oz",
    "page": 23,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 25,
+   "quote": "Power supply is through a connection to the Compagnie Ivoiriennne d’Electricite (CIE) grid by a 2,400 m tee into the 90 kV powerline from the Laboa to Séguéla substation.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

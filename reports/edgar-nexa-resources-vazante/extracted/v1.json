@@ -159,6 +159,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 34,
+   "quote": "via a well maintained paved road leading directly to the mine gate",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [

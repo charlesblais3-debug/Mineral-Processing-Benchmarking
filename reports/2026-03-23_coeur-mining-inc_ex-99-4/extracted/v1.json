@@ -57,6 +57,16 @@
    "context": {
     "discount_rate_pct": 5
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 59,
+   "quote": "The topography forms two distinct physiographic regions",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [

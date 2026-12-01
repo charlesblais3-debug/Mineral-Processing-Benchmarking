@@ -79,6 +79,16 @@
     "discount_rate_pct": 5,
     "case": "Mineral Reserves"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 17,
+   "quote": "The Inferred Mineral Resources considered within the PEA in this Technical Report bring to light the favourable extension of the mineralization in concordance with the existing mines.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

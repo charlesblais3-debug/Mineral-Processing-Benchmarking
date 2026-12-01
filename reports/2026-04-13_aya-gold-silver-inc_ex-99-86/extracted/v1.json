@@ -132,6 +132,16 @@
    "context": {
     "period": "LOM from 2026"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 32,
+   "quote": "The mine site is accessible from Askaoun by a well maintained 5-km gravel road",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

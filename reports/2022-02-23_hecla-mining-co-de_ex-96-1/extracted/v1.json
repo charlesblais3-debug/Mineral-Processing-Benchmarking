@@ -153,6 +153,16 @@
    "context": {
     "discount_rate_pct": 5
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 31,
+   "quote": "1.3.10 Infrastructure The Greens Creek mining operation includes a significant amount of existing infrastructure primarily at two locations: the 920/860 mine area and the Hawk Inlet camp, which are connected by an 8.5 mi long road.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

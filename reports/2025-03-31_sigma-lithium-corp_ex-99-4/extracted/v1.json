@@ -196,6 +196,16 @@
    "context": {
     "pair": "BRL per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 28,
+   "quote": "1.3 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE AND PHYSIOGRAPHY The Project is easily accessible from federal Highway BR-367, which runs through the northern part of the Project.",
+   "context": {
+    "evidence": "Operating mine, highway access"
+   }
   }
  ],
  "costs": [

@@ -212,6 +212,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 46,
+   "quote": "The Property is reached from Zacatecas City by taking Federal Highway 49 north-west to Fresnillo",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [

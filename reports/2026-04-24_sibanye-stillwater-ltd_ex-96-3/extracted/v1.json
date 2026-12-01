@@ -112,6 +112,16 @@
     "derived_note": "share computed from LOM revenue (Rm): 4E 294,640; Other Metals 18,403; Base Metals (Ni+Cu combined) 20,595; total 333,638. 4E share = 88.3%"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 47,
+   "quote": "The ball mill operates in an open-circuit to minimise losses.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

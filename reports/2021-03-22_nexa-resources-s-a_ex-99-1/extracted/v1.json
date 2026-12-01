@@ -202,6 +202,16 @@
    "unit": "years",
    "quote": "After-tax NPV Payback years 3.3",
    "page": 13
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 27,
+   "quote": "The final 250 km between Cuiabá and Aripuanã are on unpaved roads, which are in poor condition and require substantial upgrades to ensure road access to site.",
+   "context": {
+    "evidence": "250 km unpaved road needing major upgrade"
+   }
   }
  ],
  "costs": [

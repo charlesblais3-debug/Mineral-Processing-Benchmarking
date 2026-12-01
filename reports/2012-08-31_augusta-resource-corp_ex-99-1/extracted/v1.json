@@ -106,6 +106,16 @@
    "unit": "years",
    "quote": "2.3",
    "page": 26
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 37,
+   "quote": "The primary access road into the plant is approximately 3.2 miles long and will be paved.",
+   "context": {
+    "evidence": "3.2 mile paved access road, nearby grid power"
+   }
   }
  ],
  "costs": [

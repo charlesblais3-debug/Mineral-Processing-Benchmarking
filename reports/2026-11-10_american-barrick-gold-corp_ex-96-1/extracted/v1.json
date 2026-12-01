@@ -64,6 +64,16 @@
     "discount_rate_pct": 5
    },
    "review_note": "Report does not say whether the 3.8B is at the 1,500 reserve price or the 3,603 consensus price"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 46,
+   "quote": "The NGM properties are situated in the high desert region of the Basin and Range physiographic province",
+   "context": {
+    "evidence": "operating mining complex"
+   }
   }
  ],
  "costs": [

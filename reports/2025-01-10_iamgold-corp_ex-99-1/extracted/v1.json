@@ -80,6 +80,16 @@
    "context": {
     "note": "Mineral Reserves price for Westwood; Grand Duc US$1,800/oz"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 80,
+   "quote": "hnical Report on the Westwood Complex Quebec, Canada 5 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE AND PHYSIOGRAPHY 5.1 Accessibility The Westwood Complex is located on Arthur Doyon Road, 4 km east of the intersection of the Saint-Norbert-de-Mont-Brun Road and Arthur Doyon Road.",
+   "context": {
+    "evidence": "operating complex on existing road"
+   }
   }
  ],
  "costs": [

@@ -71,6 +71,16 @@
    "context": {
     "note": "case including Inferred Mineral Resources"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 17,
+   "quote": "1.11 Infrastructure Fourmile will share and be supported by existing Cortez, Goldrush, and NGM infrastructure, including processing plants, tailings storage, roads, power, and water.",
+   "context": {
+    "evidence": "Ore to existing NGM plants and infrastructure"
+   }
   }
  ],
  "costs": [

@@ -70,6 +70,16 @@
    "quote": "IsaMill for fine grinding to P80 of 22µm",
    "page": 70,
    "statistic": "design"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 20,
+   "quote": "| Accessibility, Climate, Local Resources, Infrastructure and Physiography 4.1 | Accessibility Access is currently available to the project via a winter road and by air with the nearby Whiskey Bravo airstrip (approximately 15km east) having a 4,000 ft.",
+   "context": {
+    "evidence": "winter road and air access only"
+   }
   }
  ],
  "costs": [

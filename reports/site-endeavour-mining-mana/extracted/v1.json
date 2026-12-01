@@ -63,6 +63,16 @@
    "quote": "static gold price in real terms of USD 1,200/oz",
    "page": 29,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 18,
+   "quote": "The ALS Ouagadougou laboratory does not have recognized accreditation, but it is part of the ALS Group of laboratories that operates under a global quality management system under ISO 9001:2008, and participates in international proficiency testing programs.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

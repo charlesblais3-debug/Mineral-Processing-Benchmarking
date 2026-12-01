@@ -173,6 +173,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 59,
+   "quote": "The Project is also located approximately 120 km north of the Beluga gas-powered electricity generation plant and 128 km north of the village of Tyonek on the Cook Inlet coast. The Project is supported by a 24 person, all-season camp located on the banks of the Skwentna River approximately 2.7 km in a straight line f",
+   "context": {
+    "evidence": "fly-in, 106 km from road, gas plant 120 km away"
+   }
   }
  ],
  "costs": [

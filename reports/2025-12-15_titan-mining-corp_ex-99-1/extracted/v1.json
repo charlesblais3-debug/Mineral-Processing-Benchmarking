@@ -75,6 +75,16 @@
    "context": {
     "concentrate": "Zn concentrate"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 56,
+   "quote": "The Property is reached by traveling southeast from Gouverneur, NY for 7.9 miles along NY-812 S, through the town of Fowler, to the mine offices on Sylvia Lake public road.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

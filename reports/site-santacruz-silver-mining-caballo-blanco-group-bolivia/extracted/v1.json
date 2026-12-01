@@ -75,6 +75,16 @@
    "quote": "Lead 0.97 0.94 0.88 1.00",
    "page": 249,
    "metal": "Pb"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 75,
+   "quote": "The Mines and Process plant have easy access to Potosi City",
+   "context": {
+    "evidence": "operating mines and plant"
+   }
   }
  ],
  "costs": [

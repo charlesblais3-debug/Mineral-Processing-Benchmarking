@@ -145,6 +145,16 @@
     "test": "Bond ball mill (BBMWi)",
     "ore_type": "Ewoyaa Starter P1 fresh, Comp 17"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 6,
+   "quote": "Several HV powerlines traverse or run nearby to the project site, facilitating connection to the existing power grid and access to existing power supply.",
+   "context": {
+    "evidence": "sealed N1 highway; HV powerlines near site"
+   }
   }
  ],
  "costs": [

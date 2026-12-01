@@ -46,6 +46,16 @@
    "quote": "based on a $1,350/oz gold price",
    "page": 34,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 26,
+   "quote": "Equinox now has six operating mines: Los Filos in Mexico, Mesquite in California, and Aurizona, Fazenda, RDM and Pilar in Brazil.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

@@ -39,6 +39,16 @@
    "context": {
     "note": "mill 7 Mtpa + heap leach"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 33,
+   "quote": "There is an existing access road at Fluorspar Canyon that is used to access the exploration areas.",
+   "context": {
+    "evidence": "Existing access road near US-95; no major offsite capex"
+   }
   }
  ],
  "costs": [

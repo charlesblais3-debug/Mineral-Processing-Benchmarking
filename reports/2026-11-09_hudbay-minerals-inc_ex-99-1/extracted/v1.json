@@ -146,6 +146,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 58,
+   "quote": "3-101F1 Technical Report 5 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE, AND PHYSIOGRAPHY 5.1 ACCESSIBILITY 5.1.1 Snow Lake Operations The Town of Snow Lake Manitoba is 590 km north of the city of Winnipeg, and is accessible via 690 km of paved, all-season roads. The Lalor and 1901 mines occupy the same site 15 km west of the Town of Snow Lake.",
+   "context": {
+    "evidence": "operating Lalor and Snow Lake mines"
+   }
   }
  ],
  "costs": [

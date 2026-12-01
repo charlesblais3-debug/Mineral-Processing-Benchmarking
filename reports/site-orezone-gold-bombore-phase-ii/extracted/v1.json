@@ -107,6 +107,16 @@
    "context": {
     "pair": "XOF per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 495,
+   "quote": "This approach has proven successful in operation over the first two rainy seasons.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

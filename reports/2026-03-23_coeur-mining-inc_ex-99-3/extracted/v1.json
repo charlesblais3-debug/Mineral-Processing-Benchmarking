@@ -70,6 +70,16 @@
    "context": {
     "discount_rate_pct": 5
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 50,
+   "quote": "Access to the site is by a mine road located off the Trans-Canada Highway.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

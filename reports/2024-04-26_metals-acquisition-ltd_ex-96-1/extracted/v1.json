@@ -144,6 +144,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 6,
+   "quote": "All-weather access to the CSA mine is provided via sealed highways and public roads",
+   "context": {
+    "evidence": "operating mine, rail linked"
+   }
   }
  ],
  "costs": [

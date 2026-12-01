@@ -156,6 +156,16 @@
    "context": {
     "pair": "USD/EUR"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 179,
+   "quote": "Figure 18‑1: Location of Olympias Mine, Port, and TMF (Eldorado, 2023) Mine infrastructure, including ancillary facilities and services, has been fully developed to support the existing mine production and requires modest capital investment for expansion to 650 ktpa.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

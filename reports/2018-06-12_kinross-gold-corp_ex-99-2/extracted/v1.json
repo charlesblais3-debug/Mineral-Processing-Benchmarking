@@ -52,6 +52,16 @@
    "context": {
     "note": "reserve cutoff price"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 13,
+   "quote": "The existing operation is a conventional hard-rock open pit using drilling, blasting, loading, hauling and support functions.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

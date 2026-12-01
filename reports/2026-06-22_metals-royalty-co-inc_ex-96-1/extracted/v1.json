@@ -86,6 +86,16 @@
    "context": {
     "discount_rate_pct": 8
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 32,
+   "quote": "The electrical power grid in the region is robustly designed to provide large mining industrial customers and this grid will provide power to the Project through transmission lines provided by Minnesota Power and main sub-stations provided by the City of Nashwauk (Figure 15.1).",
+   "context": {
+    "evidence": "grid power, two rail lines available to site"
+   }
   }
  ],
  "costs": [

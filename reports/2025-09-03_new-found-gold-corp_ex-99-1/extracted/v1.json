@@ -154,6 +154,16 @@
     "n_samples": 1,
     "ore_type": "IB-MC (Iceberg)"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 36,
+   "quote": "The Project is located approximately 15 km west of the town of Gander, NL, and is accessible via the Trans-Canada Highway (TCH), with infrastructure including gravel resource roads, high-voltage transmission lines, and proximity to the Gander International Airport and local shipping ports.",
+   "context": {
+    "evidence": "Trans-Canada Highway access; high-voltage lines nearby"
+   }
   }
  ],
  "costs": [

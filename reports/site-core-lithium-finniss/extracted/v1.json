@@ -76,6 +76,16 @@
    "unit": "t:t",
    "quote": "Strip Ratio1 W:O 13.0 : 1",
    "page": 11
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 32,
+   "quote": "32 The Project also has other significant infrastructure advantages, these include being close to sealed roads, grid power, gas and rail infrastructure and being less than a 1-hour drive from the skills, trades, workshops and services in suburban Darwin.",
+   "context": {
+    "evidence": "close to grid power, sealed roads, Darwin port"
+   }
   }
  ],
  "costs": [

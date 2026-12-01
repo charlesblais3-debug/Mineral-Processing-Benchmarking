@@ -197,6 +197,16 @@
     "derived_note": "share computed from LOM revenue by metal: Cu 2,656, Ag 27 US$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 31,
+   "quote": "The main access to the Copperwood Project property is by way of the paved north-south County Road 519",
+   "context": {
+    "evidence": "paved county road, modest power capex"
+   }
   }
  ],
  "costs": [

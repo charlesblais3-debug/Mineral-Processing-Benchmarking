@@ -101,6 +101,16 @@
    "context": {
     "basis": "after-tax"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 72,
+   "quote": "The property straddles Highway 2, a paved, all-weather highway linking the North Slope oil fields to Fairbanks, and adjoins the TAPS corridor.",
+   "context": {
+    "evidence": "paved Highway 2 and Fairbanks grid corridor nearby"
+   }
   }
  ],
  "costs": [

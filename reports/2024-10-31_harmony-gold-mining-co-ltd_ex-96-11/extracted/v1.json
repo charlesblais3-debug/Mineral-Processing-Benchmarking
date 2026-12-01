@@ -139,6 +139,16 @@
    "context": {
     "note": "by-product (including gold credit) cash cost"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 33,
+   "quote": "the track components are suitable for four-wheel drive vehicles and purpose-built trucks only",
+   "context": {
+    "evidence": "poor track access, US$219M regional infrastructure"
+   }
   }
  ],
  "costs": [

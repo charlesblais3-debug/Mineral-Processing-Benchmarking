@@ -96,6 +96,16 @@
    "context": {
     "derived_note": "stated in words (four)"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 98,
+   "quote": "US-89 and Sheep Creek Road are snow-plowed during the winter, so the project property is accessible year-round.",
+   "context": {
+    "evidence": "US-89 plowed; accessible year-round"
+   }
   }
  ],
  "costs": [

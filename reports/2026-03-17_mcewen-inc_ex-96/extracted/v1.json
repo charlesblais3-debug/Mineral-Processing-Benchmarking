@@ -124,6 +124,16 @@
    "quote": "All-in Sustaining Costs (AISC) USD/lb Cu $2.11",
    "page": 48,
    "metal": "Cu"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 85,
+   "quote": "From La Alumbrera, the Exploration Road begins, extending 87 km to the project site.",
+   "context": {
+    "evidence": "87 km exploration road, US$94M access roads, camp"
+   }
   }
  ],
  "costs": [

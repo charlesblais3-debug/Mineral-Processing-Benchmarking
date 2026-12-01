@@ -130,6 +130,16 @@
    "page": 41,
    "quote": "Total AISC (net of by-product credits) USD/lb Payable Ni 3.36",
    "metal": "Ni"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 53,
+   "quote": "The southern access route, a 77 km unpaved road, connects to National Route B3 at Muzani.",
+   "context": {
+    "evidence": "220 kV line, 77 km unpaved road, 1,300 km to port"
+   }
   }
  ],
  "costs": [

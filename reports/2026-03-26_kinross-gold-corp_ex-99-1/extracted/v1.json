@@ -70,6 +70,16 @@
    "quote": "totalling US$47.31/oz at a gold price of US$2,000/oz",
    "page": 54,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 18,
+   "quote": "The Mine is connected to the national power grid, which relies mainly on hydroelectric generation.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

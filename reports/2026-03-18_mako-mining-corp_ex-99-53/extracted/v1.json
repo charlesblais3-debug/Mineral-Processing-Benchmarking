@@ -147,6 +147,16 @@
    "unit": "%",
    "quote": "After-Tax IRR % 57%",
    "page": 50
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 29,
+   "quote": "The Project is located approximately 8 kilometres south of Mahdia Township, Campbelltown, and the Mahdia commercial airstrip.",
+   "context": {
+    "evidence": "No grid; own diesel power; 275 km road from Georgetown"
+   }
   }
  ],
  "costs": [

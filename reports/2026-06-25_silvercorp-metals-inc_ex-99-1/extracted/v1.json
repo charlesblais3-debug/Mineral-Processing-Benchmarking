@@ -198,6 +198,16 @@
    "context": {
     "pair": "CNY per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 33,
+   "quote": "Access to the mine from Guangzhou is via 178 km of four-lane express highway to Yunfu, then 48 km of paved road to the GC Mine site.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

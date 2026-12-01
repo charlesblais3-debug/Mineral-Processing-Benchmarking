@@ -89,6 +89,16 @@
    "context": {
     "pair": "USD per CAD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 56,
+   "quote": "Access is also possible in winter, over a 35 km winter road, which branches off the main Tibbitt to Contwoyto winter road",
+   "context": {
+    "evidence": "Winter road and airstrip access; own power generation"
+   }
   }
  ],
  "costs": [

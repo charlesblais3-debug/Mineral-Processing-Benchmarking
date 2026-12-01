@@ -131,6 +131,16 @@
    "context": {
     "discount_rate_pct": 10
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 171,
+   "quote": "The installed capacity in Ernesto is 7.35 MW (existing plant and infrastructure on site).",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

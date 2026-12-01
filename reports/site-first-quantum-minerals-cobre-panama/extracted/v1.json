@@ -109,6 +109,16 @@
    "quote": "silver = $18.87/oz",
    "page": 24,
    "metal": "Ag"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 41,
+   "quote": "Development of the Project required the construction of a port facility and an adjacent 300 MW power plant at Punta Rincón, approximately 25 km north of the mine and plant area.",
+   "context": {
+    "evidence": "own 300 MW power plant, port, 120 km line"
+   }
   }
  ],
  "costs": [

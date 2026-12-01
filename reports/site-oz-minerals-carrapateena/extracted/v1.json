@@ -151,6 +151,16 @@
     "pair": "USD/AUD",
     "period": "LOM"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 13,
+   "quote": "A new site access road is proposed running 50 km south-west from the site to the Stuart Highway",
+   "context": {
+    "evidence": "new 50 km road and 132 kV line"
+   }
   }
  ],
  "costs": [

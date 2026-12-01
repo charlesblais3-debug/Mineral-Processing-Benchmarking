@@ -130,6 +130,16 @@
     "derived_note": "share computed from LOM revenue by metal: Au 6,970, Ag 13, Cu 3,829 US$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 18,
+   "quote": "The Technical Report discloses an increase in Mineral Resources and the results of a PEA study to establish a new mining area and restart the existing process plant.",
+   "context": {
+    "evidence": "Restart using existing process plant"
+   }
   }
  ],
  "costs": [

@@ -71,6 +71,16 @@
    "context": {
     "discount_rate_pct": 7.01
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 39,
+   "quote": "Serra Norte is connected by paved highways (PA-275, PA-150 and PA-70) with nearby cities",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

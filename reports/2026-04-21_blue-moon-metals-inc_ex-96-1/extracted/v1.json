@@ -96,6 +96,16 @@
    "quote": "The process plant is designed to treat 2.0 million tonnes per annum (Mtpa) of ore",
    "page": 13,
    "statistic": "design"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 28,
+   "quote": "Repparfjord Eiendom AS, a subsidiary of Blue Moon, manages the industrial area and former processing plant.",
+   "context": {
+    "evidence": "highway access, existing industrial area, former plant"
+   }
   }
  ],
  "costs": [

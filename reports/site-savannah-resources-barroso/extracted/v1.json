@@ -147,6 +147,16 @@
    "context": {
     "basis": "per tonne SC5.5 shipped"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 3,
+   "quote": "Regional access is supported by the Portuguese motorway and national road network, with connections to Porto, Braga and Lisbon and onward access to the Atlantic port of Leixões and Porto International Airport in approximately 2.5 hours.",
+   "context": {
+    "evidence": "HV/MV power lines and access roads in Portugal"
+   }
   }
  ],
  "costs": [

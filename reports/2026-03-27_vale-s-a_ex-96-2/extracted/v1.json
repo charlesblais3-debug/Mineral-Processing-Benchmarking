@@ -83,6 +83,16 @@
    "context": {
     "discount_rate_pct": 7.0
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 40,
+   "quote": "Accessibility Serra Sul is connected by paved highways (PA-275 and PA-160) to nearby towns, including Canaã dos Carajás, which is 66 km from the mine site.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

@@ -69,6 +69,16 @@
    "quote": "Mining operations and processing LOM is 9.5 years",
    "page": 28,
    "statistic": "single"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 42,
+   "quote": "The local climate is conducive to year-round exploration and mining operations.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

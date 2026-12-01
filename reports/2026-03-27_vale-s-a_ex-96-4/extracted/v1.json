@@ -95,6 +95,16 @@
    "context": {
     "pair": "BRL per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 67,
+   "quote": "Phase 2 consisted of a structured trade‑off study comparing TS and CGR on the basis of metallurgical response, constructability, impacts on existing operations, project value, and implementation risk.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

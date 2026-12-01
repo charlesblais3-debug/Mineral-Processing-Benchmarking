@@ -204,6 +204,16 @@
    "context": {
     "note": "net of byproduct credits, includes offsite"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 43,
+   "quote": "ection 5 Accessibility, Climate, Local Resources, Infrastructure and Physiography Page 1 5.1 Accessibility The Yellowhead Project is accessed via the Yellowhead Highway (Highway #5), 150 km by road north of Kamloops, which is serviced with daily flights from Vancouver and Calgary. As shown in Figure 5-1, the primary access to site from Highway #5 is via the Vavenby Bridge Road through Vavenby and across the North T",
+   "context": {
+    "evidence": "highway plus 20 km FSR upgraded; grid"
+   }
   }
  ],
  "costs": [

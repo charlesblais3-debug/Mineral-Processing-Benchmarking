@@ -101,6 +101,16 @@
    "context": {
     "basis": "C1 per lb payable Cu"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 110,
+   "quote": "The existing infrastructure at Kamoa supports the current underground mining and processing operations for the Kakula, Kansoko Sud, and Kamoa 1 Mines, and the Phase 1 and 2 of the processing facility.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

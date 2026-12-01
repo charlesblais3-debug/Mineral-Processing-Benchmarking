@@ -155,6 +155,16 @@
    "context": {
     "note": "per oz AuEq"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 37,
+   "quote": "Hycroft and its related facilities are located 54 miles west of Winnemucca, Nevada along State Road No.",
+   "context": {
+    "evidence": "Existing Hycroft mine site and facilities"
+   }
   }
  ],
  "costs": [

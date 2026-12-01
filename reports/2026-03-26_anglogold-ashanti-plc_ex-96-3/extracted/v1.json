@@ -80,6 +80,16 @@
    "context": {
     "discount_rate_pct": 5
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 35,
+   "quote": "ort Summary – current at 31 December 2025 _____________________________________________________________________________________ 26 March 2026 137 The dump leach operations treat ore with grades of typically 0.25-0.50g/t gold.",
+   "context": {
+    "evidence": "operating Sukari mine"
+   }
   }
  ],
  "costs": [

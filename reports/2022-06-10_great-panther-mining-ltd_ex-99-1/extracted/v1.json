@@ -80,6 +80,16 @@
    "context": {
     "pair": "BRL per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 25,
+   "quote": "The underground mine would use some of the existing infrastructure built for the open pit operations such as the explosives magazines and warehouse.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

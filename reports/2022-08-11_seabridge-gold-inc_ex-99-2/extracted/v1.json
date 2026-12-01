@@ -76,6 +76,16 @@
    "unit": "%",
    "quote": "IRR % 16.1 18.0 13.1",
    "page": 28
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 294,
+   "quote": "generation varies somewhat, but the McTagg and WTP energy recovery systems will continue to operate after mine closure. 24.18.2.2 | Access Roads The access roads to the KSM site during the 2022 PEA will be as follows: ● | Eskay Creek Access Road ● | CCAR ● | TCAR ● | Upper NTAR 24.18.2.3 | Logistics Inbound equipment and materials will be transported either by barge to Stewart, BC, or by rail to Terrace, BC, where these loa",
+   "context": {
+    "evidence": "new access roads, 287 kV line, MTT tunnels"
+   }
   }
  ],
  "costs": [

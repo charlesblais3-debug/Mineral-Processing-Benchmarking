@@ -129,6 +129,16 @@
    "unit": "years",
    "quote": "Payback period Years 4.6 Note: Payback period calculated from start of processing.",
    "page": 401
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 22,
+   "quote": "It is supported by existing infrastructure including electrical power, transportation corridors, and nearby processing facilities.",
+   "context": {
+    "evidence": "ore to existing Fox Complex facilities and power"
+   }
   }
  ],
  "costs": [

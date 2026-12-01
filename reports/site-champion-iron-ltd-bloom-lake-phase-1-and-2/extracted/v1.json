@@ -112,6 +112,16 @@
    "context": {
     "pair": "CAD per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 221,
+   "quote": "This process ensures that the existing infrastructure will not be affected by the newly developed facility during peak water periods, except for the water treatment plant, which will have to be doubled to reach 150 000 m3/day at the opening of the TSF.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

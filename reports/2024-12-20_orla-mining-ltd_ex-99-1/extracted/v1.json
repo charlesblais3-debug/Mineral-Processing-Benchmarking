@@ -103,6 +103,16 @@
    "quote": "All-In Sustaining Cost (LoM average) $/oz 1,269",
    "page": 2,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 2,
+   "quote": "The operation is approximately 500 kilometers north of Thunder Bay and is accessible by road via Ontario highways ON-17 and ON-599N and by air.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

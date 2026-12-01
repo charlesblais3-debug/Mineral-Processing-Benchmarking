@@ -257,6 +257,16 @@
    "context": {
     "basis": "net revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 54,
+   "quote": "The district lies within rugged, deeply dissected mountainous terrain of the Xionger Mountain Range.",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [

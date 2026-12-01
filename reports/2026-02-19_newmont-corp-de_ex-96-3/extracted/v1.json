@@ -81,6 +81,16 @@
    "context": {
     "pair": "PGK per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 12,
+   "quote": "3.6 Water Rights An Environment Permit for Water Extraction is in place to support Project operations and water rights and usage are discussed in Chapter 17.9.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

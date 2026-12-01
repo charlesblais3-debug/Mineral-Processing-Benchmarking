@@ -108,6 +108,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 63,
+   "quote": "Snow-free access is generally open from mid-June through mid-October.",
+   "context": {
+    "evidence": "airstrip only, barge and tidewater transport"
+   }
   }
  ],
  "costs": [

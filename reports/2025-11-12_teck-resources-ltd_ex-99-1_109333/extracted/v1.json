@@ -125,6 +125,16 @@
     "ore_type": "secondary",
     "n_samples": 289
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 32,
+   "quote": "cal Nieto Province, Peru 5 | Accessibility, climate, local resources, infrastructure, and physiography 5.1 | Topography, elevation and vegetation The Quellaveco mine is at an elevation of approximately 3,500 masl along the western flank of the Andes in southern Peru.",
+   "context": {
+    "evidence": "operating Quellaveco mine"
+   }
   }
  ],
  "costs": [

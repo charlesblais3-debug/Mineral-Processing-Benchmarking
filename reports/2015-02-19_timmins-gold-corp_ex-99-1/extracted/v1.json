@@ -62,6 +62,16 @@
    "page": 27,
    "metal": "Au",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 39,
+   "quote": "Its location allows easy access to the Mexican electrical power grid.",
+   "context": {
+    "evidence": "easy access to Mexican power grid and highway"
+   }
   }
  ],
  "costs": [

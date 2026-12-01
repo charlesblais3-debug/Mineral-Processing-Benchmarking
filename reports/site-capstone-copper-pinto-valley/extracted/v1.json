@@ -80,6 +80,16 @@
    "context": {
     "note": "recovery used for resource pit shell"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 46,
+   "quote": "4.3 Environmental Liabilities PVM is an existing mine with existing environmental liabilities, as described in Section 20.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

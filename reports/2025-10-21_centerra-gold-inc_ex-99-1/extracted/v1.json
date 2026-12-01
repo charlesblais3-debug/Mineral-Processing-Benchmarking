@@ -138,6 +138,16 @@
     "derived_note": "share computed from LOM revenue by metal: Au 5,694, Cu 5,034, Ag 408 US$M (net revenue)"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 49,
+   "quote": "Mount Milligan Mine is accessible by commercial air carrier to Prince George",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [

@@ -103,6 +103,16 @@
    "context": {
     "pair": "USD per NZD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 48,
+   "quote": "Application preparations are in progress for submission in Q3 2026. Any future discoveries may require new consents. 5.4.2 Power Macraes is connected to the local power grid, which provides a reliable electrical power supply.",
+   "context": {
+    "evidence": "operating Macraes mine on grid"
+   }
   }
  ],
  "costs": [

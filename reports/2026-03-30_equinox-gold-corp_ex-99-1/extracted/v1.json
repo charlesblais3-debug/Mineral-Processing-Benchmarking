@@ -51,6 +51,16 @@
    "context": {
     "note": "resource assumption, open pit ore"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 30,
+   "quote": "The area is accessible year-round via paved roads from Geraldton, or Highway 11, which crosses the Property from east to west",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

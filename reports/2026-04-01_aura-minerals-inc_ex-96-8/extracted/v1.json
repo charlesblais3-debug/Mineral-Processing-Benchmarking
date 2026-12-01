@@ -81,6 +81,16 @@
     "note": "open pit reserve parameter; underground resource parameter 99.22%"
    },
    "review_note": "Used in the open pit Mineral Reserve parameters; not a stated plant LOM average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 16,
+   "quote": "Water and power are available for all operations, supplied by national and state grids .",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

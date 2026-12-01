@@ -53,6 +53,16 @@
    "context": {
     "case": "Fastmarkets price scenario"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 9,
+   "quote": "1.2.4 Infrastructure The Sydvaranger mine site is well established supported by existing infrastructure.",
+   "context": {
+    "evidence": "restart of existing Sydvaranger mine and plant"
+   }
   }
  ],
  "costs": [

@@ -50,6 +50,16 @@
    "quote": "Gold price used in the economic analysis is a constant $2,580 per troy ounce",
    "page": 14,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 12,
+   "quote": "· The New Jersey Mill operates as a bulk flotation plant at a rate of approximately 40,000 tonnes per year to produce a bulk-sulfide concentrate for sale to copper smelters in Asia.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

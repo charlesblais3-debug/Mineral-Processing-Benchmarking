@@ -146,6 +146,16 @@
    "quote": "TOTAL: AISC 1,603 149 1,061",
    "page": 18,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 26,
+   "quote": "A new 70 km 132 kV Lynx line will have to be constructed from Shangani Substation to Isabella McCays to meet the processing plant load.",
+   "context": {
+    "evidence": "new 70 km 132 kV power line needed"
+   }
   }
  ],
  "costs": [

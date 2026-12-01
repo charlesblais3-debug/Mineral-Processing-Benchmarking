@@ -95,6 +95,16 @@
    "quote": "averages USD 681/oz Au",
    "page": 58,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 93,
+   "quote": "Power will be supplied from the Novo Progresso substation to the south, which will require the construction of approximately 198 kilometres of 138 kV transmission line and a substation at the site.",
+   "context": {
+    "evidence": "198 km 138 kV line; barge crossing on access road"
+   }
   }
  ],
  "costs": [

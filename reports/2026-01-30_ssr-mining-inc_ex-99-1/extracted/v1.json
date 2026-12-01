@@ -163,6 +163,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 51,
+   "quote": "Two high tension power lines (154 kV and 380 kV) stretch across hilltops above the Project area.",
+   "context": {
+    "evidence": "Paved highways; 154/380 kV lines cross site"
+   }
   }
  ],
  "costs": [

@@ -110,6 +110,16 @@
    "unit": "%",
    "quote": "The Internal Rate of Return (IRR) of the Sibanye-Stillwater US PGM Operations is 26%",
    "page": 6
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 11,
+   "quote": "IBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE AND PHYSIOGRAPHY Topography and Elevation Stillwater Mine and the Hertzler Tailing Storage Facility Stillwater Mine is located in a steep-sided mountainous valley where elevation exceeds 5 000ft above mean sea level (ftamsl).",
+   "context": {
+    "evidence": "operating Stillwater mine"
+   }
   }
  ],
  "costs": [

@@ -86,6 +86,16 @@
    "unit": "USD/oz",
    "quote": "all-in sustaining cost (AISC) of $1,411/oz over the LOM",
    "page": 17
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 15,
+   "quote": "The site is connected to the Ivorian national electrical grid by a 15 km, 90 kV electrical transmission line from the Hiré substation.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

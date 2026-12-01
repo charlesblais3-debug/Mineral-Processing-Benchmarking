@@ -95,6 +95,16 @@
    "context": {
     "note": "after all three phases, including RIGI benefits"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 29,
+   "quote": "§ | As an emergency system, critical equipment will be connected to diesel generators.",
+   "context": {
+    "evidence": "remote Puna salars; 60 km powerline, diesel generators, brine pipeline"
+   }
   }
  ],
  "costs": [

@@ -79,6 +79,16 @@
    "context": {
     "discount_rate_pct": 8
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 17,
+   "quote": "4.4 Local Resources and Infrastructure Infrastructure is in place to support mining operations.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

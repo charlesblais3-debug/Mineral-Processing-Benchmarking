@@ -170,6 +170,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 40,
+   "quote": "Current road access to the site is via the Pan-American Highway (Highway CA1) through the town of Asunción Mita.",
+   "context": {
+    "evidence": "Highway access; small power line and plant"
+   }
   }
  ],
  "costs": [

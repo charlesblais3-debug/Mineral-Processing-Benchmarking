@@ -56,6 +56,16 @@
    "quote": "All-in Sustainable Costs (AISC) USD/Gold oz 960",
    "page": 110,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 45,
+   "quote": "these two orebodies which could result in potential additional resources close to existing infrastructure.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

@@ -106,6 +106,16 @@
    "quote": "The Total All-in Sustaining Cost (AISC) is approximately $18.81 per ounce of silver",
    "page": 31,
    "metal": "Ag"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 67,
+   "quote": "t March 25, 2026 SLR Project No.: 123.020552.00001 4.0 Accessibility, Climate, Local Resources, Infrastructure and Physiography 4.1 Accessibility The Sunshine Mine is located approximately 37 mi east of Coeur d’Alene, Idaho.",
+   "context": {
+    "evidence": "restart of historic Sunshine mine"
+   }
   }
  ],
  "costs": [

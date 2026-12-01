@@ -121,6 +121,16 @@
    "context": {
     "pair": "USD per AUD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 22,
+   "quote": "The project site is well serviced by existing infrastructure inclusive of sealed roads, rail, power, gas",
+   "context": {
+    "evidence": "sealed road, rail, power, gas already at site"
+   }
   }
  ],
  "costs": [

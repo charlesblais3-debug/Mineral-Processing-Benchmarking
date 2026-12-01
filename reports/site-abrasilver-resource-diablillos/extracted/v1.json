@@ -171,6 +171,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 83,
+   "quote": "The Town of Pocitos is located approximately 100 km north of the property and is the nearest access point to the railway and electrical power grid.",
+   "context": {
+    "evidence": "grid 100 km away; own power supply, remote Puna"
+   }
   }
  ],
  "costs": [

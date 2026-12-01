@@ -118,6 +118,16 @@
    "page": 72,
    "metal": "Au",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 26,
+   "quote": "The property is readily accessible from Bolgatanga along paved highway followed by 15 km of well-travelled gravel roads.",
+   "context": {
+    "evidence": "Paved highway, all-year road, 161 kV grid line near site"
+   }
   }
  ],
  "costs": [

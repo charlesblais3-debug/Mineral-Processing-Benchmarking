@@ -109,6 +109,16 @@
    "unit": "years",
    "quote": "Payback after the start-up of operations is 2.04 years",
    "page": 34
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 46,
+   "quote": "This highway is entirely paved from Cuiabá to Guarantã do Norte, approximately 730 km, and is in good condition considering the heavy traffic due to grain production within the State.",
+   "context": {
+    "evidence": "paved highway and secondary road network access"
+   }
   }
  ],
  "costs": [

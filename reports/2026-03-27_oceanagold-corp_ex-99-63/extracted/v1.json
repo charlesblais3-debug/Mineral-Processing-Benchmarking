@@ -131,6 +131,16 @@
     "derived_note": "share computed from LOM revenue by metal: Au 2,197, Cu 1,072, Ag credit 18 US$M (total 3,287)"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 25,
+   "quote": "Upgrades are underway to existing infrastructure to support increased underground mining rates including: • Primary ventilation upgrades to support mining at depth and increased fleet requirements;",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

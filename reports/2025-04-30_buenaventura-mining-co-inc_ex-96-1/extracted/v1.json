@@ -137,6 +137,16 @@
    "context": {
     "basis": "net of by-product credits"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 22,
+   "quote": "all major permits and approvals are in place to support operations at the Cerro Verde mine",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [

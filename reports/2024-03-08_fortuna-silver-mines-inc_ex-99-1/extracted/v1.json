@@ -103,6 +103,16 @@
    "context": {
     "note": "Mineral Reserve NSR price"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 30,
+   "quote": "The San Jose Mine is located 0.8 km east of Mexico federal highway 175",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [

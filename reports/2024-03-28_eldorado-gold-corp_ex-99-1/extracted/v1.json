@@ -55,6 +55,16 @@
    "quote": "using a gold price of $1,700/oz",
    "page": 30,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 41,
+   "quote": "MINE , TÜRKIYE TECHNICAL REPORT SECTION • 5 ACCESSIBILITY , CLIMATE , LOCAL RESOURCES , INFRASTRUCTURE AND PHYSIOGRAPHY 5.1 ACCESS AND INFRASTRUCTURE The mine site is accessed via approximately 40 km of paved roads from the city of İzmir to the northeast and county of Menderes to the east (Figure 5-1).",
+   "context": {
+    "evidence": "operating mine, paved roads, infrastructure in place"
+   }
   }
  ],
  "costs": [

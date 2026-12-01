@@ -133,6 +133,16 @@
    "unit": "%",
    "quote": "$3.00/lb (Base Case) 4.4 0.2 10% 8",
    "page": 27
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 30,
+   "quote": "● As mining ramps up for the Expansion Project, additional site common purpose infrastructure is planned as well as expansions to existing infrastructure.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

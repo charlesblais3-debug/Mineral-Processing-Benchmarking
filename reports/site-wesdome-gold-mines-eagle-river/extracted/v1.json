@@ -83,6 +83,16 @@
    "context": {
     "pair": "CAD per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 66,
+   "quote": "The conceptual targets were developed by projecting the existing mineralized wireframes beyond their current limits using the interpreted continuity of the mineralized shear zones and associated vein systems, which represent the principal geological controls on gold mineralization at ERM.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

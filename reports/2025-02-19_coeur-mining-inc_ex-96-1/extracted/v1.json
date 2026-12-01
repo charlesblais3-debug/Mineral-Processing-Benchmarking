@@ -113,6 +113,16 @@
    "context": {
     "discount_rate_pct": 5
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 60,
+   "quote": "The Las Chispas Operation is accessed via paved Highway 89 from the communities of Arizpe (12 km away) and Banamichi (25 km away).",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

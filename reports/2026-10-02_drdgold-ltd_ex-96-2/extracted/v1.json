@@ -93,6 +93,16 @@
     "discount_rate_pct": 8.91,
     "derived_note": "ZAR5.19 billion = 5,190 million"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 8,
+   "quote": "The transitional arrangements of the MPRDA provided for existing operations, however, to convert old order rights (Mining Licenses held under the previous dispensation) to new order rights.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

@@ -74,6 +74,16 @@
     "discount_rate_pct": 10,
     "note": "2026-2030 cash flows only, after financial costs and taxes, before dividends to CODELCO (3,292 after dividends)"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 40,
+   "quote": "152 14.3.1 Power and Fuel Requirements The power supply is provided through permanent transmission lines installed to each worksite.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": []

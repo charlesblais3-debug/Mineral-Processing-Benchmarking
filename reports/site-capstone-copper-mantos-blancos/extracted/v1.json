@@ -145,6 +145,16 @@
     "derived_note": "share computed from LOM revenue by metal: Cu 5,463, Ag 341 US$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 43,
+   "quote": "The property is accessible via Route 5 Panamericana highway.",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [

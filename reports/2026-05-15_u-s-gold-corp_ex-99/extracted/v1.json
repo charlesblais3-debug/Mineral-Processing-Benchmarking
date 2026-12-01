@@ -186,6 +186,16 @@
    "context": {
     "basis": "NSR"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 36,
+   "quote": "The area has access to Union Pacific and Burlington Northern Santa Fe (BNSF) railroad lines, the intersection of two major interstate highways, I-80 and I-25, and a regional airport.",
+   "context": {
+    "evidence": "rail, interstate highways nearby; short gravel road upgrade"
+   }
   }
  ],
  "costs": [

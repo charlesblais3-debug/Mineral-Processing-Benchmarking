@@ -154,6 +154,16 @@
    "context": {
     "pair": "CAD per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 2,
+   "quote": "Study Confirms Strong Operating Metrics for NAL Expansion The PFS demonstrates significant operating leverage from increasing the scale of NAL’s existing operation.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

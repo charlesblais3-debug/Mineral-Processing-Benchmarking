@@ -109,6 +109,16 @@
     "derived_note": "share computed from LOM revenue by metal: Au 2,018.3, Ag 0.7 US$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 50,
+   "quote": "The Ruby Hill Project area is a 4.5-mile drive from the town of Eureka, Nevada.",
+   "context": {
+    "evidence": "existing Ruby Hill mine underground expansion"
+   }
   }
  ],
  "costs": [

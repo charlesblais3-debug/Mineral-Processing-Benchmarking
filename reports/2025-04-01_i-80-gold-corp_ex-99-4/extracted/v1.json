@@ -95,6 +95,16 @@
    "quote": "(US$/oz) 2 $1,310",
    "page": 24,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 15,
+   "quote": "13-7 Production Profile without Inferred Mineral Resources 168 Figure 14-1 Nevada Gold Mines Gold Quarry Roaster Simplified Flowsheet 170 Figure 14-2 Lone Tree Facility Block Flow Diagram 173 Figure 15-1 Proposed Dewatering Well Location 184 Figure 15-2 Elect",
+   "context": {
+    "evidence": "ore processed at existing Lone Tree facility"
+   }
   }
  ],
  "costs": [

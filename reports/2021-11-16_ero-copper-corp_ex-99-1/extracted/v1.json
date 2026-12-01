@@ -81,6 +81,16 @@
    "quote": "C1 Cost (per payable lb Cu)* ($/lb) $1.41",
    "page": 45,
    "metal": "Cu"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 38,
+   "quote": "The power line will be approximately 45 km long and take 21 months to complete. Equatorial Energia will oversee the power line route, design, construction and commissioning, landowners’ approach, and land acquisition.",
+   "context": {
+    "evidence": "45 km utility grid tap, road from highway"
+   }
   }
  ],
  "costs": [

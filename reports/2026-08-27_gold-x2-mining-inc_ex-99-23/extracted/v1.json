@@ -125,6 +125,16 @@
    "context": {
     "pair": "USD per CAD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 52,
+   "quote": "rces, including contractors, a workforce, a hospital, and essential government services. 5.4.3 Power & Water Three 115 kV and 230 kV electrical transmission line traverses the Project area in an east-west corridor, passing through the Project’s northern edge.",
+   "context": {
+    "evidence": "115/230 kV lines cross project, Highway 802"
+   }
   }
  ],
  "costs": [

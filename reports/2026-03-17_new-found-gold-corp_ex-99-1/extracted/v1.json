@@ -94,6 +94,16 @@
    "context": {
     "pair": "CAD per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 58,
+   "quote": "1.15 Project Infrastructure Hammerdown is an active pre-commercial production mine, and Pine Cove operates as an existing mill;",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

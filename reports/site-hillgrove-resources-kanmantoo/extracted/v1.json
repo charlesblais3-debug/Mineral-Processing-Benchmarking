@@ -144,6 +144,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 5,
+   "quote": "Lower risk As a fully permitted brownfield project, there is relatively low risk compared to other mining start- ups.",
+   "context": {
+    "evidence": "permitted brownfield mine with existing infrastructure"
+   }
   }
  ],
  "costs": [

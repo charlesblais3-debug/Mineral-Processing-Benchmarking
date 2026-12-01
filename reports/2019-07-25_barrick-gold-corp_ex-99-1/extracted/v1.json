@@ -112,6 +112,16 @@
    "context": {
     "gold_price": 1200
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 36,
+   "quote": "Infrastructure The selected Massawa site is a greenfield site without any existing infrastructure although some laterite roads do exist, providing access to local villages scattered around the area.",
+   "context": {
+    "evidence": "greenfield site; own HFO power plant, airstrip, road upgrade"
+   }
   }
  ],
  "costs": [

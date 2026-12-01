@@ -148,6 +148,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 18,
+   "quote": "The Project area has little existing infrastructure with only an access road under construction and a number of primitive camps and drill pads.",
+   "context": {
+    "evidence": "little infrastructure; new access road and hydro transmission line"
+   }
   }
  ],
  "costs": [

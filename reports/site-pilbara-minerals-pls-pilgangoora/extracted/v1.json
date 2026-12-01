@@ -111,6 +111,16 @@
    "context": {
     "scope": "incremental, post-tax"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 1,
+   "quote": "The new plant would complement existing processing flowsheets in use at the Pilgangoora Operation.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

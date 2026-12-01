@@ -77,6 +77,16 @@
    "context": {
     "note": "reserve price"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 20,
+   "quote": "The Property is readily accessible by vehicle on national highways and sealed secondary roads",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [

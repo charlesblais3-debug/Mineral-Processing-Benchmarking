@@ -127,6 +127,16 @@
    "context": {
     "pair": "USD per AUD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 16,
+   "quote": "16 The Durkin North mine is planned to be accessed both through the existing Long mine and the existing Otter mine.",
+   "context": {
+    "evidence": "existing Kambalda mines and mill re-used"
+   }
   }
  ],
  "costs": [

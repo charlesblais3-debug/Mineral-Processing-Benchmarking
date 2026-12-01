@@ -84,6 +84,16 @@
    "context": {
     "discount_rate_pct": 10
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 105,
+   "quote": "12.5 Mine Design The Northshore final pit design incorporates several design variables including geotechnical parameters (e.g., wall angles and bench configurations), equipment size requirements (e.g., mining height and ramp configuration), and physical mining limits (e.g., property boundaries and existing infrastructure).",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

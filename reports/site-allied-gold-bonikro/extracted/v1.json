@@ -61,6 +61,16 @@
    "context": {
     "discount_rate_pct": 5
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 35,
+   "quote": "renamed Allied Gold Corporation) NI 43-101 Technical Report for the Bonikro Gold Project, Republic of Côte d'Ivoire FINAL 5 July 2023 PAGE 35 5 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE 5.1 Topography, elevation, and vegetation The general topography of Côte d’Ivoire is undulating and vegetation in the south of the country consists of dense forest.",
+   "context": {
+    "evidence": "operating Bonikro mine"
+   }
   }
  ],
  "costs": [

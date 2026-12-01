@@ -45,6 +45,16 @@
    "context": {
     "pair": "BRL per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 18,
+   "quote": "25 Mineral Resource and Mineral Reserve Estimate of the Xavantina Operation, Nova Xavantina FORM 43 - 101F1 TECHNICAL REPORT National electrical service is available on site from the town of Nova Xavantina, located approximately 18 km from the Xavantina Operation .",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

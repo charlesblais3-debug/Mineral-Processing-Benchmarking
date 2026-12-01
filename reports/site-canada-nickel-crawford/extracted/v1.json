@@ -191,6 +191,16 @@
    "context": {
     "pair": "USD per CAD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 47,
+   "quote": "Other local infrastructure includes a regional transmission line (500 kV), which parallels Highway 655 and brings power from the north through to the primary Hydro One Transmission Station located east of Timmins.",
+   "context": {
+    "evidence": "Highway 655 access; 500 kV line alongside"
+   }
   }
  ],
  "costs": [

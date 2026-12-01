@@ -77,6 +77,16 @@
    "page": 13,
    "metal": "Au",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 39,
+   "quote": "| Valentine Gold Mine NI 43-101 Technical Report March 30, 2026 SLR Project No.: 233.065583.00001 5.0 | Accessibility, Climate, Local Resources, Infrastructure and Physiography 5.1 | Accessibility The Valentine Gold Mine is accessible year-round via existing road infrastructure.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

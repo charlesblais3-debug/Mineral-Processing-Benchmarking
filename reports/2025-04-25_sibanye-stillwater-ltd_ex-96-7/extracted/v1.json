@@ -113,6 +113,16 @@
    "context": {
     "pair": "USD per EUR"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 20,
+   "quote": "The Keliber lithium refinery has excellent road and railway connections, and it is located 2 km from the port of Kokkola on the Gulf of Bothnia;",
+   "context": {
+    "evidence": "good road, rail and port links in Finland"
+   }
   }
  ],
  "costs": [

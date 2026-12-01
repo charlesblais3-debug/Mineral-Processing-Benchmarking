@@ -305,6 +305,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 15,
+   "quote": "· | Off-site infrastructure includes facilities for the transfer of concentrate from truck to rail at Cerro de Pasco to transport concentrate for export by train to the port of Callao.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

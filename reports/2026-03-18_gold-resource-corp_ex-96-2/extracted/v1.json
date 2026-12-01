@@ -114,6 +114,16 @@
    "context": {
     "discount_rate_pct": 5
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 28,
+   "quote": "Access to the Project area from Oaxaca City is via the paved federal Highway 190",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [

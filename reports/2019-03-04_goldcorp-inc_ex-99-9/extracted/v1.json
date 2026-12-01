@@ -47,6 +47,16 @@
    "quote": "Mineral Reserves are reported at a gold price of US$1,200/oz Au",
    "page": 26,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 51,
+   "quote": "In September 1998, the feasibility of mining the High Grade Zone through a combination of existing mine infrastructure, new development, and a new processing facility was assessed, with mining commencing in early 2000.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

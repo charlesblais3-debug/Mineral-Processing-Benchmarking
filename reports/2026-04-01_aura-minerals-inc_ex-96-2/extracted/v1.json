@@ -91,6 +91,16 @@
    "page": 160,
    "metal": "Au",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 41,
+   "quote": "The highway is asphalt, marked, single - lane road that is maintained in excellent condition and is useable throughout the year .",
+   "context": {
+    "evidence": "asphalt highway usable year-round to site"
+   }
   }
  ],
  "costs": [

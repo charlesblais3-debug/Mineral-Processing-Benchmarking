@@ -82,6 +82,16 @@
     "discount_rate_pct": 9,
     "derived_note": "table is in ZAR'000: 1,545,310 thousand = 1,545.31 million ZAR"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 24,
+   "quote": "South Africa 4 Accessibility, Climate, Local Resources, Infrastructure and Physiography Section 229.601(b)(96) (iii)(B) (4) (i-iv) 4.1 Accessibility Moab Khotsong is located approximately 30km from the town of Klerksdorp, which is on the N12 national road.",
+   "context": {
+    "evidence": "operating mine near Klerksdorp"
+   }
   }
  ],
  "costs": [

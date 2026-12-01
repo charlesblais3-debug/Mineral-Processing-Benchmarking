@@ -91,6 +91,16 @@
    "context": {
     "discount_rate_pct": 5
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 15,
+   "quote": "The Cadia Valley Operations are located in the Central Tablelands of NSW",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [

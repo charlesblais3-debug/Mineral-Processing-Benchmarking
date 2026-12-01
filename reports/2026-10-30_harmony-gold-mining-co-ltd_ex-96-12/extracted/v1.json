@@ -61,6 +61,16 @@
    "context": {
     "discount_rate_pct": 9
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 26,
+   "quote": "The regional infrastructure includes national and provincial paved road networks, power transmission and distribution",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

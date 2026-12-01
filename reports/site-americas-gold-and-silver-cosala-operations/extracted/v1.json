@@ -108,6 +108,16 @@
    "quote": "a zinc price of US$1.10/lb",
    "page": 24,
    "metal": "Zn"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 45,
+   "quote": "The town of Cosalá is approximately 180 km north of Mazatlán.",
+   "context": {
+    "evidence": "operating mines and plant"
+   }
   }
  ],
  "costs": [

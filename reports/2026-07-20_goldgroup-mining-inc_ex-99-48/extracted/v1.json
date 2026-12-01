@@ -85,6 +85,16 @@
    "unit": "%",
    "quote": "USD 8,064,004 at an IRR of 32% respectively",
    "page": 96
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 38,
+   "quote": "Access to the property is along a paved two-lane highway southeast from Magdalena de Kino for 40 kilometers",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

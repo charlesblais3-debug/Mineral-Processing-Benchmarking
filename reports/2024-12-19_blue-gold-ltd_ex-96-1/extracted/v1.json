@@ -103,6 +103,16 @@
    "quote": "Total AISC (US$/oz) 940",
    "page": 129,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 7,
+   "quote": "This Technical Report Summary (“ TRS ”) has been prepared to present the updated Mineral Resources for the Bogoso Prestea property along with a conceptual Life of Mine (“ LOM ”) schedule for the restart of mining operations.",
+   "context": {
+    "evidence": "mine restart at existing Bogoso-Prestea operation"
+   }
   }
  ],
  "costs": [

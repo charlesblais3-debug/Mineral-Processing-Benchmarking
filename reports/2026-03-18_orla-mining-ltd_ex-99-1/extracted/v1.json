@@ -84,6 +84,16 @@
    "context": {
     "note": "reserve price"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 43,
+   "quote": "5.3 | Local Resources and Infrastructure There is a good network of road and rail services in the region.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

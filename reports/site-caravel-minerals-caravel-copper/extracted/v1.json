@@ -99,6 +99,16 @@
    "context": {
     "basis": "C1 after by-product credits, per lb sold"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 27,
+   "quote": "Project operations will utilise power supply from the existing regional electrical grid adjacent to the site",
+   "context": {
+    "evidence": "existing grid, sealed road, port nearby"
+   }
   }
  ],
  "costs": [

@@ -117,6 +117,16 @@
    "context": {
     "basis": "gross revenue"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 28,
+   "quote": "he modern Waihi Operation has been in production since 1988 with site infrastructure developed to support the MOP and MUG operations.",
+   "context": {
+    "evidence": "Existing operating Waihi site"
+   }
   }
  ],
  "costs": [

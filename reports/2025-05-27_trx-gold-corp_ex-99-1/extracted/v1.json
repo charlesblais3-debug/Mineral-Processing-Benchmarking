@@ -104,6 +104,16 @@
    "unit": "years",
    "quote": "17.6 Years Mine life - Open Pit & Underground",
    "page": 20
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 30,
+   "quote": "Tanzania National Electricity Supply Company (“TANESCO”) provides hydro - electrical power to the Project site via a single transmission line connected to the local power grid .",
+   "context": {
+    "evidence": "operating Buckreef mine on grid"
+   }
   }
  ],
  "costs": [

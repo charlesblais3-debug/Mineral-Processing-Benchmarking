@@ -107,6 +107,16 @@
     "derived_note": "share computed from LOM revenue by metal: Au 4,170, Ag 56 US$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 50,
+   "quote": "The Haile property is easily accessible on paved roads and highways",
+   "context": {
+    "evidence": "operating mine"
+   }
   }
  ],
  "costs": [

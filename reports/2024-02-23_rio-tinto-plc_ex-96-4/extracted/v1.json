@@ -44,6 +44,16 @@
     "discount_rate_pct": 8,
     "derived_note": "$4.4 billion stated; converted to MUSD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 32,
+   "quote": "imandou Technical Report Summary - 31 December 2023 Page 32 of 120 4.2 Access Pending completion of the Co-Developed Infrastructure, the Property is accessible by road and air with an airport located at Beyla, approximately 35 km from the camp.",
+   "context": {
+    "evidence": "New rail and port infrastructure required"
+   }
   }
  ],
  "costs": [

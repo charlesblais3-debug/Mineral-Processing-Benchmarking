@@ -281,6 +281,16 @@
     "derived_note": "share computed from LOM revenue by metal: Cu 12,017, Mo 586, Ag 194 US$mm"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 84,
+   "quote": "extensive infrastructure, including power, rail, water, roads, and access to skilled personnel",
+   "context": {
+    "evidence": "state highway, extensive infrastructure"
+   }
   }
  ],
  "costs": [

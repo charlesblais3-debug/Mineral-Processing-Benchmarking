@@ -75,6 +75,16 @@
    "unit": "years",
    "quote": "the payback period for the LOM Extension Project is 5 years",
    "page": 82
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 20,
+   "quote": "Doornkop is a well-established mine which operates uninterrupted at a steady state throughout the year.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

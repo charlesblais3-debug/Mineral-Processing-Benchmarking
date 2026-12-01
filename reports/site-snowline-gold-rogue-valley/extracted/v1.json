@@ -121,6 +121,16 @@
    "quote": "all-in sustaining cost (AISC) of US$844/oz",
    "page": 23,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 45,
+   "quote": "The 110 km long Plata Winter Trail was cleared in the 1970s to allow access for heavy equipment to the Plata silver mine from the North Canol Road.",
+   "context": {
+    "evidence": "110 km winter trail; no road access"
+   }
   }
  ],
  "costs": [

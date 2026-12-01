@@ -166,6 +166,16 @@
     "derived_note": "share computed from LOM revenue by metal: Cu 112,479, Au 35,165 US$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 51,
+   "quote": "h while adequate for exploration and drilling requirements, will be upgraded to support construction and operational needs. The nationally controlled Pakistan Railways (PR) line is located approximately 40 km away from the site which connects Nok Kundi to the proposed loading facility at Port Qasim to export products to market.",
+   "context": {
+    "evidence": "remote; rail, port, upgraded road; US$335M offsite"
+   }
   }
  ],
  "costs": [

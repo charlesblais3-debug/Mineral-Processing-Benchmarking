@@ -211,6 +211,16 @@
    "unit": "years",
    "quote": "in a 7.5-year payback period",
    "page": 399
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 86,
+   "quote": "Access to the Kay Project is excellent by road on Interstate Highway 17",
+   "context": {
+    "evidence": "excellent road access near Phoenix, adjacent to town"
+   }
   }
  ],
  "costs": [

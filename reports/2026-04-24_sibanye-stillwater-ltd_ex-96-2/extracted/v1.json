@@ -95,6 +95,16 @@
     "scope": "current operations including E4 decline project",
     "note": "Rm"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 18,
+   "quote": "7.1 Exploration Data The Marikana operation is an established mining operation in a mature mining district.",
+   "context": {
+    "evidence": "operating Marikana mine"
+   }
   }
  ],
  "costs": [

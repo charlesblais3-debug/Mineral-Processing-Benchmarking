@@ -205,6 +205,16 @@
     "basis": "AuEq",
     "period": "LOM"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 44,
+   "quote": "Access from Tinejdad to the Project is provided by a combination of paved and well-maintained gravel roads suitable for year-round access. 5.2 Infrastructure The Boumadine Project benefits from existing infrastructure developed during historical mining operations and more recent exploration activities.",
+   "context": {
+    "evidence": "national highway N10, connected to national grid"
+   }
   }
  ],
  "costs": [

@@ -121,6 +121,16 @@
    "context": {
     "basis": "per lb payable Cu, net of Zn and Pb by-product credits"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 30,
+   "quote": "Proyecto Riotinto | Huelva Province, Spain PEA Technical Report February 2023 18 5.4.2 Power, Water, and Labor Power is supplied to PRT via the La Dehesa substation (ENDESA independent power supplier) using three outgoing lines on three main transformers.",
+   "context": {
+    "evidence": "operating Riotinto mine on grid"
+   }
   }
  ],
  "costs": [

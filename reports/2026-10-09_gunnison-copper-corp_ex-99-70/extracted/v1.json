@@ -97,6 +97,16 @@
    "quote": "All-In Copper Sustaining Cost (AISC) $/lb Copper recovered 2.05",
    "page": 30,
    "metal": "Cu"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 12,
+   "quote": "Strong & Harris is reached via the improved unpaved Johnson Road travelling approximately 3.5 miles north from I-10.",
+   "context": {
+    "evidence": "Short road from I-10 near Tucson; no offsite capex"
+   }
   }
  ],
  "costs": [

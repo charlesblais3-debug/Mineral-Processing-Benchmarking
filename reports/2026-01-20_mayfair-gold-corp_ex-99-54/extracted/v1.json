@@ -193,6 +193,16 @@
    "quote": "All-In Sustaining Cost (AISC) 2 US$/oz Au 1,292",
    "page": 40,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 68,
+   "quote": "5 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE AND PHYSIOGRAPHY 5.1 Accessibility The Property is easily accessible, east from Timmins, via Highway 101, which crosses the upper central part of the property.",
+   "context": {
+    "evidence": "Highway 101 crosses property near Timmins"
+   }
   }
  ],
  "costs": [

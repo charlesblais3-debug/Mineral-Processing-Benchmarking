@@ -92,6 +92,16 @@
    "context": {
     "note": "mineral reserve price"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 31,
+   "quote": "The national power grid crosses the property within 700 metres of the existing mill and offices.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

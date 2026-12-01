@@ -202,6 +202,16 @@
    "page": 329,
    "quote": "All-In Sustaining Cost (AISC) $854/oz Au.",
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 85,
+   "quote": "5.3 Local Resources and Infrastructure The community of Gogama is located on the Canadian National Railway Company (CN Rail) line and is connected to the regional electric power grid but has few resources that could be used to support exploration and mining activity.",
+   "context": {
+    "evidence": "Highway 144 access; connected to provincial grid"
+   }
   }
  ],
  "costs": [

@@ -145,6 +145,16 @@
    "context": {
     "derived_note": "stated as \"1 299\" (space thousands separator)"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 10,
+   "quote": "Other existing infrastructure supports the local subsistence and small-scale agriculture.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

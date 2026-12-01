@@ -58,6 +58,16 @@
    "quote": "Metal Price US$/oz 1,600",
    "page": 83,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 33,
+   "quote": "36 Fortuna Silver Mines Technical Report for the Yaramoko Gold Mine, Burkina Faso 5 | Accessibility, Climate, Local Resources, Infrastructure, and Physiography 5.1 | Accessibility The Yaramoko Gold Mine is located approximately 200 km southwest of Ouagadougou in the Balé Province of Burkina Faso.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

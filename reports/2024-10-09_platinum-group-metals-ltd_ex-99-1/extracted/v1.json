@@ -295,6 +295,16 @@
     "derived_note": "100% minus stated 19.5% of revenue from base metals (Cu+Ni combined); remainder is precious metals (Pt, Pd, Rh, Au)"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 92,
+   "quote": "Roads are unpaved, electricity supply is three-phase 22 kV, and water is obtained from drill holes with minimal reticulation.",
+   "context": {
+    "evidence": "Unpaved roads, limited 22 kV power; R1.9bn regional infrastructure"
+   }
   }
  ],
  "costs": [

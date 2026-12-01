@@ -115,6 +115,16 @@
    "context": {
     "basis": "AuEq"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 36,
+   "quote": "• A new highway truck ore load-out facility, including infrastructure for maintenance, truck scale operations, administrative functions, and associated waste and water management facilities.",
+   "context": {
+    "evidence": "Ore trucked to existing mill via existing roads"
+   }
   }
  ],
  "costs": [

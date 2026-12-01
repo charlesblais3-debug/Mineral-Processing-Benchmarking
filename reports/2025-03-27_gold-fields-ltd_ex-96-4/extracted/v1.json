@@ -82,6 +82,16 @@
    "context": {
     "pair": "CLP/USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 7,
+   "quote": "In 2024 drilling commenced on the Low Baker, BP Sulphide and AA Northwest prospects close to the existing operation.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

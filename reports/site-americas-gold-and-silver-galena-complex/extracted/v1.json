@@ -126,6 +126,16 @@
    "quote": "Reserves Price $34.00/oz $4.25/lb $0.85/lb",
    "page": 133,
    "metal": "Pb"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 38,
+   "quote": "All the centers of population and Americas’ property are accessible by main highways, hard surfaced roads or well-graded gravel roads.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

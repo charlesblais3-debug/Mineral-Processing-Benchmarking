@@ -92,6 +92,16 @@
    "context": {
     "note": "text elsewhere states US$1,379/oz"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 38,
+   "quote": "The Mine can be accessed by well-maintained highways and secondary roads, ensuring reliable year-round access",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

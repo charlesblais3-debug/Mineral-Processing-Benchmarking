@@ -79,6 +79,16 @@
    "page": 20,
    "metal": "Au",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 16,
+   "quote": "The study concluded that the most efficient and cost effective power supply will be through the use of a power generation facility built and operated by an independent power producer under a power purchase agreement.",
+   "context": {
+    "evidence": "On-site LNG power station, new borefield, village"
+   }
   }
  ],
  "costs": [

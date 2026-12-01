@@ -110,6 +110,16 @@
    "context": {
     "pair": "CAD per USD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 44,
+   "quote": "Reactivation of the property in 2018 was accompanied by a modest annual diamond drill program aimed at improving ore definition, expansion of existing mineralization and a component of “ground truthing” of old mine workings.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

@@ -39,6 +39,16 @@
    "quote": "The Jinfeng ore is processed in a 1.5 Mt/a process plant",
    "page": 22,
    "statistic": "design"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 76,
+   "quote": "Pit optimization scenarios have included the effects of an expanding pit to current and planned underground operations, other existing infrastructure, and land use constraints for the waste rock.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

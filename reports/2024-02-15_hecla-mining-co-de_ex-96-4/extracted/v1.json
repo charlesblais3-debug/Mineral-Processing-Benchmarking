@@ -159,6 +159,16 @@
    "context": {
     "basis": "NSR"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 64,
+   "quote": "The existing infrastructure at or near the Property includes:  A network of public and private roads connecting the mines, process plants, and other facilities, including the Silver Trail Highway.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

@@ -96,6 +96,16 @@
    "page": 13,
    "metal": "Au",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 24,
+   "quote": "The Blyvoor mining right area is directly accessible through the R501 main tarred road that connects Carletonville and Potchefstroom.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

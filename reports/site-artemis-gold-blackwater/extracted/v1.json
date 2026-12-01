@@ -182,6 +182,16 @@
    "unit": "years",
    "quote": "For the 22-year mine life and 334 Mt mill feed",
    "page": 49
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 44,
+   "quote": "1.19.1 Power Supply Power will be supplied by connection to the BC Hydro grid via a 135 km long 230kV transmission line.",
+   "context": {
+    "evidence": "135 km 230 kV line, no grid nearby, FSR upgrade"
+   }
   }
  ],
  "costs": [

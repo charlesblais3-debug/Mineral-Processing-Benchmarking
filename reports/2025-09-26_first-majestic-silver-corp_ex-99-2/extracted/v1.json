@@ -73,6 +73,16 @@
    "quote": "Metal prices considered for Mineral Reserves estimates were $26.00/oz Ag",
    "page": 23,
    "metal": "Ag"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 41,
+   "quote": "although in a remote location, it is accessible year-round.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

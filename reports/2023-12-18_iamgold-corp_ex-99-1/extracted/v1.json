@@ -133,6 +133,16 @@
    "context": {
     "note": "reserve price"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 66,
+   "quote": "NI 43-101 Technical Report Essakane Gold Mine Burkina Faso The existing infrastructure, staff availability, existing power, water, and communications facilities, and the methods whereby goods are transported to the mine are all in place, well-established, and can support the estimation of Mineral Resources and Mineral Reserves.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

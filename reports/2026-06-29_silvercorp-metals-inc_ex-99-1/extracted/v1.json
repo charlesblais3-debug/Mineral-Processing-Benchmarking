@@ -271,6 +271,16 @@
    "unit": "years",
    "quote": "Payback in year 3",
    "page": 147
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 35,
+   "quote": "Road access to the area is excellent along paved roads, which branch off at Ventanas and Zapotal from Highway 25, the Pan-American Highway, that connects Quito and Guayaquil. Driving time from Guayaquil to the Curipamba Project that includes El Domo Deposit is approximately 2.5 hours.",
+   "context": {
+    "evidence": "paved roads off Pan-American Highway"
+   }
   }
  ],
  "costs": [

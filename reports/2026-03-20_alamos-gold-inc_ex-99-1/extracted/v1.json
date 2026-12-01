@@ -105,6 +105,16 @@
    "context": {
     "pair": "USD/CAD"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 56,
+   "quote": "5 ACCESSIBILITY, CLIMATE, LOCAL RESOURCES, INFRASTRUCTURE, AND PHYSIOGRAPHY 5.1 Accessibility Access to the District is provided by the Trans-Canada Highway 17, which continues north from Wawa for 40 km then following Highway 519 for 31 km to Dubreuilville.",
+   "context": {
+    "evidence": "operating Island Gold mine, all-weather road"
+   }
   }
  ],
  "costs": [

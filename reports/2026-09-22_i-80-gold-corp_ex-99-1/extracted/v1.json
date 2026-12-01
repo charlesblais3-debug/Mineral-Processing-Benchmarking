@@ -62,6 +62,16 @@
    "context": {
     "discount_rate_pct": 5
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 48,
+   "quote": "The last 7.2 km (4.5 miles) is unpaved, well maintained gravel road.",
+   "context": {
+    "evidence": "Existing Granite Creek mine in Winnemucca district"
+   }
   }
  ],
  "costs": [

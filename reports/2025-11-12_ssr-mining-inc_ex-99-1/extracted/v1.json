@@ -93,6 +93,16 @@
    "quote": "Total Cash Costs 3,403 1,896",
    "page": 19,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 13,
+   "quote": "All permits needed for current/existing operations are in place, and staff at the mine continually monitor permit/regulated conditions and file required reports with the applicable regulatory agencies at the federal, state, and local level.",
+   "context": {
+    "evidence": "operating mine or expansion on existing site"
+   }
   }
  ],
  "costs": [

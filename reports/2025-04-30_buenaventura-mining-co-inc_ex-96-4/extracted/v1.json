@@ -248,6 +248,16 @@
     "derived_note": "100% minus stated combined 10% of gross revenue from silver, gold, zinc and lead; Zn+Pb together = 10 - 7.0 - 2.1 = 0.9%, not split"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 20,
+   "quote": "1.1.1.4 Infrastructure • The mine site is accessed via a national highway which is a two lane, paved, and well- maintained road.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

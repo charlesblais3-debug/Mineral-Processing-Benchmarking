@@ -89,6 +89,16 @@
     "discount_rate_pct": 10.9,
     "derived_note": "ZAR15.97 billion = 15,970 million"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 11,
+   "quote": "Document No: PR/SMI/1684/26 Figure 8: Vegetation of South Africa Source: Sound Mining, 2023 The area developed on the back of gold mining and is now well serviced with schools, suburbs, medical facilities, a rail network and other supporting infrastructure.",
+   "context": {
+    "evidence": "operating tailings reclamation, West Rand"
+   }
   }
  ],
  "costs": [

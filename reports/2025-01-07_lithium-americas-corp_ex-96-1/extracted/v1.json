@@ -112,6 +112,16 @@
    "unit": "years",
    "quote": "undiscounted payback period of 8.7 years",
    "page": 32
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 56,
+   "quote": "A 115 kV transmission line runs adjacent to State Route 293 (SR293) through the Project site.",
+   "context": {
+    "evidence": "Paved US-95 access, 115 kV line through site"
+   }
   }
  ],
  "costs": [

@@ -180,6 +180,16 @@
    "context": {
     "basis": "AgEq"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 41,
+   "quote": "4.0 | Accessibility, Climate, Local Resources, Infrastructure and Physiography 4.1 | Access to the Property CLG Mine is accessible by automobile from Mexican Federal Highway 24 to km 81 and then turning west on a newly paved road for 40 km west to the community of San José de Sitio, situated near the southeast-end of the concession block.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

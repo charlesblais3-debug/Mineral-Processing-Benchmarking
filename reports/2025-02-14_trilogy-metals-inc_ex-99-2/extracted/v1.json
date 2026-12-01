@@ -129,6 +129,16 @@
    "unit": "years",
    "quote": "The Bornite life-of-mine (LOM) is 17 years",
    "page": 14
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "page": 28,
+   "quote": "Project No.: 253821 | Project Description January 2025 | Page 3- 10 Bornite Project Northwest Alaska, USA S-K 1300 Technical Report Summary on the Initial Assessment 4.0 | Accessibility, Climate, Local Resources, Infrastructure and Physiography 4.1 | Accessibility 4.1.1 | Air Primary access to the Bornite Property is by air, using both fixed-wing aircraft and helicopters.",
+   "context": {
+    "evidence": "Air-only access; 275 km from highway"
+   }
   }
  ],
  "costs": [

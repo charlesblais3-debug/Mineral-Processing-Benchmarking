@@ -65,6 +65,16 @@
    "quote": "Gold 1,800.00 US$/oz",
    "page": 244,
    "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 57,
+   "quote": "Bartolomé Page 41 PD/MS SanBartolome_PFS_Report_USPR001696_Rev02.docx February 2024 Topography, Elevation and Vegetation The San Bartolomé mine and mill complex and the FDF are located within the Cordillera Oriental, which is a set of parallel mountain ranges emplaced on the eastern side of the Andes Mountain range.",
+   "context": {
+    "evidence": "operating San Bartolome mine and mill"
+   }
   }
  ],
  "costs": [

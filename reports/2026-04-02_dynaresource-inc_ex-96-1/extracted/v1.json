@@ -110,6 +110,16 @@
    "context": {
     "note": "per oz AuEq (2.6% Ag)"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 61,
+   "quote": "4.0 Accessibility, Climate, Local Resources, infrastructure and Physiography 4.1 Accessibility The SJG Project is accessible by paved highway from either the City of Culiacan (located to the south of the SJG Mine and is the Capital of the State of Sinaloa) or the City of Guamuchil (located to the southwest of the SJG Mine) (Figure 4.1).",
+   "context": {
+    "evidence": "operating SJG mine on paved highway"
+   }
   }
  ],
  "costs": [

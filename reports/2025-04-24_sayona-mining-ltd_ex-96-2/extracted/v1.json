@@ -118,6 +118,16 @@
    "context": {
     "basis": "per tonne concentrate, excludes transport"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 71,
+   "quote": ".1 ACCESSIBILITY The Moblan deposit is readily accessible from Chibougamau by travelling northeast on provincial highway 167 for about 20km and turning north-northwest onto the Route du Nord, a wide all-season gravel road.",
+   "context": {
+    "evidence": "All-season road; 42 km tap off 161 kV line"
+   }
   }
  ],
  "costs": [

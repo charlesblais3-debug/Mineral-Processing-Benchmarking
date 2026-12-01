@@ -181,6 +181,16 @@
    "context": {
     "basis": "by-product credit, LOM; negative"
    }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 26,
+   "quote": "The La Colorada vein mine operates year-round.",
+   "context": {
+    "evidence": "Operating mine"
+   }
   }
  ],
  "costs": [

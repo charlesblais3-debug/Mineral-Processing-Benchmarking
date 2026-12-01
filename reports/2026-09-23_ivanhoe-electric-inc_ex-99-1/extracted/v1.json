@@ -157,6 +157,16 @@
    "page": 30,
    "quote": "All-in-Sustaining Cost $/lb of copper 2.28 2.27",
    "metal": "Cu"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "page": 46,
+   "quote": "The greater Phoenix area is a major population center, with approximately 4.8 million people, and features an airport, Phoenix Sky Harbor International Airport, and well-developed infrastructure and services that support the mining industry.",
+   "context": {
+    "evidence": "Phoenix-area road access, year-round, grid area"
+   }
   }
  ],
  "costs": [
