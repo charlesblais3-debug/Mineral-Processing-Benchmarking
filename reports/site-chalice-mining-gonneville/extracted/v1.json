@@ -1,0 +1,742 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Gonneville",
+  "title": "Gonneville Palladium-Nickel-Copper Project PFS",
+  "standard": "JORC",
+  "study_level": "PFS",
+  "effective_date": "2025-12-08",
+  "effective_date_quote": "8 December 2025",
+  "primary_commodity": "PGM",
+  "by_products": [
+   "Ni",
+   "Cu",
+   "Co"
+  ],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "sag_mill",
+   "ball_mill",
+   "vertical_mill",
+   "flotation",
+   "tank_leach"
+  ],
+  "quote": "jaw crushing, SAG, Ball and IsaMillTM grinding mills and classification. In Stage 2, a Gyratory crusher/SAG and ball mill and tertiary IsaMillTM configuration is used. « Selective Cu-Ni flotation: Conventional sulphide sequential flotation comprising two Cu-cleaning stages to a concentrate grade of 20% Cu and three Ni-cleaning stages to a concentrate grade of 8% Ni for offtake to copper and nickel smelters. Precious metals report to both concentrates and cobalt reports to the nickel concentrate. « Precious metal leach: Sulphide flotation tails and oxide feed are processed in a cyanide (CN) leach circuit",
+  "page": 65
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 5,
+   "unit": "Mt/a",
+   "quote": "Stage 1 (5Mtpa)",
+   "page": 92,
+   "statistic": "design",
+   "context": {
+    "phase": "Stage 1 (5Mtpa)"
+   },
+   "review_note": "Stage 1 = 1 Mtpa oxide + 4 Mtpa sulphide (p11); Stage 2 expands to 13-14 Mtpa"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 23,
+   "unit": "years",
+   "quote": "Modelled open-pit life Years 23",
+   "page": 99
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.85,
+   "unit": "g/t",
+   "quote": "3E (Pd+Pt+Au) grade (avg) g/t 1.44 0.85",
+   "page": 10,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "3E",
+    "phase": "23-year open-pit life"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.44,
+   "unit": "g/t",
+   "quote": "3E (Pd+Pt+Au) grade (avg) g/t 1.44 0.85",
+   "page": 10,
+   "metal": "PGM",
+   "statistic": "mean",
+   "context": {
+    "basis": "3E",
+    "phase": "Stage 1 (years 1-4)"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.15,
+   "unit": "%",
+   "quote": "Nickel grade (avg) % 0.15 0.15",
+   "page": 10,
+   "metal": "Ni",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 74,
+   "unit": "%",
+   "quote": "Pd recovery (avg) % 71 74",
+   "page": 11,
+   "metal": "Pd",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 31,
+   "unit": "%",
+   "quote": "Pt recovery (avg) % 42 31",
+   "page": 11,
+   "metal": "Pt",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 83,
+   "unit": "%",
+   "quote": "Au recovery (avg) % 88 83",
+   "page": 11,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 38,
+   "unit": "%",
+   "quote": "Ni recovery (avg) % 44 38",
+   "page": 11,
+   "metal": "Ni",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 72,
+   "unit": "%",
+   "quote": "Cu recovery (avg) % 77 72",
+   "page": 11,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1300,
+   "unit": "USD/oz",
+   "quote": "Pd US$/oz 1,300",
+   "page": 97,
+   "metal": "Pd"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1300,
+   "unit": "USD/oz",
+   "quote": "Pt US$/oz 1,300",
+   "page": 97,
+   "metal": "Pt"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2900,
+   "unit": "USD/oz",
+   "quote": "Au US$/oz 2,900",
+   "page": 97,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 18750,
+   "unit": "USD/t",
+   "quote": "Ni US$/t 18,750",
+   "page": 97,
+   "metal": "Ni"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 10500,
+   "unit": "USD/t",
+   "quote": "Cu US$/t 10,500",
+   "page": 97,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1000,
+   "unit": "MAUD",
+   "quote": "NPV8% (post-tax) A$bn 1.0 1.5",
+   "page": 99,
+   "currency": "AUD",
+   "context": {
+    "discount_rate_pct": 8
+   },
+   "review_note": "Stated as A$1.0bn (rounded to 2 sig figs); expressed as 1000 MAUD"
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 21,
+   "unit": "%",
+   "quote": "IRR (post-tax) % 21 26",
+   "page": 99
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.7,
+   "unit": "years",
+   "quote": "Stage 1 payback (from 1st production) Years 2.7 2.4",
+   "page": 99,
+   "review_note": "Stage 1 payback from first production"
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 290,
+   "unit": "USD/oz",
+   "quote": "= Total cash costs per 3E ounce US$/oz 3E 75 290",
+   "page": 10,
+   "metal": "PGM",
+   "currency": "USD",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "3E",
+    "note": "net of Ni, Cu, Co, Fe by-product credits; 23-year open-pit life"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 370,
+   "unit": "USD/oz",
+   "quote": "All-in Sustaining Costs (AISC) per 3E ounce US$/oz 3E 110 370",
+   "page": 10,
+   "metal": "PGM",
+   "currency": "USD",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "3E",
+    "note": "net of by-product credits, excludes royalties; 23-year open-pit life"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.65,
+   "unit": "USD/AUD",
+   "quote": "Exchange rate A$/US$ 0.65",
+   "page": 97,
+   "context": {
+    "pair": "USD per AUD"
+   },
+   "review_note": "Table labels the rate 'A$/US$' 0.65; read as US$ per A$"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mob, facilities and equipment",
+   "value": 8,
+   "quote": "Mob, facilities and equipment 8 0",
+   "page": 91,
+   "l1": "mining",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "part_of": "Subtotal mining"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Stripping pre-prod / expansion cut-back",
+   "value": 71,
+   "quote": "Stripping pre-prod / expansion cut-back 71 53",
+   "page": 91,
+   "l1": "mining",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "part_of": "Subtotal mining"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal mining",
+   "value": 79,
+   "quote": "Subtotal mining 79 53",
+   "page": 91,
+   "l1": "mining",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "partial_breakdown": true,
+   "review_note": "rounded table; breakdown within rounding of stated subtotal"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Comminution",
+   "value": 170,
+   "quote": "Comminution 170 340",
+   "page": 91,
+   "l1": "process",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "part_of": "Subtotal processing"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Flotation",
+   "value": 50,
+   "quote": "Flotation 50 74",
+   "page": 91,
+   "l1": "process",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "part_of": "Subtotal processing"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Leaching",
+   "value": 86,
+   "quote": "Leaching 86 59",
+   "page": 91,
+   "l1": "process",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "part_of": "Subtotal processing"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Other process infrastructure",
+   "value": 36,
+   "quote": "Other process infrastructure 36 25",
+   "page": 91,
+   "l1": "process",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "part_of": "Subtotal processing"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal processing",
+   "value": 350,
+   "quote": "Subtotal processing 350 550",
+   "page": 91,
+   "l1": "process",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "partial_breakdown": true,
+   "review_note": "rounded table; breakdown within rounding of stated subtotal"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings Storage Facility (Lift 1)",
+   "value": 84,
+   "quote": "Tailings Storage Facility (Lift 1) 84 0",
+   "page": 91,
+   "l1": "tailings_water",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Power and water",
+   "value": 95,
+   "quote": "Power and water 95 0",
+   "page": 91,
+   "l1": "onsite_infra",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mob/demob, temp facilities & services, admin, commissioning, first fills",
+   "value": 56,
+   "quote": "commissioning, first fills 56 95",
+   "page": 91,
+   "l1": "indirects",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "part_of": "Subtotal indirect"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM",
+   "value": 74,
+   "quote": "Management (EPCM) 74 51",
+   "page": 91,
+   "l1": "indirects",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "part_of": "Subtotal indirect"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners team",
+   "value": 18,
+   "quote": "Owners team 18 19",
+   "page": 91,
+   "l1": "owners",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "part_of": "Subtotal indirect"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal indirect",
+   "value": 150,
+   "quote": "Subtotal indirect 150 170",
+   "page": 91,
+   "l1": "indirects",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "partial_breakdown": true,
+   "review_note": "rounded table; breakdown within rounding of stated subtotal"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency (12.5% on plant/infrastructure directs)",
+   "value": 66,
+   "quote": "12.5% contingency on plant/infrastructure directs 66 69",
+   "page": 91,
+   "l1": "contingency",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Stage 1 pre-production",
+   "value": 820,
+   "quote": "Total 820 840",
+   "page": 91,
+   "l1": "other",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "review_note": "Stage 1 (5Mtpa) pre-production capital; numbers rounded to two significant figures"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Expansion cut-back stripping",
+   "value": 53,
+   "quote": "Stripping pre-prod / expansion cut-back 71 53",
+   "page": 91,
+   "l1": "mining",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Comminution (Stage 2)",
+   "value": 340,
+   "quote": "Comminution 170 340",
+   "page": 91,
+   "l1": "process",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "part_of": "Subtotal processing (Stage 2)"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Flotation (Stage 2)",
+   "value": 74,
+   "quote": "Flotation 50 74",
+   "page": 91,
+   "l1": "process",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "part_of": "Subtotal processing (Stage 2)"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Leaching (Stage 2)",
+   "value": 59,
+   "quote": "Leaching 86 59",
+   "page": 91,
+   "l1": "process",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "part_of": "Subtotal processing (Stage 2)"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Magnetic separation (Stage 2)",
+   "value": 56,
+   "quote": "Magnetic separation 0 56",
+   "page": 91,
+   "l1": "process",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "part_of": "Subtotal processing (Stage 2)"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Other process infrastructure (Stage 2)",
+   "value": 25,
+   "quote": "Other process infrastructure 36 25",
+   "page": 91,
+   "l1": "process",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "part_of": "Subtotal processing (Stage 2)"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Subtotal processing (Stage 2)",
+   "value": 550,
+   "quote": "Subtotal processing 350 550",
+   "page": 91,
+   "l1": "process",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "partial_breakdown": true,
+   "review_note": "rounded table; breakdown within rounding of stated subtotal"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Indirects (Stage 2)",
+   "value": 170,
+   "quote": "Subtotal indirect 150 170",
+   "page": 91,
+   "l1": "indirects",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency (Stage 2)",
+   "value": 69,
+   "quote": "12.5% contingency on plant/infrastructure directs 66 69",
+   "page": 91,
+   "l1": "contingency",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Stage 2 expansion",
+   "value": 840,
+   "quote": "Total 820 840",
+   "page": 91,
+   "l1": "other",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "review_note": "Stage 2 expansion (5 to 14 Mtpa); numbers rounded to two significant figures"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining CapEx (annual average, LOM)",
+   "value": 26,
+   "quote": "Sustaining CapEx A$Mpa 7 26",
+   "page": 99,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "per_year",
+   "is_total": true,
+   "l1": "other",
+   "review_note": "A$M per year, average over 23-year open-pit life (Stage 1: 7). Total LOM not stated; Table 21 gives Stage 1 A$30M and Stage 2 A$570M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Comminution",
+   "value": 5.3,
+   "quote": "Comminution A$/t proc 5.30 7.70",
+   "page": 92,
+   "l1": "processing",
+   "currency": "AUD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "part_of": "Subtotal processing"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Flotation",
+   "value": 3.6,
+   "quote": "Flotation A$/t proc 3.60 4.20",
+   "page": 92,
+   "l1": "processing",
+   "currency": "AUD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "part_of": "Subtotal processing"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Leaching",
+   "value": 7.2,
+   "quote": "Leaching A$/t proc 7.20 3.90",
+   "page": 92,
+   "l1": "processing",
+   "currency": "AUD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "part_of": "Subtotal processing"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Other process infrastructure",
+   "value": 2.5,
+   "quote": "Other process infrastructure A$/t proc 2.50 1.70",
+   "page": 92,
+   "l1": "processing",
+   "currency": "AUD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "part_of": "Subtotal processing"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Subtotal processing",
+   "value": 19,
+   "quote": "Subtotal processing A$/t proc 19 18",
+   "page": 92,
+   "l1": "processing",
+   "currency": "AUD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "partial_breakdown": true,
+   "review_note": "rounded table; breakdown within rounding of stated subtotal"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and administration",
+   "value": 1.7,
+   "quote": "General and administration A$/t proc 1.70 1.00",
+   "page": 92,
+   "l1": "ga",
+   "currency": "AUD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total mine site OpEx (Stage 1)",
+   "value": 35,
+   "quote": "Total mine site OpEx A$/t proc 35 32",
+   "page": 92,
+   "l1": "other",
+   "currency": "AUD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "is_total": true,
+   "partial_breakdown": true,
+   "review_note": "Stage 1 (5Mtpa); includes mining cost per tonne processed which the report does not break out per t processed"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Drill and blast",
+   "value": 1.3,
+   "quote": "Drill and blast A$/t mined 1.30 1.30",
+   "page": 92,
+   "l1": "mining",
+   "review_note": "Stage 1 (5Mtpa) unit rate per tonne mined",
+   "currency": "AUD",
+   "multiplier": "",
+   "basis_unit": "per_t_mined"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Grade control",
+   "value": 0.16,
+   "quote": "Grade control A$/t mined 0.16 0.15",
+   "page": 92,
+   "l1": "mining",
+   "review_note": "Stage 1 (5Mtpa) unit rate per tonne mined",
+   "currency": "AUD",
+   "multiplier": "",
+   "basis_unit": "per_t_mined"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Load and haul",
+   "value": 3.9,
+   "quote": "Load and haul A$/t mined 3.90 4.10",
+   "page": 92,
+   "l1": "mining",
+   "review_note": "Stage 1 (5Mtpa) unit rate per tonne mined",
+   "currency": "AUD",
+   "multiplier": "",
+   "basis_unit": "per_t_mined"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Rehandle",
+   "value": 0.13,
+   "quote": "Rehandle A$/t mined 0.13 0.30",
+   "page": 92,
+   "l1": "mining",
+   "review_note": "Stage 1 (5Mtpa) unit rate per tonne mined",
+   "currency": "AUD",
+   "multiplier": "",
+   "basis_unit": "per_t_mined"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Owners G&A (mining)",
+   "value": 0.14,
+   "quote": "Owners G&A A$/t mined 0.14 0.07",
+   "page": 92,
+   "l1": "mining",
+   "review_note": "Stage 1 (5Mtpa) unit rate per tonne mined",
+   "currency": "AUD",
+   "multiplier": "",
+   "basis_unit": "per_t_mined"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Logistics - Road and port",
+   "value": 79,
+   "quote": "Road and port A$/wt conc 79 37",
+   "page": 92,
+   "review_note": "A$ per wet tonne of concentrate, Stage 1",
+   "currency": "AUD",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "outside_total": true,
+   "l1": "offsite"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Logistics - Shipping",
+   "value": 38,
+   "quote": "Shipping A$/wt conc 38 38",
+   "page": 92,
+   "review_note": "A$ per wet tonne of concentrate, Stage 1",
+   "currency": "AUD",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "outside_total": true,
+   "l1": "offsite"
+  }
+ ]
+}

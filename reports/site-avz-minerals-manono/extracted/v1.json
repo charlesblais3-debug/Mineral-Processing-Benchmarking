@@ -1,0 +1,343 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Manono",
+  "title": "AVZ Delivers Highly Positive Definitive Feasibility Study for Manono Lithium and Tin Project (ASX announcement)",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2020-04-21",
+  "effective_date_quote": "21 April 2020",
+  "primary_commodity": "Li",
+  "by_products": [
+   "Sn"
+  ],
+  "country": "Democratic Republic of the Congo",
+  "region": "Tanganyika",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2020,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "dms"
+  ],
+  "page": 1,
+  "quote": "LOM lithia recoveries of 60% using only conventional DMS"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 4.5,
+   "unit": "Mt/a",
+   "quote": "based on a 4.5 Mt/a operation under",
+   "page": 1,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 60,
+   "unit": "%",
+   "quote": "LOM lithia recoveries of 60% using only conventional DMS",
+   "page": 1,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "SC6",
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "strip_ratio",
+   "value": 0.48,
+   "unit": "t:t",
+   "quote": "Strip Ratio 0.48 : 1",
+   "page": 32
+  },
+  {
+   "parameter": "metal_price",
+   "value": 699,
+   "unit": "USD/t",
+   "quote": "SC6 Price CIF USD 699/t",
+   "page": 32,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "product": "SC6 spodumene concentrate, CIF"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1028,
+   "unit": "MUSD",
+   "quote": "Project NPV 10% - Post Tax USD M 1,028",
+   "page": 4,
+   "context": {
+    "discount_rate_pct": 10,
+    "basis": "100% project interest"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 33.15,
+   "unit": "%",
+   "quote": "Project IRR Post Tax % 33.15%",
+   "page": 4
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.25,
+   "unit": "years",
+   "quote": "Payback Period Post Tax Years 2.25",
+   "page": 4
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 371,
+   "unit": "USD/t",
+   "quote": "Opex SC6 FOB5 USD 371/t",
+   "page": 32,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "per tonne SC6, includes transport, customs and royalties"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 7096377,
+   "quote": "Mining 7,096,377",
+   "page": 93,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "SC6 Process Plant",
+   "value": 166583233,
+   "quote": "SC6 Process Plant 166,583,233",
+   "page": 93,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Lithium Sulphate Process Plant",
+   "value": 178623617,
+   "quote": "Lithium Sulphate Process Plant 178,623,617",
+   "page": 93,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD",
+   "review_note": "Primary Lithium Sulphate (PLS) plant is a downstream chemical plant included in the project capital"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Hydro Electric Power Plant and HV power line",
+   "value": 46538472,
+   "quote": "Hydro Electric Power Plant and HV power line 46,538,472",
+   "page": 93,
+   "l1": "offsite_infra",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Non Process Infrastructure",
+   "value": 30881497,
+   "quote": "Non Process Infrastructure 30,881,497",
+   "page": 93,
+   "l1": "onsite_infra",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Roads (MN to KD and MN to HEPP)",
+   "value": 41848038,
+   "quote": "Roads (MN to KD and MN to HEPP) 41,848,038",
+   "page": 93,
+   "l1": "offsite_infra",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Port Equipment (Roto Boxes, etc.)",
+   "value": 2040000,
+   "quote": "Port Equipment (Roto Boxes, etc.) 2,040,000",
+   "page": 93,
+   "l1": "offsite_infra",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "General and Administration",
+   "value": 22273096,
+   "quote": "General and Administration 22,273,096",
+   "page": 93,
+   "l1": "owners",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal",
+   "value": 495884339,
+   "quote": "Subtotal 495,884,339",
+   "page": 93,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency at 10% at P95 based on @RISK modelling",
+   "value": 49588433,
+   "quote": "Contingency at 10% at P95 based on @RISK modelling 49,588,433",
+   "page": 93,
+   "l1": "contingency",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total",
+   "value": 545472762,
+   "quote": "Total 545,472,762",
+   "page": 93,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capex (LOM)",
+   "value": 92,
+   "quote": "Sustaining Capex USD M (92)",
+   "page": 4,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true,
+   "l1": "other"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure Costs (LOM)",
+   "value": 19,
+   "quote": "Closure Costs USD M (19)",
+   "page": 4,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true,
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 49,
+   "quote": "Mining $559 M $49 13.2%",
+   "page": 6,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "context": {
+    "product": "SC6 concentrate, LOM average, excl. PLS/tin"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 22,
+   "quote": "Processing $250 M $22 5.9%",
+   "page": 6,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "context": {
+    "product": "SC6 concentrate, LOM average, excl. PLS/tin"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administration",
+   "value": 23,
+   "quote": "General and Administration $266 M $23 6.2%",
+   "page": 6,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "context": {
+    "product": "SC6 concentrate, LOM average, excl. PLS/tin"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transport",
+   "value": 252,
+   "quote": "Transport1 $2,865 M $252 68.0%",
+   "page": 6,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "context": {
+    "product": "SC6 concentrate, LOM average, excl. PLS/tin"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalty",
+   "value": 25,
+   "quote": "Royalty2 $268 M $25 6.7%",
+   "page": 6,
+   "l1": "royalties_taxes",
+   "l2": "royalties",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "context": {
+    "product": "SC6 concentrate, LOM average, excl. PLS/tin"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Totals",
+   "value": 371,
+   "quote": "Totals $4,208 M $371 100%",
+   "page": 6,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "context": {
+    "product": "SC6 concentrate, LOM average, excl. PLS/tin"
+   },
+   "review_note": "Total includes transport (68%) and royalty; SC6 cost apportioned excluding PLS, tin and artisanal tin"
+  }
+ ]
+}

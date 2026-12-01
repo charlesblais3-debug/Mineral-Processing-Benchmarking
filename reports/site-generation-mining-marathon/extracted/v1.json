@@ -1,0 +1,340 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Marathon",
+  "title": "Generation Mining Announces Feasibility Study Report Update for the Marathon Copper-Palladium Project",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2025-03-27",
+  "effective_date_quote": "March 27, 2025",
+  "primary_commodity": "PGM",
+  "by_products": [
+   "Cu",
+   "Ag"
+  ],
+  "country": "Canada",
+  "region": "Ontario",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "CAD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": null,
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 27700,
+   "unit": "t/d",
+   "quote": "Peak Process Plant Throughput tpd 27,700",
+   "page": 6,
+   "statistic": "design",
+   "context": {
+    "phase": "peak"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 12.5,
+   "unit": "years",
+   "quote": "over a mine life of 12.5 years",
+   "page": 2
+  },
+  {
+   "parameter": "strip_ratio",
+   "value": 2.8,
+   "unit": "t:t",
+   "quote": "Strip Ratio waste:ore 2.8",
+   "page": 6,
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1525,
+   "unit": "USD/oz",
+   "quote": "Palladium Price US$/oz 1,525",
+   "page": 3,
+   "metal": "Pd"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 950,
+   "unit": "USD/oz",
+   "quote": "Platinum Price US$/oz 950",
+   "page": 3,
+   "metal": "Pt"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2000,
+   "unit": "USD/oz",
+   "quote": "Gold Price US$/oz 2,000",
+   "page": 3,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.0,
+   "unit": "USD/lb",
+   "quote": "Copper Price US$/lb 4.00",
+   "page": 3,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1070,
+   "unit": "MCAD",
+   "quote": "After-Tax NPV6% $M 1,070",
+   "page": 3,
+   "currency": "CAD",
+   "context": {
+    "discount_rate_pct": 6
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 27.6,
+   "unit": "%",
+   "quote": "After-Tax IRR % 27.6%",
+   "page": 3
+  },
+  {
+   "parameter": "payback_years",
+   "value": 1.9,
+   "unit": "years",
+   "quote": "After-Tax Payback years 1.9",
+   "page": 3
+  },
+  {
+   "parameter": "aisc",
+   "value": 781,
+   "unit": "USD/oz",
+   "quote": "Average All-in Sustaining Cost (b) US$/oz PdEq(c) 781",
+   "page": 6,
+   "metal": "PGM",
+   "currency": "USD",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "PdEq",
+    "note": "per oz palladium equivalent; excludes impact of Wheaton PMPA"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.74,
+   "unit": "USD/CAD",
+   "quote": "exchange rate of 0.74 US dollar per 1.00 Canadian dollar",
+   "page": 8,
+   "context": {
+    "pair": "USD per CAD"
+   },
+   "review_note": "Reserve NSR rate; economic analysis table uses C$1.35 per US$ (1.35)"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mobile Equipment for Construction",
+   "value": 74,
+   "quote": "Mobile Equipment for Construction(a) 74",
+   "page": 5,
+   "l1": "mining",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Processing Plant",
+   "value": 280,
+   "quote": "Processing Plant 280",
+   "page": 5,
+   "l1": "process",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure",
+   "value": 88,
+   "quote": "Infrastructure 88",
+   "page": 5,
+   "l1": "onsite_infra",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TSF, Water Management and Earthworks",
+   "value": 97,
+   "quote": "TSF, Water Management and Earthworks 97",
+   "page": 5,
+   "l1": "tailings_water",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM, General and Owners Cost",
+   "value": 198,
+   "quote": "EPCM, General and Owners Cost 198",
+   "page": 5,
+   "l1": "indirects",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Preproduction, Startup, Commissioning",
+   "value": 169,
+   "quote": "Preproduction, Startup, Commissioning 169",
+   "page": 5,
+   "l1": "indirects",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 87,
+   "quote": "Contingency 87",
+   "page": 5,
+   "l1": "contingency",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Initial Capital",
+   "value": 992,
+   "quote": "Initial Capital 992",
+   "page": 5,
+   "is_total": true,
+   "l1": "other",
+   "review_note": "Before preproduction revenue (C$184M) which gives net C$809M",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital",
+   "value": 565,
+   "quote": "Sustaining Capital 565",
+   "page": 5,
+   "is_total": true,
+   "l1": "other",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure and Reclamation Costs",
+   "value": 72,
+   "quote": "Closure and Reclamation Costs 72",
+   "page": 5,
+   "is_total": true,
+   "l1": "other",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 12.93,
+   "quote": "Mining(a) $/t processed 12.93",
+   "page": 6,
+   "l1": "mining",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 8.57,
+   "quote": "Processing $/t processed 8.57",
+   "page": 6,
+   "l1": "processing",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administration",
+   "value": 2.62,
+   "quote": "General & Administration $/t processed 2.62",
+   "page": 6,
+   "l1": "ga",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Concentrate Transport Costs",
+   "value": 1.96,
+   "quote": "Concentrate Transport Costs $/t processed 1.96",
+   "page": 6,
+   "l1": "offsite",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Treatment & Refining Charges",
+   "value": 2.38,
+   "quote": "Treatment & Refining Charges $/t processed 2.38",
+   "page": 6,
+   "l1": "offsite",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 0.1,
+   "quote": "Royalties $/t processed 0.10",
+   "page": 6,
+   "l1": "royalties_taxes",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 28.56,
+   "quote": "Total Operating Costs $/t processed 28.56",
+   "page": 6,
+   "is_total": true,
+   "l1": "other",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining cost per tonne mined",
+   "value": 3.49,
+   "quote": "Mining cost per tonne mined is C$3.49/t",
+   "page": 6,
+   "l1": "mining",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "is_total": true
+  }
+ ]
+}

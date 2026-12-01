@@ -1,0 +1,387 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "River Valley",
+  "title": "New Age Metals Delivers New Positive Preliminary Economic Assessment of the River Valley Palladium Project",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2023-06-29",
+  "effective_date_quote": "June 29 th , 2023",
+  "primary_commodity": "PGM",
+  "by_products": [
+   "Cu"
+  ],
+  "country": "Canada",
+  "region": "Ontario",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "study",
+  "currency": "CAD",
+  "cost_base_year": 2023,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "sag_mill",
+   "ball_mill",
+   "pebble_crush",
+   "flotation",
+   "regrind",
+   "conc_thickener",
+   "conc_filter",
+   "tails_thickener"
+  ],
+  "quote": "crushed in a single primary jaw crusher to 150 mm sizing (380 mtph); SAG mill in closed circuit with a recycle pebble crusher and ball mill to produce flotation feed (310 mtph); Rougher flotation, regrinding of the associated concentrate, three-stage cleaning circuit to produce the final concentrate; Concentrate dewatering, filtering, drying for shipping to the smelter; Tailings thickening",
+  "page": 5
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 6850,
+   "unit": "t/d",
+   "quote": "Daily process plant throughput (tpd) | 6,850",
+   "page": 2,
+   "statistic": "design"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 16,
+   "unit": "years",
+   "quote": "Mine Life (years) | 16",
+   "page": 2
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.19,
+   "unit": "g/t",
+   "quote": "Process Plant Head Grade PdEq g/t | 1.19",
+   "page": 2,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "PdEq"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 71.5,
+   "unit": "%",
+   "quote": "Palladium Process Plant Recovery (%) | 71.5",
+   "page": 2,
+   "metal": "Pd",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2150,
+   "unit": "USD/oz",
+   "quote": "Palladium Price (Base case) US$/oz | 2,150",
+   "page": 2,
+   "metal": "Pd"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1050,
+   "unit": "USD/oz",
+   "quote": "US$1,050/oz Pt",
+   "page": 1,
+   "metal": "Pt"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1830,
+   "unit": "USD/oz",
+   "quote": "US$1,830/oz Au",
+   "page": 1,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.0,
+   "unit": "USD/lb",
+   "quote": "US$4.00/lb Cu",
+   "page": 1,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 135,
+   "unit": "MCAD",
+   "quote": "After-Tax Cumulative Undiscounted Cash Flow ($ M) | 344.0 NPV (5% Discount Rate) ($ M) | 135.0",
+   "page": 2,
+   "currency": "CAD",
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 11,
+   "unit": "%",
+   "quote": "IRR (%) | 11",
+   "page": 2
+  },
+  {
+   "parameter": "payback_years",
+   "value": 6.9,
+   "unit": "years",
+   "quote": "Payback (years) | 6.9",
+   "page": 2
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 1241,
+   "unit": "USD/oz",
+   "quote": "LOM Average Cash Cost US$/oz Pd | 1,241",
+   "page": 2,
+   "metal": "Pd",
+   "currency": "USD",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 1.35,
+   "unit": "CAD/USD",
+   "quote": "Exchange Rate US$:CDN$ | 1.35",
+   "page": 2,
+   "context": {
+    "pair": "CAD per USD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Open Pit Development and Equipment",
+   "value": 37.0,
+   "quote": "Open Pit Development and Equipment | 37.0 | 59.4 | 96.4",
+   "page": 2,
+   "l1": "mining",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant",
+   "value": 119.2,
+   "quote": "Process Plant | 119.2 | 119.2",
+   "page": 2,
+   "l1": "process",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "On-Site Infrastructure",
+   "value": 17.4,
+   "quote": "On-Site Infrastructure | 17.4 | 17.4",
+   "page": 2,
+   "l1": "onsite_infra",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Electrical Powerline",
+   "value": 30.0,
+   "quote": "Electrical Powerline | 30.0 | 30.0",
+   "page": 2,
+   "l1": "offsite_infra",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings Management Facility",
+   "value": 17.0,
+   "quote": "Tailings Management Facility | 17.0 | 27.0 | 44.0",
+   "page": 2,
+   "l1": "tailings_water",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Costs",
+   "value": 10.0,
+   "quote": "Owner’s Costs | 10.0 | 10.0",
+   "page": 2,
+   "l1": "owners",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 29.9,
+   "quote": "Contingency | 29.9 | 18.1 | 48.0",
+   "page": 2,
+   "l1": "contingency",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Capital (initial)",
+   "value": 268.7,
+   "quote": "Total Capital | 268.7 | 163 | 431.7",
+   "page": 2,
+   "is_total": true,
+   "partial_breakdown": true,
+   "review_note": "Table columns (initial/sustaining) are blank for some rows, so lines listed may not sum to total",
+   "l1": "other",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Open Pit Development and Equipment",
+   "value": 59.4,
+   "quote": "Open Pit Development and Equipment | 37.0 | 59.4 | 96.4",
+   "page": 2,
+   "l1": "mining",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings Management Facility",
+   "value": 27.0,
+   "quote": "Tailings Management Facility | 17.0 | 27.0 | 44.0",
+   "page": 2,
+   "l1": "tailings_water",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Mine Development",
+   "value": 37.1,
+   "quote": "Underground Mine Development | 37.1 | 37.1",
+   "page": 2,
+   "l1": "mining",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency",
+   "value": 18.1,
+   "quote": "Contingency | 29.9 | 18.1 | 48.0",
+   "page": 2,
+   "l1": "contingency",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total sustaining capital (LOM)",
+   "value": 163.0,
+   "quote": "Sustaining Capital Cost (Life of Mine) ($ M) | 163.0",
+   "page": 2,
+   "is_total": true,
+   "partial_breakdown": true,
+   "review_note": "Column attribution of some rows ambiguous; lines are partial",
+   "l1": "other",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Reclamation Bond and Closure",
+   "value": 16.3,
+   "quote": "Reclamation Bond and Closure | 16.3 | 16.3",
+   "page": 2,
+   "is_total": true,
+   "l1": "other",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open Pit Mining Cost (per t processed)",
+   "value": 12.63,
+   "quote": "Open Pit Mining Cost | $/t processed | 12.63",
+   "page": 2,
+   "l1": "mining",
+   "outside_total": true,
+   "review_note": "Per tonne of open-pit ore processed; LOM blended total (30.98) weights open pit and underground ore, so mining lines are not additive",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining Cost (per t processed)",
+   "value": 60.61,
+   "quote": "Underground Mining Cost | $/t processed | 60.61",
+   "page": 2,
+   "l1": "mining",
+   "outside_total": true,
+   "review_note": "Per tonne of underground ore processed; see open pit note",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Cost",
+   "value": 12.69,
+   "quote": "Process Cost | $/t processed | 12.69",
+   "page": 2,
+   "l1": "processing",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 2.01,
+   "quote": "G&A | $/t processed | 2.01",
+   "page": 2,
+   "l1": "ga",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Unit LoM Average Operating",
+   "value": 30.98,
+   "quote": "Unit LoM Average Operating | $/t processed | 30.98",
+   "page": 2,
+   "is_total": true,
+   "partial_breakdown": true,
+   "l1": "other",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open Pit Mining Cost (per t mined)",
+   "value": 2.95,
+   "quote": "Open Pit Mining Cost | $/t mined | 2.95",
+   "page": 2,
+   "l1": "mining",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_mined"
+  }
+ ]
+}

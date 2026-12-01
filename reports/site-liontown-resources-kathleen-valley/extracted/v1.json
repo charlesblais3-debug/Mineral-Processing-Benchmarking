@@ -1,0 +1,481 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Kathleen Valley",
+  "title": "Kathleen Valley Lithium Project Definitive Feasibility Study (ASX announcement)",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2021-11-11",
+  "effective_date_quote": "11th November 2021",
+  "primary_commodity": "Li",
+  "by_products": [
+   "Ta"
+  ],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2021,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "magnetic_sep",
+   "gravity",
+   "flotation",
+   "conc_filter"
+  ],
+  "page": 11,
+  "quote": "sequential magnetic-gravity circuit for tantalum extraction followed by whole-ore flotation (WOF) and filtration"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 2.5,
+   "unit": "Mt/a",
+   "quote": "Feed Rate 2.5 Mtpa",
+   "page": 27,
+   "statistic": "design",
+   "context": {
+    "phase": "Stage 1, Years 1-2"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.3,
+   "unit": "%",
+   "quote": "LOM average % Li2O & Ta2O5 grades (diluted) processed (%/ ppm) 1.30/117",
+   "page": 12,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 78,
+   "unit": "%",
+   "quote": "Average Li2O recovery (%) * 78%",
+   "page": 12,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "SC6.0",
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 6,
+   "unit": "%",
+   "quote": "SC6.0 (grade %) 6%",
+   "page": 12,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "concentrate": "SC6"
+   }
+  },
+  {
+   "parameter": "strip_ratio",
+   "value": 6.8,
+   "unit": "t:t",
+   "quote": "Average LOM strip ratio (Open pit) 6.8:1",
+   "page": 12
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1392,
+   "unit": "USD/t",
+   "quote": "Weighted average LOM SC6.0 (US$ per tonne FOB Geraldton) US$1,392",
+   "page": 12,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "product": "SC6.0 spodumene concentrate"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.73,
+   "unit": "USD/AUD",
+   "quote": "Exchange rate – AUD:USD 0.73",
+   "page": 12,
+   "context": {
+    "pair": "USD per AUD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 4200,
+   "unit": "MAUD",
+   "quote": "Post-tax NPV8% (real, post-tax) (A$B) $4.2B",
+   "page": 11,
+   "currency": "AUD",
+   "derived": true,
+   "context": {
+    "discount_rate_pct": 8,
+    "derived_note": "A$4.2B stated; expressed as 4,200 MAUD"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 57,
+   "unit": "%",
+   "quote": "Internal Rate of Return (IRR %) 57%",
+   "page": 11
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.3,
+   "unit": "years",
+   "quote": "Payback (years post-production) 2.3",
+   "page": 11
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 327,
+   "unit": "USD/t",
+   "quote": "Cash operating costs (LOM,US$/dmt) (1)(2) (including tantalum credits) ~US$327/dmt of SC6.0",
+   "page": 11,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "per tonne SC6.0, incl. tantalum credits, excl. royalties"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 452,
+   "unit": "USD/t",
+   "quote": "AISC (Years 1-10 US$/ dmt) (5) ~US$452/dmt of SC6.0",
+   "page": 11,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "basis": "per tonne SC6.0, Years 1-10"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Treatment Plant (2.5Mtpa)",
+   "value": 105.0,
+   "quote": "Treatment Plant 105.0 26.4",
+   "page": 33,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Treatment Plant (4Mtpa expansion)",
+   "value": 26.4,
+   "quote": "Treatment Plant 105.0 26.4",
+   "page": 33,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Reagents & Plant Services (2.5Mtpa)",
+   "value": 38.0,
+   "quote": "Reagents & Plant Services 38.0 0.9",
+   "page": 33,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Reagents & Plant Services (4Mtpa expansion)",
+   "value": 0.9,
+   "quote": "Reagents & Plant Services 38.0 0.9",
+   "page": 33,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure (including paste fill plants) (2.5Mtpa)",
+   "value": 86.8,
+   "quote": "Infrastructure (including paste fill plants) 86.8 16.8",
+   "page": 33,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Infrastructure (including paste fill plants) (4Mtpa expansion)",
+   "value": 16.8,
+   "quote": "Infrastructure (including paste fill plants) 86.8 16.8",
+   "page": 33,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction In-directs (2.5Mtpa)",
+   "value": 36.5,
+   "quote": "Construction In-directs 36.5 7.7",
+   "page": 33,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Construction In-directs (4Mtpa expansion)",
+   "value": 7.7,
+   "quote": "Construction In-directs 36.5 7.7",
+   "page": 33,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Management Costs (2.5Mtpa)",
+   "value": 36.1,
+   "quote": "Management Costs 36.1 8.0",
+   "page": 33,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Management Costs (4Mtpa expansion)",
+   "value": 8.0,
+   "quote": "Management Costs 36.1 8.0",
+   "page": 33,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners Project Costs (2.5Mtpa)",
+   "value": 35.2,
+   "quote": "Owners Project Costs 35.2 1.2",
+   "page": 33,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Owners Project Costs (4Mtpa expansion)",
+   "value": 1.2,
+   "quote": "Owners Project Costs 35.2 1.2",
+   "page": 33,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency (2.5Mtpa)",
+   "value": 26.5,
+   "quote": "Contingency 26.5 4.6",
+   "page": 33,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency (4Mtpa expansion)",
+   "value": 4.6,
+   "quote": "Contingency 26.5 4.6",
+   "page": 33,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining (2.5Mtpa)",
+   "value": 1.2,
+   "quote": "Mining 1.2 -",
+   "page": 33,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-production (2.5Mtpa)",
+   "value": 107.2,
+   "quote": "Pre-production 107.2 -",
+   "page": 33,
+   "l1": "other",
+   "review_note": "pre-production costs line within owner's/management subtotal; nature not itemised",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal (direct, 2.5Mtpa)",
+   "value": 267.5,
+   "quote": "Subtotal 267.5 51.8",
+   "page": 33,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal (management/owners/pre-production, 2.5Mtpa)",
+   "value": 178.5,
+   "quote": "Subtotal 178.5 9.2",
+   "page": 33,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Subtotal (direct, 4Mtpa expansion)",
+   "value": 51.8,
+   "quote": "Subtotal 267.5 51.8",
+   "page": 33,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Subtotal (management/owners, 4Mtpa expansion)",
+   "value": 9.2,
+   "quote": "Subtotal 178.5 9.2",
+   "page": 33,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Total (2.5Mtpa)",
+   "value": 472.5,
+   "quote": "Project Total (A$M)(1) 472.5 65.6",
+   "page": 33,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Project Total (4Mtpa expansion)",
+   "value": 65.6,
+   "quote": "Project Total (A$M)(1) 472.5 65.6",
+   "page": 33,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining capital (LOM)",
+   "value": 449,
+   "quote": "Sustaining capital is estimated at an average annual amount of $19M p.a. and $449M over the LOM",
+   "page": 33,
+   "l1": "other",
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 189,
+   "quote": "Mining 185 189",
+   "page": 34,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "context": {
+    "product": "SC6.0 concentrate, LOM average"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 93,
+   "quote": "Processing 89 93",
+   "page": 34,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "context": {
+    "product": "SC6.0 concentrate, LOM average"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transport and logistics",
+   "value": 55,
+   "quote": "Transport and logistics 55 55",
+   "page": 34,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "context": {
+    "product": "SC6.0 concentrate, LOM average"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 37,
+   "quote": "G&A 38 37",
+   "page": 34,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "context": {
+    "product": "SC6.0 concentrate, LOM average"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Tantalum Credit",
+   "value": -47,
+   "quote": "Tantalum Credit (48) (47)",
+   "page": 34,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "context": {
+    "product": "SC6.0 concentrate, LOM average"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Cash Operating Cost (excl. royalties)",
+   "value": 327,
+   "quote": "exc. Royalties) 319 327",
+   "page": 34,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "context": {
+    "product": "SC6.0 concentrate, LOM average"
+   }
+  }
+ ]
+}

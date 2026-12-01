@@ -1,0 +1,203 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Savannah",
+  "title": "Updated Savannah Ore Reserve and Mine Plan",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2020-07-31",
+  "effective_date_quote": "31 July 2020",
+  "primary_commodity": "Ni",
+  "by_products": [
+   "Cu",
+   "Co"
+  ],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "underground",
+  "project_status": "care_maintenance",
+  "currency": "AUD",
+  "cost_base_year": 2020,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation"
+  ],
+  "quote": "The Savannah processing plant consists of conventional crushing, grinding, flotation, and concentrate handling",
+  "page": 7
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 0.96,
+   "unit": "Mt/a",
+   "quote": "ramping up ore production to 960,000t per annum",
+   "page": 2,
+   "statistic": "design",
+   "context": {
+    "phase": "mine plan ramp-up target"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 13,
+   "unit": "years",
+   "quote": "estimated 13 year mine life",
+   "page": 2
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 83,
+   "unit": "%",
+   "quote": "recoveries average 83% Ni, 98% Cu and 92% Co",
+   "page": 3,
+   "metal": "Ni",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 98,
+   "unit": "%",
+   "quote": "recoveries average 83% Ni, 98% Cu and 92% Co",
+   "page": 3,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 92,
+   "unit": "%",
+   "quote": "recoveries average 83% Ni, 98% Cu and 92% Co",
+   "page": 3,
+   "metal": "Co",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 15750,
+   "unit": "USD/t",
+   "quote": "Nickel 15,750 0.70 22,500",
+   "page": 3,
+   "metal": "Ni"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 6300,
+   "unit": "USD/t",
+   "quote": "Copper 6,300 0.70 9,000",
+   "page": 3,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 38500,
+   "unit": "USD/t",
+   "quote": "Cobalt 38,500 0.70 55,000",
+   "page": 3,
+   "metal": "Co"
+  },
+  {
+   "parameter": "aisc",
+   "value": 7.54,
+   "unit": "AUD/lb",
+   "quote": "Site All-in Costs11 $7.54 $7.14",
+   "page": 4,
+   "metal": "Ni",
+   "currency": "AUD",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "A$/lb payable Ni, net of Cu and Co by-product credits, Base Case"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.7,
+   "unit": "USD/AUD",
+   "quote": "AUD:USD 0.70",
+   "page": 3,
+   "context": {
+    "pair": "USD per AUD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Mining capital (LOMP)",
+   "value": 201.98,
+   "quote": "Total Capital 201,980 210,501",
+   "page": 38,
+   "l1": "mining",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Mining capital only (A$201,980k LOMP); part of LOM capital total A$223M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Life of Mine Capital Costs",
+   "value": 223,
+   "quote": "Life of Mine Capital Costs 223 223",
+   "page": 4,
+   "is_total": true,
+   "partial_breakdown": true,
+   "l1": "other",
+   "review_note": "Restart of existing Savannah operation (care and maintenance): classed as growth capital",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining operating cost (LOMP)",
+   "value": 897.309,
+   "quote": "Total 897,309 766,520",
+   "page": 38,
+   "l1": "mining",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Life of Mine Operating Costs",
+   "value": 1384,
+   "quote": "Life of Mine Operating Costs9 1,384 1,384",
+   "page": 4,
+   "is_total": true,
+   "partial_breakdown": true,
+   "l1": "other",
+   "review_note": "Excludes royalties and freight",
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Costs (A$/lb payable Ni)",
+   "value": 8.29,
+   "quote": "Operating Costs10 $8.29 $8.29",
+   "page": 4,
+   "is_total": true,
+   "l1": "other",
+   "review_note": "A$/lb payable Ni, LOM average, excludes royalties",
+   "currency": "AUD",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "By Product Credits",
+   "value": -2.47,
+   "quote": "By Product Credits $(2.47) $(2.92)",
+   "page": 4,
+   "l1": "other",
+   "outside_total": true,
+   "review_note": "A$/lb payable Ni, Base Case",
+   "currency": "AUD",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable"
+  }
+ ]
+}

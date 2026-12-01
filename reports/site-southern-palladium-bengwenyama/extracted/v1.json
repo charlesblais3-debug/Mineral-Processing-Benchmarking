@@ -1,0 +1,293 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Bengwenyama",
+  "title": "Prefeasibility Study Results: Project NPV8 of USD1.059bn; Maiden JORC Ore Reserve of 6.29 million oz @ 6.17g/t PGM (6E)",
+  "standard": "JORC",
+  "study_level": "PFS",
+  "effective_date": "2024-10-28",
+  "effective_date_quote": "28 October 2024",
+  "primary_commodity": "PGM",
+  "by_products": [
+   "Cr"
+  ],
+  "country": "South Africa",
+  "region": "Limpopo",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation"
+  ],
+  "quote": "MF2 (2x Mill and Float process) processing infrastructure with an average recovery rate of 85%",
+  "page": 10
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 2400,
+   "unit": "kt/a",
+   "quote": "Processing Rate ktpa 2,040 2,400",
+   "page": 4,
+   "statistic": "design",
+   "context": {}
+  },
+  {
+   "parameter": "lom_years",
+   "value": 29,
+   "unit": "years",
+   "quote": "Life of Mine Years 36 29",
+   "page": 4
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 6.1,
+   "unit": "g/t",
+   "quote": "6E Grade Delivered to Plant g/t 6.42 6.10",
+   "page": 4,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "6E"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 85,
+   "unit": "%",
+   "quote": "6E Recovery % 81% 85%",
+   "page": 4,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "6E"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1557,
+   "unit": "USD/oz",
+   "quote": "Basket Price USD/6E oz 1,529 1,557",
+   "page": 4,
+   "metal": "PGM",
+   "context": {
+    "basis": "6E"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1059,
+   "unit": "MUSD",
+   "quote": "NPV 8% (post-tax) USD million 698 1,059",
+   "page": 4,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 28,
+   "unit": "%",
+   "quote": "IRR (post-tax) % 21% 28%",
+   "page": 4
+  },
+  {
+   "parameter": "payback_years",
+   "value": 6.5,
+   "unit": "years",
+   "quote": "Payback Period from Ground Break Years 5.5 6.5",
+   "page": 4,
+   "review_note": "Payback from ground break (start of construction); 6.0 years from first mining"
+  },
+  {
+   "parameter": "aisc",
+   "value": 800,
+   "unit": "USD/oz",
+   "quote": "All In Sustaining Costs (\"AISC\") USD/6E oz 836 800",
+   "page": 4,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "currency": "USD",
+   "context": {
+    "basis": "6E"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 19.57,
+   "unit": "ZAR/USD",
+   "quote": "Exchange Rate ZAR/USD 18.87 19.57",
+   "page": 4,
+   "context": {
+    "pair": "ZAR per USD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Direct Mining Capital",
+   "value": 73,
+   "quote": "Direct Mining Capital 1,429 73",
+   "page": 13,
+   "l1": "mining",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Capitalised Development",
+   "value": 23,
+   "quote": "Capitalised Development 449 23",
+   "page": 13,
+   "l1": "mining",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Plant Capital",
+   "value": 129,
+   "quote": "Plant Capital 2,519 129",
+   "page": 13,
+   "l1": "process",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TSF Capital",
+   "value": 42,
+   "quote": "TSF Capital 820 42",
+   "page": 13,
+   "l1": "tailings_water",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Shared Infrastructure Capital",
+   "value": 63,
+   "quote": "Shared Infrastructure Capital 1,240 63",
+   "page": 13,
+   "l1": "onsite_infra",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 55,
+   "quote": "Contingency 1,079 55",
+   "page": 13,
+   "l1": "contingency",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Initial Capital",
+   "value": 385,
+   "quote": "Total Initial Capital 7,536 385",
+   "page": 13,
+   "is_total": true,
+   "l1": "other",
+   "review_note": "Table total ZAR7,536m / USD385m; text states ZAR7,736m / USD385m incl. contingency",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Stay-in-Business Capital",
+   "value": 469,
+   "quote": "Total Stay-in-Business Capital 9,171 469",
+   "page": 13,
+   "is_total": true,
+   "l1": "other",
+   "review_note": "LOM stay-in-business capital; separate 'ongoing capital' (direct project capital after year four, USD94m) not included here",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 58.7,
+   "quote": "Mining 2,657 58.7 352",
+   "page": 14,
+   "l1": "mining",
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 20.9,
+   "quote": "Processing 947 20.9 126",
+   "page": 14,
+   "l1": "processing",
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Central & Technical Services",
+   "value": 27.7,
+   "quote": "Central & Technical Services 1,253 27.7 166",
+   "page": 14,
+   "l1": "ga",
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Cash Operating Costs",
+   "value": 107.3,
+   "quote": "Cash Operating Costs 4,857 107.3 644",
+   "page": 14,
+   "is_total": true,
+   "l1": "other",
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 14.3,
+   "quote": "Royalties 645 14.3 86",
+   "page": 14,
+   "l1": "royalties_taxes",
+   "outside_total": true,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Off-Mine Operating Costs",
+   "value": 1.3,
+   "quote": "Off-Mine Operating Costs 59 1.3 8",
+   "page": 14,
+   "l1": "offsite",
+   "outside_total": true,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

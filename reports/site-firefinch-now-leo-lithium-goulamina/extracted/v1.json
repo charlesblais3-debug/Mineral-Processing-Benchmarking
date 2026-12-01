@@ -1,0 +1,430 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Goulamina",
+  "title": "Goulamina Lithium Project Update to DFS Delivers NPV of A$4.1 Billion and 83% IRR (ASX announcement)",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2021-12-06",
+  "effective_date_quote": "6 December 2021",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "Mali",
+  "region": "Bougouni",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2021,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "secondary_crush",
+   "tertiary_crush",
+   "ball_mill",
+   "magnetic_sep",
+   "flotation",
+   "conc_filter",
+   "tails_thickener"
+  ],
+  "page": 7,
+  "quote": "Three-stage crushing to a P80 of 6.2 millimetres with a fine ore bin and overflow dead stockpile"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 2.3,
+   "unit": "Mt/a",
+   "quote": "Annual Mine Throughput 2.3 rising to 4.0 million tonnes",
+   "page": 3,
+   "statistic": "design",
+   "context": {
+    "phase": "Stage 1"
+   }
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 4.0,
+   "unit": "Mt/a",
+   "quote": "Annual Mine Throughput 2.3 rising to 4.0 million tonnes",
+   "page": 3,
+   "statistic": "design",
+   "context": {
+    "phase": "Stage 2"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 180,
+   "unit": "µm",
+   "quote": "estimated P80 of 180 µm based on a closing screen",
+   "page": 7
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 6.1,
+   "unit": "%",
+   "quote": "Concentrate 20.6 6.1 80.34",
+   "page": 9,
+   "metal": "Li",
+   "statistic": "single",
+   "context": {
+    "concentrate": "SC6, Li2O, locked cycle test (adjusted)"
+   }
+  },
+  {
+   "parameter": "mass_yield_pct",
+   "value": 20.6,
+   "unit": "%",
+   "quote": "Concentrate 20.6 6.1 80.34",
+   "page": 9,
+   "statistic": "single",
+   "context": {
+    "product": "spodumene concentrate, locked cycle test (adjusted)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 80.34,
+   "unit": "%",
+   "quote": "Concentrate 20.6 6.1 80.34",
+   "page": 9,
+   "metal": "Li",
+   "statistic": "single",
+   "context": {
+    "to_product": "spodumene concentrate, locked cycle test (adjusted)",
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.51,
+   "unit": "%",
+   "quote": "Ore Reserves (Proven and Probable) 52 million tonnes at 1.51 % Li2O",
+   "page": 3,
+   "metal": "Li",
+   "statistic": "single",
+   "context": {
+    "basis": "Li2O",
+    "note": "Ore Reserve grade"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 978,
+   "unit": "USD/t",
+   "quote": "Life of mine average price is US$978 per tonne",
+   "page": 5,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "product": "SC6 spodumene concentrate"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 2900,
+   "unit": "MUSD",
+   "quote": "Post-tax NPV (8%) A$4.1 billion (US$2.9 billion)",
+   "page": 3,
+   "derived": true,
+   "context": {
+    "discount_rate_pct": 8,
+    "derived_note": "US$2.9 billion stated; expressed as 2,900 MUSD"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 83,
+   "unit": "%",
+   "quote": "Post-tax IRR (real) 83%",
+   "page": 3
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 312,
+   "unit": "USD/t",
+   "quote": "Cash Costs (Life of Mine) US$312 per tonne concentrate",
+   "page": 3,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "per tonne spodumene concentrate (C1)"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 365,
+   "unit": "USD/t",
+   "quote": "(AISC) (Life of Mine) US$365 per tonne concentrate",
+   "page": 3,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "per tonne spodumene concentrate"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine Development (Stage 1)",
+   "value": 9,
+   "quote": "Mine Development 9 - 9",
+   "page": 12,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant (Stage 1)",
+   "value": 113,
+   "quote": "Process Plant 113 48 151",
+   "page": 12,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Non-Process Infrastructure (Stage 1)",
+   "value": 56,
+   "quote": "Non-Process Infrastructure 56 - 56",
+   "page": 12,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Management (Stage 1)",
+   "value": 22,
+   "quote": "Management 22 10 32",
+   "page": 12,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners Costs (Stage 1)",
+   "value": 28,
+   "quote": "Owners Costs 28 5 33",
+   "page": 12,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency (Stage 1)",
+   "value": 28,
+   "quote": "Contingency 28 7 35",
+   "page": 12,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total (Stage 1)",
+   "value": 255,
+   "quote": "Total 255 70 325",
+   "page": 12,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Process Plant (Stage 2)",
+   "value": 48,
+   "quote": "Process Plant 113 48 151",
+   "page": 12,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Management (Stage 2)",
+   "value": 10,
+   "quote": "Management 22 10 32",
+   "page": 12,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Owners Costs (Stage 2)",
+   "value": 5,
+   "quote": "Owners Costs 28 5 33",
+   "page": 12,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency (Stage 2)",
+   "value": 7,
+   "quote": "Contingency 28 7 35",
+   "page": 12,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total (Stage 2)",
+   "value": 70,
+   "quote": "Total 255 70 325",
+   "page": 12,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Stage 2 expansion 2.3 to 4.0 Mtpa, preliminary estimate (+15/-10%)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 84,
+   "quote": "Mining 87 84 -3",
+   "page": 13,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "spodumene concentrate (SC6), Updated DFS, LOM"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transport",
+   "value": 99,
+   "quote": "Transport 99 99 0",
+   "page": 13,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "spodumene concentrate (SC6), Updated DFS, LOM"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Power",
+   "value": 39,
+   "quote": "Processing - Power 39 39 1",
+   "page": 13,
+   "l1": "processing",
+   "l2": "power",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "spodumene concentrate (SC6), Updated DFS, LOM"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Consumables",
+   "value": 46,
+   "quote": "Processing - Consumables 29 46 17",
+   "page": 13,
+   "l1": "processing",
+   "l2": "maintenance",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "spodumene concentrate (SC6), Updated DFS, LOM"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Maintenance",
+   "value": 8,
+   "quote": "Processing - Maintenance 4 8 40",
+   "page": 13,
+   "l1": "processing",
+   "l2": "maintenance",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "spodumene concentrate (SC6), Updated DFS, LOM"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Assay",
+   "value": 4,
+   "quote": "Processing - Assay 2 4 24",
+   "page": 13,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "spodumene concentrate (SC6), Updated DFS, LOM"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Mobile Equipment",
+   "value": 4,
+   "quote": "Processing - Mobile Equipment 1 4 3",
+   "page": 13,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "spodumene concentrate (SC6), Updated DFS, LOM"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Labour",
+   "value": 10,
+   "quote": "Processing - Labour 8 10 2",
+   "page": 13,
+   "l1": "processing",
+   "l2": "labour",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "spodumene concentrate (SC6), Updated DFS, LOM"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administration",
+   "value": 18,
+   "quote": "General and Administration 16 18 2",
+   "page": 13,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "spodumene concentrate (SC6), Updated DFS, LOM"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 312,
+   "quote": "Total 285 312 27",
+   "page": 13,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "spodumene concentrate (SC6), Updated DFS, LOM"
+   },
+   "review_note": "Total includes transport/port handling; rounded table"
+  }
+ ]
+}

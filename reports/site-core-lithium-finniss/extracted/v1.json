@@ -1,0 +1,354 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Finniss",
+  "title": "Finniss Definitive Feasibility Study and Maiden Ore Reserve (ASX announcement)",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2019-04-17",
+  "effective_date_quote": "17 April 2019",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "Australia",
+  "region": "Northern Territory",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2019,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "dms"
+  ],
+  "page": 4,
+  "quote": "construction of a new three stage 1Mtpa Dense Media Separation (DMS) plant"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.0,
+   "unit": "Mt/a",
+   "quote": "construction of a new three stage 1Mtpa Dense Media Separation (DMS) plant",
+   "page": 4,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.42,
+   "unit": "%",
+   "quote": "Li2O Head Grade % 1.42%",
+   "page": 11,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 71.7,
+   "unit": "%",
+   "quote": "Recovery % 71.7%",
+   "page": 11,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "DMS concentrate (5.5% Li2O)",
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 5.5,
+   "unit": "%",
+   "quote": "Li2O Bene. Grade % 5.50%",
+   "page": 11,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "concentrate": "SC5.5"
+   }
+  },
+  {
+   "parameter": "strip_ratio",
+   "value": 13.0,
+   "unit": "t:t",
+   "quote": "Strip Ratio1 W:O 13.0 : 1",
+   "page": 11
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "DMS Plant",
+   "value": 33809357,
+   "quote": "DMS Plant $ 33,809,357",
+   "page": 36,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mobilisation",
+   "value": 2803416,
+   "quote": "Mobilisation $ 2,803,416",
+   "page": 36,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site Establishment & Setup",
+   "value": 2665007,
+   "quote": "Site Establishment & Setup $ 2,665,007",
+   "page": 36,
+   "l1": "onsite_infra",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TSF",
+   "value": 2000000,
+   "quote": "TSF $ 2,000,000",
+   "page": 36,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Office & Site Infrastructure",
+   "value": 1250000,
+   "quote": "Office & Site Infrastructure $ 1,250,000",
+   "page": 36,
+   "l1": "onsite_infra",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Raw Water System",
+   "value": 638812,
+   "quote": "Raw Water System $ 638,812",
+   "page": 36,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Roads",
+   "value": 160668,
+   "quote": "Roads $ 160,668",
+   "page": 36,
+   "l1": "onsite_infra",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Up-front Capital Costs",
+   "value": 43327260,
+   "quote": "Total Up-front Capital Costs $ 43,327,260",
+   "page": 36,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "review_note": "Pre-strip mining (Grants and BP33) is reported separately below and not included in this total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-strip Grants",
+   "value": 29608775,
+   "quote": "Pre-strip Grants $ 29,608,775",
+   "page": 36,
+   "l1": "mining",
+   "outside_total": true,
+   "review_note": "pre-production stripping; report states start-up capex of about $73M which appears to combine up-front capital and Grants pre-strip",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-strip BP33",
+   "value": 25341881,
+   "quote": "Pre-strip BP33 $ 25,341,881",
+   "page": 36,
+   "l1": "mining",
+   "outside_total": true,
+   "review_note": "pre-production stripping for second pit",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Demobilisation",
+   "value": 2041395,
+   "quote": "Demobilisation $ 2,041,395",
+   "page": 36,
+   "is_total": true,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Rehab & Sustaining Capital",
+   "value": 1508000,
+   "quote": "Rehab & Sustaining Capital $ 1,508,000",
+   "page": 36,
+   "is_total": true,
+   "l1": "other",
+   "review_note": "rehabilitation and sustaining capital combined in one line",
+   "multiplier": "",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Costs",
+   "value": 295,
+   "quote": "Sub-total : Mining Costs $408 $295 $206",
+   "page": 37,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD",
+   "context": {
+    "product": "5.5% Li2O DMS concentrate, excluding pre-strip"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Costs - Contractor",
+   "value": 270,
+   "quote": "Mining Costs - Contractor $379 $270 $189",
+   "page": 37,
+   "l1": "mining",
+   "part_of": "Mining Costs",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD",
+   "context": {
+    "product": "5.5% Li2O DMS concentrate, excluding pre-strip"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Costs - Owner",
+   "value": 25,
+   "quote": "Mining Costs - Owner $29 $25 $17",
+   "page": 37,
+   "l1": "mining",
+   "part_of": "Mining Costs",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD",
+   "context": {
+    "product": "5.5% Li2O DMS concentrate, excluding pre-strip"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 113,
+   "quote": "Processing $114 $113 $80",
+   "page": 37,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD",
+   "context": {
+    "product": "5.5% Li2O DMS concentrate, excluding pre-strip"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Hauling",
+   "value": 9,
+   "quote": "Hauling $9 $9 $6",
+   "page": 37,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD",
+   "context": {
+    "product": "5.5% Li2O DMS concentrate, excluding pre-strip"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administration",
+   "value": 4,
+   "quote": "General & Administration $4 $4 $3",
+   "page": 37,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD",
+   "context": {
+    "product": "5.5% Li2O DMS concentrate, excluding pre-strip"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Port Costs",
+   "value": 8,
+   "quote": "Port Costs $8 $8 $5",
+   "page": 37,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD",
+   "context": {
+    "product": "5.5% Li2O DMS concentrate, excluding pre-strip"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "C1 Operating Costs FOB",
+   "value": 429,
+   "quote": "C1 Operating Costs FOB1 $543 $429 $300",
+   "page": 37,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD",
+   "context": {
+    "product": "5.5% Li2O DMS concentrate, excluding pre-strip"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 80,
+   "quote": "Royalties $81 $80 $57",
+   "page": 37,
+   "l1": "royalties_taxes",
+   "outside_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD",
+   "context": {
+    "product": "5.5% Li2O DMS concentrate, excluding pre-strip"
+   }
+  }
+ ]
+}

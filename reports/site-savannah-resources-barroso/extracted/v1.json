@@ -1,0 +1,288 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Barroso",
+  "title": "Barroso Lithium Project Phase 1 Definitive Feasibility Study, Executive Summary",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2026-07-01",
+  "effective_date_quote": "July 2026",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "Portugal",
+  "region": "Boticas, Vila Real",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2026,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "screening",
+   "dms",
+   "flotation"
+  ],
+  "page": 24,
+  "quote": "Material ﬂows from crushing and screening to grinding, classiﬁcation, DMS, ﬂotation, thickening, and ﬁltration"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.5,
+   "unit": "Mt/a",
+   "quote": "designed for throughput rate of 1.5 Mtpa of lithium pegmatite ore",
+   "page": 24,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 1 (expansion to 3 Mtpa possible)"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.0,
+   "unit": "%",
+   "quote": "with an average feed grade of 1.0% Li2O",
+   "page": 24,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 70,
+   "unit": "%",
+   "quote": "overall LOM lithia recovery of 70%",
+   "page": 27,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "SC5.5",
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 14.8,
+   "unit": "kWh/t",
+   "quote": "ball mill work index 14.8 kWh/t",
+   "page": 24,
+   "statistic": "design",
+   "context": {
+    "test": "Bond ball mill work index (design basis)"
+   }
+  },
+  {
+   "parameter": "strip_ratio",
+   "value": 5.23,
+   "unit": "t:t",
+   "quote": "Strip Ratio 5.23",
+   "page": 82
+  },
+  {
+   "parameter": "lom_years",
+   "value": 15.5,
+   "unit": "years",
+   "quote": "Mine Life 15.50 Yr(s)",
+   "page": 82
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1788,
+   "unit": "USD/t",
+   "quote": "resulting in an average price per tonne of US$1,788 SC5.5",
+   "page": 80,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "product": "SC5.5 FOB Portugal, real, 2029 onwards"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 913,
+   "unit": "MUSD",
+   "quote": "US$913 Million post-tax",
+   "page": 82,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 43.2,
+   "unit": "%",
+   "quote": "post-tax IRR of 43.2%",
+   "page": 82
+  },
+  {
+   "parameter": "payback_years",
+   "value": 1.94,
+   "unit": "years",
+   "quote": "Payback Period (production start) 1.94 Yr(s)",
+   "page": 82
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 472.9,
+   "unit": "USD/t",
+   "quote": "Total C1 Costs 1,211,149 472.9",
+   "page": 65,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "per tonne SC5.5 shipped, net of by-product credit"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 646.3,
+   "unit": "USD/t",
+   "quote": "All-in-Sustaining Cost 1,655,072 646.3",
+   "page": 65,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "per tonne SC5.5 shipped"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Ore processing facility",
+   "value": 145.3,
+   "quote": "constitutes the single largest CAPEX item at US$145.3 million",
+   "page": 61,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total initial capital cost (incl. contingency)",
+   "value": 417.5,
+   "quote": "total initial capital cost for the project is estimated at US$417.5 million",
+   "page": 61,
+   "is_total": true,
+   "partial_breakdown": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "review_note": "Table 13-1 (capex by category) is an image, so only the process plant line is loaded; Key Metrics table shows initial capex net of grant US$322.7M, this is the gross figure"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining CAPEX (LOM)",
+   "value": 92.0,
+   "quote": "sustaining CAPEX totals US$92.0 million",
+   "page": 63,
+   "is_total": true,
+   "l1": "other",
+   "partial_breakdown": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure CAPEX",
+   "value": 237,
+   "quote": "currently estimated at US$237 million",
+   "page": 63,
+   "is_total": true,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Costs",
+   "value": 274.9,
+   "quote": "Mining Costs 703,938 274.9",
+   "page": 65,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "context": {
+    "product": "SC5.5 shipped, LOM real"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Costs",
+   "value": 194.2,
+   "quote": "Processing Costs 497,274 194.2",
+   "page": 65,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "context": {
+    "product": "SC5.5 shipped, LOM real"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Logistics Cost",
+   "value": 27.1,
+   "quote": "Logistics Cost 69,280 27.1",
+   "page": 65,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "context": {
+    "product": "SC5.5 shipped, LOM real"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A Cost",
+   "value": 64.4,
+   "quote": "G&A Cost 165,052 64.4",
+   "page": 65,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "context": {
+    "product": "SC5.5 shipped, LOM real"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "By-Product Credit",
+   "value": -87.6,
+   "quote": "By-Product Credit (224,396) (87.6)",
+   "page": 65,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "context": {
+    "product": "SC5.5 shipped, LOM real"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total C1 Costs",
+   "value": 472.9,
+   "quote": "Total C1 Costs 1,211,149 472.9",
+   "page": 65,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "context": {
+    "product": "SC5.5 shipped, LOM real"
+   }
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Sconi",
+  "title": "Sconi to generate $5 billion in free cashflow over 30-year mine life (updated Ore Reserve and financials)",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2019-06-13",
+  "effective_date_quote": "13 June 2019",
+  "primary_commodity": "Ni",
+  "by_products": [
+   "Co",
+   "Sc"
+  ],
+  "country": "Australia",
+  "region": "Queensland",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2019,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "hpal"
+  ],
+  "quote": "Aqueous pressure leach in an acidic sulphate medium to dissolve",
+  "page": 5
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 2.0,
+   "unit": "Mt/a",
+   "quote": "Autoclave Throughput mtpa 2.0",
+   "page": 15,
+   "statistic": "design"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 30,
+   "unit": "years",
+   "quote": "Life of Mine years 30",
+   "page": 15
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 94.8,
+   "unit": "%",
+   "quote": "Nickel recovery % 94.8",
+   "page": 15,
+   "metal": "Ni",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 95.7,
+   "unit": "%",
+   "quote": "Cobalt recovery % 95.7",
+   "page": 15,
+   "metal": "Co",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 7.0,
+   "unit": "USD/lb",
+   "quote": "Nickel price US$/lb 7.00",
+   "page": 15,
+   "metal": "Ni"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 30.0,
+   "unit": "USD/lb",
+   "quote": "Cobalt price US$/lb 30.00",
+   "page": 15,
+   "metal": "Co"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 817,
+   "unit": "MAUD",
+   "quote": "NPV at 8% discount rate (post-tax) $ million 817",
+   "page": 14,
+   "currency": "AUD",
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 15,
+   "unit": "%",
+   "quote": "IRR (post-tax) % 15",
+   "page": 14
+  },
+  {
+   "parameter": "payback_years",
+   "value": 5.8,
+   "unit": "years",
+   "quote": "Simple pay back (post-tax) years 5.8",
+   "page": 14
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 1.46,
+   "unit": "USD/lb",
+   "quote": "Total C1 cash costs net of Cobalt & Scandium US$/lb Ni 1.46",
+   "page": 15,
+   "metal": "Ni",
+   "currency": "USD",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "per lb Ni, net of Co and Sc credits, years 3-30"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.71,
+   "unit": "USD/AUD",
+   "quote": "Forex AUD/USD 0.71",
+   "page": 15,
+   "context": {
+    "pair": "USD per AUD"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-production capex",
+   "value": 974,
+   "quote": "Pre-production capex US$m 974",
+   "page": 15,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "l1": "other",
+   "review_note": "Total only (incl. US$110M contingency per p3); no area breakdown given"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 0.69,
+   "quote": "Mining 0.69",
+   "page": 17,
+   "l1": "mining",
+   "review_note": "US$ per pound of nickel produced",
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Ore handling",
+   "value": 0.39,
+   "quote": "Ore handling 0.39",
+   "page": 17,
+   "l1": "mining",
+   "review_note": "US$ per pound of nickel produced",
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 4.6,
+   "quote": "Processing 4.60",
+   "page": 17,
+   "l1": "processing",
+   "review_note": "US$ per pound of nickel produced",
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 0.35,
+   "quote": "G&A 0.35",
+   "page": 17,
+   "l1": "ga",
+   "review_note": "US$ per pound of nickel produced",
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Freight",
+   "value": 0.08,
+   "quote": "Freight 0.08",
+   "page": 17,
+   "l1": "offsite",
+   "review_note": "US$ per pound of nickel produced",
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Subtotal (C1 before by-product credits)",
+   "value": 6.1,
+   "quote": "Subtotal 6.10",
+   "page": 17,
+   "is_total": true,
+   "l1": "other",
+   "review_note": "US$ per lb Ni produced before Co and Sc credits",
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Less Co credit",
+   "value": -4.21,
+   "quote": "Less Co credit (4.21)",
+   "page": 17,
+   "l1": "other",
+   "outside_total": true,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Less Sc credit",
+   "value": -0.43,
+   "quote": "Less Sc credit (0.43)",
+   "page": 17,
+   "l1": "other",
+   "outside_total": true,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable"
+  }
+ ]
+}

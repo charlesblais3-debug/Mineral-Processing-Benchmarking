@@ -1,0 +1,336 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Kachi",
+  "title": "Lake Resources Kachi Project Phase One Definitive Feasibility Study (ASX announcement)",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2023-12-19",
+  "effective_date_quote": "19 December 2023",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "Argentina",
+  "region": "Catamarca",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2023,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "dle"
+  ],
+  "page": 59,
+  "quote": "Target Lilac DLE technology recovery rate"
+ },
+ "facts": [
+  {
+   "parameter": "payable_production",
+   "value": 25000,
+   "unit": "t/y",
+   "quote": "Phase 1 Target Lithium Carbonate Production Rate 25 ktpa of Lithium Carbonate Equivalent",
+   "page": 59,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "product": "LCE (battery-grade lithium carbonate), Phase 1; brine project, no ore throughput"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 80,
+   "unit": "%",
+   "quote": "Target Lilac DLE technology recovery rate 80% lithium extraction from the raw brine",
+   "page": 59,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "to_product": "DLE eluate (Lilac ion exchange)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 75.3,
+   "unit": "%",
+   "quote": "OVERALL LITHIUM RECOVERY 75.3%",
+   "page": 88,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "to_product": "lithium carbonate, overall process"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 25,
+   "unit": "years",
+   "quote": "Life of Mine Calendar Years 25 yrs",
+   "page": 110
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 2333,
+   "unit": "MUSD",
+   "quote": "NPV8 Post-Tax $M 2,333",
+   "page": 111,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 20.91,
+   "unit": "%",
+   "quote": "IRR Post-Tax % 20.91",
+   "page": 111
+  },
+  {
+   "parameter": "payback_years",
+   "value": 4.25,
+   "unit": "years",
+   "quote": "Payback Period Years 4.25",
+   "page": 111
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Offsite Facilities/Infrastructure",
+   "value": 245.55,
+   "quote": "Offsite Facilities/Infrastructure 245.55",
+   "page": 94,
+   "l1": "offsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site Preparations and Infrastructure",
+   "value": 194.85,
+   "quote": "Site Preparations and Infrastructure 194.85",
+   "page": 94,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant – Stage 1",
+   "value": 430.61,
+   "quote": "Process Plant – Stage 1 430.61",
+   "page": 94,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Waste Management Facilities",
+   "value": 3.66,
+   "quote": "Waste Management Facilities 3.66",
+   "page": 94,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Direct Costs",
+   "value": 874.69,
+   "quote": "Direct Costs 874.69",
+   "page": 94,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirect Costs",
+   "value": 260.87,
+   "quote": "Indirect Costs 260.87",
+   "page": 94,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 171.1,
+   "quote": "Contingency 171.10",
+   "page": 94,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Costs",
+   "value": 70.0,
+   "quote": "Owner’s Costs 70.00",
+   "page": 94,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Installed Cost",
+   "value": 1376.67,
+   "quote": "Total Installed Cost 1,376.67",
+   "page": 94,
+   "is_total": true,
+   "review_note": "Includes 280 km grid transmission line and DLE/lithium carbonate plant (offsite facilities)",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Average Sustaining Capex",
+   "value": 6057,
+   "quote": "Average Sustaining Capex $’000 / annum 6,057",
+   "page": 110,
+   "multiplier": "k",
+   "basis_unit": "per_year",
+   "is_total": true,
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Labour",
+   "value": 397,
+   "quote": "Labour 10.01 397",
+   "page": 96,
+   "l1": "processing",
+   "l2": "labour",
+   "multiplier": "",
+   "basis_unit": "per_t_li_chemical",
+   "context": {
+    "product": "Li2CO3 (LCE), run-rate"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Utilities",
+   "value": 2315,
+   "quote": "Utilities 58.40 2,315",
+   "page": 96,
+   "l1": "processing",
+   "l2": "power",
+   "multiplier": "",
+   "basis_unit": "per_t_li_chemical",
+   "context": {
+    "product": "Li2CO3 (LCE), run-rate"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Utilities - Electricity associated with ZLD",
+   "value": 236,
+   "quote": "Utilities - Electricity associated with ZLD 5.96 236",
+   "page": 96,
+   "l1": "processing",
+   "l2": "power",
+   "multiplier": "",
+   "basis_unit": "per_t_li_chemical",
+   "context": {
+    "product": "Li2CO3 (LCE), run-rate"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Reagents + Lilac (DLE, IXM, Eluate Neutralisation)",
+   "value": 2228,
+   "quote": "Neutralisation) 56.22 2228",
+   "page": 96,
+   "l1": "processing",
+   "l2": "reagents",
+   "multiplier": "",
+   "basis_unit": "per_t_li_chemical",
+   "context": {
+    "product": "Li2CO3 (LCE), run-rate"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "NaOH by-product credits",
+   "value": -454,
+   "quote": "NaOH by-product credits -11.46 -454",
+   "page": 96,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_li_chemical",
+   "context": {
+    "product": "Li2CO3 (LCE), run-rate"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Consumables",
+   "value": 193,
+   "quote": "Consumables 4.87 193",
+   "page": 96,
+   "l1": "processing",
+   "l2": "maintenance",
+   "multiplier": "",
+   "basis_unit": "per_t_li_chemical",
+   "context": {
+    "product": "Li2CO3 (LCE), run-rate"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Maintenance",
+   "value": 219,
+   "quote": "Maintenance 5.52 219",
+   "page": 96,
+   "l1": "processing",
+   "l2": "maintenance",
+   "multiplier": "",
+   "basis_unit": "per_t_li_chemical",
+   "context": {
+    "product": "Li2CO3 (LCE), run-rate"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administration",
+   "value": 677,
+   "quote": "General and Administration 17.07 677",
+   "page": 96,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_li_chemical",
+   "context": {
+    "product": "Li2CO3 (LCE), run-rate"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Production and injection wells Opex",
+   "value": 236,
+   "quote": "Production and injection wells Opex 5.96 236",
+   "page": 96,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_li_chemical",
+   "context": {
+    "product": "Li2CO3 (LCE), run-rate"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost (Opex)",
+   "value": 6047,
+   "quote": "Total Operating Cost (Opex) 152.56 6047",
+   "page": 96,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_li_chemical",
+   "context": {
+    "product": "Li2CO3 (LCE), run-rate"
+   }
+  }
+ ]
+}

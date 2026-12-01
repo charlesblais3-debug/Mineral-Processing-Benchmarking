@@ -1,0 +1,354 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Manna",
+  "title": "Manna Lithium Project Definitive Feasibility Study (ASX announcement)",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2025-12-04",
+  "effective_date_quote": "4 December 2025",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "secondary_crush",
+   "tertiary_crush",
+   "ore_sorting",
+   "magnetic_sep",
+   "flotation"
+  ],
+  "page": 70,
+  "quote": "The MLP flowsheet will consist of three-stage crushing, ore sorting, milling, magnetic separation, slimes"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.8,
+   "unit": "Mt/a",
+   "quote": "Nameplate Mill Capacity Mtpa 1.8",
+   "page": 4,
+   "statistic": "design"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 14.3,
+   "unit": "years",
+   "quote": "Life-of-Mine (LOM) Years 14.3",
+   "page": 4
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.91,
+   "unit": "%",
+   "quote": "ROM Feed Grade (Years 1-10) Open Pit % Li2O 0.91",
+   "page": 4,
+   "metal": "Li",
+   "statistic": "single",
+   "context": {
+    "basis": "Li2O",
+    "period": "Years 1-10 open pit"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 72.8,
+   "unit": "%",
+   "quote": "LOM Average Processing Recovery % 72.8",
+   "page": 4,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "SC5.5",
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "strip_ratio",
+   "value": 14.9,
+   "unit": "t:t",
+   "quote": "LOM Average Strip Ratio Open Pit Waste/Ore 14.9",
+   "page": 4
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 180,
+   "unit": "µm",
+   "quote": "Grind Size (80% passing) µm 180",
+   "page": 71
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1253,
+   "unit": "USD/t",
+   "quote": "Spodumene Concentrate Price (SC5.5 CIF) USD/t SC5.5 1,253",
+   "page": 4,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "product": "SC5.5 spodumene concentrate, CIF"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.67,
+   "unit": "USD/AUD",
+   "quote": "Exchange Rate AUD:USD 0.67",
+   "page": 4,
+   "context": {
+    "pair": "USD per AUD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 472.4,
+   "unit": "MAUD",
+   "quote": "Post-tax NPV8 (ungeared) $472.4M",
+   "page": 84,
+   "currency": "AUD",
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 25.7,
+   "unit": "%",
+   "quote": "Post-tax IRR (ungeared) 25.7%",
+   "page": 84
+  },
+  {
+   "parameter": "payback_years",
+   "value": 3.5,
+   "unit": "years",
+   "quote": "Payback period (from first sales) 3.5 years",
+   "page": 84
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 965,
+   "unit": "AUD/t",
+   "quote": "LOM Cash Operating Unit Cost (FOB)# A$/t SC5.5 965",
+   "page": 4,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "currency": "AUD",
+   "context": {
+    "basis": "per tonne SC5.5 concentrate, FOB, excl. royalties"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 1101,
+   "unit": "AUD/t",
+   "quote": "LOM AISC OPEX* A$/t SC5.5 1,101",
+   "page": 4,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "currency": "AUD",
+   "context": {
+    "basis": "per tonne SC5.5 concentrate, FOB, incl. royalties"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining Pre-Production Capital",
+   "value": 81940000,
+   "quote": "Mining Pre-Production Capital 81,940,000",
+   "page": 81,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Bulk Earthworks",
+   "value": 11304458,
+   "quote": "Bulk Earthworks 11,304,458",
+   "page": 81,
+   "l1": "onsite_infra",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant & Infrastructure (including buildings)",
+   "value": 146740267,
+   "quote": "Process Plant & Infrastructure (including buildings) 146,740,267",
+   "page": 81,
+   "l1": "process",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Non-Process Infrastructure",
+   "value": 63902810,
+   "quote": "Non-Process Infrastructure 63,902,810",
+   "page": 81,
+   "l1": "onsite_infra",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Raw Water Borefield",
+   "value": 5850000,
+   "quote": "Raw Water Borefield 5,850,000",
+   "page": 81,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "First Fills, Spares & Miscellaneous Items",
+   "value": 3926833,
+   "quote": "First Fills, Spares & Miscellaneous Items 3,926,833",
+   "page": 81,
+   "l1": "indirects",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM Indirects",
+   "value": 53142907,
+   "quote": "EPCM Indirects 53,142,907",
+   "page": 81,
+   "l1": "indirects",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners Costs",
+   "value": 32335700,
+   "quote": "Owners Costs 32,335,700",
+   "page": 81,
+   "l1": "owners",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency & Growth Allowances",
+   "value": 39931158,
+   "quote": "Contingency & Growth Allowances 39,931,158",
+   "page": 81,
+   "l1": "contingency",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Direct Cost",
+   "value": 313664368,
+   "quote": "Total Direct Cost 313,664,368",
+   "page": 81,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Capital Cost",
+   "value": 439074133,
+   "quote": "Total Capital Cost 439,074,133",
+   "page": 81,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Mining Start-up Infrastructure and pre production",
+   "value": 68800164,
+   "quote": "Underground Mining Start-up Infrastructure and pre production 68,800,164",
+   "page": 83,
+   "l1": "mining",
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "total",
+   "review_note": "report table 'Sustaining and Development Capital' (68.8M UG start-up plus 10M closure = 78.8M total); closure loaded separately"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure Costs",
+   "value": 10000000,
+   "quote": "Closure Costs 10,000,000",
+   "page": 83,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "total",
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining - open pit",
+   "value": 417.0,
+   "quote": "Mining - open pit 1,152 417.0 279.4",
+   "page": 83,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD",
+   "context": {
+    "product": "SC5.5 spodumene concentrate, LOM, FOB Esperance"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining - Underground",
+   "value": 205.2,
+   "quote": "Mining - Underground 567 205.2 137.5",
+   "page": 83,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD",
+   "context": {
+    "product": "SC5.5 spodumene concentrate, LOM, FOB Esperance"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 342.7,
+   "quote": "Processing 947 342.7 229.6",
+   "page": 83,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD",
+   "context": {
+    "product": "SC5.5 spodumene concentrate, LOM, FOB Esperance"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Cash Cost (FOB, Esperance)",
+   "value": 964.7,
+   "quote": "Cash Cost (FOB, Esperance) 2,666 964.7 646.3",
+   "page": 83,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD",
+   "context": {
+    "product": "SC5.5 spodumene concentrate, LOM, FOB Esperance"
+   },
+   "review_note": "Processing line apparently includes site G&A and road haulage/port (Table 5: Processing and Site G&A A$30/t ore, haulage and port A$78/t SC5.5); no separate lines in Table 1-17"
+  }
+ ]
+}

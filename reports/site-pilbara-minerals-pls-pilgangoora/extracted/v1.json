@@ -1,0 +1,131 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Pilgangoora P2000",
+  "title": "Study Delivers 2Mtpa Expansion Option - Highly Accretive (P2000 PFS, ASX announcement)",
+  "standard": "JORC",
+  "study_level": "PFS",
+  "effective_date": "2024-06-21",
+  "effective_date_quote": "21 June 2024",
+  "primary_commodity": "Li",
+  "by_products": [
+   "Ta"
+  ],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "AUD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "magnetic_sep",
+   "flotation"
+  ],
+  "page": 4,
+  "quote": "pre-flotation magnetic separation and tantalum by-product recovery circuit"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 12.4,
+   "unit": "Mt/a",
+   "quote": "Total feed rate (diluted, all plants) M tpa 6.8 12.4",
+   "page": 3,
+   "statistic": "design",
+   "context": {
+    "phase": "P2000, all plants (new third concentrator plus existing)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 67.5,
+   "unit": "%",
+   "quote": "target average lithium recoveries of 67.5%",
+   "page": 4,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "to_product": "spodumene concentrate, new P2000 whole-of-ore flotation plant (0.9-1.2% Li2O feed subset)",
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 23,
+   "unit": "years",
+   "quote": "Mine life (from 30-Jun-24) years 34 23",
+   "page": 3
+  },
+  {
+   "parameter": "strip_ratio",
+   "value": 7.7,
+   "unit": "t:t",
+   "quote": "LOM strip ratio (incl. bulk wate) w:o 7.7x 7.7x",
+   "page": 3
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1500,
+   "unit": "USD/t",
+   "quote": "Long term price used (SC6) US$/t 1,500",
+   "page": 7,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "product": "SC6 spodumene concentrate, real"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.7,
+   "unit": "USD/AUD",
+   "quote": "Assumed long term exchange rate AUD: USD 0.70",
+   "page": 7,
+   "context": {
+    "pair": "USD per AUD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 2600,
+   "unit": "MAUD",
+   "quote": "P2000 Project Expansion incremental NPV (8% real)2 A$B 2.6",
+   "page": 7,
+   "currency": "AUD",
+   "derived": true,
+   "context": {
+    "discount_rate_pct": 8,
+    "derived_note": "A$2.6B stated; expressed as 2,600 MAUD",
+    "scope": "incremental NPV of P2000 expansion, post-tax"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 55,
+   "unit": "%",
+   "quote": "P2000 Expansion Project incremental IRR on cashflows (post-tax)2 % 55",
+   "page": 7,
+   "context": {
+    "scope": "incremental, post-tax"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "P2000 expansion capital (new whole of ore flotation plant)",
+   "value": 1.2,
+   "quote": "Capex (-20/+30% accuracy, including contingency and escalation) A$B 1.2",
+   "page": 7,
+   "multiplier": "B",
+   "currency": "AUD",
+   "basis_unit": "total",
+   "is_total": true,
+   "l1": "process",
+   "review_note": "P2000 expansion of operating Pilgangoora mine: growth capital, A$1.2B stated as single figure including contingency and escalation (-20/+30%); no breakdown. Opex stated only as range A$550-650/t FOB so not loaded."
+  }
+ ]
+}
