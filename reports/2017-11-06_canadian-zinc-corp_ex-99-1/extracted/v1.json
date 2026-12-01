@@ -149,6 +149,48 @@
    "unit": "years",
    "quote": "Post-Tax Payback Period (years from first revenue) 5.7 4.6 4.0",
    "page": 16
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 43.6,
+   "unit": "%",
+   "page": 305,
+   "quote": "Zinc 1,735.8",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Zn 1,735.8, Pb 1,576.8, Ag 665.3 US$M (Gross Revenue 3,977.9)"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 39.6,
+   "unit": "%",
+   "page": 305,
+   "quote": "Lead 1,576.8",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Zn 1,735.8, Pb 1,576.8, Ag 665.3 US$M (Gross Revenue 3,977.9)"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 16.7,
+   "unit": "%",
+   "page": 305,
+   "quote": "Silver 665.3",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Zn 1,735.8, Pb 1,576.8, Ag 665.3 US$M (Gross Revenue 3,977.9)"
+   },
+   "derived": true
   }
  ],
  "costs": [

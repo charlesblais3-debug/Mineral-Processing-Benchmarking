@@ -80,6 +80,34 @@
     "discount_rate_pct": 5,
     "case": "Base case"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 54.1,
+   "unit": "%",
+   "page": 203,
+   "quote": "US$350.3 M Au",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 350.3, Ag 297.0 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 45.9,
+   "unit": "%",
+   "page": 203,
+   "quote": "US$297.0 M Ag",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 350.3, Ag 297.0 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": [

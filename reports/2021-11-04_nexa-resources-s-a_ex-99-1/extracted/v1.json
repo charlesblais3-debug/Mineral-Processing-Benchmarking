@@ -181,6 +181,30 @@
    "context": {
     "discount_rate_pct": 9
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 11,
+   "unit": "%",
+   "page": 147,
+   "quote": "Lead represents 11% of El Porvenir’s gross revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 17,
+   "unit": "%",
+   "page": 147,
+   "quote": "Silver represents 17% of El Porvenir’s gross revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

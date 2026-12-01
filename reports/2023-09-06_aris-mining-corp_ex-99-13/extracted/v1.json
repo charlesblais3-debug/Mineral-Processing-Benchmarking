@@ -180,6 +180,34 @@
    "context": {
     "pair": "COP per USD"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 99.7,
+   "unit": "%",
+   "page": 213,
+   "quote": "Gold revenue US$M 4,385.7",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 4,385.7, Ag 13.6 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 0.3,
+   "unit": "%",
+   "page": 213,
+   "quote": "Silver credit US$M 13.6",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 4,385.7, Ag 13.6 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": [

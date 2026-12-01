@@ -127,6 +127,30 @@
    "page": 26,
    "metal": "Au",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 99.0,
+   "unit": "%",
+   "page": 34,
+   "quote": "Gold will represent 99% of San Gabriel’s gross revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 1.0,
+   "unit": "%",
+   "page": 34,
+   "quote": "silver will only contribute to 1% of the revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

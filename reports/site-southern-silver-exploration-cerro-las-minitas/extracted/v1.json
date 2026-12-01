@@ -234,6 +234,76 @@
    "context": {
     "basis": "AgEq"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 43.2,
+   "unit": "%",
+   "page": 312,
+   "quote": "Revenue - Ag $mm 1,930",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ag 1,930, Au 87, Cu 333, Pb 570, Zn 1,549 $mm"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 1.9,
+   "unit": "%",
+   "page": 312,
+   "quote": "Revenue - Au $mm 87",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ag 1,930, Au 87, Cu 333, Pb 570, Zn 1,549 $mm"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 7.5,
+   "unit": "%",
+   "page": 312,
+   "quote": "Revenue - Cu $mm 333",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ag 1,930, Au 87, Cu 333, Pb 570, Zn 1,549 $mm"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 12.8,
+   "unit": "%",
+   "page": 312,
+   "quote": "Revenue - Pb $mm 570",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ag 1,930, Au 87, Cu 333, Pb 570, Zn 1,549 $mm"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 34.7,
+   "unit": "%",
+   "page": 312,
+   "quote": "Revenue - Zn $mm 1,549",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ag 1,930, Au 87, Cu 333, Pb 570, Zn 1,549 $mm"
+   },
+   "derived": true
   }
  ],
  "costs": [

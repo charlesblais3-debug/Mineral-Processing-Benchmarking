@@ -176,6 +176,34 @@
    "quote": "LOM AISC $/oz Au 985",
    "page": 51,
    "metal": "Au"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 99.5,
+   "unit": "%",
+   "page": 51,
+   "quote": "Gross gold revenue $ M 5,650",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 5,650, Ag 29 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 0.5,
+   "unit": "%",
+   "page": 48,
+   "quote": "Silver sales/credit $ M -29",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 5,650, Ag 29 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": [

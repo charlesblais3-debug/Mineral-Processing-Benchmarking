@@ -126,6 +126,54 @@
    "context": {
     "basis": "by-product, Phase I LOM"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 53,
+   "unit": "%",
+   "page": 198,
+   "quote": "It is estimated copper will contribute 53% of net revenues, nickel 14%, PGMs 29%, cobalt 2%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "NSR"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ni",
+   "value": 14,
+   "unit": "%",
+   "page": 198,
+   "quote": "It is estimated copper will contribute 53% of net revenues, nickel 14%, PGMs 29%, cobalt 2%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "NSR"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "PGM",
+   "value": 29,
+   "unit": "%",
+   "page": 198,
+   "quote": "It is estimated copper will contribute 53% of net revenues, nickel 14%, PGMs 29%, cobalt 2%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "NSR"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Co",
+   "value": 2,
+   "unit": "%",
+   "page": 198,
+   "quote": "It is estimated copper will contribute 53% of net revenues, nickel 14%, PGMs 29%, cobalt 2%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "NSR"
+   }
   }
  ],
  "costs": [

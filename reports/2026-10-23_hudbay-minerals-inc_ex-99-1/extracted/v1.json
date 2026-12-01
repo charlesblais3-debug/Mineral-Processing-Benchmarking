@@ -135,6 +135,18 @@
    "page": 42,
    "metal": "Cu",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 94,
+   "unit": "%",
+   "page": 286,
+   "quote": "copper constitutes approximately 94% of total revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

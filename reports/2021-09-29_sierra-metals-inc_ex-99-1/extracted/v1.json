@@ -160,6 +160,48 @@
    "context": {
     "discount_rate_pct": 8
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 77.1,
+   "unit": "%",
+   "page": 124,
+   "quote": "Copper k$ 1,680,297",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM net sales by metal: Au 233,617, Ag 265,316, Cu 1,680,297 k$"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 10.7,
+   "unit": "%",
+   "page": 124,
+   "quote": "Gold k$ 233,617",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM net sales by metal: Au 233,617, Ag 265,316, Cu 1,680,297 k$"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 12.2,
+   "unit": "%",
+   "page": 124,
+   "quote": "Silver k$ 265,316",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM net sales by metal: Au 233,617, Ag 265,316, Cu 1,680,297 k$"
+   },
+   "derived": true
   }
  ],
  "costs": [

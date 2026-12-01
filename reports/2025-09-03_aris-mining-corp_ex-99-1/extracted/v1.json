@@ -183,6 +183,48 @@
    "quote": "Life of mine average all in sustaining cost $/oz Au 534",
    "page": 147,
    "metal": "Au"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 93.4,
+   "unit": "%",
+   "page": 146,
+   "quote": "Total $M 10,403",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 10,403, Ag 461, Cu 271 US$M (gold revenue plus by-product credits)"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 4.1,
+   "unit": "%",
+   "page": 146,
+   "quote": "Total $M 461",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 10,403, Ag 461, Cu 271 US$M (gold revenue plus by-product credits)"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 2.4,
+   "unit": "%",
+   "page": 146,
+   "quote": "Copper by-product credits Copper concentrate $M 271",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 10,403, Ag 461, Cu 271 US$M (gold revenue plus by-product credits)"
+   },
+   "derived": true
   }
  ],
  "costs": [

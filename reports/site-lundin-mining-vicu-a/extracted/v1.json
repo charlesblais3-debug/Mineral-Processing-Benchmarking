@@ -75,6 +75,48 @@
     "discount_rate_pct": 8,
     "note": "whole Vicuña district plan"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 59.7,
+   "unit": "%",
+   "page": 384,
+   "quote": "Gross Copper Revenue 217,916",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM gross revenue by metal: Cu 217,916, Au 118,279, Ag 28,538"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 32.4,
+   "unit": "%",
+   "page": 384,
+   "quote": "Gross Gold Revenue 118,279",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM gross revenue by metal: Cu 217,916, Au 118,279, Ag 28,538"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 7.8,
+   "unit": "%",
+   "page": 384,
+   "quote": "Gross Silver Revenue 28,538",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM gross revenue by metal: Cu 217,916, Au 118,279, Ag 28,538"
+   },
+   "derived": true
   }
  ],
  "costs": [

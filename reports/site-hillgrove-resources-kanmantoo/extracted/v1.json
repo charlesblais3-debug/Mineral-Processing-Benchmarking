@@ -132,6 +132,18 @@
    "context": {
     "basis": "A$ per tonne payable Cu"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 5,
+   "unit": "%",
+   "page": 65,
+   "quote": "overall gold revenue for Stage 1 is also around 5% of total project revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

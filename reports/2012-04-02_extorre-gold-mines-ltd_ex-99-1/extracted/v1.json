@@ -130,6 +130,30 @@
    "context": {
     "case": "Option A (1,300 tpd)"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 48,
+   "unit": "%",
+   "page": 29,
+   "quote": "gold is expected to contribute approximately 48% of the projected future revenue stream",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 52,
+   "unit": "%",
+   "page": 29,
+   "quote": "silver the remaining 52%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

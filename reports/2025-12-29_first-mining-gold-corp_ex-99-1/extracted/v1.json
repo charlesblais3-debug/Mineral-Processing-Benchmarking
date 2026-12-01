@@ -91,6 +91,30 @@
    "unit": "years",
    "quote": "On a post-tax basis, the NPV5% is US$2,150 million, the IRR is 40.9%, and the payback period is 1.8 years.",
    "page": 42
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 90,
+   "unit": "%",
+   "page": 31,
+   "quote": "Approximately 90% of the revenue for the proposed Project is derived from gold",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 10,
+   "unit": "%",
+   "page": 31,
+   "quote": "with 10% derived from silver",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

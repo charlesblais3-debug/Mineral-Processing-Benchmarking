@@ -239,6 +239,7 @@ const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).
 const OPERATING = p => p.study_level === "operating";
 const STAGE = p => OPERATING(p) ? "Operating" : ({ FS: "Feasibility", PFS: "Pre-feasibility", PEA: "PEA", resource: "Resource only" }[p.study_level] || p.study_level);
 const famLabel = k => L.families[k] || k;
+const SITE_LABEL = { greenfield_remote: "Remote greenfield", greenfield_connected: "Connected greenfield", brownfield: "Brownfield" };
 const COMS = [["Au", "Gold"], ["Cu", "Copper"], ["Ni", "Nickel"], ["Fe", "Iron ore"], ["Ag", "Silver"], ["Zn", "Zinc/lead"], ["Li", "Lithium"], ["PGM", "PGM"]]
   .filter(([k]) => P.some(p => p.commodity === k));
 const comColors = () => Object.fromEntries(COMS.map(([k]) => [k, css("--" + k.toLowerCase())]));
@@ -260,7 +261,7 @@ const PRESETS = [
   { id: "procopex", title: `Process OPEX per tonne vs throughput`, x: "tpd", y: "process_opex", ylab: `Process OPEX (US$/t milled, ${Y})`, fit: true },
   { id: "bwi", title: `Bond ball mill work index vs throughput`, x: "tpd", y: "bwi", ylab: "Bond ball mill work index (kWh/t)", fit: false },
 ];
-const state = { com: "", bp: "", stage: "", fam: "", cont: "", ctry: "", sel: [], preset: "capex", log: true, fit: true, sort: "name", dir: 1 };
+const state = { com: "", bp: "", cop: true, stage: "", fam: "", cont: "", ctry: "", sel: [], preset: "capex", log: true, fit: true, sort: "name", dir: 1 };
 try { const s = JSON.parse(localStorage.getItem("mpb-state") || "{}"); Object.assign(state, s); } catch (e) {}
 const save = () => { try { localStorage.setItem("mpb-state", JSON.stringify(state)); } catch (e) {} };
 
@@ -271,7 +272,7 @@ function filteredBase() {
     && (!state.fam || p.families.includes(state.fam))
     && (!state.cont || p.continent === state.cont)
     && (!state.ctry || p.country_std === state.ctry)
-    && (!state.bp || bpOf(p).has(state.bp)));
+    && (!state.bp || (state.cop ? coOf(p).has(state.bp) : bpOf(p).has(state.bp))));
 }
 function filtered() {
   const rows = filteredBase();
@@ -310,10 +311,12 @@ const BP_NAMES = { Au: "Gold", Ag: "Silver", Cu: "Copper", Mo: "Molybdenum", Zn:
   PGM: "PGM", Fe: "Iron", U: "Uranium", Sb: "Antimony", Ta: "Tantalum", Sn: "Tin", Cr: "Chromium", Sc: "Scandium", Re: "Rhenium", W: "Tungsten", Bi: "Bismuth" };
 const bpOf = p => new Set((p.by_products || []).map(b => ["Pt", "Pd", "Rh", "Ru", "Ir", "Os"].includes(b) ? "PGM" : b)
   .filter(b => BP_NAMES[b] && b !== p.commodity));
+// Co-products: by-products carrying >= 10 % of revenue (Mo >= 5 %), from the report's stated split or an estimate.
+const coOf = p => new Set(((p.shares && p.shares.co) || []).map(b => ["Pt", "Pd", "Rh"].includes(b) ? "PGM" : b).filter(b => BP_NAMES[b]));
 function bpOptions(com) {
   if (!com) return [];
-  const n = {};
-  P.filter(p => p.commodity === com).forEach(p => bpOf(p).forEach(b => { n[b] = (n[b] || 0) + 1; }));
+  const n = {}, of = state.cop ? coOf : bpOf;
+  P.filter(p => p.commodity === com).forEach(p => of(p).forEach(b => { n[b] = (n[b] || 0) + 1; }));
   return Object.entries(n).filter(([, c]) => c >= 3).sort((a, b) => b[1] - a[1]);
 }
 
@@ -330,7 +333,9 @@ function renderFilters() {
   const chip = (grp, val, text) => `<button class="chip" data-g="${grp}" data-v="${val}" aria-pressed="${state[grp] === val}">${text}</button>`;
   $("#filters").innerHTML = `
     <div class="group"><span class="lab">Commodity</span>${chip("com", "", "All")}${COMS.map(([k, n]) => chip("com", k, `<span class="dot ${k}"></span> ${n}`)).join("")}</div>
-    ${bps.length ? `<div class="group"><span class="lab">By-product</span>${chip("bp", "", "Any")}${bps.map(([k, c]) => chip("bp", k, `${BP_NAMES[k]} <span class="muted">${c}</span>`)).join("")}</div>` : ""}
+    ${state.com && (bps.length || bpOptions.length) ? `<div class="group"><span class="lab">By-product</span>${chip("bp", "", "Any")}${bps.map(([k, c]) => chip("bp", k, `${BP_NAMES[k]} <span class="muted">${c}</span>`)).join("")}
+      <label class="muted" style="font-size:12px; margin-left:6px" title="Co-product: at least 10 % of LOM revenue (molybdenum 5 %), from the report's revenue split or an estimate from grade x recovery x price. Unchecked: every payable metal the report lists."><input type="checkbox" id="f-cop" ${state.cop ? "checked" : ""}> Co-products only</label>
+      ${state.cop ? `<span class="muted" style="font-size:12px">${P.filter(p => p.commodity === state.com && p.by_products.length && !p.shares).length} without a revenue split</span>` : ""}</div>` : ""}
     <div class="group"><span class="lab">Stage</span>${chip("stage", "", "All")}${chip("stage", "st", "Studies")}${chip("stage", "op", "Operating")}</div>
     <div class="group"><span class="lab">Flowsheet</span><select class="sel" id="f-fam" aria-label="Flowsheet"><option value="">All flowsheets</option>${fams.map(f => `<option value="${f}" ${state.fam === f ? "selected" : ""}>${esc(famLabel(f))}</option>`).join("")}</select></div>
     <div class="group"><span class="lab">Region</span>
@@ -341,6 +346,7 @@ function renderFilters() {
   $("#f-fam").onchange = e => { state.fam = e.target.value; save(); rerender(); };
   $("#f-cont").onchange = e => { state.cont = e.target.value; if (state.ctry && !P.some(p => p.country_std === state.ctry && p.continent === state.cont)) state.ctry = ""; save(); rerender(true); };
   $("#f-ctry").onchange = e => { state.ctry = e.target.value; save(); rerender(true); };
+  if ($("#f-cop")) $("#f-cop").onchange = e => { state.cop = e.target.checked; save(); rerender(); };
   if ($("#f-selclear")) $("#f-selclear").onclick = () => { state.sel = []; save(); rerender(); };
   $("#e-fam").innerHTML = `<option value="">Any flowsheet</option>` + fams.map(f => `<option value="${f}">${esc(famLabel(f))}</option>`).join("");
 }
@@ -590,6 +596,8 @@ function renderSheet(p) {
         <span class="pill">${esc(p.standard || "")}</span>
         <span class="pill">${esc([p.region, p.country].filter(Boolean).join(", "))}</span>
         <span class="pill">Effective ${esc(p.effective_date || "–")}</span>
+        ${p.site_setting ? `<span class="pill" title="${esc(p.site_setting.evidence || "")}">${esc(SITE_LABEL[p.site_setting.value] || p.site_setting.value)}</span>${srcBtn(p.site_setting)}` : ""}
+        ${p.shares ? `<span class="pill" title="${esc(p.shares.note || "")}">Revenue ${Object.entries(p.shares.pct).sort((a, b) => b[1] - a[1]).map(([m, v]) => `${m} ${fmt(v, 0)}%`).join(" · ")}${p.shares.src === "estimated" ? " (est.)" : ""}</span>${p.shares.src === "stated" ? srcBtn(p.shares) : ""}` : ""}
         ${p.location ? (["stated", "utm"].includes(p.location.method)
           ? `<span class="pill">${fmt(Math.abs(p.location.lat), 3)}°${p.location.lat >= 0 ? "N" : "S"} ${fmt(Math.abs(p.location.lon), 3)}°${p.location.lon >= 0 ? "E" : "W"}${p.location.method === "utm" ? " (from UTM)" : ""}</span>${srcBtn(p.location)}`
           : `<span class="pill muted">Location approximate (${p.location.method === "region" ? "region centre" : "country"})</span>`) : ""}

@@ -112,6 +112,42 @@
    "unit": "years",
    "quote": "Payback 2.59 years",
    "page": 14
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 90,
+   "unit": "%",
+   "page": 193,
+   "quote": "zinc contributes 90% to the overall revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 8,
+   "unit": "%",
+   "page": 193,
+   "quote": "These metals contribute approximately 8% and 2% respectively",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 2,
+   "unit": "%",
+   "page": 193,
+   "quote": "These metals contribute approximately 8% and 2% respectively",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

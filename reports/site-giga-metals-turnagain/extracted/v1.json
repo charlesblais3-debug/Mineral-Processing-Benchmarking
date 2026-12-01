@@ -135,6 +135,62 @@
    "unit": "years",
    "quote": "IRR % 11.1 11.4 Payback Period years 6.9 5.7",
    "page": 35
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ni",
+   "value": 90.1,
+   "unit": "%",
+   "page": 385,
+   "quote": "Nickel Revenue Million $ 591 16,476",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ni 16,476, Co 1,695, Pd 82, Pt 28 million $"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Co",
+   "value": 9.3,
+   "unit": "%",
+   "page": 385,
+   "quote": "Cobalt Revenue Million $ 60 1,695",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ni 16,476, Co 1,695, Pd 82, Pt 28 million $"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pd",
+   "value": 0.4,
+   "unit": "%",
+   "page": 385,
+   "quote": "Palladium Revenue Million $ 3 82",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ni 16,476, Co 1,695, Pd 82, Pt 28 million $"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pt",
+   "value": 0.2,
+   "unit": "%",
+   "page": 385,
+   "quote": "Platinum Revenue Million $ 1 28",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ni 16,476, Co 1,695, Pd 82, Pt 28 million $"
+   },
+   "derived": true
   }
  ],
  "costs": [

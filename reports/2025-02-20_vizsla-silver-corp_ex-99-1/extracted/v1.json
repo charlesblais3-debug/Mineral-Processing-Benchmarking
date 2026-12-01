@@ -249,6 +249,34 @@
    "context": {
     "basis": "AgEq, co-product"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 60.9,
+   "unit": "%",
+   "page": 315,
+   "quote": "Ag Revenue US$M 2,566",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ag 2,566, Au 1,649 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 39.1,
+   "unit": "%",
+   "page": 315,
+   "quote": "Au Revenue US$M 1,649",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ag 2,566, Au 1,649 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": [

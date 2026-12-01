@@ -135,6 +135,42 @@
    "context": {
     "basis": "C1 cash cost per lb Cu produced"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 88,
+   "unit": "%",
+   "page": 398,
+   "quote": "Copper contributes 88% to the net revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "NSR"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Mo",
+   "value": 10,
+   "unit": "%",
+   "page": 398,
+   "quote": "followed by molybdenum with 10%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "NSR"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 2,
+   "unit": "%",
+   "page": 398,
+   "quote": "silver credits in copper concentrate (2%)",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "NSR"
+   }
   }
  ],
  "costs": [

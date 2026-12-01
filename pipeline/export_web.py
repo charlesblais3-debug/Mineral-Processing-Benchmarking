@@ -164,6 +164,9 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
             "unit_ops": json.loads(fs["unit_ops"]) if fs else [],
             "flowsheet_src": {"page": fs["page"], "quote": fs["description_quote"], "url": url} if fs else None,
             "metrics": {k: v for k, v in metrics.items() if v},
+            "shares": revenue_shares(facts, metal, json.loads(r["by_products"] or "[]"), best_fact, url),
+            "site_setting": next(({"value": f["value_text"] or f["value"], "evidence": json.loads(f["context"] or "{}").get("evidence"),
+                                   **_src(f, url)} for f in facts if f["parameter_key"] == "site_setting"), None),
             "location": _location(r["id"], r["country"], r["region"], url),
             "country_std": geo.country_key(r["country"]), "continent": geo.continent(r["country"]),
             "facts": [{"key": f["parameter_key"], "label": params[f["parameter_key"]]["label"],
@@ -198,6 +201,50 @@ def _location(report_id: str, country, region, url) -> dict | None:
         return {"lat": loc["lat"], "lon": loc["lon"], "method": loc["method"], "page": loc["page"], "quote": loc["quote"],
                 "url": url, "verified": True}
     return geo.approximate(country, region)
+
+
+PGM_METALS = ("Pt", "Pd", "Rh", "Ru", "Ir", "Os")
+# A by-product counts as a co-product (it shapes mineralogy and flowsheet) at >= 10 % of revenue; molybdenum at >= 5 %,
+# since any meaningful Mo means a dedicated Cu-Mo separation circuit.
+CO_THRESHOLD = {"Mo": 5.0}
+
+
+def _is_co(metal: str, share: float) -> bool:
+    return share >= CO_THRESHOLD.get(metal, 10.0)
+
+
+def revenue_shares(facts, primary, by_products, best_fact, url) -> dict:
+    """Share of LOM revenue by metal. Stated (or derived from stated revenue by metal) when the report gives it;
+    otherwise estimated from head grade x recovery x price for every payable metal (before payables and TC/RC).
+    Returns {"src": "stated"|"estimated", "pct": {metal: share}, "co": [co-products, see _is_co], ...source}."""
+    stated = {}
+    first = None
+    for f in facts:
+        if f["parameter_key"] == "revenue_share_pct" and f["value"] is not None and f["metal"]:
+            m = "PGM" if f["metal"] in PGM_METALS else f["metal"]
+            stated[m] = stated.get(m, 0) + f["value"]
+            first = first or f
+    if stated:
+        co = [m for m, v in stated.items() if m != primary and _is_co(m, v)]
+        return {"src": "stated", "pct": {m: round(v, 1) for m, v in stated.items()}, "co": co, **_src(first, url)}
+    metals = [primary] + [b for b in by_products if b in ("Au", "Ag", "Cu", "Mo", "Zn", "Pb", "Ni", "Co", "PGM")]
+    val = {}
+    for m in metals:
+        g, rc, pr = best_fact("head_grade_lom", m), best_fact("recovery_lom", m), best_fact("metal_price", m)
+        if not (g and rc and pr):
+            continue
+        if g["unit"] == "g/t" and pr["unit"] == "USD/oz":
+            val[m] = g["value"] / 31.1035 * rc["value"] / 100 * pr["value"]
+        elif g["unit"] == "%" and pr["unit"] == "USD/lb":
+            val[m] = g["value"] / 100 * 2204.62 * rc["value"] / 100 * pr["value"]
+    if primary not in val or len(val) < 2:
+        return None
+    tot = sum(val.values())
+    pct = {m: round(v / tot * 100, 1) for m, v in val.items()}
+    missing = [m for m in metals if m not in val]
+    return {"src": "estimated", "pct": pct, "co": [m for m, v in pct.items() if m != primary and _is_co(m, v)],
+            "note": "estimated from LOM head grade x recovery x price (before payables and treatment charges)"
+                    + (f"; no data for {', '.join(missing)}" if missing else "")}
 
 
 def latest_per_project(projects: list[dict]) -> list[dict]:

@@ -91,6 +91,34 @@
    "context": {
     "pair": "USD per AUD"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ni",
+   "value": 84.9,
+   "unit": "%",
+   "page": 11,
+   "quote": "Nickel Revenue A$ M 44,429",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ni 44,429, Co 7,880 A$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Co",
+   "value": 15.1,
+   "unit": "%",
+   "page": 11,
+   "quote": "Cobalt Revenue A$ M 7,880",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ni 44,429, Co 7,880 A$M"
+   },
+   "derived": true
   }
  ],
  "costs": [

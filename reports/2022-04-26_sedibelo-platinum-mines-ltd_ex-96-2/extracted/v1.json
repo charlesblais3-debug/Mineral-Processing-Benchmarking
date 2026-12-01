@@ -118,6 +118,20 @@
     "basis": "4E",
     "note": "LOM average per payable 4E oz incl. SIB, closure, overheads, contingency"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "PGM",
+   "value": 97.4,
+   "unit": "%",
+   "page": 122,
+   "quote": "PGM (6E) Revenue (ZARm) 94 442",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM gross revenue (ZARm): PGM(6E) 94,442 vs base metal (Ni+Cu combined) 2,480; Ni and Cu not separable"
+   },
+   "derived": true
   }
  ],
  "costs": [

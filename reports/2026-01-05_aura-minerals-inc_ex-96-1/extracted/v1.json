@@ -146,6 +146,30 @@
    "page": 33,
    "metal": "Au",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 97,
+   "unit": "%",
+   "page": 209,
+   "quote": "Gold accounts for approximately 97% of gross project revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 3,
+   "unit": "%",
+   "page": 209,
+   "quote": "with silver contributing the remaining 3%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

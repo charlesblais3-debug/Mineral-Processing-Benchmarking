@@ -210,6 +210,44 @@
    "context": {
     "discount_rate_pct": 10.18
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 7.0,
+   "unit": "%",
+   "page": 283,
+   "quote": "Silver and gold represent 7.0% and 2.1% of El Brocal gross revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 2.1,
+   "unit": "%",
+   "page": 283,
+   "quote": "Silver and gold represent 7.0% and 2.1% of El Brocal gross revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 90.0,
+   "unit": "%",
+   "page": 283,
+   "quote": "represent a combined 10% of El Brocal",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "100% minus stated combined 10% of gross revenue from silver, gold, zinc and lead; Zn+Pb together = 10 - 7.0 - 2.1 = 0.9%, not split"
+   },
+   "derived": true
   }
  ],
  "costs": [

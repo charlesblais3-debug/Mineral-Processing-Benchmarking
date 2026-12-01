@@ -132,6 +132,18 @@
    "context": {
     "pair": "USD/AUD"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 3.0,
+   "unit": "%",
+   "page": 13,
+   "quote": "Silver contributes around 3% of project revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

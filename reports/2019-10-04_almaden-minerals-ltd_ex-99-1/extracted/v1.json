@@ -231,6 +231,30 @@
    "context": {
     "pair": "MXN per USD"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 53,
+   "unit": "%",
+   "page": 35,
+   "quote": "53 % of the revenue coming from gold",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 47,
+   "unit": "%",
+   "page": 35,
+   "quote": "47 % from silver",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

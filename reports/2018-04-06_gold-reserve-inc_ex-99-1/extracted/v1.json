@@ -120,6 +120,42 @@
    "context": {
     "note": "net of US$262/oz Cu and Ag by-product credit"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 83,
+   "unit": "%",
+   "page": 267,
+   "quote": "Gold Gross Revenue 83 %",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 0.5,
+   "unit": "%",
+   "page": 267,
+   "quote": "Silver Gross Revenue 0.5 %",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 16,
+   "unit": "%",
+   "page": 267,
+   "quote": "Copper Gross Revenue 16 %",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

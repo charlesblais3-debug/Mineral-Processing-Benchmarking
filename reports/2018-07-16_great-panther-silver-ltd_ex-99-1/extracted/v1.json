@@ -143,6 +143,76 @@
    "unit": "%",
    "quote": "Post-Tax Internal Rate of Return % 81.0",
    "page": 41
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 45.4,
+   "unit": "%",
+   "page": 184,
+   "quote": "Revenue Au Dore US$M 76.8",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 81.1 (4.3 conc + 76.8 doré), Ag 41.4 (38.1+3.3), Pb 13.3, Zn 36.2, Cu 6.7 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 23.2,
+   "unit": "%",
+   "page": 184,
+   "quote": "Revenue Ag US$M 38.1",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 81.1 (4.3 conc + 76.8 doré), Ag 41.4 (38.1+3.3), Pb 13.3, Zn 36.2, Cu 6.7 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 7.4,
+   "unit": "%",
+   "page": 184,
+   "quote": "Revenue Pb US$M 13.3",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 81.1 (4.3 conc + 76.8 doré), Ag 41.4 (38.1+3.3), Pb 13.3, Zn 36.2, Cu 6.7 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 20.3,
+   "unit": "%",
+   "page": 184,
+   "quote": "Revenue Zn US$M 36.2",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 81.1 (4.3 conc + 76.8 doré), Ag 41.4 (38.1+3.3), Pb 13.3, Zn 36.2, Cu 6.7 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 3.7,
+   "unit": "%",
+   "page": 184,
+   "quote": "Revenue Cu US$M 6.7",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 81.1 (4.3 conc + 76.8 doré), Ag 41.4 (38.1+3.3), Pb 13.3, Zn 36.2, Cu 6.7 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": [

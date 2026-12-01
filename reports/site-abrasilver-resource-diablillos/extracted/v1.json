@@ -147,6 +147,30 @@
    "context": {
     "basis": "AgEq"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 47,
+   "unit": "%",
+   "page": 360,
+   "quote": "revenue from gold sales corresponds to approximately 47% of the total",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 53,
+   "unit": "%",
+   "page": 360,
+   "quote": "income from silver sales accounts for the remaining 53%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

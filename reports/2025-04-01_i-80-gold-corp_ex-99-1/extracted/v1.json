@@ -81,6 +81,34 @@
    "page": 27,
    "metal": "Au",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 100.0,
+   "unit": "%",
+   "page": 282,
+   "quote": "Gold Sales 2,018.3",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 2,018.3, Ag 0.7 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 0.0,
+   "unit": "%",
+   "page": 282,
+   "quote": "Silver Sales 0.7",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 2,018.3, Ag 0.7 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": [

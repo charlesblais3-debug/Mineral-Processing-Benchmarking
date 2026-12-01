@@ -118,6 +118,48 @@
     "period": "FY2021 actual",
     "note": "last column (F2021) of Table 12 production"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 83.8,
+   "unit": "%",
+   "page": 161,
+   "quote": "Revenues Zn $ Mn 1,631 1,567 1,662",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal (sum of annual 2022-2033 revenues): Zn 13,034, Pb 1,143, Ag 1,384 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 7.3,
+   "unit": "%",
+   "page": 161,
+   "quote": "Pb $ Mn 178 166 176",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal (sum of annual 2022-2033 revenues): Zn 13,034, Pb 1,143, Ag 1,384 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 8.9,
+   "unit": "%",
+   "page": 161,
+   "quote": "Ag $ Mn 230 229 214",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal (sum of annual 2022-2033 revenues): Zn 13,034, Pb 1,143, Ag 1,384 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": []

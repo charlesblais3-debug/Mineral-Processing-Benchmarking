@@ -96,6 +96,30 @@
    "context": {
     "discount_rate_pct": 7.94
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 85.0,
+   "unit": "%",
+   "page": 213,
+   "quote": "in approximately 85% to 15% gold to silver ratio by volume and revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 15.0,
+   "unit": "%",
+   "page": 213,
+   "quote": "in approximately 85% to 15% gold to silver ratio by volume and revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

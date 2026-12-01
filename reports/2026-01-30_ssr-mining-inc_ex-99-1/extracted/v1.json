@@ -139,6 +139,30 @@
    "page": 24,
    "metal": "Au",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 84.4,
+   "unit": "%",
+   "page": 267,
+   "quote": "Gold Gross Revenue 84.4%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 15.6,
+   "unit": "%",
+   "page": 267,
+   "quote": "Copper Gross Revenue 15.6%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

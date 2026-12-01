@@ -196,6 +196,62 @@
     "n_samples": 42,
     "lab": "Certimin Lima (Transmin 2019 geometallurgical samples)"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 46.3,
+   "unit": "%",
+   "page": 3,
+   "quote": "Cu Gross Revenue US$ '000 $1,722,389",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM gross revenue by metal: Cu 1,722,389, Zn 1,395,966 + 262,660 (add Zn Intgr CJM) = 1,658,626, Pb 140,299, Ag stream revenue 196,913 (US$000); total 3,718,228. Ag is only the stream revenue line; payable Ag in Cu concentrate is within Cu revenue"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 44.6,
+   "unit": "%",
+   "page": 3,
+   "quote": "Zn Gross Revenue US$ '000 $1,395,966",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM gross revenue by metal: Cu 1,722,389, Zn 1,395,966 + 262,660 (add Zn Intgr CJM) = 1,658,626, Pb 140,299, Ag stream revenue 196,913 (US$000); total 3,718,228. Ag is only the stream revenue line; payable Ag in Cu concentrate is within Cu revenue"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 3.8,
+   "unit": "%",
+   "page": 3,
+   "quote": "Pb Gross Revenue US$ '000 $140,299",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM gross revenue by metal: Cu 1,722,389, Zn 1,395,966 + 262,660 (add Zn Intgr CJM) = 1,658,626, Pb 140,299, Ag stream revenue 196,913 (US$000); total 3,718,228. Ag is only the stream revenue line; payable Ag in Cu concentrate is within Cu revenue"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 5.3,
+   "unit": "%",
+   "page": 3,
+   "quote": "Ag Stream Revenue US$ '000 $196,913",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM gross revenue by metal: Cu 1,722,389, Zn 1,395,966 + 262,660 (add Zn Intgr CJM) = 1,658,626, Pb 140,299, Ag stream revenue 196,913 (US$000); total 3,718,228. Ag is only the stream revenue line; payable Ag in Cu concentrate is within Cu revenue"
+   },
+   "derived": true
   }
  ],
  "costs": [

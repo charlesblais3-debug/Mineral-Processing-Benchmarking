@@ -96,6 +96,48 @@
    "context": {
     "basis": "by-product, 2025 to end of LOM"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 51.1,
+   "unit": "%",
+   "page": 36,
+   "quote": "Net gold revenue 5,694",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 5,694, Cu 5,034, Ag 408 US$M (net revenue)"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 45.2,
+   "unit": "%",
+   "page": 36,
+   "quote": "Net copper revenue 5,034",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 5,694, Cu 5,034, Ag 408 US$M (net revenue)"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 3.7,
+   "unit": "%",
+   "page": 36,
+   "quote": "Net Silver revenue 408",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 5,694, Cu 5,034, Ag 408 US$M (net revenue)"
+   },
+   "derived": true
   }
  ],
  "costs": [

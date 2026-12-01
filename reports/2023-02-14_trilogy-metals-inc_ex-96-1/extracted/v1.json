@@ -209,6 +209,76 @@
    "unit": "years",
    "quote": "IRR of 22.8% and payback period of 3.1 years",
    "page": 33
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 61.8,
+   "unit": "%",
+   "page": 245,
+   "quote": "Copper $ million 7,055.0",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "share computed from LOM revenue by metal: Cu 7,055.0, Pb 334.8, Zn 2,580.3, Au 697.8, Ag 757.0 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 2.9,
+   "unit": "%",
+   "page": 245,
+   "quote": "Lead $ million 334.8",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "share computed from LOM revenue by metal: Cu 7,055.0, Pb 334.8, Zn 2,580.3, Au 697.8, Ag 757.0 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 22.6,
+   "unit": "%",
+   "page": 245,
+   "quote": "Zinc $ million 2,580.3",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "share computed from LOM revenue by metal: Cu 7,055.0, Pb 334.8, Zn 2,580.3, Au 697.8, Ag 757.0 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 6.1,
+   "unit": "%",
+   "page": 245,
+   "quote": "Gold $ million 697.8",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "share computed from LOM revenue by metal: Cu 7,055.0, Pb 334.8, Zn 2,580.3, Au 697.8, Ag 757.0 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 6.6,
+   "unit": "%",
+   "page": 245,
+   "quote": "Silver $ million 757.0",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "share computed from LOM revenue by metal: Cu 7,055.0, Pb 334.8, Zn 2,580.3, Au 697.8, Ag 757.0 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": [

@@ -156,6 +156,42 @@
    "context": {
     "basis": "net of by-product revenue"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 72,
+   "unit": "%",
+   "page": 224,
+   "quote": "The majority (72%) of the Project’s revenue will be generated from silver",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 21,
+   "unit": "%",
+   "page": 224,
+   "quote": "lead providing 21% of the revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 7,
+   "unit": "%",
+   "page": 224,
+   "quote": "responsible for only 7% of the total life-of-mine revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

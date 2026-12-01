@@ -113,6 +113,34 @@
    "context": {
     "note": "second AISC line in the table (after royalty row); report labels both 'excl royalty'"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 97.7,
+   "unit": "%",
+   "page": 28,
+   "quote": "Copper revenue (after deductions) USDm 227,793",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Cu 227,793, Mo 5,312 USDm"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Mo",
+   "value": 2.3,
+   "unit": "%",
+   "page": 28,
+   "quote": "Molybdenum revenue (after deductions) USDm 5,312",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Cu 227,793, Mo 5,312 USDm"
+   },
+   "derived": true
   }
  ],
  "costs": [

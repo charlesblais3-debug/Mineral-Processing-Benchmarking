@@ -88,6 +88,48 @@
    "page": 42,
    "metal": "Au",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 64.5,
+   "unit": "%",
+   "page": 378,
+   "quote": "Gold revenue $ 6,970",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 6,970, Ag 13, Cu 3,829 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 0.1,
+   "unit": "%",
+   "page": 378,
+   "quote": "Silver revenue1 $ 13",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 6,970, Ag 13, Cu 3,829 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 35.4,
+   "unit": "%",
+   "page": 378,
+   "quote": "Copper revenue $ 3,829",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 6,970, Ag 13, Cu 3,829 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": [

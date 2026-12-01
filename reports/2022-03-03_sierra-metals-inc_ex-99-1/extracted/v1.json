@@ -160,6 +160,76 @@
    "context": {
     "discount_rate_pct": 8
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 57.1,
+   "unit": "%",
+   "page": 151,
+   "quote": "Sales Copper 1,147.2",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Cu 1,147.2, Pb 121.2, Zn 462.8, Ag 244.7, Au 32.9 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 6.0,
+   "unit": "%",
+   "page": 151,
+   "quote": "Sales Lead 121.2",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Cu 1,147.2, Pb 121.2, Zn 462.8, Ag 244.7, Au 32.9 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 23.0,
+   "unit": "%",
+   "page": 151,
+   "quote": "Sales Zinc 462.8",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Cu 1,147.2, Pb 121.2, Zn 462.8, Ag 244.7, Au 32.9 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 12.2,
+   "unit": "%",
+   "page": 151,
+   "quote": "Sales Silver 244.7",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Cu 1,147.2, Pb 121.2, Zn 462.8, Ag 244.7, Au 32.9 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 1.6,
+   "unit": "%",
+   "page": 151,
+   "quote": "Sales Gold 32.9",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Cu 1,147.2, Pb 121.2, Zn 462.8, Ag 244.7, Au 32.9 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": [

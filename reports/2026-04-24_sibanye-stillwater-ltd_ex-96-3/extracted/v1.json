@@ -98,6 +98,20 @@
     "discount_rate_pct": 15.76,
     "note": "base case real discount rate; Rm"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "PGM",
+   "value": 88.3,
+   "unit": "%",
+   "page": 63,
+   "quote": "4E Revenue (Rm) 294,640",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue (Rm): 4E 294,640; Other Metals 18,403; Base Metals (Ni+Cu combined) 20,595; total 333,638. 4E share = 88.3%"
+   },
+   "derived": true
   }
  ],
  "costs": [

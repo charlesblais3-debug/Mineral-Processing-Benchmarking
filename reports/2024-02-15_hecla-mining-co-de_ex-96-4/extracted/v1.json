@@ -147,6 +147,18 @@
    "context": {
     "discount_rate_pct": 5
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 89.0,
+   "unit": "%",
+   "page": 366,
+   "quote": "the revenue from silver is approximately 89% of the projects’ net revenue stream",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "NSR"
+   }
   }
  ],
  "costs": [

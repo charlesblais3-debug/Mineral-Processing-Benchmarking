@@ -92,6 +92,76 @@
    "unit": "years",
    "quote": "cost estimate is $113.8 million for the 12-year LOM",
    "page": 45
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 57.4,
+   "unit": "%",
+   "page": 313,
+   "quote": "Copper US$ million 5,593.3",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "share computed from LOM revenue by metal: Cu 5,593.3, Pb 388.4, Zn 2,534.7, Au 501.8, Ag 730.6 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 4.0,
+   "unit": "%",
+   "page": 313,
+   "quote": "Lead US$ million 388.4",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "share computed from LOM revenue by metal: Cu 5,593.3, Pb 388.4, Zn 2,534.7, Au 501.8, Ag 730.6 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 26.0,
+   "unit": "%",
+   "page": 313,
+   "quote": "Zinc US$ million 2,534.7",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "share computed from LOM revenue by metal: Cu 5,593.3, Pb 388.4, Zn 2,534.7, Au 501.8, Ag 730.6 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 5.1,
+   "unit": "%",
+   "page": 313,
+   "quote": "Gold US$ million 501.8",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "share computed from LOM revenue by metal: Cu 5,593.3, Pb 388.4, Zn 2,534.7, Au 501.8, Ag 730.6 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 7.5,
+   "unit": "%",
+   "page": 313,
+   "quote": "Silver US$ million 730.6",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "share computed from LOM revenue by metal: Cu 5,593.3, Pb 388.4, Zn 2,534.7, Au 501.8, Ag 730.6 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": [

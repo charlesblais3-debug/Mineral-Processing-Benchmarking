@@ -97,6 +97,42 @@
    "quote": "Lead 0.97 0.94 0.88 1.00",
    "page": 219,
    "metal": "Pb"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 58,
+   "unit": "%",
+   "page": 217,
+   "quote": "Ag: 58% • Zn: 39% • Pb: 3%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 39,
+   "unit": "%",
+   "page": 217,
+   "quote": "Ag: 58% • Zn: 39% • Pb: 3%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 3,
+   "unit": "%",
+   "page": 217,
+   "quote": "Ag: 58% • Zn: 39% • Pb: 3%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

@@ -188,6 +188,48 @@
    "quote": "LOM C-1 Cash Costs After By-product Credits $/lb Mo 4.67",
    "page": 14,
    "metal": "Mo"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Mo",
+   "value": 67.2,
+   "unit": "%",
+   "page": 110,
+   "quote": "Payable Revenue from Molybdenum $M 19,383",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "share computed from LOM payable revenue by metal: Mo 19,383, Cu 7,581, Ag 1,877 US$M (Re and sulfuric acid excluded)"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 26.3,
+   "unit": "%",
+   "page": 110,
+   "quote": "Payable Revenue from Copper $M 7,581",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "share computed from LOM payable revenue by metal: Mo 19,383, Cu 7,581, Ag 1,877 US$M (Re and sulfuric acid excluded)"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 6.5,
+   "unit": "%",
+   "page": 110,
+   "quote": "Payable Revenue from Silver $M 1,877",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "share computed from LOM payable revenue by metal: Mo 19,383, Cu 7,581, Ag 1,877 US$M (Re and sulfuric acid excluded)"
+   },
+   "derived": true
   }
  ],
  "costs": [

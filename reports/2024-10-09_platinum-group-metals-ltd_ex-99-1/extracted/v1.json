@@ -281,6 +281,20 @@
    "context": {
     "pair": "ZAR per USD"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "PGM",
+   "value": 80.5,
+   "unit": "%",
+   "page": 564,
+   "quote": "about 19.5% of revenue and the remainder from the precious metals",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "100% minus stated 19.5% of revenue from base metals (Cu+Ni combined); remainder is precious metals (Pt, Pd, Rh, Au)"
+   },
+   "derived": true
   }
  ],
  "costs": [

@@ -112,6 +112,34 @@
     "discount_rate_pct": 5
    },
    "review_note": "Table titled 'Key Operating and After Tax Financial Statistics'; value is the 5% discounted cash flow"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 98.7,
+   "unit": "%",
+   "page": 253,
+   "quote": "Gold Sales $6,893 $70,802 $78,947 $95,533 $252,174",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 252,174, Ag 3,295 US$000"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 1.3,
+   "unit": "%",
+   "page": 253,
+   "quote": "Silver Sales $116 $843 $943 $1,393 $3,295",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 252,174, Ag 3,295 US$000"
+   },
+   "derived": true
   }
  ],
  "costs": [

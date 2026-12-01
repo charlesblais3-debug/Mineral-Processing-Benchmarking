@@ -150,6 +150,42 @@
    "page": 26,
    "metal": "Au",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 76,
+   "unit": "%",
+   "page": 214,
+   "quote": "gold comprises 76% of the NSR value of the concentrate sales",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "NSR"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 22,
+   "unit": "%",
+   "page": 214,
+   "quote": "copper at 22%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "NSR"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 2,
+   "unit": "%",
+   "page": 214,
+   "quote": "silver contributing just 2% to NSR value",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "NSR"
+   }
   }
  ],
  "costs": [

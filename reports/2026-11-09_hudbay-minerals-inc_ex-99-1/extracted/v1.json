@@ -122,6 +122,30 @@
    "context": {
     "note": "sustaining cash cost, gold basis"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 24,
+   "unit": "%",
+   "page": 38,
+   "quote": "approximately 57% precious metals, 24% Zn, and 19% Cu",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 19,
+   "unit": "%",
+   "page": 38,
+   "quote": "approximately 57% precious metals, 24% Zn, and 19% Cu",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

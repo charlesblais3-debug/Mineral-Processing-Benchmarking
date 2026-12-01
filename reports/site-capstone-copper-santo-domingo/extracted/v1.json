@@ -124,6 +124,34 @@
    "unit": "years",
    "quote": "NPV (8%) US$B 1.72 IRR % 24.1 Payback years 3.0",
    "page": 59
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 65.8,
+   "unit": "%",
+   "page": 515,
+   "quote": "Copper Revenue US$/mm 11,235",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share of total gross revenue 17,069 US$M (Cu 11,235, Au 171, magnetite concentrate 5,664)"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 1.0,
+   "unit": "%",
+   "page": 515,
+   "quote": "Gold Revenue US$/mm 171",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share of total gross revenue 17,069 US$M (Cu 11,235, Au 171, magnetite concentrate 5,664)"
+   },
+   "derived": true
   }
  ],
  "costs": [

@@ -138,6 +138,34 @@
    "unit": "years",
    "quote": "3.00 1 1,400 1 33,994 4,032 12.89% 8.46",
    "page": 26
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 76.2,
+   "unit": "%",
+   "page": 307,
+   "quote": "Copper Revenue $M 112,479",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Cu 112,479, Au 35,165 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 23.8,
+   "unit": "%",
+   "page": 307,
+   "quote": "Gold Revenue $M 35,165",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Cu 112,479, Au 35,165 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": [

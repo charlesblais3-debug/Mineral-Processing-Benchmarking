@@ -97,6 +97,34 @@
    "context": {
     "basis": "C1"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 89.1,
+   "unit": "%",
+   "page": 388,
+   "quote": "Revenue - Cu $M 5,504",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Cu 5,504, Au 671 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 10.9,
+   "unit": "%",
+   "page": 388,
+   "quote": "Revenue - Au $M 671",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Cu 5,504, Au 671 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": [

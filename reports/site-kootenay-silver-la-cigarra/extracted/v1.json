@@ -199,6 +199,62 @@
    "quote": "AISC (Payable) $/oz Ag 18.74",
    "page": 254,
    "metal": "Ag"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 2.9,
+   "unit": "%",
+   "page": 262,
+   "quote": "Au Revenue 98.70 $M",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ag 3,183.19, Au 98.70, Pb 41.24, Zn 60.60 $M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 1.2,
+   "unit": "%",
+   "page": 262,
+   "quote": "Pb Revenue 41.24 $M",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ag 3,183.19, Au 98.70, Pb 41.24, Zn 60.60 $M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 1.8,
+   "unit": "%",
+   "page": 262,
+   "quote": "Zn Revenue 60.60 $M",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ag 3,183.19, Au 98.70, Pb 41.24, Zn 60.60 $M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 94.1,
+   "unit": "%",
+   "page": 262,
+   "quote": "Ag Revenue 3,183.19 $M",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ag 3,183.19, Au 98.70, Pb 41.24, Zn 60.60 $M"
+   },
+   "derived": true
   }
  ],
  "costs": [

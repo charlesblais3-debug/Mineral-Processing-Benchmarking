@@ -132,6 +132,34 @@
     "basis": "AuEq",
     "note": "reported as All-In Costs"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 91.0,
+   "unit": "%",
+   "page": 195,
+   "quote": "Gold Revenue US$M 126.09",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 126.09, Ag 12.40 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 9.0,
+   "unit": "%",
+   "page": 195,
+   "quote": "Silver Revenue US$M 12.40",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 126.09, Ag 12.40 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": [

@@ -82,6 +82,30 @@
    "context": {
     "basis": "by-product"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 80.0,
+   "unit": "%",
+   "page": 530,
+   "quote": "split between gold at 80.0% and copper at 20.0%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 20.0,
+   "unit": "%",
+   "page": 530,
+   "quote": "split between gold at 80.0% and copper at 20.0%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

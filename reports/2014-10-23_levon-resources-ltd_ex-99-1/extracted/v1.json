@@ -164,6 +164,18 @@
    "unit": "%",
    "quote": "IRR % after taxes\n14.80%",
    "page": 130
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 60.0,
+   "unit": "%",
+   "page": 84,
+   "quote": "silver accounts for approximately 60% of the projected revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

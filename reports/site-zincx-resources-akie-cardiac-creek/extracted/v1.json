@@ -167,6 +167,30 @@
    "unit": "years",
    "quote": "After-Tax Payback Years 3.2",
    "page": 31
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 92,
+   "unit": "%",
+   "page": 273,
+   "quote": "Zinc accounts for about 92% of project revenues and lead for about 8%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 8,
+   "unit": "%",
+   "page": 273,
+   "quote": "Zinc accounts for about 92% of project revenues and lead for about 8%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

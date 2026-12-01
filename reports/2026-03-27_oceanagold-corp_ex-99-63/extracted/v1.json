@@ -89,6 +89,48 @@
    "page": 29,
    "metal": "Au",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 66.8,
+   "unit": "%",
+   "page": 29,
+   "quote": "Gross Gold Revenue 2,197",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 2,197, Cu 1,072, Ag credit 18 US$M (total 3,287)"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 32.6,
+   "unit": "%",
+   "page": 29,
+   "quote": "Gross Copper Revenue 1,072",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 2,197, Cu 1,072, Ag credit 18 US$M (total 3,287)"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 0.5,
+   "unit": "%",
+   "page": 29,
+   "quote": "Silver by-product Credit 18",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 2,197, Cu 1,072, Ag credit 18 US$M (total 3,287)"
+   },
+   "derived": true
   }
  ],
  "costs": [

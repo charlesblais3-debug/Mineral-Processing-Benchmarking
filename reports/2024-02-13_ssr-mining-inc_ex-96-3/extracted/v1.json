@@ -105,6 +105,30 @@
    "context": {
     "pair": "C$ per US$ (report writes US$1.00 = C$1.33)"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 99.97,
+   "unit": "%",
+   "page": 116,
+   "quote": "Gold Gross Revenue 99.97%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 0.03,
+   "unit": "%",
+   "page": 116,
+   "quote": "Silver Gross Revenue 0.03%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

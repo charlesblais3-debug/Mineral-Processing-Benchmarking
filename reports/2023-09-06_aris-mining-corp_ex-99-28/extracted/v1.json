@@ -68,6 +68,18 @@
    "page": 35,
    "metal": "Au",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 100,
+   "unit": "%",
+   "page": 39,
+   "quote": "gold representing 100% of the total projected revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

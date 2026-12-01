@@ -91,6 +91,32 @@
    "context": {
     "gold_price": 1750
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 98.1,
+   "unit": "%",
+   "page": 136,
+   "quote": "Gross Gold Revenue 2,788,394",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal (reserve case): Au 2,788,394, Ag 54,598 US$000"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 1.9,
+   "unit": "%",
+   "page": 135,
+   "quote": "represents 1.9 % of revenue over LoM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

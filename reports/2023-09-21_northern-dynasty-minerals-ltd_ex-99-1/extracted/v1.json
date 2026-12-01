@@ -84,6 +84,54 @@
    "unit": "years",
    "quote": "Post – Tax Payback Period years 4.6",
    "page": 56
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 24,
+   "unit": "%",
+   "page": 331,
+   "quote": "24% of gross revenues attributable to gold",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 64,
+   "unit": "%",
+   "page": 331,
+   "quote": "64% attributable to copper",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Mo",
+   "value": 10,
+   "unit": "%",
+   "page": 331,
+   "quote": "10% to molybdenum",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 2,
+   "unit": "%",
+   "page": 331,
+   "quote": "2% to silver",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

@@ -137,6 +137,42 @@
    "unit": "years",
    "quote": "is US$2.04 billion with a post-tax IRR of 33.0%, and an initial payback of 2.1 years",
    "page": 42
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 75,
+   "unit": "%",
+   "page": 296,
+   "quote": "75% of gross revenue comes from gold, with 23% coming from copper, and 2% coming from sil",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 23,
+   "unit": "%",
+   "page": 296,
+   "quote": "with 23% coming from copper",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 2,
+   "unit": "%",
+   "page": 296,
+   "quote": "and 2% coming from sil",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [
