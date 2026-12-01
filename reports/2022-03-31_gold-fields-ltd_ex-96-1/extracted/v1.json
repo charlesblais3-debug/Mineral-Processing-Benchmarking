@@ -1,0 +1,135 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "South Deep",
+  "title": "Technical Report Summary of Mineral reserves and Mineral resources 31 December 2021 For Gold Fields Limited – South Deep Gold Mine – South Africa",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2021-12-31",
+  "effective_date_quote": "The effective date of this technical report summary is 31 December 2021",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "South Africa",
+  "region": "Gauteng",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 8
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "pebble_crush",
+   "ball_mill",
+   "gravity",
+   "cip",
+   "elution_ew",
+   "ilr"
+  ],
+  "quote": "The plant incorporates a SAG (semi-autogenous grinding)/ball mill circuit with gravity recovery, thickening, leaching, CIP, elution and electrowinning technology",
+  "page": 96
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 4,
+   "unit": "Mt/a",
+   "quote": "330,000 tonnes of ore per month (circa 4 Mt per annum name plate)",
+   "page": 96,
+   "statistic": "name_plate"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 96.5,
+   "unit": "%",
+   "quote": "Recovery % 96.50 % 96.50 %",
+   "page": 120,
+   "metal": "Au",
+   "statistic": "design",
+   "context": {
+    "note": "annual LOM techno-economic table, constant 96.50 %"
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 16,
+   "unit": "kWh/t",
+   "quote": "Ball Work Index, BWI - Design kWh/t 16",
+   "page": 55,
+   "statistic": "design",
+   "context": {
+    "test": "Bond ball mill (design value, test work)"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1300,
+   "unit": "USD/oz",
+   "quote": "the reserve gold price of $1,300/oz",
+   "page": 12,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 572,
+   "unit": "MUSD",
+   "quote": "post-tax net present value of $572 million at a discount rate of 9.4 %",
+   "page": 13,
+   "context": {
+    "discount_rate_pct": 9.4
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 80,
+   "unit": "years",
+   "quote": "support an 80-year life of mine plan to 2101",
+   "page": 13
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "South Deep is a production stage property located in the Republic of South Africa",
+   "page": 8,
+   "context": {
+    "evidence": "operating deep-level mine, existing plant and shafts, 45 km from Johannesburg"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (LOM average)",
+   "value": 85,
+   "quote": "the life of mine average is $85/t mined in real 2022 terms",
+   "page": 119,
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (LOM average)",
+   "value": 13,
+   "quote": "the life of mine average is $13/t milled",
+   "page": 119,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "review_note": "Processing cost includes tailings and waste disposal and backfill plant costs."
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure cost estimate",
+   "value": 42,
+   "quote": "currently estimated at $42 million and includes post closure figures",
+   "page": 13,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "l1": "other"
+  }
+ ]
+}

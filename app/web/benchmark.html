@@ -212,9 +212,11 @@ footer.foot { font-size: 12px; color: var(--muted); padding-block: 8px 24px }
         <div class="field"><label for="e-com">Commodity</label>
           <select id="e-com"><option value="">Any</option></select></div>
         <div class="field"><label for="e-fam">Flowsheet</label><select id="e-fam"></select></div>
+        <div class="field"><label for="e-site">Site setting</label>
+          <select id="e-site"><option value="">Not specified</option><option value="greenfield_remote">Remote greenfield</option><option value="greenfield_connected">Connected greenfield</option><option value="brownfield">Brownfield</option></select></div>
         <div class="field"><label for="e-tpd">Throughput (t/d)</label><input id="e-tpd" type="number" min="100" step="100" value="25000"></div>
         <div class="field"><label for="e-bwi">Bond ball mill work index (kWh/t, optional)</label><input id="e-bwi" type="number" min="4" max="30" step="0.1" placeholder="e.g. 15.5"></div>
-        <p class="note">Estimates come from a power-law fit, cost = a · throughput<sup>b</sup>, through the peer projects that match. With few peers the range is wide; treat it as an order-of-magnitude benchmark.</p>
+        <p class="note">Estimates come from a power-law fit, cost = a · throughput<sup>b</sup>, through the peer projects that match. A site setting then scales the curve by the median ratio of that setting's peers to it. With few peers the range is wide; treat it as an order-of-magnitude benchmark.</p>
       </form>
       <div style="display:grid; gap:14px; min-width:0">
         <div class="cards" id="est-cards"></div>
@@ -534,7 +536,7 @@ function setBoxMode(on) {
 
 /* ---------- estimator ---------- */
 function renderEstimate() {
-  const com = $("#e-com").value, fam = $("#e-fam").value, tpd = +$("#e-tpd").value, bwi = +$("#e-bwi").value || null;
+  const com = $("#e-com").value, fam = $("#e-fam").value, tpd = +$("#e-tpd").value, bwi = +$("#e-bwi").value || null, site = $("#e-site").value;
   const peers = P.filter(p => (!com || p.commodity === com) && (!fam || p.families.includes(fam)));
   const card = (title, key, unit, studiesOnly) => {
     let pool = peers.filter(p => p.metrics.tpd && p.metrics[key]);
@@ -542,10 +544,21 @@ function renderEstimate() {
     const fit = tpd > 0 ? powerFit(pool.map(p => [p.metrics.tpd.value, p.metrics[key].value])) : null;
     if (!fit) return `<div class="panel card"><div class="k">${title}</div><div class="v">–</div><div class="n">${pool.length} peer${pool.length === 1 ? "" : "s"} with data; need 3. Widen the commodity or flowsheet.</div></div>`;
     const e = fit.predict(tpd), out = tpd < fit.xmin * .7 || tpd > fit.xmax * 1.4;
+    // site setting: scale the curve by the median ratio of that setting's peers to it
+    let k = 1, siteNote = "";
+    if (site) {
+      const sp = pool.filter(p => p.site_setting?.value === site);
+      if (sp.length >= 3) {
+        const r = sp.map(p => p.metrics[key].value / fit.predict(p.metrics.tpd.value).mid).sort((a, b) => a - b);
+        k = r.length % 2 ? r[(r.length - 1) / 2] : (r[r.length / 2 - 1] + r[r.length / 2]) / 2;
+        siteNote = `<div class="n">Curve × <b>${fmt(k, 2)}</b>: ${SITE_LABEL[site].toLowerCase()} peers sit at a median ${fmt(k, 2)}× the curve (n = ${sp.length})</div>`;
+      } else siteNote = `<div class="n">${sp.length} ${SITE_LABEL[site].toLowerCase()} peer${sp.length === 1 ? "" : "s"}: too few to adjust for site setting</div>`;
+    }
+    const d = unit === "M" ? 0 : 2;
     return `<div class="panel card"><div class="k">${title}</div>
-      <div class="v">${fmt(e.mid, unit === "M" ? 0 : 2)} <small>${unit === "M" ? "US$M" : "US$/t"}</small></div>
-      <div class="rng num">${fmt(e.lo, unit === "M" ? 0 : 2)} – ${fmt(e.hi, unit === "M" ? 0 : 2)}</div>
-      <div class="n">${fit.n} peers · exponent ${fmt(fit.b, 2)} · R² ${fmt(fit.r2, 2)}${out ? " · <span style='color:var(--warn)'>outside the peers' throughput range</span>" : ""}</div></div>`;
+      <div class="v">${fmt(e.mid * k, d)} <small>${unit === "M" ? "US$M" : "US$/t"}</small></div>
+      <div class="rng num">${fmt(e.lo * k, d)} – ${fmt(e.hi * k, d)}</div>
+      <div class="n">${fit.n} peers · exponent ${fmt(fit.b, 2)} · R² ${fmt(fit.r2, 2)}${out ? " · <span style='color:var(--warn)'>outside the peers' throughput range</span>" : ""}</div>${siteNote}</div>`;
   };
   $("#est-cards").innerHTML = card(`Initial CAPEX (${Y} US$)`, "capex", "M", true) + card(`Process OPEX (${Y} US$)`, "process_opex", "t") + card(`Site OPEX (${Y} US$)`, "site_opex", "t");
   const scored = peers.filter(p => p.metrics.tpd).map(p => {
@@ -553,8 +566,8 @@ function renderEstimate() {
     if (bwi && p.metrics.bwi) d += Math.abs(p.metrics.bwi.value - bwi) / 10;
     return [d, p];
   }).sort((a, b) => a[0] - b[0]).slice(0, 8).map(x => x[1]);
-  $("#near").innerHTML = `<thead><tr><th>Closest projects</th><th>Stage</th><th class="r">t/d</th><th class="r">BWi</th><th class="r">CAPEX US$M</th><th class="r">Process $/t</th><th class="r">Site $/t</th></tr></thead><tbody>${
-    scored.map(p => `<tr data-id="${p.id}"><td><span class="dot ${p.commodity}"></span> <b>${esc(p.name)}</b></td><td>${STAGE(p)}</td><td class="r num">${fmt(p.metrics.tpd?.value, 0)}</td><td class="r num">${fmt(p.metrics.bwi?.value, 1)}</td><td class="r num">${fmt(p.metrics.capex?.value, 0)}</td><td class="r num">${fmt(p.metrics.process_opex?.value, 2)}</td><td class="r num">${fmt(p.metrics.site_opex?.value, 2)}</td></tr>`).join("")}</tbody>`;
+  $("#near").innerHTML = `<thead><tr><th>Closest projects</th><th>Stage</th><th>Site</th><th class="r">t/d</th><th class="r">BWi</th><th class="r">CAPEX US$M</th><th class="r">Process $/t</th><th class="r">Site $/t</th></tr></thead><tbody>${
+    scored.map(p => `<tr data-id="${p.id}"><td><span class="dot ${p.commodity}"></span> <b>${esc(p.name)}</b></td><td>${STAGE(p)}</td><td>${p.site_setting ? esc(SITE_LABEL[p.site_setting.value].replace(" greenfield", "")) : "–"}</td><td class="r num">${fmt(p.metrics.tpd?.value, 0)}</td><td class="r num">${fmt(p.metrics.bwi?.value, 1)}</td><td class="r num">${fmt(p.metrics.capex?.value, 0)}</td><td class="r num">${fmt(p.metrics.process_opex?.value, 2)}</td><td class="r num">${fmt(p.metrics.site_opex?.value, 2)}</td></tr>`).join("")}</tbody>`;
   $("#near").querySelectorAll("tbody tr").forEach(tr => tr.onclick = () => { location.hash = "p-" + tr.dataset.id; });
 }
 

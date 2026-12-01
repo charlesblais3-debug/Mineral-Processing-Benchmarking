@@ -1,0 +1,250 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Çöpler District",
+  "title": "Çöpler District Master Plan 2021 Technical Report Summary",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2021-12-31",
+  "effective_date_quote": "with an effective date of December 31, 2021 and issued on",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag",
+   "Cu"
+  ],
+  "country": "Turkey",
+  "region": "Erzincan",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2021,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation",
+   "pox",
+   "heap_leach"
+  ],
+  "quote": "The sulfide plant includes the crushing, grinding, flotation and pressure oxidation to produce gold and small amounts of silver. The heap leach facility produces gold",
+  "page": 41
+ },
+ "facts": [
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The Çöpler mine started its open pit and heap leach operation in 2010 and first gold was poured in December 2010.",
+   "page": 55,
+   "context": {
+    "evidence": "operating mine since 2010 with existing plant"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.14,
+   "unit": "g/t",
+   "quote": "Au Feed Grade | g/t | 2.14",
+   "page": 57,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "note": "total processed (oxide heap leach + sulfide), Reserve Case"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 91,
+   "unit": "%",
+   "quote": "Sulfide – Gold Recovery | % | 91",
+   "page": 57,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "sulfide"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1600,
+   "unit": "USD/oz",
+   "quote": "Gold | $/oz | 1,800",
+   "page": 60,
+   "metal": "Au",
+   "derived": true,
+   "context": {
+    "derived_note": "Table 1.13 long-term gold price 1,600 $/oz (last column; row prints 1,800 / 1,740 / 1,710 / 1,670 / 1,600)"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1732,
+   "unit": "MUSD",
+   "quote": "5% | 1,824 | 1,732",
+   "page": 58,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 803,
+   "unit": "USD/oz",
+   "quote": "Life-of-Mine (LOM) CC",
+   "page": 57,
+   "metal": "Au",
+   "derived": true,
+   "context": {
+    "derived_note": "LOM CC $/oz gold 803 printed on the following line of Table 1.10"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 966,
+   "unit": "USD/oz",
+   "quote": "The Reserve Case average all-in sustaining cost (AISC) is $966/oz gold",
+   "page": 57,
+   "metal": "Au",
+   "statistic": "lom_average"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Oxide Growth",
+   "value": 69,
+   "quote": "Growth | $M | 69",
+   "page": 307,
+   "multiplier": "M",
+   "l1": "other",
+   "is_total": true,
+   "basis_unit": "total",
+   "review_note": "Only non-zero growth line (oxide); sulfide growth shown as nil although text says sulfide growth includes the flotation circuit."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Oxide Sustaining",
+   "value": 29,
+   "quote": "Sustaining | $M | 29",
+   "page": 307,
+   "multiplier": "M",
+   "l1": "other",
+   "basis_unit": "total",
+   "review_note": "No sustaining total stated; oxide and sulfide lines recorded separately."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sulfide Sustaining",
+   "value": 413,
+   "quote": "Sustaining | $M | 413",
+   "page": 307,
+   "multiplier": "M",
+   "l1": "other",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Reclamation",
+   "value": 114,
+   "quote": "Reclamation | $M | 114",
+   "page": 307,
+   "multiplier": "M",
+   "is_total": true,
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (LOM)",
+   "value": 766,
+   "quote": "Mining | 766",
+   "page": 56,
+   "multiplier": "M",
+   "l1": "mining",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process (LOM)",
+   "value": 2225,
+   "quote": "Process | 2,225",
+   "page": 56,
+   "multiplier": "M",
+   "l1": "processing",
+   "l2": "other",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site Support and G&A (LOM)",
+   "value": 473,
+   "quote": "Site Support and G&A | 473",
+   "page": 56,
+   "multiplier": "M",
+   "l1": "ga",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Costs (LOM)",
+   "value": 3464,
+   "quote": "Operating Costs | 3,464",
+   "page": 56,
+   "multiplier": "M",
+   "is_total": true,
+   "basis_unit": "total",
+   "review_note": "Section 18.3 prints total as 3,346 but lines sum to 3,464; section 1 value used."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 1.62,
+   "quote": "Mining | $/t mined | 1.62",
+   "page": 307,
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process (LOM average per t ore)",
+   "value": 29.49,
+   "quote": "29.49",
+   "page": 56,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other",
+   "review_note": "LOM average per year $/t ore column; ore = heap leach plus sulfide feed."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site Support and G&A (per t ore)",
+   "value": 6.27,
+   "quote": "6.27",
+   "page": 56,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (per t ore)",
+   "value": 10.15,
+   "quote": "10.15",
+   "page": 56,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Costs (per t ore)",
+   "value": 45.91,
+   "quote": "45.91",
+   "page": 56,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "is_total": true
+  }
+ ]
+}

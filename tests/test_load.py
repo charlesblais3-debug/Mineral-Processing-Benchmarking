@@ -135,3 +135,12 @@ def test_implausible_total_guard_present():
     import inspect
     from pipeline.extract import load
     assert "5e11" in inspect.getsource(load.load_report)   # whole-dollar totals with default "M" are caught
+
+
+def test_partial_scope_is_stored(tmp_path, monkeypatch):
+    costs = GOOD_COSTS + [{"cost_type": "opex", "raw_label": "Other", "value": 11.0, "basis_unit": "per_t_milled",
+                           "partial_scope": True, "page": 1, "quote": "Other | $11.0"}]
+    con = make_report(tmp_path, monkeypatch, costs, [])
+    assert load.load_report("r1", con)["problems"] == []
+    flags = dict(con.execute("SELECT cost_type, partial_scope FROM cost_items WHERE raw_label='Other'").fetchall())
+    assert flags == {"initial_capex": 0, "opex": 1}
