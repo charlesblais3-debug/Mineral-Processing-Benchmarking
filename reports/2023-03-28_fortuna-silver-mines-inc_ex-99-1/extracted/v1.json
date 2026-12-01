@@ -67,19 +67,6 @@
    }
   },
   {
-   "parameter": "grind_p80_um",
-   "value": 6000,
-   "unit": "µm",
-   "quote": "target final product of 80 percent passing size (P80) of minus 6-8 mm",
-   "page": 21,
-   "statistic": "design",
-   "derived": true,
-   "context": {
-    "derived_note": "report states P80 of minus 6-8 mm (crush size for heap leach); lower bound 6 mm = 6000 um recorded",
-    "stage": "final crushing product"
-   }
-  },
-  {
    "parameter": "site_setting",
    "value": "brownfield",
    "unit": "enum",
