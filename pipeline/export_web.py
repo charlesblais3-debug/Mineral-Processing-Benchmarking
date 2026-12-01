@@ -86,7 +86,7 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
 
         def category_sum(ctype: str, l1: str, basis: str):
             rows = [c for c in costs if c["cost_type"] == ctype and c["category_l1"] == l1 and c["basis_unit"] == basis
-                    and not c["is_subtotal"] and c["value_usd_escalated"] is not None]
+                    and not c["is_subtotal"] and not c["partial_scope"] and c["value_usd_escalated"] is not None]
             if not rows:
                 return None
             scale = 1e6 if basis == "total" else 1
@@ -99,7 +99,7 @@ def build(db_path: Path = DEFAULT_DB) -> dict:
 
         def site_lines(basis: str):
             return [c for c in costs if c["cost_type"] == "opex" and c["basis_unit"] == basis and not c["is_subtotal"]
-                    and c["category_l1"] in SITE_L1 and c["value_usd_escalated"] is not None]
+                    and not c["partial_scope"] and c["category_l1"] in SITE_L1 and c["value_usd_escalated"] is not None]
 
         def site_sum(basis: str, unit: str, factor: float = 1.0, factor_note: dict | None = None):
             """Consistent scope: mining + processing + G&A + tailings/water from the report's own lines

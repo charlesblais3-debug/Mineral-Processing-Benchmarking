@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/2134552/000121390026088478/ea029122003ex96-1.htm",
+  "source": "edgar",
+  "issuer": "US Elemental Inc.  (ULIT)",
+  "cik": "2134552",
+  "form": "S-4/A",
+  "exhibit": "EX-96.1",
+  "filed": "2026-08-12",
+  "standard": "S-K 1300",
+  "study_level": "PFS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2026-08-12_us-elemental-inc_ex-96-1",
+  "sha256": "c36216482b278a77141ae8a3b5975f2016bdeec1ae6d7918164df9213fade2da",
+  "bytes": 833532,
+  "format": "html",
+  "pages": 48,
+  "parsed_on": "2026-12-01"
+}

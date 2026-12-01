@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/215466/000114036122005775/brhc10033583_ex96-3.htm",
+  "source": "edgar",
+  "issuer": "Coeur Mining, Inc.  (CDE)",
+  "cik": "215466",
+  "form": "8-K",
+  "exhibit": "EX-96.3",
+  "filed": "2022-02-16",
+  "standard": "S-K 1300",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2022-02-16_coeur-mining-inc_ex-96-3",
+  "sha256": "111e77ec64baaeaccddf4aa1925567cb3241b2c3860771489e40702460a26561",
+  "bytes": 5021121,
+  "format": "html",
+  "pages": 210,
+  "parsed_on": "2026-12-01"
+}

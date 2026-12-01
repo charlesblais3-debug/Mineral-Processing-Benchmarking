@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1713443/000162828019003767/finalni43101technicalrep.htm",
+  "source": "edgar",
+  "issuer": "Kirkland Lake Gold Ltd.",
+  "cik": "1713443",
+  "form": "40-F",
+  "exhibit": "EX-99.19",
+  "filed": "2019-04-02",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2019-04-02_kirkland-lake-gold-ltd_ex-99-19",
+  "sha256": "94eaaef63f95e837e9b7bea4d3e41aa72e517ac41e83418041336ca5ef5987c8",
+  "bytes": 849387,
+  "format": "html",
+  "pages": 256,
+  "parsed_on": "2026-12-01"
+}

@@ -560,7 +560,9 @@
    "l1": "processing",
    "basis_unit": "per_t_milled",
    "multiplier": "",
-   "currency": "EUR"
+   "currency": "EUR",
+   "partial_scope": true,
+   "review_note": "Covers crushing and ore sorting only; the concentrator cost is stated per tonne of concentrate (EUR 79/t) and the refinery per tonne of LiOH, not per tonne of ore."
   }
  ]
 }

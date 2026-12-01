@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1285786/000106299322009133/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "EMX Royalty Corp  (EMX)",
+  "cik": "1285786",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2022-04-01",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2022-04-01_emx-royalty-corp_ex-99-1_009133",
+  "sha256": "86d6e48e44321a692ff38ecd3ba6363616a586a7e14076285c0331e9ba0be352",
+  "bytes": 506955,
+  "format": "html",
+  "pages": 79,
+  "parsed_on": "2026-12-01"
+}

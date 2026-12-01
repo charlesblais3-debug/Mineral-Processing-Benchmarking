@@ -295,12 +295,13 @@ def load_report(report_id: str, con: sqlite3.Connection | None = None) -> dict:
             sums[group] = sums.get(group, 0.0) + value
         con.execute(
             "INSERT INTO cost_items(report_id, cost_type, category_l1, category_l2, raw_label, value, currency,"
-            " basis_unit, base_year, is_subtotal, includes_indirects, basis, page, quote, quote_verified,"
+            " basis_unit, base_year, is_subtotal, partial_scope, includes_indirects, basis, page, quote, quote_verified,"
             " mapping_method, mapping_confidence, extractor, extractor_version, review_status, review_note)"
-            " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+            " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
             (report_id, c["cost_type"], l1, l2, c["raw_label"], value, c.get("currency", info.get("currency")),
              c.get("basis_unit", "total"), c.get("base_year", info.get("cost_base_year")),
-             int(bool(c.get("is_subtotal") or c.get("is_total") or c.get("part_of"))), c.get("includes_indirects"),
+             int(bool(c.get("is_subtotal") or c.get("is_total") or c.get("part_of"))), int(bool(c.get("partial_scope"))),
+             c.get("includes_indirects"),
              c.get("basis", "estimate"), c["page"], c["quote"], int(verified), method, conf, extractor,
              EXTRACTOR_VERSION, status, note),
         )

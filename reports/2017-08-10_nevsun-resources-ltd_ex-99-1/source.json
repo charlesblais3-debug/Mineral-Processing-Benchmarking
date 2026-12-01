@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/919991/000147237517000087/exhibit99-1.htm",
+  "source": "edgar",
+  "issuer": "NEVSUN RESOURCES LTD",
+  "cik": "919991",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2017-08-10",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2017-08-10_nevsun-resources-ltd_ex-99-1",
+  "sha256": "2de65110df7d594bb156b36e6aeed2dce69eb6a7c1586c6aaf1bb7cd7a871590",
+  "bytes": 3638375,
+  "format": "html",
+  "pages": 320,
+  "parsed_on": "2026-12-01"
+}

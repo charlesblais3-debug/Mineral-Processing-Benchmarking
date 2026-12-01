@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/918608/000113717118000027/tech.htm",
+  "source": "edgar",
+  "issuer": "ELDORADO GOLD CORP /FI  (EGO)",
+  "cik": "918608",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2018-03-29",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2018-03-29_eldorado-gold-corp_ex-99-1",
+  "sha256": "a3a4e72deff112434b5fdeb3beeec2470cb71c53dedabf345d9d143525f9ea1a",
+  "bytes": 1460527,
+  "format": "html",
+  "pages": 208,
+  "parsed_on": "2026-12-01"
+}

@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/756894/000119312512137650/d325229dex991.htm",
+  "source": "edgar",
+  "issuer": "BARRICK GOLD CORP  (GOLD)",
+  "cik": "756894",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2012-03-28",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2012-03-28_barrick-gold-corp_ex-99-1",
+  "sha256": "89754e6b8016cced906a43b539820e421309967ad356c3efef22f8d65b2b3a9e",
+  "bytes": 1512119,
+  "format": "html",
+  "pages": 114,
+  "parsed_on": "2026-12-01"
+}

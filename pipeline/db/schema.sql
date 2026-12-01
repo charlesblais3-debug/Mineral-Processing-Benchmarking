@@ -89,6 +89,7 @@ CREATE TABLE IF NOT EXISTS cost_items (
     basis_unit           TEXT NOT NULL,          -- total | per_t_milled | ...
     base_year            INTEGER,
     is_subtotal          INTEGER DEFAULT 0,      -- 1 = a reported subtotal/total line (not summed)
+    partial_scope        INTEGER DEFAULT 0,      -- 1 = covers only part of its category (e.g. crushing alone): kept, but left out of benchmark sums
     includes_indirects   INTEGER,                -- for process plant lines: NULL unknown, 0 direct only, 1 includes allocated indirects/contingency
     basis                TEXT CHECK (basis IN ('estimate','actual')) DEFAULT 'estimate',
     page                 INTEGER,

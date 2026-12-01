@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1713443/000106299317003541/exhibit99-47.htm",
+  "source": "edgar",
+  "issuer": "Kirkland Lake Gold Ltd.",
+  "cik": "1713443",
+  "form": "40FR12B/A",
+  "exhibit": "EX-99.47",
+  "filed": "2017-08-07",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "",
+  "commodity": "",
+  "report_id": "2017-08-07_kirkland-lake-gold-ltd_ex-99-47",
+  "sha256": "2fa8f589d8ff80da59b8e6c4692f173fc31c15145df6699c2feefeaa27a59e30",
+  "bytes": 1984910,
+  "format": "html",
+  "pages": 305,
+  "parsed_on": "2026-12-01"
+}

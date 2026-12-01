@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1172724/000117272422000021/exhibit966grannysmithgol.htm",
+  "source": "edgar",
+  "issuer": "GOLD FIELDS LTD  (GFI, GFIOF)",
+  "cik": "1172724",
+  "form": "6-K",
+  "exhibit": "EX-96.6",
+  "filed": "2022-03-31",
+  "standard": "S-K 1300",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2022-03-31_gold-fields-ltd_ex-96-6",
+  "sha256": "912922c7ea8a4543ec67a2d3055f56dbd1f2294fb3c1912af9186abc74c0c411",
+  "bytes": 417478,
+  "format": "html",
+  "pages": 35,
+  "parsed_on": "2026-12-01"
+}

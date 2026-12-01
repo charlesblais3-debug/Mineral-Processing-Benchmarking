@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1756607/000127956922001721/ex992.htm",
+  "source": "edgar",
+  "issuer": "Equinox Gold Corp.  (EQX)",
+  "cik": "1756607",
+  "form": "6-K",
+  "exhibit": "EX-99.2",
+  "filed": "2022-10-21",
+  "standard": "NI 43-101",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2022-10-21_equinox-gold-corp_ex-99-2",
+  "sha256": "4ab2dd6a7a2cbe536dd88439f9178e8e7a6b414eba0f04a888eeb90c093b619a",
+  "bytes": 6851711,
+  "format": "html",
+  "pages": 335,
+  "parsed_on": "2026-12-01"
+}

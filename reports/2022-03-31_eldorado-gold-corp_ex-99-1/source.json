@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/918608/000165495422004256/eld_ex991.htm",
+  "source": "edgar",
+  "issuer": "ELDORADO GOLD CORP /FI  (EGO)",
+  "cik": "918608",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2022-03-31",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2022-03-31_eldorado-gold-corp_ex-99-1",
+  "sha256": "004c9e25974708e2518fd99d180da05a5642f7481727e84f935bae6d58c9d1ce",
+  "bytes": 4600203,
+  "format": "html",
+  "pages": 325,
+  "parsed_on": "2026-12-01"
+}

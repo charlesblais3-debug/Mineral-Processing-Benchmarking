@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1172724/000117272422000016/exhibit961southdeeptrs.htm",
+  "source": "edgar",
+  "issuer": "GOLD FIELDS LTD  (GFI, GFIOF)",
+  "cik": "1172724",
+  "form": "6-K",
+  "exhibit": "EX-96.1",
+  "filed": "2022-03-31",
+  "standard": "S-K 1300",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2022-03-31_gold-fields-ltd_ex-96-1",
+  "sha256": "e2b4c1a42d03c26b6e4794fc37f07c882bd7682046639523aefc066d8399957c",
+  "bytes": 446190,
+  "format": "html",
+  "pages": 141,
+  "parsed_on": "2026-12-01"
+}

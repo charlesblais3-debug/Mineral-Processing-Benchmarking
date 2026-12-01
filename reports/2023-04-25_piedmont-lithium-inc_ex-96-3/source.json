@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1728205/000172820523000039/ex963_trsx42023.htm",
+  "source": "edgar",
+  "issuer": "Piedmont Lithium Inc.  (PLL, PLLTL)",
+  "cik": "1728205",
+  "form": "10-K/A",
+  "exhibit": "EX-96.3",
+  "filed": "2023-04-25",
+  "standard": "S-K 1300",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2023-04-25_piedmont-lithium-inc_ex-96-3",
+  "sha256": "74872fd991f9bf001ac58006185fbcc692655115dce32b805185a51b00f2d214",
+  "bytes": 538843,
+  "format": "html",
+  "pages": 60,
+  "parsed_on": "2026-12-01"
+}

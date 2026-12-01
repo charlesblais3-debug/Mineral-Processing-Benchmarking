@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1786909/000178690924000015/exhibit965technicalrepor.htm",
+  "source": "edgar",
+  "issuer": "Sibanye Stillwater Ltd  (SBSW, SBYSF)",
+  "cik": "1786909",
+  "form": "6-K",
+  "exhibit": "EX-96.5",
+  "filed": "2024-04-26",
+  "standard": "S-K 1300",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2024-04-26_sibanye-stillwater-ltd_ex-96-5",
+  "sha256": "aabbebafd504193daf7e3a50462ac5d1b89ccf19deaa5b140527c20dc9afd2b4",
+  "bytes": 411489,
+  "format": "html",
+  "pages": 57,
+  "parsed_on": "2026-12-01"
+}
