@@ -1,0 +1,194 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Lindero",
+  "title": "Fortuna Silver Mines Inc.: Lindero Mine and Arizaro Project, Salta Province, Argentina Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2022-12-31",
+  "effective_date_quote": "Date: December 31, 2022",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Cu",
+   "Ag"
+  ],
+  "country": "Argentina",
+  "region": "Salta",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "heap_leach",
+   "adr"
+  ],
+  "quote": "recovery process includes a multi-stage crushing plant, an agglomerator, a permanent leach pad, a SART plant, an ADR plant, and smelting plant to produce doré bars",
+  "page": 21
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 18493,
+   "unit": "t/d",
+   "quote": "annual average mill throughput rate of 18,493 tpd",
+   "page": 20,
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.56,
+   "unit": "g/t",
+   "quote": "average head grade of 0.56 g/t Au",
+   "page": 20,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 75,
+   "unit": "%",
+   "quote": "Overall gold extracted in respect to ore placed on the heap leach is estimated to be approximately 75 percent",
+   "page": 207,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1600,
+   "unit": "USD/oz",
+   "quote": "long term gold prices of US$1,600/oz",
+   "page": 20,
+   "metal": "Au",
+   "context": {
+    "basis": "reserve price"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 6000,
+   "unit": "µm",
+   "quote": "target final product of 80 percent passing size (P80) of minus 6-8 mm",
+   "page": 21,
+   "statistic": "design",
+   "derived": true,
+   "context": {
+    "derived_note": "report states P80 of minus 6-8 mm (crush size for heap leach); lower bound 6 mm = 6000 um recorded",
+    "stage": "final crushing product"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The Lindero Mine is a producing operation managed by Mansfield Minera S.A. having mined an open pit operation continuously since October 2020",
+   "page": 239,
+   "context": {
+    "evidence": "producing mine; existing plant and infrastructure"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 2.8,
+   "quote": "Mine 2.8",
+   "page": 240,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "note": "US$/t ore, average Q4 2022 to end of mine life"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Plant",
+   "value": 6.7,
+   "quote": "Plant 6.7",
+   "page": 240,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "note": "US$/t ore, average Q4 2022 to end of mine life"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General Services",
+   "value": 2.0,
+   "quote": "General Services 2.0",
+   "page": 240,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "note": "US$/t ore, average Q4 2022 to end of mine life"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Administrative Services mine",
+   "value": 1.0,
+   "quote": "Administrative Services mine 1.0",
+   "page": 240,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "note": "US$/t ore, average Q4 2022 to end of mine life"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Distribution and gold refining costs",
+   "value": 0.2,
+   "quote": "Distribution and gold refining costs 0.2",
+   "page": 240,
+   "l1": "offsite",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "note": "US$/t ore, average Q4 2022 to end of mine life"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Community relations",
+   "value": 0.1,
+   "quote": "Community relations 0.1",
+   "page": 240,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "note": "US$/t ore, average Q4 2022 to end of mine life"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 12.9,
+   "quote": "Total 12.9",
+   "page": 240,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "note": "US$/t ore, average Q4 2022 to end of mine life"
+   },
+   "review_note": "Lines sum to 12.8 (rounding); report states 12.9 and 'US$ 12.90 per tonne of ore processed'."
+  }
+ ]
+}

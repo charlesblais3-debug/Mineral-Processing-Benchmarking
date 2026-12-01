@@ -1,0 +1,622 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Carolina Lithium",
+  "title": "Technical Report Summary Carolina Lithium Project",
+  "standard": "S-K 1300",
+  "study_level": "FS",
+  "effective_date": "2021-12-31",
+  "effective_date_quote": "maintains an effective date of December 31, 2021",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "USA",
+  "region": "North Carolina",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2021,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "dms",
+   "flotation",
+   "li_refinery"
+  ],
+  "quote": "designed to produce saleable spodumene concentrate by Dense Media Separation (DMS) and flotation, at a concentration plant, and then to further refine the spodumene concentrate to produce a battery and technical grade lithium hydroxide monohydrate at a conversion facility",
+  "page": 6
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.95,
+   "unit": "Mt/a",
+   "quote": "ROM (ore) 1.95 Mt/y",
+   "page": 4,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.0,
+   "unit": "%",
+   "quote": "average fully diluted ROM grade of 1.0% Li2O (diluted) over the 11-year ore reserve life",
+   "page": 6,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "reserve_tonnes",
+   "value": 18.26,
+   "unit": "Mt",
+   "quote": "Probable 18.26 1.10 200,000 495,000 562,000",
+   "page": 6
+  },
+  {
+   "parameter": "reserve_grade",
+   "value": 1.1,
+   "unit": "%",
+   "quote": "Probable 18.26 1.10 200,000 495,000 562,000",
+   "page": 6,
+   "metal": "Li",
+   "context": {
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "strip_ratio",
+   "value": 11.58,
+   "unit": "t:t",
+   "quote": "Core 20.09 232.52 11.58 1.10 0.996 1-11 2.57",
+   "page": 6
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 77,
+   "unit": "%",
+   "quote": "process recovery for spodumene concentrate of 77%",
+   "page": 6,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "to_product": "SC6 spodumene concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 91,
+   "unit": "%",
+   "quote": "Chemical plant recovery of 91%",
+   "page": 6,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "to_product": "LiOH monohydrate (conversion plant)"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 6.0,
+   "unit": "%",
+   "quote": "targeting a 6.0% Li2O spodumene concentrate product",
+   "page": 5,
+   "metal": "Li",
+   "context": {
+    "concentrate": "SC6",
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 18000,
+   "unit": "USD/t",
+   "quote": "long-term pricing of $18,000/t for battery quality lithium hydroxide",
+   "page": 7,
+   "metal": "Li",
+   "context": {
+    "product": "battery-grade LiOH"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "General access to the Project is via a well-developed network of primary and secondary roads.",
+   "page": 5,
+   "context": {
+    "evidence": "interstate 10 km, rail adjacent, Duke Energy grid power"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1893,
+   "unit": "USD/t",
+   "quote": "Block values and cutoff grades assume an intermediate spodumene concentrate product with a value of $1,893/t",
+   "page": 6,
+   "metal": "Li",
+   "context": {
+    "product": "SC6"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "1100 - Mining",
+   "value": 99.5,
+   "quote": "1100 - Mining 99.5 99.5",
+   "page": 7,
+   "l1": "mining",
+   "l2": "pre_production",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "1200 - Processing Plant",
+   "value": 162.2,
+   "quote": "1200 - Processing Plant 162.2 162.2",
+   "page": 7,
+   "l1": "process",
+   "l2": "general",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "1300 - Site Infrastructure",
+   "value": 10.9,
+   "quote": "1300 - Site Infrastructure 10.9 10.9",
+   "page": 7,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "1400 - Waste Rock",
+   "value": 6.0,
+   "quote": "1400 - Waste Rock 6.0 6.0",
+   "page": 7,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Sub Total - Concentrator Operations",
+   "value": 278.5,
+   "quote": "Sub Total - Concentrator Operations 278.5 278.5",
+   "page": 7,
+   "is_subtotal": true,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "2200 - Overland Network",
+   "value": 19.4,
+   "quote": "2200 - Overland Network 19.4 19.4",
+   "page": 7,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "2400 - LiOH Plant",
+   "value": 431.3,
+   "quote": "2400 - LiOH Plant 431.3 431.3",
+   "page": 7,
+   "l1": "process",
+   "l2": "recovery",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD",
+   "review_note": "Lithium hydroxide conversion plant attached to the mine is part of project capital"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "2900 - Site Infrastructure - LiOH Plant",
+   "value": 13.7,
+   "quote": "2900 - Site Infrastructure - LiOH Plant 13.7 13.7",
+   "page": 7,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Sub Total - Lithium Hydroxide Operations",
+   "value": 464.3,
+   "quote": "Sub Total - Lithium Hydroxide Operations 464.3 464.3",
+   "page": 7,
+   "is_subtotal": true,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "6100 - Concentrator Indirects",
+   "value": 32.4,
+   "quote": "6100 - Concentrator Indirects 32.4 32.4",
+   "page": 7,
+   "l1": "indirects",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "6200 - Lithium Hydroxide Indirects",
+   "value": 65.1,
+   "quote": "6200 - Lithium Hydroxide Indirects 65.1 65.1",
+   "page": 7,
+   "l1": "indirects",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Sub Total - Indirect Costs",
+   "value": 97.5,
+   "quote": "Sub Total - Indirect Costs 97.5 97.5",
+   "page": 7,
+   "is_subtotal": true,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "8100 - Owners Cost",
+   "value": 73.6,
+   "quote": "8100 - Owners Cost 73.6 73.6",
+   "page": 7,
+   "l1": "owners",
+   "l2": "owners",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Grand Total",
+   "value": 914.0,
+   "quote": "Grand Total 914.0",
+   "page": 7,
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD",
+   "review_note": "Includes the spodumene concentrator and the LiOH conversion plant; variable contingency is included in the area costs (not shown separately in the flattened table); Q4 2021 costs, +/-15%"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Deferred, working and sustaining capital",
+   "value": 278,
+   "quote": "The deferred, working and sustaining capital is estimated at $278 M",
+   "page": 7,
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD",
+   "review_note": "Stated figure combines deferred, working and sustaining capital; includes $16.6 M alkaline amendment and $19 M closure"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure costs (included in sustaining capital)",
+   "value": 19,
+   "quote": "$19 M in closure costs have been included in the sustaining capital",
+   "page": 7,
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD",
+   "review_note": "Also included inside the $278 M sustaining figure"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Labor (Process) (spodumene plant)",
+   "value": 4.56,
+   "quote": "Labor (Process) $8,657,990 $4.56 $35.68",
+   "page": 7,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "labour"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Labor (Process) (spodumene plant)",
+   "value": 35.68,
+   "quote": "Labor (Process) $8,657,990 $4.56 $35.68",
+   "page": 7,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "labour"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Consumables and Reagents (spodumene plant)",
+   "value": 4.72,
+   "quote": "Operating Consumables and Reagents $8,951,905 $4.72 $36.89",
+   "page": 7,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "reagents"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Consumables and Reagents (spodumene plant)",
+   "value": 36.89,
+   "quote": "Operating Consumables and Reagents $8,951,905 $4.72 $36.89",
+   "page": 7,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "reagents"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Power (spodumene plant)",
+   "value": 2.08,
+   "quote": "Power $3,938,852 $2.08 $16.23",
+   "page": 7,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "power"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Power (spodumene plant)",
+   "value": 16.23,
+   "quote": "Power $3,938,852 $2.08 $16.23",
+   "page": 7,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "power"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Maintenance Supplies (spodumene plant)",
+   "value": 0.56,
+   "quote": "Maintenance Supplies $1,059,145 $0.56 $4.36",
+   "page": 7,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "maintenance"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Maintenance Supplies (spodumene plant)",
+   "value": 4.36,
+   "quote": "Maintenance Supplies $1,059,145 $0.56 $4.36",
+   "page": 7,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "maintenance"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mobile Equipment (spodumene plant)",
+   "value": 0.31,
+   "quote": "Mobile Equipment $593,367 $0.31 $2.45",
+   "page": 7,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mobile Equipment (spodumene plant)",
+   "value": 2.45,
+   "quote": "Mobile Equipment $593,367 $0.31 $2.45",
+   "page": 7,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Laboratory (spodumene plant)",
+   "value": 0.09,
+   "quote": "Laboratory $164,679 $0.09 $0.68",
+   "page": 7,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Laboratory (spodumene plant)",
+   "value": 0.68,
+   "quote": "Laboratory $164,679 $0.09 $0.68",
+   "page": 7,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Water Treatment (spodumene plant)",
+   "value": 0.42,
+   "quote": "Water Treatment $790,986 $0.42 $3.26",
+   "page": 7,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "tailings_water",
+   "l2": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Water Treatment (spodumene plant)",
+   "value": 3.26,
+   "quote": "Water Treatment $790,986 $0.42 $3.26",
+   "page": 7,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "l1": "tailings_water",
+   "l2": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administration (spodumene plant)",
+   "value": 0.27,
+   "quote": "General & Administration $507,349 $0.27 $2.09",
+   "page": 7,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "ga",
+   "l2": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administration (spodumene plant)",
+   "value": 2.09,
+   "quote": "General & Administration $507,349 $0.27 $2.09",
+   "page": 7,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "l1": "ga",
+   "l2": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total (spodumene plant)",
+   "value": 13.0,
+   "quote": "Total $24,664,273 $13.00 $101.64",
+   "page": 7,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "is_total": true,
+   "review_note": "Spodumene concentrator only (excludes mining and the conversion plant); US$ per tonne ore"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total (spodumene plant)",
+   "value": 101.64,
+   "quote": "Total $24,664,273 $13.00 $101.64",
+   "page": 7,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "is_total": true,
+   "review_note": "US$ per tonne SC6 concentrate, spodumene concentrator only"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Labor (Process) (conversion plant)",
+   "value": 333.54,
+   "quote": "Labor (Process) $10,006,330 $51.31 $333.54",
+   "page": 8,
+   "basis_unit": "per_t_li_chemical",
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "labour"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Consumables (conversion plant)",
+   "value": 1017.14,
+   "quote": "Operating Consumables $30,514,318 $156.48 $1,017.14",
+   "page": 8,
+   "basis_unit": "per_t_li_chemical",
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "reagents"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Power (conversion plant)",
+   "value": 214.29,
+   "quote": "Power $6,428,614 $32.97 $214.29",
+   "page": 8,
+   "basis_unit": "per_t_li_chemical",
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "power"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Maintenance Supplies (conversion plant)",
+   "value": 107.04,
+   "quote": "Maintenance Supplies $3,211,137 $16.47 $107.04",
+   "page": 8,
+   "basis_unit": "per_t_li_chemical",
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "maintenance"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mobile Equipment (conversion plant)",
+   "value": 10.14,
+   "quote": "Mobile Equipment $304,276 $1.56 $10.14",
+   "page": 8,
+   "basis_unit": "per_t_li_chemical",
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Laboratory (conversion plant)",
+   "value": 69.99,
+   "quote": "Laboratory $2,099,846 $10.77 $69.99",
+   "page": 8,
+   "basis_unit": "per_t_li_chemical",
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administration (conversion plant)",
+   "value": 25.43,
+   "quote": "General & Administration $762,865 $3.91 $25.43",
+   "page": 8,
+   "basis_unit": "per_t_li_chemical",
+   "multiplier": "",
+   "l1": "ga",
+   "l2": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total (conversion plant)",
+   "value": 1777.58,
+   "quote": "Total $53,327,385 $273.47 $1,777.58",
+   "page": 8,
+   "basis_unit": "per_t_li_chemical",
+   "multiplier": "",
+   "is_total": true,
+   "review_note": "US$ per tonne of final LiOH product (30,000 t/y), conversion plant only; per-tonne-of-feed column ($273.47/t SC6) not recorded"
+  }
+ ]
+}
