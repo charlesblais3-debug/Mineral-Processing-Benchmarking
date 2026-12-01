@@ -7,9 +7,9 @@
   "study_level": "PFS",
   "effective_date": "2022-05-26",
   "effective_date_quote": "effective date of May 26, 2022.",
-  "primary_commodity": "Cu",
+  "primary_commodity": "Au",
   "by_products": [
-   "Au",
+   "Cu",
    "Ag",
    "Mo"
   ],
@@ -19,7 +19,8 @@
   "project_status": "study",
   "currency": "USD",
   "cost_base_year": 2022,
-  "effective_date_page": 22
+  "effective_date_page": 22,
+  "primary_commodity_note": "largest share of LOM revenue (Au); was Cu"
  },
  "flowsheet": {
   "unit_ops": [

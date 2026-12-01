@@ -8,16 +8,17 @@
   "effective_date": "2020-12-25",
   "effective_date_quote": "25 Dec 2020",
   "effective_date_page": 1,
-  "primary_commodity": "Ag",
+  "primary_commodity": "Au",
   "by_products": [
-   "Au"
+   "Ag"
   ],
   "country": "Argentina",
   "region": "Santa Cruz",
   "mine_type": "underground",
   "project_status": "operating",
   "currency": "USD",
-  "cost_base_year": 2020
+  "cost_base_year": 2020,
+  "primary_commodity_note": "largest share of LOM revenue (Au); was Ag"
  },
  "flowsheet": {
   "unit_ops": [

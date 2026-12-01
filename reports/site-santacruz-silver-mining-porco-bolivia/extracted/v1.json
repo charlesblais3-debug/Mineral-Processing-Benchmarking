@@ -7,10 +7,10 @@
   "study_level": "operating",
   "effective_date": "2024-01-01",
   "effective_date_quote": "EFFECTIVE DATE – JANUARY 1, 2024",
-  "primary_commodity": "Zn",
+  "primary_commodity": "Ag",
   "by_products": [
-   "Pb",
-   "Ag"
+   "Zn",
+   "Pb"
   ],
   "country": "Bolivia",
   "region": "Potosi",
@@ -18,7 +18,8 @@
   "project_status": "operating",
   "currency": "USD",
   "cost_base_year": 2022,
-  "effective_date_page": 1
+  "effective_date_page": 1,
+  "primary_commodity_note": "largest share of LOM revenue (Ag); was Zn"
  },
  "flowsheet": {
   "unit_ops": [

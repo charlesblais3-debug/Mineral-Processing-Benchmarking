@@ -108,16 +108,6 @@
    "metal": "Ag"
   },
   {
-   "parameter": "site_setting",
-   "value": "brownfield",
-   "unit": "enum",
-   "page": 67,
-   "quote": "t March 25, 2026 SLR Project No.: 123.020552.00001 4.0 Accessibility, Climate, Local Resources, Infrastructure and Physiography 4.1 Accessibility The Sunshine Mine is located approximately 37 mi east of Coeur d’Alene, Idaho.",
-   "context": {
-    "evidence": "restart of historic Sunshine mine"
-   }
-  },
-  {
    "parameter": "revenue_share_pct",
    "metal": "Ag",
    "value": 99.8,
@@ -130,6 +120,16 @@
     "derived_note": "share computed from LOM gross revenue: Ag 6,425, aggregate other sales (Cu/Pb) 12, total 6,437 US$M"
    },
    "derived": true
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "page": 67,
+   "quote": "The Sunshine Mine is located approximately 37 mi east of Coeur d’Alene, Idaho.",
+   "context": {
+    "evidence": "restart of historic Sunshine mine"
+   }
   }
  ],
  "costs": [

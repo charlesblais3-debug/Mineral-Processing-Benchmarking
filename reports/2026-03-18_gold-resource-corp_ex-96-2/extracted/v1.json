@@ -7,9 +7,9 @@
   "study_level": "operating",
   "effective_date": "2025-12-31",
   "effective_date_quote": "Effective Date: Rodrigo Simidu, P.Eng. December 31, 2025",
-  "primary_commodity": "Au",
+  "primary_commodity": "Ag",
   "by_products": [
-   "Ag",
+   "Au",
    "Cu",
    "Pb",
    "Zn"
@@ -20,7 +20,8 @@
   "project_status": "operating",
   "currency": "USD",
   "cost_base_year": 2025,
-  "effective_date_page": 1
+  "effective_date_page": 1,
+  "primary_commodity_note": "largest share of LOM revenue (Ag); was Au"
  },
  "flowsheet": {
   "unit_ops": [

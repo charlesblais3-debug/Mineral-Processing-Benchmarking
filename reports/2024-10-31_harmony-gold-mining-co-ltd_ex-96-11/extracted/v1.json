@@ -149,6 +149,34 @@
    "context": {
     "evidence": "poor track access, US$219M regional infrastructure"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 23.0,
+   "unit": "%",
+   "page": 142,
+   "quote": "Gold Production | koz | 7 445",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "computed from stated LOM payable production x base-case price: Au 7,445 koz Moz x US$/oz x 1200; Cu 4,523 kt (=9,971 Mlb) Mlb x US$/lb x 3.0"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 77.0,
+   "unit": "%",
+   "page": 142,
+   "quote": "Copper Production | kt | 4 523",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "computed from stated LOM payable production x base-case price: Au 7,445 koz Moz x US$/oz x 1200; Cu 4,523 kt (=9,971 Mlb) Mlb x US$/lb x 3.0"
+   },
+   "derived": true
   }
  ],
  "costs": [

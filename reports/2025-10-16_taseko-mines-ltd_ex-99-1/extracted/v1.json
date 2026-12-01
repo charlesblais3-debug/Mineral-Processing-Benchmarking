@@ -214,6 +214,48 @@
    "context": {
     "evidence": "highway plus 20 km FSR upgraded; grid"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 93.9,
+   "unit": "%",
+   "page": 22,
+   "quote": "Copper Production (M lbs) -- 1,028 760 837 852 965 4,441",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "computed from stated LOM payable production x base-case price: Cu 4441 Mlb x US$/lb x 4.25; Au 282 koz Moz x US$/oz x 2400; Ag 19,402 koz Moz x US$/oz x 28"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 3.4,
+   "unit": "%",
+   "page": 22,
+   "quote": "Gold Production (000 oz) -- 82 43 52 49 56 282",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "computed from stated LOM payable production x base-case price: Cu 4441 Mlb x US$/lb x 4.25; Au 282 koz Moz x US$/oz x 2400; Ag 19,402 koz Moz x US$/oz x 28"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 2.7,
+   "unit": "%",
+   "page": 22,
+   "quote": "Silver Production (000 oz) -- 3,762 3,547 3,846 4,605 3,642 19,402",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "computed from stated LOM payable production x base-case price: Cu 4441 Mlb x US$/lb x 4.25; Au 282 koz Moz x US$/oz x 2400; Ag 19,402 koz Moz x US$/oz x 28"
+   },
+   "derived": true
   }
  ],
  "costs": [

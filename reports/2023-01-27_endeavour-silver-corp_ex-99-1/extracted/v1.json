@@ -7,9 +7,9 @@
   "study_level": "operating",
   "effective_date": "2022-11-09",
   "effective_date_quote": "Effective Date: November 9, 2022",
-  "primary_commodity": "Ag",
+  "primary_commodity": "Au",
   "by_products": [
-   "Au"
+   "Ag"
   ],
   "country": "Mexico",
   "region": "Guanajuato",
@@ -18,7 +18,8 @@
   "currency": "USD",
   "cost_base_year": 2021,
   "effective_date_page": 2,
-  "review_note": "Primary commodity Ag follows the report's AgEq basis; its 2021 production (24.7 koz Au vs 483 koz Ag) implies gold brings most revenue, so Au is arguable."
+  "review_note": "Primary commodity Ag follows the report's AgEq basis; its 2021 production (24.7 koz Au vs 483 koz Ag) implies gold brings most revenue, so Au is arguable.",
+  "primary_commodity_note": "largest share of LOM revenue (Au); was Ag"
  },
  "flowsheet": {
   "unit_ops": [

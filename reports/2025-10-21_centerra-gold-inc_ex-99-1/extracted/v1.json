@@ -8,9 +8,9 @@
   "effective_date": "2025-06-30",
   "effective_date_page": 1,
   "effective_date_quote": "Effective Date: June 30, 2025",
-  "primary_commodity": "Cu",
+  "primary_commodity": "Au",
   "by_products": [
-   "Au",
+   "Cu",
    "Ag"
   ],
   "country": "Canada",
@@ -18,7 +18,8 @@
   "mine_type": "open_pit",
   "project_status": "operating",
   "currency": "USD",
-  "cost_base_year": 2025
+  "cost_base_year": 2025,
+  "primary_commodity_note": "largest share of LOM revenue (Au); was Cu"
  },
  "flowsheet": {
   "unit_ops": [
