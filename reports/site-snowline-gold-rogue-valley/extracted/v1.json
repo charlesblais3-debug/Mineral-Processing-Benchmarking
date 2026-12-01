@@ -1,0 +1,365 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Rogue",
+  "title": "Independent Preliminary Economic Assessment for the Rogue Project, Yukon, Canada",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2025-03-01",
+  "effective_date_quote": "Effective Date: March 1, 2025",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Canada",
+  "region": "Yukon",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "CAD",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "gravity",
+   "cil",
+   "cyanide_detox"
+  ],
+  "page": 232,
+  "quote": "a conventional circuit consisting of grinding, gravity recovery, CIL recovery and cyanide detoxification"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 25000,
+   "unit": "t/d",
+   "quote": "A processing rate of 25,000 tpd, with an overall availability of 92%",
+   "page": 20,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.34,
+   "unit": "g/t",
+   "quote": "Total 170,867,482 1.34",
+   "page": 20,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 92.2,
+   "unit": "%",
+   "quote": "25,000 tonnes/day at 92.2% overall recovery",
+   "page": 232,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 15.9,
+   "unit": "kWh/t",
+   "quote": "An average Ball Mill Work Index (BM Wi) of 15.9 kWh/Mt",
+   "page": 183,
+   "statistic": "mean",
+   "context": {
+    "test": "Bond ball mill",
+    "note": "product P80 124 µm, feed P80 2,090 µm"
+   }
+  },
+  {
+   "parameter": "cwi",
+   "value": 12.8,
+   "unit": "kWh/t",
+   "quote": "An average Bond Crusher Work Index (CWi) of 12.8 kWh/Mt",
+   "page": 183,
+   "statistic": "mean"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2150,
+   "unit": "USD/oz",
+   "quote": "base case fixed gold price of US$2,150/oz",
+   "page": 23,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 3367,
+   "unit": "MCAD",
+   "quote": "NPV (post-tax) C$M $3,367",
+   "page": 278,
+   "currency": "CAD",
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 25.0,
+   "unit": "%",
+   "quote": "IRR (post-tax) % 25.0%",
+   "page": 278
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.7,
+   "unit": "years",
+   "quote": "Payback Period (from production)3 yrs 2.7",
+   "page": 278
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 693,
+   "unit": "USD/oz",
+   "quote": "LOM average cash cost of US$693/oz",
+   "page": 23,
+   "metal": "Au"
+  },
+  {
+   "parameter": "aisc",
+   "value": 844,
+   "unit": "USD/oz",
+   "quote": "all-in sustaining cost (AISC) of US$844/oz",
+   "page": 23,
+   "metal": "Au"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine",
+   "value": 217,
+   "quote": "Mine 200 17 217",
+   "page": 22,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process plant",
+   "value": 480,
+   "quote": "Process plant 405 75 480",
+   "page": 22,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings storage facility",
+   "value": 155,
+   "quote": "Tailings storage facility 131 24 155",
+   "page": 22,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Surface infrastructure",
+   "value": 612,
+   "quote": "Surface infrastructure 516 96 612",
+   "page": 22,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Water management/ treatment",
+   "value": 221,
+   "quote": "Water management/ treatment 187 34 221",
+   "page": 22,
+   "l1": "tailings_water",
+   "l2": "water",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total initial capital",
+   "value": 1685,
+   "quote": "Total 1,439 246 1,685",
+   "page": 22,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining/Expansion Capital Cost",
+   "value": 1424,
+   "quote": "Sustaining/Expansion Capital Cost 1,424",
+   "page": 22,
+   "l1": "other",
+   "is_total": true,
+   "review_note": "Report combines sustaining and expansion capital in one figure",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure Cost",
+   "value": 261,
+   "quote": "Closure Cost 261",
+   "page": 22,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 1605,
+   "quote": "Mining $1,605 $4.64 $/t mined",
+   "page": 23,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 4.64,
+   "quote": "Mining $1,605 $4.64 $/t mined",
+   "page": 23,
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "currency": "CAD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (per t processed)",
+   "value": 9.39,
+   "quote": "$9.39 $/t processed Processing",
+   "page": 23,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "mining",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 3686,
+   "quote": "Processing $3,686 $21.94",
+   "page": 23,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 21.94,
+   "quote": "Processing $3,686 $21.94",
+   "page": 23,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Infrastructure",
+   "value": 420,
+   "quote": "Infrastructure $420 $2.46",
+   "page": 23,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Infrastructure",
+   "value": 2.46,
+   "quote": "Infrastructure $420 $2.46",
+   "page": 23,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Tailings",
+   "value": 136,
+   "quote": "Tailings $136 $0.79",
+   "page": 23,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Tailings",
+   "value": 0.79,
+   "quote": "Tailings $136 $0.79",
+   "page": 23,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 427,
+   "quote": "G&A $427 $2.50",
+   "page": 23,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 2.5,
+   "quote": "G&A $427 $2.50",
+   "page": 23,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 6337,
+   "quote": "Total $6,337 $37.09",
+   "page": 23,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 37.09,
+   "quote": "Total $6,337 $37.09",
+   "page": 23,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD",
+   "is_total": true
+  }
+ ]
+}

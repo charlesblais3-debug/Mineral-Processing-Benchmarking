@@ -1,0 +1,385 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Kainantu",
+  "title": "Independent Technical Report, Kainantu Gold Mine, Updated Definitive Feasibility Study, Papua New Guinea",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2024-01-01",
+  "effective_date_quote": "Effective Date: January 1, 2024",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Cu",
+   "Ag"
+  ],
+  "country": "Papua New Guinea",
+  "region": "Eastern Highlands",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "gravity",
+   "flotation"
+  ],
+  "page": 26,
+  "quote": "crushing and grinding circuit incorporating both gravity recovery and flash flotation, followed by conventional flotation"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.2,
+   "unit": "Mt/a",
+   "quote": "New Plant GRES 1,200,000 tpa",
+   "page": 34,
+   "statistic": "design",
+   "context": {
+    "phase": "new plant (Stage 3); existing plant 0.6 Mtpa"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 92.6,
+   "unit": "%",
+   "quote": "Gold (total) MMS 92.6%",
+   "page": 34,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 94.0,
+   "unit": "%",
+   "quote": "Copper MMS 94.0%",
+   "page": 34,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 78.0,
+   "unit": "%",
+   "quote": "Silver MMS 78.0%",
+   "page": 34,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 18.7,
+   "unit": "%",
+   "quote": "Concentrate copper grade MMS 18.7%",
+   "page": 34,
+   "metal": "Cu",
+   "statistic": "design",
+   "context": {
+    "concentrate": "Au-Ag-Cu flotation concentrate"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1900,
+   "unit": "USD/oz",
+   "quote": "Gold K92ML USD1,900 / oz (fixed)",
+   "page": 34,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.5,
+   "unit": "USD/lb",
+   "quote": "Copper K92ML USD4.50 / lb (fixed)",
+   "page": 34,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 25,
+   "unit": "USD/oz",
+   "quote": "Silver K92ML USD25 / oz (fixed)",
+   "page": 34,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 680.5,
+   "unit": "MUSD",
+   "quote": "post-tax Net Present Value (NPV) of USD $680.5M at a discount rate of 5%",
+   "page": 34,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.24,
+   "unit": "USD/PGK",
+   "quote": "PGK to USD 0.24",
+   "page": 391,
+   "context": {
+    "pair": "USD per PGK"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Mine",
+   "value": 0.0,
+   "quote": "Mine $0.0 Process Plant $90.3",
+   "page": 32,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Process Plant",
+   "value": 90.3,
+   "quote": "Process Plant $90.3",
+   "page": 32,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Paste Plant",
+   "value": 42.5,
+   "quote": "Paste Plant $42.5",
+   "page": 32,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Power",
+   "value": 19.1,
+   "quote": "Power $19.1",
+   "page": 32,
+   "l1": "onsite_infra",
+   "l2": "power",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Camp",
+   "value": 4.2,
+   "quote": "Camp $4.2",
+   "page": 32,
+   "l1": "onsite_infra",
+   "l2": "camp",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "River Crossing",
+   "value": 14.4,
+   "quote": "River Crossing $14.4",
+   "page": 32,
+   "l1": "onsite_infra",
+   "l2": "roads",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Warehouse/Maintenance Facilities",
+   "value": 3.8,
+   "quote": "Warehouse/Maintenance Facilities $3.8",
+   "page": 32,
+   "l1": "onsite_infra",
+   "l2": "buildings",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Owners Costs",
+   "value": 20.1,
+   "quote": "Owners Costs $20.1",
+   "page": 32,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Subtotal (Stage 3 expansion capital)",
+   "value": 194.4,
+   "quote": "Subtotal $194.4",
+   "page": 32,
+   "is_total": true,
+   "review_note": "New plant and infrastructure at an operating mine; treated as growth capital",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining",
+   "value": 265.3,
+   "quote": "Mining $265.3 Processing Plant $5.4",
+   "page": 33,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Processing Plant",
+   "value": 5.4,
+   "quote": "Processing Plant $5.4",
+   "page": 33,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Surface Fleet",
+   "value": 39.2,
+   "quote": "Surface Fleet $39.2",
+   "page": 33,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Site Services",
+   "value": 19.3,
+   "quote": "Site Services $19.3",
+   "page": 33,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TSF",
+   "value": 7.9,
+   "quote": "TSF $7.9",
+   "page": 33,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Grand Total (Table 1-4, includes closure 9.0)",
+   "value": 346.1,
+   "quote": "Grand Total $346.1",
+   "page": 33,
+   "is_total": true,
+   "partial_breakdown": true,
+   "review_note": "Report's total includes the closure line of 9.0",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure",
+   "value": 9.0,
+   "quote": "Closure $9.0",
+   "page": 33,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (average over LOM)",
+   "value": 68.1,
+   "quote": "Mining (average over LOM) Entech $68.1 / t ore",
+   "page": 33,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Plant - New - Total (average over LOM)",
+   "value": 19.4,
+   "quote": "Processing Plant - New - Total (average over LOM) GRES $19.4 / t ore",
+   "page": 33,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Admin - Total (average over LOM)",
+   "value": 37.1,
+   "quote": "General & Admin - Total (average over LOM) K92ML $37.1 / t ore",
+   "page": 33,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TSF (average over LOM)",
+   "value": 0.64,
+   "quote": "TSF (average over LOM) ATC Williams $0.64 / t ore",
+   "page": 33,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transport & Insurance (average over LOM)",
+   "value": 9.9,
+   "quote": "Transport & Insurance (average over LOM) K92 $9.9 / t ore",
+   "page": 33,
+   "l1": "offsite",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total (average over LOM)",
+   "value": 145.4,
+   "quote": "USD $145.4 / t ore",
+   "page": 33,
+   "is_total": true,
+   "partial_breakdown": true,
+   "review_note": "Total also includes paste plant costs stated per m3 of paste ($29.6/m3), not listed per tonne",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  }
+ ]
+}

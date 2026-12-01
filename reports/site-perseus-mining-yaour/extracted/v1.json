@@ -1,0 +1,184 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Yaouré",
+  "title": "Yaouré Gold Mine - Côte d'Ivoire Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2023-09-18",
+  "effective_date_quote": "Effective Date: September 18, 2023",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Côte d'Ivoire",
+  "region": "Lacs",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2023,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "pebble_crush",
+   "ball_mill"
+  ],
+  "page": 47,
+  "quote": "SAG milling in closed circuit with pebble crushing and ball milling in closed circuit with"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 3.8,
+   "unit": "Mt/a",
+   "quote": "Plant throughput – oxide (design) t/a 3,800,000",
+   "page": 48,
+   "statistic": "design",
+   "context": {
+    "note": "CMA fresh ore design 3.3 Mt/a"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 3.44,
+   "unit": "g/t",
+   "quote": "Head grade – design g/t Au 3.44",
+   "page": 48,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 93,
+   "unit": "%",
+   "quote": "Gold recovery – design % 93",
+   "page": 48,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 75,
+   "unit": "µm",
+   "quote": "Grind size P80 – open pit ores µm 75",
+   "page": 48,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1500,
+   "unit": "USD/oz",
+   "quote": "Gold Price1 $/oz 1,500",
+   "page": 396,
+   "metal": "Au"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining open pit",
+   "value": 36.04,
+   "quote": "Mining open pit $M 36.04",
+   "page": 456,
+   "l1": "mining",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining underground",
+   "value": 12.53,
+   "quote": "Mining underground $M 12.53",
+   "page": 456,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Processing & Maintenance",
+   "value": 57.7,
+   "quote": "Processing & Maintenance $M 57.70",
+   "page": 456,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "G&A",
+   "value": 10.86,
+   "quote": "G&A $M 10.86",
+   "page": 456,
+   "l1": "other",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "SUBTOTAL",
+   "value": 117.13,
+   "quote": "SUBTOTAL $M 117.13",
+   "page": 456,
+   "is_total": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Development Community Road",
+   "value": 10.0,
+   "quote": "Development Community Road $M 10.00",
+   "page": 456,
+   "l1": "offsite_infra",
+   "l2": "access",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Development underground",
+   "value": 131.69,
+   "quote": "Development underground $M 131.69",
+   "page": 456,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Rehabilitation & Demobilisation",
+   "value": 30.54,
+   "quote": "Rehabilitation & Demobilisation $M 30.54",
+   "page": 456,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine (open pit)",
+   "value": 3.93,
+   "quote": "Mine $/t mined 3.93",
+   "page": 457,
+   "basis_unit": "per_t_mined",
+   "l1": "mining",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 13.23,
+   "quote": "Processing $/t ore - - 13.23",
+   "page": 457,
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 7.05,
+   "quote": "G&A $/t ore - - 7.05",
+   "page": 457,
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "multiplier": ""
+  }
+ ]
+}

@@ -1,0 +1,389 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Nyanzaga",
+  "title": "Nyanzaga Gold Project Feasibility Study - Tanzania Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2025-04-28",
+  "effective_date_quote": "April 28, 2025",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Tanzania",
+  "region": "Mwanza",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "pebble_crush",
+   "ball_mill"
+  ],
+  "page": 34,
+  "quote": "SAG milling with pebble recycle and ball milling in closed circuit with hydrocyclones (SAB comminution)"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 5.0,
+   "unit": "Mt/a",
+   "quote": "Plant throughput – nameplate t/a 5,000,000",
+   "page": 35,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.0,
+   "unit": "g/t",
+   "quote": "Head grade – design g/t Au 2.00",
+   "page": 35,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 86.0,
+   "unit": "%",
+   "quote": "Recovery – design % Au 86.0",
+   "page": 35,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 75,
+   "unit": "µm",
+   "quote": "Grind size P80 µm 75",
+   "page": 35,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2100,
+   "unit": "USD/oz",
+   "quote": "using a gold price of $2,100/oz",
+   "page": 41,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 202,
+   "unit": "MUSD",
+   "quote": "NPV10% Pre-tax $M 404 Post-tax $M 202",
+   "page": 41,
+   "context": {
+    "discount_rate_pct": 10
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 19.0,
+   "unit": "%",
+   "quote": "IRR Pre-tax % 25.6 Post-tax % 19.0",
+   "page": 41
+  },
+  {
+   "parameter": "payback_years",
+   "value": 5.8,
+   "unit": "years",
+   "quote": "Post-tax, discounted10% years 5.8",
+   "page": 41,
+   "context": {
+    "note": "discounted at 10%, from first production"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process plant",
+   "value": 117.8,
+   "quote": "Process plant 117.8",
+   "page": 335,
+   "l1": "process",
+   "l2": "recovery",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Reagents and services",
+   "value": 38.3,
+   "quote": "Reagents and services 38.3",
+   "page": 335,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure",
+   "value": 93.7,
+   "quote": "Infrastructure 93.7",
+   "page": 335,
+   "l1": "onsite_infra",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining services and mining contractor establishment",
+   "value": 11.0,
+   "quote": "Mining services and mining contractor establishment 11.0",
+   "page": 335,
+   "l1": "mining",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction distributables",
+   "value": 27.5,
+   "quote": "Construction distributables 27.5",
+   "page": 335,
+   "l1": "indirects",
+   "l2": "construction",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM management costs",
+   "value": 51.2,
+   "quote": "EPCM management costs 51.2",
+   "page": 335,
+   "l1": "indirects",
+   "l2": "epcm",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's project costs",
+   "value": 80.9,
+   "quote": "Owner’s project costs 80.9",
+   "page": 335,
+   "l1": "owners",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Sub-total",
+   "value": 420.4,
+   "quote": "Sub-total 420.4",
+   "page": 335,
+   "is_subtotal": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Taxes (WHT)",
+   "value": 2.5,
+   "quote": "Taxes (WHT) 2.5",
+   "page": 335,
+   "l1": "other",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Development capital contingency",
+   "value": 49.3,
+   "quote": "Development capital contingency 49.3",
+   "page": 335,
+   "l1": "contingency",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Sub-total: Development Capital",
+   "value": 472.2,
+   "quote": "Sub-total: Development Capital 472.2",
+   "page": 335,
+   "is_subtotal": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Operational readiness",
+   "value": 11.0,
+   "quote": "Operational readiness 11.0",
+   "page": 335,
+   "l1": "owners",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Capitalised pre-production – mining",
+   "value": 33.1,
+   "quote": "Capitalised pre-production – mining 33.1",
+   "page": 335,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Capitalised pre-production – processing",
+   "value": 4.5,
+   "quote": "Capitalised pre-production – processing 4.5",
+   "page": 335,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Capitalised pre-production – G&A",
+   "value": 2.3,
+   "quote": "Capitalised pre-production – G&A 2.3",
+   "page": 335,
+   "l1": "owners",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Sub-total: Pre-Production Capital",
+   "value": 50.9,
+   "quote": "Sub-total: Pre-Production Capital 50.9",
+   "page": 335,
+   "is_subtotal": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TOTAL",
+   "value": 523.1,
+   "quote": "TOTAL 523.1",
+   "page": 335,
+   "is_total": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining capital",
+   "value": 97.1,
+   "quote": "Sustaining capital 97.1",
+   "page": 40,
+   "multiplier": "M",
+   "l1": "other",
+   "is_total": true
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Rehabilitation and mine closure",
+   "value": 58.8,
+   "quote": "Rehabilitation and mine closure 58.8",
+   "page": 40,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 1179.0,
+   "quote": "Mining 1,179.0 22.66 586",
+   "page": 41,
+   "l1": "mining",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 667.1,
+   "quote": "Processing 667.1 12.82 332",
+   "page": 41,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 235.9,
+   "quote": "G&A 235.9 4.53 117",
+   "page": 41,
+   "l1": "ga",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Revenue costs",
+   "value": 319.7,
+   "quote": "Revenue costs 319.7 6.08 157",
+   "page": 41,
+   "l1": "royalties_taxes",
+   "review_note": "Revenue costs (royalties, selling) as defined by report",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TOTAL",
+   "value": 2401.8,
+   "quote": "TOTAL 2,401.8 46.10 1,192",
+   "page": 41,
+   "is_total": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 22.66,
+   "quote": "Mining 1,179.0 22.66 586",
+   "page": 41,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 12.82,
+   "quote": "Processing 667.1 12.82 332",
+   "page": 41,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 4.53,
+   "quote": "G&A 235.9 4.53 117",
+   "page": 41,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Revenue costs",
+   "value": 6.08,
+   "quote": "Revenue costs 319.7 6.08 157",
+   "page": 41,
+   "l1": "royalties_taxes",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TOTAL",
+   "value": 46.1,
+   "quote": "TOTAL 2,401.8 46.10 1,192",
+   "page": 41,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining per t mined",
+   "value": 3.41,
+   "quote": "equivalent to $3.41/t of material (ore + waste) mined",
+   "page": 41,
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "l1": "mining"
+  }
+ ]
+}

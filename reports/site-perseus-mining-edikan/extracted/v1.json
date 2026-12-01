@@ -1,0 +1,140 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Edikan",
+  "title": "Edikan Gold Mine - Ghana Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2021-12-31",
+  "effective_date_quote": "Effective Date: 31 December 2021",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Ghana",
+  "region": "Central Region",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2021,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "pebble_crush"
+  ],
+  "page": 31,
+  "quote": "Single stage SAG milling and pebble crushing"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 7,
+   "unit": "Mt/a",
+   "quote": "Mineral Reserves for Edikan will be processed at a rate of approximately 7Mtpa",
+   "page": 203,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1300,
+   "unit": "USD/oz",
+   "quote": "Gold Price US$/oz 1,300",
+   "page": 195,
+   "metal": "Au",
+   "context": {
+    "note": "Esuajah South underground evaluation price"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Esuajah South U/G Mine",
+   "value": 37.5,
+   "quote": "Esuajah South U/G Mine 37.5",
+   "page": 234,
+   "multiplier": "M",
+   "l1": "mining",
+   "l2": "ug_development",
+   "review_note": "Underground development at operating mine"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Plant operations and maintenance",
+   "value": 6.7,
+   "quote": "$6.7 M for plant operations and maintenance",
+   "page": 235,
+   "multiplier": "M",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TSF stage lifts",
+   "value": 7.4,
+   "quote": "$7.4 M for TSF stage lifts",
+   "page": 235,
+   "multiplier": "M",
+   "l1": "tailings_water",
+   "l2": "tailings"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "General sustaining",
+   "value": 3.6,
+   "quote": "$3.6 M for general sustaining",
+   "page": 235,
+   "multiplier": "M",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Additional TSF lift and closure allowance (Esuajah South UG)",
+   "value": 2.6,
+   "quote": "$2.6 M allowance for additional TSF stage lift and closure costs",
+   "page": 235,
+   "multiplier": "M",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure costs",
+   "value": 33.4,
+   "quote": "$33.4 M for closure costs",
+   "page": 235,
+   "multiplier": "M",
+   "review_note": "Listed within the stated $53.6M site sustaining capital"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine (open cut)",
+   "value": 12.39,
+   "quote": "$12.39/t ore from the open cut operations",
+   "page": 235,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (open cut)",
+   "value": 8.94,
+   "quote": "Processing $/t ore 8.94",
+   "page": 235,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A (open cut)",
+   "value": 2.6,
+   "quote": "G&A $/t ore 2.60",
+   "page": 235,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

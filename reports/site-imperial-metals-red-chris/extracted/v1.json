@@ -1,0 +1,208 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Red Chris",
+  "title": "Red Chris Operations, British Columbia, Canada, NI 43-101 Technical Report (2021 PFS block cave)",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2021-06-30",
+  "effective_date_quote": "Effective Date: 30 June, 2021",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Au"
+  ],
+  "country": "Canada",
+  "region": "British Columbia",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "operating",
+  "currency": "CAD",
+  "cost_base_year": 2022,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "flotation",
+   "regrind",
+   "conc_thickener",
+   "conc_filter"
+  ],
+  "page": 43,
+  "quote": "employing SAG and ball milling, flotation, regrinding, thickening and filtering to produce a gold-bearing copper concentrate"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 38000,
+   "unit": "t/d",
+   "quote": "current maximum permitted throughput of 38,000 t/d average",
+   "page": 44,
+   "statistic": "design",
+   "context": {
+    "phase": "permitted maximum; block cave central case treats 13.6 Mt/a of underground ore"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.53,
+   "unit": "g/t",
+   "quote": "Gold grade g/t 0.53",
+   "page": 56,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.45,
+   "unit": "%",
+   "quote": "Copper grade % 0.45",
+   "page": 56,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Open pit mining",
+   "value": 97,
+   "quote": "Open pit mining C$ M real 97",
+   "page": 252,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground mining",
+   "value": 284,
+   "quote": "Underground mining C$ M real 284",
+   "page": 252,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TIA",
+   "value": 1031,
+   "quote": "TIA C$ M real 1,031",
+   "page": 252,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Processing",
+   "value": 232,
+   "quote": "Processing C$ M real 232",
+   "page": 252,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Infrastructure/other",
+   "value": 117,
+   "quote": "Infrastructure/other C$ M real 117",
+   "page": 252,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Total",
+   "value": 1761,
+   "quote": "Sustaining Total C$ M real 1,761",
+   "page": 252,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Block cave expansion",
+   "value": 2758,
+   "quote": "Block cave expansion C$ M real 2,758",
+   "page": 252,
+   "l1": "mining",
+   "l2": "ug_development",
+   "is_total": true,
+   "review_note": "Non-sustaining total; production stripping (372) and exploration (99) are listed separately in Table 22-1 and omitted",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open pit mining cost ex-pit",
+   "value": 3.47,
+   "quote": "Open pit mining cost ex-pit (C$/t mined) 3.47",
+   "page": 252,
+   "basis_unit": "per_t_mined",
+   "l1": "mining",
+   "multiplier": "",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground mining cost",
+   "value": 5.61,
+   "quote": "Underground mining cost (C$/t ore mined) 5.61",
+   "page": 252,
+   "basis_unit": "per_t_milled",
+   "l1": "mining",
+   "review_note": "Stated per tonne of ore mined",
+   "multiplier": "",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Ore treatment",
+   "value": 10.08,
+   "quote": "Ore treatment (C$/t ore milled) 10.08",
+   "page": 252,
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General/administration",
+   "value": 4.33,
+   "quote": "General/administration (C$/t ore milled) 4.33",
+   "page": 252,
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "multiplier": "",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site costs",
+   "value": 21.01,
+   "quote": "Site costs (C$/t ore milled) 21.01",
+   "page": 252,
+   "basis_unit": "per_t_milled",
+   "is_total": true,
+   "partial_breakdown": true,
+   "review_note": "Open pit mining cost is per tonne mined and not included in the sum of listed lines",
+   "multiplier": "",
+   "currency": "CAD"
+  }
+ ]
+}

@@ -1,0 +1,370 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Tocantinzinho",
+  "title": "Tocantinzinho Gold Project Feasibility Study NI 43-101 Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2021-12-10",
+  "effective_date_quote": "Effective Date: December 10, 2021",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Brazil",
+  "region": "Pará",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2021,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "gravity",
+   "flotation",
+   "cil"
+  ],
+  "page": 44,
+  "quote": "comminution, gravity concentration, gold flotation, cyanide leach and adsorption of the gold concentrate via carbon-in-leach (CIL)"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 4.34,
+   "unit": "Mt/a",
+   "quote": "nominal throughput of 4.34 Mt/y of granite ore",
+   "page": 44,
+   "statistic": "design",
+   "context": {
+    "phase": "up to 4.70 Mt/y with saprolite/garimpeiro tailings blend"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 125,
+   "unit": "µm",
+   "quote": "final product P80 of 125 µm",
+   "page": 44,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.31,
+   "unit": "g/t",
+   "quote": "Head Grade g Au/t 1.31",
+   "page": 61,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 90,
+   "unit": "%",
+   "quote": "Recovery % 90%",
+   "page": 61,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 622,
+   "unit": "MUSD",
+   "quote": "NPV 5% After-Tax M USD 622",
+   "page": 61,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 24.2,
+   "unit": "%",
+   "quote": "Project After-Tax IRR % 24.2",
+   "page": 61
+  },
+  {
+   "parameter": "payback_years",
+   "value": 3.2,
+   "unit": "years",
+   "quote": "Project After-Tax Payback Period years 3.2",
+   "page": 61
+  },
+  {
+   "parameter": "aisc",
+   "value": 681,
+   "unit": "USD/oz",
+   "quote": "averages USD 681/oz Au",
+   "page": 58,
+   "metal": "Au"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "100 – Infrastructure",
+   "value": 40913,
+   "quote": "100 – Infrastructure 38,472 5,263 43,735 2,822 40,913",
+   "page": 56,
+   "l1": "onsite_infra",
+   "review_note": "Value from the final column (net of recoverable taxes and credits)",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "200 - Power and Electrical",
+   "value": 61859,
+   "quote": "200 - Power and Electrical 57,666 8,575 66,241 4,382 61,859",
+   "page": 56,
+   "l1": "onsite_infra",
+   "review_note": "Value from the final column (net of recoverable taxes and credits)",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "300 – Water Management",
+   "value": 13064,
+   "quote": "300 – Water Management 12,216 1,750 13,966 902 13,064",
+   "page": 56,
+   "l1": "tailings_water",
+   "review_note": "Value from the final column (net of recoverable taxes and credits)",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "400 – Surface Operations",
+   "value": 12026,
+   "quote": "400 – Surface Operations 10,695 1,739 12,434 407 12,026",
+   "page": 56,
+   "l1": "onsite_infra",
+   "review_note": "Value from the final column (net of recoverable taxes and credits)",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "500 - Mining",
+   "value": 47025,
+   "quote": "500 - Mining 42,811 4,403 47,214 189 47,025",
+   "page": 56,
+   "l1": "mining",
+   "review_note": "Value from the final column (net of recoverable taxes and credits)",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "600 - Process Plant",
+   "value": 86036,
+   "quote": "600 - Process Plant 78,530 10,067 88,597 2,561 86,036",
+   "page": 56,
+   "l1": "process",
+   "review_note": "Value from the final column (net of recoverable taxes and credits)",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "700 - Construction Indirect",
+   "value": 55355,
+   "quote": "700 - Construction Indirect 52,676 5,319 57,995 2,640 55,355",
+   "page": 56,
+   "l1": "indirects",
+   "review_note": "Value from the final column (net of recoverable taxes and credits)",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "800 - General Services / Owner’s Cost",
+   "value": 56986,
+   "quote": "800 - General Services / Owner’s Cost 54,611 3,568 58,179 1,193 56,986",
+   "page": 56,
+   "l1": "owners",
+   "review_note": "Value from the final column (net of recoverable taxes and credits)",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "900 - Pre-production, Start-up, Comm.",
+   "value": 46286,
+   "quote": "900 - Pre-production, Start-up, Comm. 41,074 8,020 49,094 2,808 46,286",
+   "page": 56,
+   "l1": "indirects",
+   "review_note": "Value from the final column (net of recoverable taxes and credits)",
+   "l2": "commissioning",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "990 - Contingency",
+   "value": 38295,
+   "quote": "990 - Contingency 38,295 0 38,295 0 38,295",
+   "page": 56,
+   "l1": "contingency",
+   "review_note": "Value from the final column (net of recoverable taxes and credits)",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total",
+   "value": 457845,
+   "quote": "Total 427,046 48,704 475,750 17,904 457,845",
+   "page": 56,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Incl. NRT",
+   "value": 82919,
+   "quote": "Total Incl. NRT 82,919",
+   "page": 57,
+   "is_total": true,
+   "l1": "other",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure Cost",
+   "value": 23.53,
+   "quote": "Closure Cost 23.53",
+   "page": 59,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 459.37,
+   "quote": "Mining 459.37 17.05",
+   "page": 59,
+   "l1": "mining",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 426.55,
+   "quote": "Processing 426.55 19.65",
+   "page": 59,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 151.18,
+   "quote": "G&A 151.18 7.89",
+   "page": 59,
+   "l1": "ga",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transport & Refining",
+   "value": 18.34,
+   "quote": "Transport & Refining 18.34 0.93",
+   "page": 59,
+   "l1": "offsite",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Private Royalty",
+   "value": 43.75,
+   "quote": "Private Royalty 43.75 2.22",
+   "page": 59,
+   "l1": "royalties_taxes",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Govt. Royalty",
+   "value": 44.02,
+   "quote": "Govt. Royalty 44.02 2.24",
+   "page": 59,
+   "l1": "royalties_taxes",
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 1143.21,
+   "quote": "Total Operating Cost 1,143.21 49.98",
+   "page": 59,
+   "is_total": true,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Cost / t mined",
+   "value": 2.36,
+   "quote": "Mining Cost / t mined 2.36 2.28",
+   "page": 59,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Cost / t milled",
+   "value": 8.83,
+   "quote": "Process Cost / t milled 8.83 8.79",
+   "page": 59,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total OPEX / t milled",
+   "value": 23.68,
+   "quote": "Total OPEX / t milled 23.68 22.36",
+   "page": 59,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "is_total": true,
+   "partial_breakdown": true
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Sissingué",
+  "title": "Sissingué Gold Project, Côte d'Ivoire NI 43-101 Technical Report (Feasibility Study)",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2015-05-29",
+  "effective_date_quote": "29 May 2015",
+  "effective_date_page": 1,
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Côte d'Ivoire",
+  "region": "Bagoué",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2015
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill"
+  ],
+  "page": 33,
+  "quote": "using a two stage crushing and single stage SAG mill circuit"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.0,
+   "unit": "Mt/a",
+   "quote": "Primary ore will be processed at a rate of up to 1.0 Mt/y",
+   "page": 33,
+   "statistic": "design",
+   "context": {
+    "note": "oxide ore up to 1.2 Mt/y"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.42,
+   "unit": "g/t",
+   "quote": "Head Grade g/t gold 2.42",
+   "page": 44,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 89.72,
+   "unit": "%",
+   "quote": "Weighted Average Recovery % 89.72",
+   "page": 44,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1200,
+   "unit": "USD/oz",
+   "quote": "long term gold price of US$1,200/oz",
+   "page": 44,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 52.5,
+   "unit": "MUSD",
+   "quote": "net present value ('NPV’) of US$52.5 million, based upon real, post-tax cash flows, calculated using a 10% discount rate",
+   "page": 44,
+   "context": {
+    "discount_rate_pct": 10
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 27.0,
+   "unit": "%",
+   "quote": "An internal rate of return of 27.0%",
+   "page": 44
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.7,
+   "unit": "years",
+   "quote": "payback of the Project is estimated to occur after 2.7 years",
+   "page": 44
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 570,
+   "unit": "USD/oz",
+   "quote": "C1 cash costs of production are US$570/oz",
+   "page": 44,
+   "metal": "Au"
+  },
+  {
+   "parameter": "aisc",
+   "value": 632,
+   "unit": "USD/oz",
+   "quote": "all-in sustaining costs are US$632/oz",
+   "page": 44,
+   "metal": "Au"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 11.89,
+   "quote": "Mining 11.89",
+   "page": 292,
+   "l1": "mining",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction Indirects",
+   "value": 8.01,
+   "quote": "Construction Indirects 8.01",
+   "page": 292,
+   "l1": "indirects",
+   "l2": "construction",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Treatment Plant",
+   "value": 21.75,
+   "quote": "Treatment Plant 21.75",
+   "page": 292,
+   "l1": "process",
+   "l2": "recovery",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Reagents and Services",
+   "value": 8.43,
+   "quote": "Reagents and Services 8.43",
+   "page": 292,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure & Tailings",
+   "value": 22.86,
+   "quote": "Infrastructure & Tailings 22.86",
+   "page": 292,
+   "l1": "onsite_infra",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners Costs",
+   "value": 14.46,
+   "quote": "Owners Costs 14.46",
+   "page": 292,
+   "l1": "owners",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM Costs",
+   "value": 9.18,
+   "quote": "EPCM Costs 9.18",
+   "page": 292,
+   "l1": "indirects",
+   "l2": "epcm",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 9.4,
+   "quote": "Contingency 9.40",
+   "page": 292,
+   "l1": "contingency",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Total",
+   "value": 105.98,
+   "quote": "Project Total 105.98",
+   "page": 292,
+   "is_total": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital",
+   "value": 5.249,
+   "quote": "Sustaining Capital $’000 5,249",
+   "page": 44,
+   "multiplier": "M",
+   "l1": "other",
+   "review_note": "Value printed in $'000 (5,249)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 85.835,
+   "quote": "Mining Costs $’000 85,835",
+   "page": 44,
+   "multiplier": "M",
+   "l1": "mining",
+   "review_note": "Printed in $'000 (85,835)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Processing Cost",
+   "value": 91461293,
+   "quote": "Total Processing Cost 91,461,293",
+   "page": 299,
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total General & Administration",
+   "value": 42551624,
+   "quote": "Total General & Administration 42,551,624",
+   "page": 299,
+   "multiplier": "",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Processing Cost",
+   "value": 16.56,
+   "quote": "Total Processing Cost 91,461,293 16.56",
+   "page": 299,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total General & Administration",
+   "value": 7.7,
+   "quote": "Total General & Administration 42,551,624 7.70",
+   "page": 299,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga"
+  }
+ ]
+}

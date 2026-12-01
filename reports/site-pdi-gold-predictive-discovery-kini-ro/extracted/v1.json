@@ -1,0 +1,177 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Kiniero",
+  "title": "Kiniero NI 43-101 Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2026-06-30",
+  "effective_date_quote": "Effective Date 30 June 2026",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Guinea",
+  "region": "Kankan",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2026,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "pebble_crush"
+  ],
+  "page": 39,
+  "quote": "semi-autogenous, ball grinding, and pebble crushing milling (SABC), dual carbon-in-"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 6.0,
+   "unit": "Mt/a",
+   "quote": "The process plant design is based on a nominal capacity of 6.0 Mtpa",
+   "page": 39,
+   "statistic": "design",
+   "context": {
+    "note": "currently operating at 8 Mtpa in softer oxide ore"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2200,
+   "unit": "USD/oz",
+   "quote": "using a gold price of US$2,200/oz",
+   "page": 44,
+   "metal": "Au"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "TSF",
+   "value": 39.7,
+   "quote": "TSF 39.7 - 39.7",
+   "page": 42,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "review_note": "Development CapEx post construction (Phases 2 and 3 TSF); table total 155.1 mixes development, sustaining and closure",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Other costs",
+   "value": 72.6,
+   "quote": "Other costs 72.6 72.6",
+   "page": 42,
+   "l1": "other",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure costs",
+   "value": 42.8,
+   "quote": "Closure costs 42.8 42.8",
+   "page": 42,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Refining and transport charges",
+   "value": 3,
+   "quote": "Refining and transport charges 3 0.1 2",
+   "page": 43,
+   "l1": "offsite",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Costs",
+   "value": 852,
+   "quote": "Mining Costs 852 15.3 570",
+   "page": 43,
+   "l1": "mining",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Costs",
+   "value": 590,
+   "quote": "Processing Costs 590 10.6 394",
+   "page": 43,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administration",
+   "value": 235,
+   "quote": "General and Administration 235 4.2 157",
+   "page": 43,
+   "l1": "ga",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalty and Statutory Costs",
+   "value": 397,
+   "quote": "Royalty and Statutory Costs 397 7.1 265",
+   "page": 43,
+   "l1": "royalties_taxes",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total OpEx",
+   "value": 2076,
+   "quote": "Total OpEx 2,076 37.3 1,388",
+   "page": 43,
+   "is_total": true,
+   "tolerance_pct": 3,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Corporate Costs",
+   "value": 56,
+   "quote": "Corporate Costs 56 1.0 38",
+   "page": 43,
+   "l1": "ga",
+   "outside_total": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Costs",
+   "value": 15.3,
+   "quote": "Mining Costs 852 15.3 570",
+   "page": 43,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Costs",
+   "value": 10.6,
+   "quote": "Processing Costs 590 10.6 394",
+   "page": 43,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administration",
+   "value": 4.2,
+   "quote": "General and Administration 235 4.2 157",
+   "page": 43,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

@@ -1,0 +1,236 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Fruta del Norte",
+  "title": "Amended N.I. 43-101 Technical Report of the Fruta del Norte Mine, Ecuador",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2022-12-31",
+  "effective_date_quote": "with an effective date of December 31, 2022 and a report date of March 29,",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Ecuador",
+  "region": "Zamora Chinchipe",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2023,
+  "effective_date_page": 7
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "gravity",
+   "flotation",
+   "cil",
+   "cyanide_detox"
+  ],
+  "page": 41,
+  "quote": "Gravity tailings are treated in a conventional rougher-cleaner flotation circuit to produce gold concentrate for sale. Flotation tailings are treated via a CIL process and associated gold recovery and carbon handling circuits to produce gold doré. CIL tailings are treated via cyanide destruction process"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 4400,
+   "unit": "t/d",
+   "quote": "the plant is currently operating at an average throughput rate of 4,400 tpd",
+   "page": 41,
+   "statistic": "steady_state",
+   "context": {
+    "phase": "current; nameplate 3,500 tpd, expanded to 4,200 tpd in 2021"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 11,
+   "unit": "g/t",
+   "quote": "treating ore feed grades of approximately 11 g/t Au",
+   "page": 36,
+   "metal": "Au",
+   "statistic": "steady_state",
+   "context": {
+    "note": "current plant feed grade, approximate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 89,
+   "unit": "%",
+   "quote": "recoveries are 89% and 82% respectively",
+   "page": 36,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 82,
+   "unit": "%",
+   "quote": "recoveries are 89% and 82% respectively",
+   "page": 36,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine",
+   "value": 45.6,
+   "quote": "Mine $5.3 $8.5 $6.3 $6.4 $45.6",
+   "page": 254,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Plant",
+   "value": 35.9,
+   "quote": "Process Plant $1.5 $12.0 $9.1 $6.1 $35.9",
+   "page": 254,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TSF",
+   "value": 131.7,
+   "quote": "TSF $20.0 $17.5 - $27.5 $131.7",
+   "page": 254,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Site & Warehouse Infrastructure",
+   "value": 21.9,
+   "quote": "Infrastructure $4.3 $8.1 $11.1 $2.8 $21.9",
+   "page": 254,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mobile Equipment",
+   "value": 38.5,
+   "quote": "Mobile Equipment $3.1 $1.6 $2.6 $7.2 $38.5",
+   "page": 254,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Other Capital",
+   "value": 10.9,
+   "quote": "Other Capital $1.2 $2.7 $2.3 $1.6 $10.9",
+   "page": 254,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total LOM capital (2023-2034)",
+   "value": 284.5,
+   "quote": "Total $35.4 $50.4 $31.3 $51.5 $284.5",
+   "page": 254,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure costs",
+   "value": 22.7,
+   "quote": "Life of mine closure costs are estimated at $22.7M",
+   "page": 255,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 1030.8,
+   "quote": "Mine $100.4 $112.1 $104.4 $101.2 $1,030.8",
+   "page": 254,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Plant",
+   "value": 665.9,
+   "quote": "Process Plant $54.7 $58.6 $59.1 $59.3 $665.9",
+   "page": 254,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 579.2,
+   "quote": "G&A $50.2 $53.2 $53.5 $53.1 $579.2",
+   "page": 254,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface",
+   "value": 66.8,
+   "quote": "Surface $5.6 $6.4 $6.5 $6.5 $66.8",
+   "page": 254,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site Services",
+   "value": 213.8,
+   "quote": "Site Services $21.3 $21.0 $20.1 $19.6 $213.8",
+   "page": 254,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total LOM operating costs",
+   "value": 2556.5,
+   "quote": "Total $232.2 $251.3 $243.6 $239.7 $2,556.5",
+   "page": 254,
+   "is_total": true,
+   "review_note": "Excludes offsite concentrate and dore transport and treatment charges",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  }
+ ]
+}
