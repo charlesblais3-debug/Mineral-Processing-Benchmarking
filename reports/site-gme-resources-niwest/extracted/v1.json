@@ -143,6 +143,30 @@
    "context": {
     "evidence": "existing rail, roads and nearby Murrin Murrin"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ni",
+   "value": 82,
+   "unit": "%",
+   "page": 41,
+   "quote": "Nickel sulphate sales comprise approximately 82% of forecast total project revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Co",
+   "value": 18,
+   "unit": "%",
+   "page": 41,
+   "quote": "with the remaining 18% being cobalt sulphate sales",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

@@ -105,6 +105,20 @@
    "context": {
     "evidence": "operating Marikana mine"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "PGM",
+   "value": 90.3,
+   "unit": "%",
+   "page": 64,
+   "quote": "4E Revenue (Rm) 504,659",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LoM revenue: 4E (Pt,Pd,Rh,Au) 504,659 + other PGMs (Ru,Ir) 57,934 of total 623,054 Rm; base metals (Ni,Cu,Co,Cr) 60,461 Rm = 9.7% not split by metal"
+   },
+   "derived": true
   }
  ],
  "costs": [
