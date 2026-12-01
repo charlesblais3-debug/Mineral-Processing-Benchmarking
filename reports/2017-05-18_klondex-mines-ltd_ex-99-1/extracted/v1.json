@@ -1,0 +1,315 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "True North",
+  "title": "Technical Report for the True North Mine, Bissett, Manitoba, Canada",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2017-03-31",
+  "effective_date_quote": "with an effective date of March 31, 2017",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Canada",
+  "region": "Manitoba",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "CAD",
+  "cost_base_year": 2017,
+  "effective_date_page": 3
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ball_mill",
+   "gravity",
+   "flotation",
+   "regrind",
+   "cip",
+   "elution_ew"
+  ],
+  "quote": "The process plant feed is ground in an Allis CHalmers 12 ½ foot by 14 foot (3.8m by 4.3m), 1,250 HP (933 kW) ball mill to 67% passing Tyler 200 mesh (74 microns). A portion of the process plant circulating load is passed through one of two 20” (500mm) gravity concentrators. Concentrate from these units is upgraded on an 8 foot (2.4m) shaking table. The table concentrate is direct smelted. Tails from the concentrators and the shaking table are returned to the head end of the grinding mill. The fines from the grinding circuit are fed to one of two rows of 10m3 OUTOTEC tank cells producing both a rougher concentrate grading between 5 and 10 opt (171 and 343 g/t Au) and a scavenger concentrate that is very low grade. The scavenger concentrate is circulated to the main grinding circuit. Rougher concentrate is collected and reground through an 8 foot by 6 foot (2.4m by 1.8m) ball mill to 98% passing Tyler 400 mesh (37 microns), thickened and leached in a three stage leach circuit of 12 foot by 24 foot (3.6m by 7.2 m) tanks. Dissolved gold is recovered using a six stage carbon-in-pulp circuit using 12ft. x 14ft (3.6m x 4.3m) vessels. The carbon is then eluted in a stainless steel pressure strip vessel. The elution liquor is passed through an electrowinning cell fitted with stainless steel anodes and cathodes.",
+  "page": 131
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 1200,
+   "unit": "st/d",
+   "quote": "This seasonal reprocessing operation will be conducted at a process plant throughput of 1,200 tpd",
+   "page": 129,
+   "statistic": "design",
+   "context": {
+    "phase": "tailings reprocessing (seasonal); underground ore is milled separately at 2017-2019 mining rates"
+   },
+   "review_note": "Only plant rate stated; applies to seasonal tailings reprocessing (tons per day, short tons)"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.242,
+   "unit": "oz/st",
+   "quote": "Material Mined and Processed (kt) 434 Avg. Gold Grade (opt) 0.242",
+   "page": 159,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "underground ore"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.022,
+   "unit": "oz/st",
+   "quote": "Tailings Reprocessed (kt) 1,950 Avg. Gold Grade (opt) 0.022",
+   "page": 159,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "historic tailings"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 94,
+   "unit": "%",
+   "quote": "Avg. Gold Metallurgical Recovery 94%",
+   "page": 159,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "underground ore"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 89,
+   "unit": "%",
+   "quote": "Avg. Gold Metallurgical Recovery 89%",
+   "page": 160,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "historic tailings"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1200,
+   "unit": "USD/oz",
+   "quote": "Gold Price ($/oz) US$1,200 C$1,500.00",
+   "page": 160,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 19.0,
+   "unit": "MCAD",
+   "quote": "10% Discounted Cash Flow ($ Millions) $19.0",
+   "page": 160,
+   "currency": "CAD",
+   "context": {
+    "discount_rate_pct": 10
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 127,
+   "unit": "%",
+   "quote": "Internal Rate of Return 127%",
+   "page": 160
+  },
+  {
+   "parameter": "payback_years",
+   "value": 1.9,
+   "unit": "years",
+   "quote": "Payback Period (Years) 1.9",
+   "page": 160
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 963,
+   "unit": "CAD/oz",
+   "quote": "Cash Cost ($/oz). $963",
+   "page": 160,
+   "metal": "Au",
+   "currency": "CAD"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "2016 Klondex Mines Ltd. Acquired 100% of the Rice Lake Mine, process plant complex and 400 km 2 exploration land package. Began underground rehab",
+   "page": 20,
+   "context": {
+    "evidence": "restart of existing mine and process plant complex"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Mine Development",
+   "value": 15551,
+   "quote": "Mine Development $6,045 $9,350 $156 $15,551",
+   "page": 152,
+   "l1": "mining",
+   "l2": "ug_development",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Capital Drilling",
+   "value": 2177,
+   "quote": "Capital Drilling $1,237 $940 $2,177",
+   "page": 152,
+   "l1": "mining",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Mobile Equipment",
+   "value": 846,
+   "quote": "Mobile Equipment $481 $365 $846",
+   "page": 152,
+   "l1": "mining",
+   "l2": "equipment",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Site Infrastructure and Plant",
+   "value": 2797,
+   "quote": "Site Infrastructure and Plant $1,589 $1,208 $2,797",
+   "page": 152,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Underground Services",
+   "value": 504,
+   "quote": "Underground Services $287 $217 $504",
+   "page": 152,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Tailings Reprocessing",
+   "value": 6146,
+   "quote": "Tailings Reprocessing $511 $735 $400 $4,500 $6,146",
+   "page": 152,
+   "l1": "process",
+   "l2": "general",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "CAD",
+   "review_note": "Capital for historic tailings reprocessing incl. $500k/yr sustaining/winterization allowance for the years after mining ends"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total (LOM capital)",
+   "value": 28021,
+   "quote": "Total $10,150 $12,815 $556 $4,500 $28,021",
+   "page": 152,
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "CAD",
+   "review_note": "Mine restarted by Klondex in 2016-17 (previously care and maintenance), so LOM capital treated as growth/restart rather than sustaining"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Mine closure & reclamation",
+   "value": 4400,
+   "quote": "They are estimated by Klondex to be $4.4 million commencing in 2026-2028",
+   "page": 152,
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (LOM)",
+   "value": 43342,
+   "quote": "Mining ($10,734) ($21,740) ($10,868) - - ($43342)",
+   "page": 158,
+   "l1": "mining",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "A-Hoist (LOM)",
+   "value": 3166,
+   "quote": "A-Hoist ($743) ($1,590) ($833) - - ($3,166)",
+   "page": 158,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (LOM)",
+   "value": 39791,
+   "quote": "Processing ($4.625) ($9,196) ($5,503) ($2,434) ($18,034) ($39,791)",
+   "page": 158,
+   "l1": "processing",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site Administration & Overhead (LOM)",
+   "value": 45509,
+   "quote": "Site Administration & Overhead ($9,436) ($12,255) ($12,255) ($1,248) ($9,776) ($45,509)",
+   "page": 158,
+   "l1": "ga",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Corporate Allocations (LOM)",
+   "value": 3295,
+   "quote": "Corporate Allocations ($638) ($1,126) ($743) ($92) ($695) ($3,295)",
+   "page": 159,
+   "l1": "ga",
+   "outside_total": true,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "CAD",
+   "review_note": "Listed above Total Operating but not part of it (the four lines above sum to 131,808)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating (LOM)",
+   "value": 131808,
+   "quote": "Total Operating ($25,538) ($45,050) ($29,729) ($3,682) ($27,810) ($131,808)",
+   "page": 159,
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "CAD",
+   "review_note": "LOM 2017-2029 covering underground mining (to 2019) and tailings reprocessing (to 2028)"
+  }
+ ]
+}

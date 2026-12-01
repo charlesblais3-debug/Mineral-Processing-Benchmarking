@@ -1,0 +1,326 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "MacArthur",
+  "title": "MacArthur Copper Project Form 43-101F1 Preliminary Economic Assessment",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2012-05-23",
+  "effective_date_quote": "This Technical Report is current as of May 23, 2012",
+  "primary_commodity": "Cu",
+  "by_products": [],
+  "country": "United States",
+  "region": "Nevada",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2012,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "heap_leach",
+   "sx_ew"
+  ],
+  "quote": "include a ROM heap leach facility to recover copper in a leach solution, and a solvent extraction and electrowinning (SX/EW) facility to recover the copper from the leach solution and produce a cathode quality copper for sale.",
+  "page": 174
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 15,
+   "unit": "Mst/y",
+   "quote": "A mining schedule to deliver 15 million tpy to the heap was developed",
+   "page": 159,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.21,
+   "unit": "%",
+   "quote": "Total 270,881 0.21 0.14 244,948 515,829",
+   "page": 159,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "total copper (TCu) to heap, LOM"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3.48,
+   "unit": "USD/lb",
+   "quote": "The Net Present Value (NPV) was calculated based on an average annual copper production of 41.5 million pounds of copper per year and a price of copper of $3.48 per pound.",
+   "page": 28,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 201.57,
+   "unit": "MUSD",
+   "quote": "The Project will generate after tax NPV of $201.57 million at a discount rate of 8%",
+   "page": 28,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 24.2,
+   "unit": "%",
+   "quote": "with an Internal Rate of Return of 24.2%",
+   "page": 28
+  },
+  {
+   "parameter": "payback_years",
+   "value": 3.1,
+   "unit": "years",
+   "quote": "a payback period of 3.1 years",
+   "page": 28
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 2.04,
+   "unit": "USD/lb",
+   "quote": "The average Total Cash Cost over the life of the mine is estimated to be $2.04 per pound of copper.",
+   "page": 213,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "operating cost plus royalty, salvage value, reclamation and closure"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "Since the project is adjacent to existing roads and infrastructure",
+   "page": 199,
+   "context": {
+    "evidence": "adjacent to existing roads and infrastructure; Lyon County, Nevada"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 48.0,
+   "quote": "Mining $48.0",
+   "page": 212,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "SXEW Plant",
+   "value": 114.3,
+   "quote": "SXEW Plant $114.3",
+   "page": 212,
+   "l1": "process",
+   "l2": "recovery",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Sulfuric Acid Plant",
+   "value": 65.4,
+   "quote": "Sulfuric Acid Plant $65.4",
+   "page": 212,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Cost",
+   "value": 5.0,
+   "quote": "Owner's Cost $5.0",
+   "page": 212,
+   "l1": "owners",
+   "l2": "owners",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total",
+   "value": 232.7,
+   "quote": "Total $232.7",
+   "page": 212,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total life of mine sustaining capital",
+   "value": 147.6,
+   "quote": "The total life of mine sustaining capital is estimated to be $147.6 million",
+   "page": 212,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure and reclamation",
+   "value": 82.96,
+   "quote": "Closure and reclamation costs at the end of the 18 year mine life are estimated to be an additional $82.96 million including a salvage value for equipment and materials at mine closure",
+   "page": 28,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "review_note": "Stated figure includes a salvage value credit for equipment and materials."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 0.99,
+   "quote": "Mine $0.99",
+   "page": 213,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "SXEW Plant",
+   "value": 0.38,
+   "quote": "SXEW Plant $0.38",
+   "page": 213,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sulfuric Acid Cost",
+   "value": 0.35,
+   "quote": "Sulfuric Acid Cost $0.35",
+   "page": 213,
+   "l1": "processing",
+   "l2": "reagents",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General Administration",
+   "value": 0.12,
+   "quote": "General Administration $0.12",
+   "page": 213,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transportation",
+   "value": 0.05,
+   "quote": "Transportation $0.05",
+   "page": 213,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 1.89,
+   "quote": "Total Operating Cost $1.89",
+   "page": 213,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_lb_payable"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "SX/EW - Labor",
+   "value": 0.08,
+   "quote": "Labor $0.08",
+   "page": 206,
+   "l2": "labour",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "l1": "processing",
+   "part_of": "SXEW Plant"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "SX/EW - Reagents",
+   "value": 0.1,
+   "quote": "Reagents $0.10",
+   "page": 206,
+   "l2": "reagents",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "l1": "processing",
+   "part_of": "SXEW Plant"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "SX/EW - Electrical Power",
+   "value": 0.14,
+   "quote": "Electrical Power $0.14",
+   "page": 206,
+   "l2": "power",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "l1": "processing",
+   "part_of": "SXEW Plant"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "SX/EW - Maintenance Parts & Services",
+   "value": 0.03,
+   "quote": "Maintenance Parts & Services $0.03",
+   "page": 206,
+   "l2": "maintenance",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "l1": "processing",
+   "part_of": "SXEW Plant"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "SX/EW - Operating Supplies & Services",
+   "value": 0.03,
+   "quote": "Operating Supplies & Services $0.03",
+   "page": 206,
+   "l2": "maintenance",
+   "multiplier": "",
+   "basis_unit": "per_lb_payable",
+   "l1": "processing",
+   "part_of": "SXEW Plant"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine operating cost per ton of ore mined",
+   "value": 2.74,
+   "quote": "or $2.74 per ton of ore mined",
+   "page": 206,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine operating cost per ton of material mined",
+   "value": 1.44,
+   "quote": "$1.44 per ton of material mined",
+   "page": 206,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "per_short_ton": true
+  }
+ ]
+}

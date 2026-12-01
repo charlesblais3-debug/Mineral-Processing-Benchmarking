@@ -1,0 +1,264 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Jacobina",
+  "title": "NI 43-101 Technical Report Jacobina Gold Mine, Bahia State, Brazil (Yamana Gold; filed by Pan American Silver)",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2019-12-31",
+  "effective_date_page": 1,
+  "effective_date_quote": "Effective Date: December 31, 2019",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Brazil",
+  "region": "Bahia",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2020
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation",
+   "cip"
+  ],
+  "page": 26,
+  "quote": "A conventional flotation mill, with leach and carbon-in-pulp (CIP) tanks, which produces gold doré."
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 8500,
+   "unit": "t/d",
+   "quote": "Throughput tpd 6,500 8,500 8,500",
+   "page": 95,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 2 Expansion (PFS case); current plant 6,500 tpd"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 96.5,
+   "unit": "%",
+   "quote": "Recovery rate % 96.5 96.5 96.5",
+   "page": 95,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1250,
+   "unit": "USD/oz",
+   "quote": "gold price assumption of $1,250 per oz",
+   "page": 95,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 777,
+   "unit": "MUSD",
+   "quote": "NPV (5%) US$M 699 777 993",
+   "page": 95,
+   "context": {
+    "discount_rate_pct": 5,
+    "case": "Phase 2 Expansion PFS case, reserves only (11.5 years)"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 4.0,
+   "unit": "BRL/USD",
+   "quote": "exchange rate assumption of 4.00 BRL:USD",
+   "page": 95,
+   "context": {
+    "pair": "BRL per USD"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The Jacobina Mine is located 10 km from the town of Jacobina, which is accessible by paved secondary highway",
+   "page": 25,
+   "context": {
+    "evidence": "operating mine since 1983; plant expansion"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Development",
+   "value": 117742.0,
+   "quote": "Mine Development 117,742,000",
+   "page": 93,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "ug_development"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Infrastructure",
+   "value": 83240.0,
+   "quote": "Infrastructure 83,240,000",
+   "page": 93,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Vehicles & Machinery",
+   "value": 72282.0,
+   "quote": "Vehicles & Machinery 72,282,000",
+   "page": 93,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining",
+   "l2": "equipment"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings Dam",
+   "value": 27696.0,
+   "quote": "Tailings Dam 27,696,000",
+   "page": 93,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "tailings_water",
+   "l2": "tailings"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Hardware & Software",
+   "value": 12901.0,
+   "quote": "Hardware & Software 12,901,000",
+   "page": 93,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Other Sustaining CAPEX",
+   "value": 18245.0,
+   "quote": "Other Sustaining CAPEX 18,245,000",
+   "page": 93,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital Cost",
+   "value": 332105.0,
+   "quote": "Sustaining Capital Cost 332,105,000",
+   "page": 93,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Phase 2 Expansion",
+   "value": 57000,
+   "quote": "Phase 2 Expansion 57,000,000",
+   "page": 93,
+   "l1": "process",
+   "l2": "general",
+   "part_of": "Expansion Capital Cost",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Other Expansionary LOM CAPEX",
+   "value": 25172,
+   "quote": "Other Expansionary LOM CAPEX 25,172,000",
+   "page": 93,
+   "l1": "other",
+   "part_of": "Expansion Capital Cost",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Expansion Capital Cost",
+   "value": 82172,
+   "quote": "Expansion Capital Cost 82,172,000",
+   "page": 93,
+   "is_total": true,
+   "review_note": "Phase 2 Expansion PFS case LOM capital (Table 24-3); report text says Phase 2 Expansion project capital US$57M (35M plant, 14M UG mining, 8M infrastructure).",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 21.43,
+   "quote": "Mining 23.33 21.43",
+   "page": 95,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "phase": "Phase 2 Expansion"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process",
+   "value": 11.51,
+   "quote": "Process 12.28 11.51",
+   "page": 95,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "phase": "Phase 2 Expansion"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 4.56,
+   "quote": "G&A 5.43 4.56",
+   "page": 95,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "phase": "Phase 2 Expansion"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 37.5,
+   "quote": "Total 41.04 37.50",
+   "page": 95,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "context": {
+    "phase": "Phase 2 Expansion"
+   }
+  }
+ ]
+}
