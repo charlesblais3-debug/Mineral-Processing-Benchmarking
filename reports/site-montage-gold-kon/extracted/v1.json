@@ -1,0 +1,429 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Koné",
+  "title": "Koné Gold Project, Côte d'Ivoire Updated Feasibility Study NI 43-101 Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2024-01-16",
+  "effective_date_quote": "Effective Date: 16 January 2024",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Côte d'Ivoire",
+  "region": "Bagoué",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2023,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "hpgr",
+   "ball_mill"
+  ],
+  "page": 29,
+  "quote": "Two parallel HPGRs in closed circuit with wet sizing screens"
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 11.0,
+   "unit": "Mt/a",
+   "quote": "Nominal throughput of 11.0 Mtpa with a grind size of 80% passing (P80) 75 microns",
+   "page": 28,
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 75,
+   "unit": "µm",
+   "quote": "Nominal throughput of 11.0 Mtpa with a grind size of 80% passing (P80) 75 microns",
+   "page": 28,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 89.0,
+   "unit": "%",
+   "quote": "Gold Recovery (average) % 89.0%",
+   "page": 37,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.72,
+   "unit": "g/t",
+   "quote": "Feed Grade Processed (average) g/t 0.72",
+   "page": 37,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1850,
+   "unit": "USD/oz",
+   "quote": "Financial Model Summary at US$1,850 /oz",
+   "page": 37,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1089,
+   "unit": "MUSD",
+   "quote": "NPV5% After Tax US$M 1,089",
+   "page": 37,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 31.0,
+   "unit": "%",
+   "quote": "IRR % 31.0%",
+   "page": 37
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 969,
+   "unit": "USD/oz",
+   "quote": "Cash Cost US$/oz 969",
+   "page": 37,
+   "metal": "Au"
+  },
+  {
+   "parameter": "aisc",
+   "value": 998,
+   "unit": "USD/oz",
+   "quote": "AISC US$/oz 998",
+   "page": 37,
+   "metal": "Au"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Resettlement",
+   "value": 9.4,
+   "quote": "Resettlement 7.4 2.0 9.4",
+   "page": 34,
+   "l1": "owners",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Camp",
+   "value": 6.4,
+   "quote": "Camp 6.4 6.4",
+   "page": 34,
+   "l1": "onsite_infra",
+   "l2": "camp",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-Production Mining",
+   "value": 57.1,
+   "quote": "Pre-Production Mining 45.2 11.9 57.1",
+   "page": 34,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Gbongogo Haul Road",
+   "value": 27.4,
+   "quote": "Gbongogo Haul Road 27.4 27.4",
+   "page": 34,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Gbongogo Surface Water",
+   "value": 3.3,
+   "quote": "Gbongogo Surface Water 3.3 3.3",
+   "page": 34,
+   "l1": "tailings_water",
+   "l2": "water",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Grid Connection",
+   "value": 26.1,
+   "quote": "Grid Connection 26.1 26.1",
+   "page": 34,
+   "l1": "offsite_infra",
+   "l2": "power",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant",
+   "value": 338.4,
+   "quote": "Process Plant 338.4 338.4",
+   "page": 34,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure",
+   "value": 26.5,
+   "quote": "Infrastructure 26.5 26.5",
+   "page": 34,
+   "l1": "onsite_infra",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TSF",
+   "value": 41.4,
+   "quote": "TSF 41.4 41.4",
+   "page": 34,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "WSF",
+   "value": 13.6,
+   "quote": "WSF 13.6 13.6",
+   "page": 34,
+   "l1": "tailings_water",
+   "l2": "water",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM",
+   "value": 46.4,
+   "quote": "EPCM 46.4 46.4",
+   "page": 34,
+   "l1": "indirects",
+   "l2": "epcm",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners Costs",
+   "value": 50.7,
+   "quote": "Owners Costs 49.3 1.4 50.7",
+   "page": 34,
+   "l1": "owners",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal",
+   "value": 646.8,
+   "quote": "Subtotal 600.8 46.0 646.8",
+   "page": 34,
+   "is_subtotal": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 65.3,
+   "quote": "Contingency 61.3 4.0 65.3",
+   "page": 34,
+   "l1": "contingency",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Grand Total",
+   "value": 712.1,
+   "quote": "Grand Total 662.1 50.0 712.1",
+   "page": 34,
+   "is_total": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Camp",
+   "value": 4.4,
+   "quote": "Camp 4.4",
+   "page": 34,
+   "l1": "onsite_infra",
+   "l2": "camp",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TSF",
+   "value": 65.0,
+   "quote": "TSF 65.0",
+   "page": 34,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Plant",
+   "value": 34.4,
+   "quote": "Process Plant 34.4",
+   "page": 34,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure",
+   "value": 61.6,
+   "quote": "Closure 61.6",
+   "page": 34,
+   "review_note": "Listed inside the Sustaining Capital Estimate Summary (grand total 165.3)",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 1164,
+   "quote": "Mining 1,164 326 6.67",
+   "page": 36,
+   "l1": "mining",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Gbongogo Road Haulage",
+   "value": 68,
+   "quote": "Gbongogo Road Haulage 68 19 0.39",
+   "page": 36,
+   "l1": "mining",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 1456,
+   "quote": "Processing 1,456 408 8.35",
+   "page": 36,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Stockpile Rehandle",
+   "value": 103,
+   "quote": "Stockpile Rehandle 103 29 0.59",
+   "page": 36,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 171,
+   "quote": "G&A 171 48 0.98",
+   "page": 36,
+   "l1": "ga",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 495,
+   "quote": "Royalties 495 139 2.84",
+   "page": 36,
+   "l1": "royalties_taxes",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Cash Cost",
+   "value": 3457,
+   "quote": "Total Cash Cost 3,457 969 19.82",
+   "page": 36,
+   "is_total": true,
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 6.67,
+   "quote": "Mining 1,164 326 6.67",
+   "page": 36,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Gbongogo Road Haulage",
+   "value": 0.39,
+   "quote": "Gbongogo Road Haulage 68 19 0.39",
+   "page": 36,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 8.35,
+   "quote": "Processing 1,456 408 8.35",
+   "page": 36,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Stockpile Rehandle",
+   "value": 0.59,
+   "quote": "Stockpile Rehandle 103 29 0.59",
+   "page": 36,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 0.98,
+   "quote": "G&A 171 48 0.98",
+   "page": 36,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 2.84,
+   "quote": "Royalties 495 139 2.84",
+   "page": 36,
+   "l1": "royalties_taxes",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Cash Cost",
+   "value": 19.82,
+   "quote": "Total Cash Cost 3,457 969 19.82",
+   "page": 36,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}
