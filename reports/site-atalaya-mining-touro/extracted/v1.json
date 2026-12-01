@@ -163,6 +163,34 @@
    "context": {
     "evidence": "66 kV grid nearby; 12 km new power line"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 99.2,
+   "unit": "%",
+   "page": 306,
+   "quote": "Payable Metal, Cu 340.74 k tonnes",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production (p.306 Table 21.2) x life-of-mine prices (p.306): Cu 340.74 kt x 3.00 US$/lb; Ag 925.0 koz x 19.00 US$/oz"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 0.8,
+   "unit": "%",
+   "page": 306,
+   "quote": "Payable Metal, Ag 925.0 k ounces",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production (p.306 Table 21.2) x life-of-mine prices (p.306): Cu 340.74 kt x 3.00 US$/lb; Ag 925.0 koz x 19.00 US$/oz"
+   },
+   "derived": true
   }
  ],
  "costs": [

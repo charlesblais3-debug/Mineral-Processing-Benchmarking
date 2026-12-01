@@ -131,6 +131,30 @@
    "context": {
     "evidence": "sealed road, rail, power, gas already at site"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ni",
+   "value": 56.5,
+   "unit": "%",
+   "page": 8,
+   "quote": "Nickel Sulphate $7.8 56.5%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Co",
+   "value": 39.5,
+   "unit": "%",
+   "page": 8,
+   "quote": "Cobalt Sulphate $5.6 39.5%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

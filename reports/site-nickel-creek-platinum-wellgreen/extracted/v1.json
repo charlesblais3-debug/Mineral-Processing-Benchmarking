@@ -84,6 +84,90 @@
    "context": {
     "evidence": "Grid 150 km away; gravel spur road"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ni",
+   "value": 62.5,
+   "unit": "%",
+   "page": 402,
+   "quote": "Nickel M pounds 614.3",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production x base-case price: Ni 614.3 Mlb x US$/lb x 11; Cu 281.5 Mlb x US$/lb x 4; Co 21.5 Mlb x US$/lb x 23; Pt 0.6 Moz x US$/oz x 1000; Pd 0.7 Moz x US$/oz x 2100; Au 0.2 Moz x US$/oz x 1800"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 10.4,
+   "unit": "%",
+   "page": 402,
+   "quote": "Copper M pounds 281.5",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production x base-case price: Ni 614.3 Mlb x US$/lb x 11; Cu 281.5 Mlb x US$/lb x 4; Co 21.5 Mlb x US$/lb x 23; Pt 0.6 Moz x US$/oz x 1000; Pd 0.7 Moz x US$/oz x 2100; Au 0.2 Moz x US$/oz x 1800"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Co",
+   "value": 4.6,
+   "unit": "%",
+   "page": 402,
+   "quote": "Cobalt M pounds 21.5",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production x base-case price: Ni 614.3 Mlb x US$/lb x 11; Cu 281.5 Mlb x US$/lb x 4; Co 21.5 Mlb x US$/lb x 23; Pt 0.6 Moz x US$/oz x 1000; Pd 0.7 Moz x US$/oz x 2100; Au 0.2 Moz x US$/oz x 1800"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pt",
+   "value": 5.6,
+   "unit": "%",
+   "page": 402,
+   "quote": "Platinum M ounces 0.6",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production x base-case price: Ni 614.3 Mlb x US$/lb x 11; Cu 281.5 Mlb x US$/lb x 4; Co 21.5 Mlb x US$/lb x 23; Pt 0.6 Moz x US$/oz x 1000; Pd 0.7 Moz x US$/oz x 2100; Au 0.2 Moz x US$/oz x 1800"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pd",
+   "value": 13.6,
+   "unit": "%",
+   "page": 402,
+   "quote": "Palladium M ounces 0.7",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production x base-case price: Ni 614.3 Mlb x US$/lb x 11; Cu 281.5 Mlb x US$/lb x 4; Co 21.5 Mlb x US$/lb x 23; Pt 0.6 Moz x US$/oz x 1000; Pd 0.7 Moz x US$/oz x 2100; Au 0.2 Moz x US$/oz x 1800"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 3.3,
+   "unit": "%",
+   "page": 402,
+   "quote": "Gold M ounces 0.2",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production x base-case price: Ni 614.3 Mlb x US$/lb x 11; Cu 281.5 Mlb x US$/lb x 4; Co 21.5 Mlb x US$/lb x 23; Pt 0.6 Moz x US$/oz x 1000; Pd 0.7 Moz x US$/oz x 2100; Au 0.2 Moz x US$/oz x 1800"
+   },
+   "derived": true
   }
  ],
  "costs": [

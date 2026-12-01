@@ -105,6 +105,34 @@
    "context": {
     "evidence": "operating mine or expansion on existing site"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 72.0,
+   "unit": "%",
+   "page": 23,
+   "quote": "Copper recovered kt 5,340",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "computed from stated LOM payable production x base-case price: Cu 5,340 kt Mt recovered x US$/t x 9950; Au 7,778 koz Moz x US$/oz x 2650"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 28.0,
+   "unit": "%",
+   "page": 23,
+   "quote": "Gold recovered koz 7,778",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "computed from stated LOM payable production x base-case price: Cu 5,340 kt Mt recovered x US$/t x 9950; Au 7,778 koz Moz x US$/oz x 2650"
+   },
+   "derived": true
   }
  ],
  "costs": [

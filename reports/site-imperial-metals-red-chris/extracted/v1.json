@@ -70,6 +70,34 @@
    "context": {
     "evidence": "operating Red Chris mine"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 38.5,
+   "unit": "%",
+   "page": 254,
+   "quote": "Gold production koz 5,321",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM production (p.254 Table 22-3) x long-term price used 2026 onward (p.255/258 Table 22-4; 2022-25 prices slightly higher): Au 5,321 koz x 1,500 US$/oz; Cu 1,749 kt x 3.30 US$/lb"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 61.5,
+   "unit": "%",
+   "page": 254,
+   "quote": "Copper production kt 1,749",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM production (p.254 Table 22-3) x long-term price used 2026 onward (p.255/258 Table 22-4; 2022-25 prices slightly higher): Au 5,321 koz x 1,500 US$/oz; Cu 1,749 kt x 3.30 US$/lb"
+   },
+   "derived": true
   }
  ],
  "costs": [

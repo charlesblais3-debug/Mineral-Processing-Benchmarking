@@ -101,6 +101,20 @@
    "context": {
     "evidence": "uses existing PPM roads, substation, services"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "PGM",
+   "value": 99.2,
+   "unit": "%",
+   "page": 219,
+   "quote": "PGM (6E) Revenue (smelting& refining) (ZARm) 23 319",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LoM revenue by metal group (ZARm): PGM 6E 23,319 (smelting & refining) + 212,413 (Kell refining); base metals (Ni, Cu) 376 + 1,630"
+   },
+   "derived": true
   }
  ],
  "costs": [

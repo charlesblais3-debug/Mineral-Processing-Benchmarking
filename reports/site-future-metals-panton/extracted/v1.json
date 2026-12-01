@@ -216,6 +216,54 @@
    "context": {
     "evidence": "On-site LNG-fired power plant; trucked LNG"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pt",
+   "value": 27,
+   "unit": "%",
+   "page": 62,
+   "quote": "27% 39% 9% 6% 18% % LOM Gross Revenue Platinum Palladium Gold Nickel Chromite Concentrate",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pd",
+   "value": 39,
+   "unit": "%",
+   "page": 62,
+   "quote": "27% 39% 9% 6% 18% % LOM Gross Revenue Platinum Palladium Gold Nickel Chromite Concentrate",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 9,
+   "unit": "%",
+   "page": 62,
+   "quote": "27% 39% 9% 6% 18% % LOM Gross Revenue Platinum Palladium Gold Nickel Chromite Concentrate",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ni",
+   "value": 6,
+   "unit": "%",
+   "page": 62,
+   "quote": "27% 39% 9% 6% 18% % LOM Gross Revenue Platinum Palladium Gold Nickel Chromite Concentrate",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

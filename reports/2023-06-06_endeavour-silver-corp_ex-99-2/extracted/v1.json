@@ -134,6 +134,34 @@
    "context": {
     "evidence": "existing public roads, US$2.3M offsite infrastructure"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 56.0,
+   "unit": "%",
+   "page": 17,
+   "quote": "Ag payable 000 oz 39,341",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production (p.17 Table 1-6) x long-term price (p.15; consistent with AgEq 70,310 koz): Ag 39,341 koz x 20.00 US$/oz; Au 393 koz x 1,575 US$/oz"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 44.0,
+   "unit": "%",
+   "page": 17,
+   "quote": "Au payable 000 oz 393",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production (p.17 Table 1-6) x long-term price (p.15; consistent with AgEq 70,310 koz): Ag 39,341 koz x 20.00 US$/oz; Au 393 koz x 1,575 US$/oz"
+   },
+   "derived": true
   }
  ],
  "costs": [

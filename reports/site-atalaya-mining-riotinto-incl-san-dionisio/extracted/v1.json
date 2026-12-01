@@ -131,6 +131,48 @@
    "context": {
     "evidence": "operating Riotinto mine on grid"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 83.7,
+   "unit": "%",
+   "page": 18,
+   "quote": "Cu Produced - Payable Mlbs 2,118",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production x base-case price (p.18 summary; prices p.153 Table 22-4): Cu 2,118 Mlb x 3.50 US$/lb; Zn 1,077 Mlb x 1.20 US$/lb; Pb 160 Mlb x 0.95 US$/lb"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 14.6,
+   "unit": "%",
+   "page": 18,
+   "quote": "Zn Produced - Payable Mlbs 1,077",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production x base-case price (p.18 summary; prices p.153 Table 22-4): Cu 2,118 Mlb x 3.50 US$/lb; Zn 1,077 Mlb x 1.20 US$/lb; Pb 160 Mlb x 0.95 US$/lb"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 1.7,
+   "unit": "%",
+   "page": 18,
+   "quote": "Pb Produced - Payable Mlbs 160",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "computed from stated LOM payable production x base-case price (p.18 summary; prices p.153 Table 22-4): Cu 2,118 Mlb x 3.50 US$/lb; Zn 1,077 Mlb x 1.20 US$/lb; Pb 160 Mlb x 0.95 US$/lb"
+   },
+   "derived": true
   }
  ],
  "costs": [

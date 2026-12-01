@@ -215,6 +215,48 @@
    "context": {
     "evidence": "hydro plant 12 km, E12 road 14 km"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ni",
+   "value": 77.8,
+   "unit": "%",
+   "page": 237,
+   "quote": "Ni (USD M) 7,657",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "NSR",
+    "derived_note": "share computed from LOM net revenue by commodity (p.237): Ni 7,657, Co 267, Fe 1,918 US$M (Fe concentrate included in denominator, not recorded as a metal; Ni+Co only would be 96.6/3.4)"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Co",
+   "value": 2.7,
+   "unit": "%",
+   "page": 237,
+   "quote": "Co (USD M) 267",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "NSR",
+    "derived_note": "share computed from LOM net revenue by commodity (p.237): Ni 7,657, Co 267, Fe 1,918 US$M (Fe concentrate included in denominator, not recorded as a metal; Ni+Co only would be 96.6/3.4)"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Fe",
+   "value": 19.5,
+   "unit": "%",
+   "page": 237,
+   "quote": "Fe (USD M) 1,918",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "NSR",
+    "derived_note": "share computed from LOM net revenue by commodity (p.237): Ni 7,657, Co 267, Fe 1,918 US$M (Fe concentrate included in denominator, not recorded as a metal; Ni+Co only would be 96.6/3.4)"
+   },
+   "derived": true
   }
  ],
  "costs": [

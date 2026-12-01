@@ -114,6 +114,90 @@
    "context": {
     "evidence": "operating Sudbury operations"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ni",
+   "value": 46.0,
+   "unit": "%",
+   "page": 227,
+   "quote": "Nickel kt 770",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "computed from stated LOM payable production x base-case price: Ni 770 kt Mt recovered x US$/t x 17625; Cu 967 kt Mt recovered x US$/t x 9950; Co 7 kt Mt recovered x US$/t x 39125; Pt 1,730 koz Moz x US$/oz x 1325; Pd 2,025 koz Moz x US$/oz x 1050; Au 616 koz Moz x US$/oz x 2650"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 32.6,
+   "unit": "%",
+   "page": 227,
+   "quote": "Copper kt 967",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "computed from stated LOM payable production x base-case price: Ni 770 kt Mt recovered x US$/t x 17625; Cu 967 kt Mt recovered x US$/t x 9950; Co 7 kt Mt recovered x US$/t x 39125; Pt 1,730 koz Moz x US$/oz x 1325; Pd 2,025 koz Moz x US$/oz x 1050; Au 616 koz Moz x US$/oz x 2650"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Co",
+   "value": 0.9,
+   "unit": "%",
+   "page": 227,
+   "quote": "Cobalt kt 7",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "computed from stated LOM payable production x base-case price: Ni 770 kt Mt recovered x US$/t x 17625; Cu 967 kt Mt recovered x US$/t x 9950; Co 7 kt Mt recovered x US$/t x 39125; Pt 1,730 koz Moz x US$/oz x 1325; Pd 2,025 koz Moz x US$/oz x 1050; Au 616 koz Moz x US$/oz x 2650"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pt",
+   "value": 7.8,
+   "unit": "%",
+   "page": 227,
+   "quote": "Platinum koz 1,730",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "computed from stated LOM payable production x base-case price: Ni 770 kt Mt recovered x US$/t x 17625; Cu 967 kt Mt recovered x US$/t x 9950; Co 7 kt Mt recovered x US$/t x 39125; Pt 1,730 koz Moz x US$/oz x 1325; Pd 2,025 koz Moz x US$/oz x 1050; Au 616 koz Moz x US$/oz x 2650"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pd",
+   "value": 7.2,
+   "unit": "%",
+   "page": 227,
+   "quote": "Palladium koz 2,025",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "computed from stated LOM payable production x base-case price: Ni 770 kt Mt recovered x US$/t x 17625; Cu 967 kt Mt recovered x US$/t x 9950; Co 7 kt Mt recovered x US$/t x 39125; Pt 1,730 koz Moz x US$/oz x 1325; Pd 2,025 koz Moz x US$/oz x 1050; Au 616 koz Moz x US$/oz x 2650"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 5.5,
+   "unit": "%",
+   "page": 227,
+   "quote": "Gold koz 616",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "computed from stated LOM payable production x base-case price: Ni 770 kt Mt recovered x US$/t x 17625; Cu 967 kt Mt recovered x US$/t x 9950; Co 7 kt Mt recovered x US$/t x 39125; Pt 1,730 koz Moz x US$/oz x 1325; Pd 2,025 koz Moz x US$/oz x 1050; Au 616 koz Moz x US$/oz x 2650"
+   },
+   "derived": true
   }
  ],
  "costs": [

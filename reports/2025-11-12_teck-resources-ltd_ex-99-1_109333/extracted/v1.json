@@ -135,6 +135,20 @@
    "context": {
     "evidence": "operating Quellaveco mine"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 98.2,
+   "unit": "%",
+   "page": 99,
+   "quote": "By-product credits from molybdenum and silver sales are approximately 1.8% of total revenue.",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "100% minus stated 1.8% of total revenue from Mo and Ag by-product credits combined (Mo and Ag not split)"
+   },
+   "derived": true
   }
  ],
  "costs": [
