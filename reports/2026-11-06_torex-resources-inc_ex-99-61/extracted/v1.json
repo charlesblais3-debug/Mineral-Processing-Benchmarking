@@ -125,6 +125,34 @@
    "unit": "years",
    "quote": "On a post-tax basis, the NPV discounted at 5% is $1,491 million; the IRR is 37.3%, and the payback period is 1.9 years.",
    "page": 45
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 69.3,
+   "unit": "%",
+   "page": 370,
+   "quote": "Gold Revenue US$ M 4,812",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 4,812, Ag 2,133 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 30.7,
+   "unit": "%",
+   "page": 370,
+   "quote": "Silver Revenue US$ M 2,133",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 4,812, Ag 2,133 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": [
