@@ -175,6 +175,30 @@
    "context": {
     "pair": "USD per CAD"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ni",
+   "value": 49,
+   "unit": "%",
+   "page": 283,
+   "quote": "revenue from nickel 49%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 32,
+   "unit": "%",
+   "page": 283,
+   "quote": "followed by copper (32%)",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

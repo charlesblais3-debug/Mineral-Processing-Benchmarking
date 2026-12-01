@@ -118,6 +118,34 @@
    "page": 27,
    "metal": "Au",
    "statistic": "lom_average"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 81.8,
+   "unit": "%",
+   "page": 306,
+   "quote": "Gold Revenue $ 2,729,663,400",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 2,729,663,400, Ag 608,723,185 US$"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 18.2,
+   "unit": "%",
+   "page": 306,
+   "quote": "Silver Revenue $ 608,723,185",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 2,729,663,400, Ag 608,723,185 US$"
+   },
+   "derived": true
   }
  ],
  "costs": [

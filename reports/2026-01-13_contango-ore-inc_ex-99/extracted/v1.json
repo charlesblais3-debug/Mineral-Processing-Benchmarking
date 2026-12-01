@@ -96,6 +96,18 @@
    "unit": "years",
    "quote": "Non-Discounted Payback Period yr 1.1",
    "page": 38
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 70.0,
+   "unit": "%",
+   "page": 37,
+   "quote": "Gold contributes significantly, in the amount of 70% to the overall revenue of this study",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

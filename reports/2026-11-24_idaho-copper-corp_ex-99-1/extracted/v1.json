@@ -150,6 +150,18 @@
    "context": {
     "basis": "CuEq"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Mo",
+   "value": 66.0,
+   "unit": "%",
+   "page": 24,
+   "quote": "Molybdenum contributes 66% of modeled Base Case net product revenue",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "net revenue"
+   }
   }
  ],
  "costs": [

@@ -245,6 +245,66 @@
    "context": {
     "discount_rate_pct": 7.22
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 54,
+   "unit": "%",
+   "page": 221,
+   "quote": "zinc 54%, lead 16%, copper 2%, silver",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 16,
+   "unit": "%",
+   "page": 221,
+   "quote": "lead 16%, copper 2%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 2,
+   "unit": "%",
+   "page": 221,
+   "quote": "copper 2%, silver",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 27,
+   "unit": "%",
+   "page": 221,
+   "quote": "silver 27%, gold 1%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 1,
+   "unit": "%",
+   "page": 221,
+   "quote": "gold 1%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

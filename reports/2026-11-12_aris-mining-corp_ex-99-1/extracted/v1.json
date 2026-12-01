@@ -140,6 +140,48 @@
    "context": {
     "ore_type": "sulphide"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 93.6,
+   "unit": "%",
+   "page": 184,
+   "quote": "Total $M 19,859",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 19,859, Ag 245, Cu 1,105 US$M (gold revenue plus by-product credits)"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 1.2,
+   "unit": "%",
+   "page": 184,
+   "quote": "Total $M 245",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 19,859, Ag 245, Cu 1,105 US$M (gold revenue plus by-product credits)"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 5.2,
+   "unit": "%",
+   "page": 185,
+   "quote": "Total $M 1,105",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 19,859, Ag 245, Cu 1,105 US$M (gold revenue plus by-product credits)"
+   },
+   "derived": true
   }
  ],
  "costs": [

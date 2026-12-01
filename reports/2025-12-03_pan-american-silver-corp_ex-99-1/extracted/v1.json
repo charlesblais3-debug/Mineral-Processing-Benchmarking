@@ -164,6 +164,54 @@
    "context": {
     "discount_rate_pct": 5
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 20,
+   "unit": "%",
+   "page": 197,
+   "quote": "Revenue split by commodity Gold 20%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 42,
+   "unit": "%",
+   "page": 197,
+   "quote": "Revenue split by commodity Silver 42%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 15,
+   "unit": "%",
+   "page": 197,
+   "quote": "Revenue split by commodity Lead 15%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 23,
+   "unit": "%",
+   "page": 197,
+   "quote": "Revenue split by commodity Zinc 23%",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue"
+   }
   }
  ],
  "costs": [

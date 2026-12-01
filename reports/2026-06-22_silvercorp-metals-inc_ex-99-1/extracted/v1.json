@@ -197,6 +197,66 @@
    "context": {
     "pair": "CNY per USD"
    }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 69.3,
+   "unit": "%",
+   "page": 26,
+   "quote": "69.3% of the net revenue is projected to come from silver",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "net revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 20.1,
+   "unit": "%",
+   "page": 26,
+   "quote": "20.1% from lead",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "net revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 5.4,
+   "unit": "%",
+   "page": 26,
+   "quote": "5.4% from gold",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "net revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 4.6,
+   "unit": "%",
+   "page": 26,
+   "quote": "4.6% from zinc",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "net revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 0.6,
+   "unit": "%",
+   "page": 26,
+   "quote": "0.6% from co",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "net revenue"
+   }
   }
  ],
  "costs": [

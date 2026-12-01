@@ -129,6 +129,30 @@
     "pair": "USD per CAD"
    },
    "review_note": "Reserve NSR rate; economic analysis table uses C$1.35 per US$ (1.35)"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 41,
+   "unit": "%",
+   "page": 1,
+   "quote": "41% of payable metal revenues attributable to copper",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pd",
+   "value": 41,
+   "unit": "%",
+   "page": 1,
+   "quote": "41% attributable to palladium",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value"
+   }
   }
  ],
  "costs": [

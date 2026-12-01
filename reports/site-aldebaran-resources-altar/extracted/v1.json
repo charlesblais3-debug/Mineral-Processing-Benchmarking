@@ -122,6 +122,48 @@
    "unit": "years",
    "quote": "IRR % 20.5% Payback Year 4.0",
    "page": 39
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 95.1,
+   "unit": "%",
+   "page": 395,
+   "quote": "Payable Cu Revenue USD 39,402,294,610",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "share computed from LOM revenue by metal: Cu 39,402,294,610, Au 1,802,140,150, Ag 224,756,712 USD"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 4.3,
+   "unit": "%",
+   "page": 395,
+   "quote": "Payable Au Revenue USD 1,802,140,150",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "share computed from LOM revenue by metal: Cu 39,402,294,610, Au 1,802,140,150, Ag 224,756,712 USD"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 0.5,
+   "unit": "%",
+   "page": 395,
+   "quote": "Payable Ag Revenue USD 224,756,712",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "payable metal value",
+    "derived_note": "share computed from LOM revenue by metal: Cu 39,402,294,610, Au 1,802,140,150, Ag 224,756,712 USD"
+   },
+   "derived": true
   }
  ],
  "costs": [

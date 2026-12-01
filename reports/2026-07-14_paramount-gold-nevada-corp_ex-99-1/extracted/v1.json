@@ -141,6 +141,34 @@
    "unit": "years",
    "quote": "Mine life years 9.3",
    "page": 41
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 98.4,
+   "unit": "%",
+   "page": 316,
+   "quote": "Gold Revenue $M 1,387.6",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 1,387.6, Ag 22.9 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 1.6,
+   "unit": "%",
+   "page": 316,
+   "quote": "Silver Revenue $M 22.9",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Au 1,387.6, Ag 22.9 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": [

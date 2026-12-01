@@ -109,6 +109,34 @@
    "unit": "%",
    "quote": "The corresponding internal rate of return (IRR) from 2024 is 42%.",
    "page": 35
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 94.4,
+   "unit": "%",
+   "page": 36,
+   "quote": "Copper revenue $M $35,852.1",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Cu 35,852.1, Au 2,117.8 US$M"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 5.6,
+   "unit": "%",
+   "page": 36,
+   "quote": "Gold revenue $M $2,117.8",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Cu 35,852.1, Au 2,117.8 US$M"
+   },
+   "derived": true
   }
  ],
  "costs": [

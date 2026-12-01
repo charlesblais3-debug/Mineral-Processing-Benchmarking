@@ -170,6 +170,76 @@
     "discount_rate_pct": 5
    },
    "review_note": "Labelled 'Attributable NPV (5.0%)' in an unlevered free cash flow table that deducts tax payable; taken as after-tax."
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Ag",
+   "value": 44.5,
+   "unit": "%",
+   "page": 247,
+   "quote": "Silver Revenue (US$ MM) 183.88",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ag 183.88, Au 29.56, Zn 111.06, Pb 66.28, Cu 22.39 US$MM"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Au",
+   "value": 7.2,
+   "unit": "%",
+   "page": 247,
+   "quote": "Gold Revenue (US$ MM) 29.56",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ag 183.88, Au 29.56, Zn 111.06, Pb 66.28, Cu 22.39 US$MM"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Zn",
+   "value": 26.9,
+   "unit": "%",
+   "page": 247,
+   "quote": "Zinc Revenue (US$ MM) 111.06",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ag 183.88, Au 29.56, Zn 111.06, Pb 66.28, Cu 22.39 US$MM"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Pb",
+   "value": 16.0,
+   "unit": "%",
+   "page": 247,
+   "quote": "Lead Revenue (US$ MM) 66.28",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ag 183.88, Au 29.56, Zn 111.06, Pb 66.28, Cu 22.39 US$MM"
+   },
+   "derived": true
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "metal": "Cu",
+   "value": 5.4,
+   "unit": "%",
+   "page": 247,
+   "quote": "Copper Revenue (US$ MM) 22.39",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "share computed from LOM revenue by metal: Ag 183.88, Au 29.56, Zn 111.06, Pb 66.28, Cu 22.39 US$MM"
+   },
+   "derived": true
   }
  ],
  "costs": [
