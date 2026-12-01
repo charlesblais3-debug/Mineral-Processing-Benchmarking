@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/1341335/000110465923037780/tm2310527d1_ex99-1.htm",
+  "source": "edgar",
+  "issuer": "FORTUNA SILVER MINES INC  (FSM)",
+  "cik": "1341335",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2023-03-28",
+  "standard": "",
+  "study_level": "",
+  "project": "",
+  "commodity": "",
+  "report_id": "2023-03-28_fortuna-silver-mines-inc_ex-99-1",
+  "sha256": "7c36542d5badc922c35df8e5f103a2ad8c0d6ee6c80e78282a21d79e820e0cfb",
+  "bytes": 5825548,
+  "format": "html",
+  "pages": 267,
+  "parsed_on": "2026-12-01"
+}

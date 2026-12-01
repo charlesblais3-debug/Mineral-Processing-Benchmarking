@@ -1,0 +1,167 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Rosebel",
+  "title": "Technical Report on the Rosebel Gold Mine, Suriname (Rosebel and Saramacca 2022 LOM Plan)",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2021-12-31",
+  "effective_date_quote": "Effective Date: December 31, 2021",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Suriname",
+  "region": "Brokopondo",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_gyratory",
+   "secondary_crush",
+   "sag_mill",
+   "ball_mill",
+   "gravity",
+   "cil"
+  ],
+  "quote": "ROM material is processed using a conventional gyratory crusher with a secondary crusher in open circuit and a SAG-Ball milling comminution circuit followed by gravity, CIL process and associated gold recovery and carbon handling circuits to produce doré.",
+  "page": 43
+ },
+ "facts": [
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The Mine has been operating commercially since February 2004.",
+   "page": 23,
+   "context": {
+    "evidence": "operating mine since 2004 with existing plant and infrastructure"
+   }
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 12.5,
+   "unit": "Mt/a",
+   "quote": "The Rosebel Plant was designed to treat 12.5 Mtpa ore via a conventional cyanidation process.",
+   "page": 43,
+   "statistic": "design",
+   "context": {
+    "note": "plant limit 7.7 Mtpa hard rock equivalent; total limit 12.5 Mtpa depending on soft ore feed"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.1,
+   "unit": "g/t",
+   "quote": "Head Grade g/t Au 1.1",
+   "page": 43,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 89.2,
+   "unit": "%",
+   "quote": "Recovery % 89.2",
+   "page": 43,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1300,
+   "unit": "USD/oz",
+   "quote": "The gold price assumption for estimating the Rosebel and Saramacca Mineral Reserves at December 31, 2021, is US$1,300/oz Au.",
+   "page": 344,
+   "metal": "Au"
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 993,
+   "unit": "USD/oz",
+   "quote": "Cash Costs US$/oz Au 993",
+   "page": 43,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "aisc",
+   "value": 1350,
+   "unit": "USD/oz",
+   "quote": "All in Sustaining Cost (AISC) US$/oz Au 1,350",
+   "page": 43,
+   "metal": "Au",
+   "statistic": "lom_average"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining capital",
+   "value": 1.0,
+   "quote": "Sustaining capital is the largest capital cost estimated at US$1.0 billion",
+   "page": 411,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "is_total": true,
+   "partial_breakdown": true,
+   "l1": "other",
+   "review_note": "Rounded to US$0.1B. Total LOM capital US$1.24B also includes expansion capital (crusher upgrades, Saramacca development) and is not split by type, so no growth value recorded."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine equipment replacement and additions",
+   "value": 131.2,
+   "quote": "Total 131.2",
+   "page": 413,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "equipment",
+   "part_of": "Sustaining capital"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure provision",
+   "value": 116,
+   "quote": "A provision of US$116 million is planned for the closure of the Mine, inclusive of US$12 million for the Saramacca property.",
+   "page": 414,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 2.7,
+   "quote": "Average mine operating costs over the LOM are estimated at US$2.70/t mined",
+   "page": 414,
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Milling (incl. power)",
+   "value": 10.51,
+   "quote": "The average LOM total milling cost (inclusive of power) is estimated to be US$10.51/t milled.",
+   "page": 414,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 4.37,
+   "quote": "The average LOM G&A cost is US$4.37/t milled",
+   "page": 414,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga"
+  }
+ ]
+}

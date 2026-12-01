@@ -1,0 +1,366 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Bisha",
+  "title": "Independent Technical Report 2016 Resources and Reserves Update, Bisha Mine, Eritrea",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2016-12-31",
+  "effective_date_quote": "Effective Date: 31 December 2016",
+  "primary_commodity": "Zn",
+  "by_products": [
+   "Cu",
+   "Ag",
+   "Au"
+  ],
+  "country": "Eritrea",
+  "region": "Gash-Barka",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2017,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "sag_mill",
+   "ball_mill",
+   "flotation",
+   "regrind",
+   "conc_thickener",
+   "conc_filter",
+   "tails_thickener"
+  ],
+  "quote": "Jaw Crusher C140 Metso 200 Crushed Ore Stockpile 10,000t live SAG Mill 6.1 m Ø x 3.0 m EGL Polysius 2,000 Ball Mill 5.5 m Ø x 8.3 m EGL Polysius 4,500 Primary Cyclones 5, HC600 Multotec Copper Rougher Cells 9, RCS 100 m 3 Metso Copper 1 st Cleaner Cells 4, RCS 100 m 3 Metso Copper 2 nd Cleaner Cells 5, RCS 30 m 3 Metso Copper 3 rd Cleaner Cells 4, RCS 20 m 3 Metso Copper Final Cleaner 4, RCS 30 m 3 Metso Regrind Cyclones 9, D10 Multotec Copper Regrind Mill M5000 IsaMill Xstrata 1,500 Zinc Regrind Mill M5000 IsaMill Xstrata 1,500 Zinc Rougher Cells 8, TC100 100 m 3 Outotec Zinc 1 st Cleaner Cells 5, TC50 50 m 3 Outotec Zinc 2 nd Cleaner Cells 4, TC50 50 m 3 Outotec Zinc 3 rd Cleaner Cells 4, TC50 50 m 3 Outotec Copper Conc Thickener 15 m Ø Delkor Zinc Conc Thickener 15 m Ø Delkor Tailings Thickener 45 mØ x 4 m H Delkor Copper Conc Filter VPA 15-30 Metso Zinc Conc Filter",
+  "page": 226
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 2.4,
+   "unit": "Mt/a",
+   "quote": "The 2.4 Mtpa BMSC process plant Phase III expansion was commissioned",
+   "page": 223,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 6.15,
+   "unit": "%",
+   "quote": "The Bisha project provides 9.6 Mt of mineable ore at 6.15% Zn, 1.05% Cu, 44.86 g/t Ag and 0.69 g/t Au.",
+   "page": 14,
+   "metal": "Zn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.05,
+   "unit": "%",
+   "quote": "The Bisha project provides 9.6 Mt of mineable ore at 6.15% Zn, 1.05% Cu, 44.86 g/t Ag and 0.69 g/t Au.",
+   "page": 14,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 44.86,
+   "unit": "g/t",
+   "quote": "The Bisha project provides 9.6 Mt of mineable ore at 6.15% Zn, 1.05% Cu, 44.86 g/t Ag and 0.69 g/t Au.",
+   "page": 14,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.69,
+   "unit": "g/t",
+   "quote": "The Bisha project provides 9.6 Mt of mineable ore at 6.15% Zn, 1.05% Cu, 44.86 g/t Ag and 0.69 g/t Au.",
+   "page": 14,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 75,
+   "unit": "µm",
+   "quote": "Following two-stage grinding and classification to an 80% passing (P80) size of 75 µm",
+   "page": 226,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.0,
+   "unit": "USD/lb",
+   "quote": "Zinc at $1.00 per pound",
+   "page": 17,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2.7,
+   "unit": "USD/lb",
+   "quote": "Copper at $2.70 per pound",
+   "page": 17,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 18.0,
+   "unit": "USD/oz",
+   "quote": "Silver at $18.00 per troy ounce",
+   "page": 17,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1200,
+   "unit": "USD/oz",
+   "quote": "Gold at $1,200 per troy ounce",
+   "page": 17,
+   "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The 2.4 Mtpa BMSC process plant Phase III expansion was commissioned in mid-2016 to process Primary material from the Bisha Main and Harena pits.",
+   "page": 223,
+   "context": {
+    "evidence": "operating mine and plant, Phase III expansion commissioned 2016"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 62.2,
+   "unit": "%",
+   "quote": "Zinc ktonnes 391",
+   "page": 260,
+   "metal": "Zn",
+   "derived": true,
+   "context": {
+    "basis": "payable value",
+    "derived_note": "Payable Zn 391 kt (= 861.97 Mlb) x US$1.00/lb = 862 US$M of total ~1,386 US$M (Zn 862, Cu 69 kt x 2.70/lb = 411, Ag 3,971 koz x 18 = 71, Au 35 koz x 1,200 = 42; report states LOM payable-metal revenue 1,385 US$M)"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 29.6,
+   "unit": "%",
+   "quote": "Copper ktonnes 69",
+   "page": 260,
+   "metal": "Cu",
+   "derived": true,
+   "context": {
+    "basis": "payable value",
+    "derived_note": "Payable Cu 69 kt (= 152.1 Mlb) x US$2.70/lb = 411 US$M of total ~1,386 US$M (see Zn note)"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 5.2,
+   "unit": "%",
+   "quote": "Silver kounces 3,971",
+   "page": 260,
+   "metal": "Ag",
+   "derived": true,
+   "context": {
+    "basis": "payable value",
+    "derived_note": "Payable Ag 3,971 koz x US$18/oz = 71 US$M of total ~1,386 US$M (see Zn note)"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 3.0,
+   "unit": "%",
+   "quote": "Gold kounces 35",
+   "page": 260,
+   "metal": "Au",
+   "derived": true,
+   "context": {
+    "basis": "payable value",
+    "derived_note": "Payable Au 35 koz x US$1,200/oz = 42 US$M of total ~1,386 US$M (see Zn note)"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining equipment",
+   "value": 35,
+   "quote": "Mining equipment 35",
+   "page": 252,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Processing plant",
+   "value": 4,
+   "quote": "Processing plant 4",
+   "page": 252,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailing dam",
+   "value": 14,
+   "quote": "Tailing dam 14",
+   "page": 252,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Technical and engineering",
+   "value": 9,
+   "quote": "Technical and engineering 9",
+   "page": 252,
+   "l1": "indirects",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total",
+   "value": 62,
+   "quote": "Total 62",
+   "page": 252,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure costs",
+   "value": 40,
+   "quote": "Closure costs are estimated at $40M",
+   "page": 252,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open Pit Mining",
+   "value": 196,
+   "quote": "Open Pit Mining 196 43 52 56 35 9",
+   "page": 259,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 167,
+   "quote": "Processing 167 34 38 36 37 22",
+   "page": 259,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Power",
+   "value": 98,
+   "quote": "Power 98 20 22 21 22 13",
+   "page": 259,
+   "l1": "processing",
+   "l2": "power",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administrative",
+   "value": 119,
+   "quote": "General & Administrative 119 25 25 25 25 19",
+   "page": 259,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 579,
+   "quote": "Total Operating Cost 579 122 137 139 119 63",
+   "page": 259,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open Pit Mining (per t milled)",
+   "value": 20.38,
+   "quote": "Open Pit Mining 20.38 22.31 23.99 27.11 16.17 7.34",
+   "page": 259,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (per t milled)",
+   "value": 17.44,
+   "quote": "Processing 17.44 17.44 17.44 17.44 17.44 17.44",
+   "page": 259,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Power Cost (per t milled)",
+   "value": 10.21,
+   "quote": "Power Cost 10.21 10.21 10.21 10.21 10.21 10.21",
+   "page": 259,
+   "l1": "processing",
+   "l2": "power",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administrative (per t milled)",
+   "value": 12.38,
+   "quote": "General and Administrative 12.38 12.87 11.53 12.04 11.69 14.81",
+   "page": 259,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Unit Operating Cost",
+   "value": 60.41,
+   "quote": "Total Unit Operating Cost 60.41 62.83 63.17 66.80 55.51 49.80",
+   "page": 259,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total mining cost (per t mined)",
+   "value": 2.27,
+   "quote": "Total mining cost $2.27 100%",
+   "page": 255,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_mined"
+  }
+ ]
+}

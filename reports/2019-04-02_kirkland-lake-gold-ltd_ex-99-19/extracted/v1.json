@@ -1,0 +1,195 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Fosterville",
+  "title": "Updated NI 43-101 Technical Report Fosterville Gold Mine, State of Victoria, Australia",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2018-12-31",
+  "effective_date_quote": "Effective Date: December 31, 2018",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Australia",
+  "region": "Victoria",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "AUD",
+  "cost_base_year": 2019,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "sag_mill",
+   "gravity",
+   "flotation",
+   "regrind",
+   "biox",
+   "cil",
+   "elution_ew"
+  ],
+  "quote": "Single stage crushing with a primary jaw crusher;  Open stockpile with reclaim tunnel;  Semi-autogenous grinding (SAG) mill;  A gravity gold recovery circuit;  Flotation circuit;  Flotation concentrate regrind mill;  A gravity gold recovery circuit;  De-sliming hydrocyclones;  Bio-oxidation circuit;  A three stage CCD circuit;  A liquor neutralization circuit;  A limestone grinding facility comprising a single wet ball mill operated in closed circuit with hydrocyclones;  Carbon-in-leach (CIL) circuit;  A heated leach circuit; and  Pressure Zadra elution circuit and electro-winning.",
+  "page": 218
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 0.83,
+   "unit": "Mt/a",
+   "quote": "The process plant has a nominal capacity of 830,000tpa",
+   "page": 218,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 31.0,
+   "unit": "g/t",
+   "quote": "Grade (g/t Au) 31.00",
+   "page": 210,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 97,
+   "unit": "%",
+   "quote": "Mill Recovery 97%",
+   "page": 210,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "regrind_p80_um",
+   "value": 20,
+   "unit": "µm",
+   "quote": "Flotation concentrate is reground to 80% passing 20µm",
+   "page": 214,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1230,
+   "unit": "USD/oz",
+   "quote": "The Mineral Reserve estimate used a gold price of US$1,230 per ounce (A$1,710 per ounce)",
+   "page": 195,
+   "metal": "Au"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 1.39,
+   "unit": "AUD/USD",
+   "quote": "Using an US$ to A$ exchange rate of 1.39",
+   "page": 239,
+   "context": {
+    "pair": "AUD per USD"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "All project infrastructures are in place servicing mining and processing operations",
+   "page": 218,
+   "context": {
+    "evidence": "operating mine, all infrastructure in place"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "LOM Sustaining",
+   "value": 408000,
+   "quote": "LOM Sustaining $408,000 Growth $108,000 Total $516,000",
+   "page": 238,
+   "is_total": true,
+   "l1": "other",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "LOM Growth",
+   "value": 108000,
+   "quote": "LOM Sustaining $408,000 Growth $108,000 Total $516,000",
+   "page": 238,
+   "is_total": true,
+   "l1": "other",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "AUD",
+   "review_note": "Growth capital: water treatment, ventilation upgrade, paste plant, refinery upgrade etc."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 361000,
+   "quote": "Mine $361,000 Mill $177,000 Administration $120,000",
+   "page": 239,
+   "l1": "mining",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mill",
+   "value": 177000,
+   "quote": "Mill $177,000 Administration $120,000",
+   "page": 239,
+   "l1": "processing",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Administration",
+   "value": 120000,
+   "quote": "Administration $120,000 Royalties $89,100",
+   "page": 239,
+   "l1": "ga",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "LOM Operating Expenditure",
+   "value": 658000,
+   "quote": "LOM Operating Expenditure $658,000",
+   "page": 239,
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 89100,
+   "quote": "Royalties $89,100",
+   "page": 239,
+   "l1": "royalties_taxes",
+   "outside_total": true,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "AUD",
+   "review_note": "Listed after the $658,000 operating expenditure total; mine+mill+admin already sum to 658,000"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "LOM average operating cost per tonne",
+   "value": 274,
+   "quote": "averaging A$274 per tonne over the LOM",
+   "page": 239,
+   "is_total": true,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "currency": "AUD",
+   "review_note": "Stated A$/t LOM average; not itemised, and the report does not say whether it includes the 2% royalty (LOM total excl. royalties differs from 274 x LOM tonnes). Check scope before benchmarking."
+  }
+ ]
+}

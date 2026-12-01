@@ -1,0 +1,415 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Ana Paula",
+  "title": "Ana Paula Project Form 43-101F1 Technical Report, Preliminary Feasibility Study",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2017-05-16",
+  "effective_date_quote": "This report is dated effective 16 May 2017",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Mexico",
+  "region": "Guerrero",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2017,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "gravity",
+   "flotation",
+   "regrind",
+   "conc_thickener",
+   "cil",
+   "cyanide_detox",
+   "tails_thickener"
+  ],
+  "quote": "primary crusher, mine support buildings, mill area, gravity concentrator, reagents area, flotation, regrind, concentrate thickener, atmospheric oxidation (AOX) leach tanks, carbon-in-leach (CIL) tanks, carbon plant, refinery, cyanide treatment, tailing thickener",
+  "page": 37
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 5000,
+   "unit": "t/d",
+   "quote": "Tonnes per day, nominal 5,000",
+   "page": 210,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.36,
+   "unit": "g/t",
+   "quote": "Au g/t 2.36",
+   "page": 41,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 5.22,
+   "unit": "g/t",
+   "quote": "Ag g/t 5.22",
+   "page": 41,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 85.0,
+   "unit": "%",
+   "quote": "Au Recovery 85.0%",
+   "page": 257,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 55.0,
+   "unit": "%",
+   "quote": "Ag Recovery 55.0%",
+   "page": 257,
+   "metal": "Ag",
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 160,
+   "unit": "µm",
+   "quote": "The target grind size for the grinding circuit product is 80 percent finer than 160 microns",
+   "page": 35
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 18.3,
+   "unit": "kWh/t",
+   "quote": "Ball Mill Work Index, kWh/t, Average 18.3",
+   "page": 210,
+   "statistic": "mean",
+   "context": {
+    "ore_type": "Ana Paula composites (process design criteria average)"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1250,
+   "unit": "USD/oz",
+   "quote": "Gold Price US$/oz 1,250",
+   "page": 257,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 17.0,
+   "unit": "USD/oz",
+   "quote": "Silver Price US$/oz 17.00",
+   "page": 257,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 223.4,
+   "unit": "MUSD",
+   "quote": "After - Tax NPV5% $M 223.4",
+   "page": 41,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 34,
+   "unit": "%",
+   "quote": "After - Tax IRR % 34%",
+   "page": 41
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.6,
+   "unit": "years",
+   "quote": "After - Tax Payback Years 2.6",
+   "page": 41
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 513,
+   "unit": "USD/oz",
+   "quote": "Au Cash Cost $/Au oz 513",
+   "page": 41,
+   "metal": "Au"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 98.1,
+   "unit": "%",
+   "quote": "Au LOM k oz 868",
+   "page": 41,
+   "metal": "Au",
+   "derived": true,
+   "context": {
+    "basis": "payable value",
+    "derived_note": "Au 868 koz x US$1,250/oz = 1,085 US$M; Ag 1,240 koz x US$17.00/oz = 21.1 US$M; LOM metal produced (Table 1-8) x base-case prices (Table 22-2); royalties/TC ignored"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 1.9,
+   "unit": "%",
+   "quote": "Ag LOM k oz 1,240",
+   "page": 41,
+   "metal": "Ag",
+   "derived": true,
+   "context": {
+    "basis": "payable value",
+    "derived_note": "Au 868 koz x US$1,250/oz = 1,085 US$M; Ag 1,240 koz x US$17.00/oz = 21.1 US$M; LOM metal produced (Table 1-8) x base-case prices (Table 22-2)"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "Line power is available within 2.5 km of the proposed plant site and is supplied via a 115 kV line running generally east-west adjacent to the site property",
+   "page": 38,
+   "context": {
+    "evidence": "4.5 km access road off main road; 115 kV line adjacent; new project"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant, General, Site Utilities",
+   "value": 67.2,
+   "quote": "Process Plant, General, Site Utilities $67.2",
+   "page": 39,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirects",
+   "value": 9.6,
+   "quote": "Indirects* $9.6",
+   "page": 39,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings/Waste Facilities",
+   "value": 12.7,
+   "quote": "Tailings/Waste Facilities $12.7",
+   "page": 39,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Camps",
+   "value": 4.0,
+   "quote": "Camps $4.0",
+   "page": 39,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM",
+   "value": 12.9,
+   "quote": "EPCM $12.9",
+   "page": 39,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Costs",
+   "value": 8.3,
+   "quote": "Owner’s Costs** $8.3",
+   "page": 39,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-Strip and Mine Establishment",
+   "value": 19.9,
+   "quote": "Pre-Strip and Mine Establishment $19.9",
+   "page": 39,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 15.9,
+   "quote": "Contingency*** $15.9",
+   "page": 39,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Capital",
+   "value": 150.5,
+   "quote": "Total Capital $150.5",
+   "page": 39,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true,
+   "review_note": "Report also shows 'Less Capital Spend in Year 1 (13.3)' giving upfront capital 137.2; gross total 150.5 used."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Plant, General & Site Utilities (sustaining)",
+   "value": 4.0,
+   "quote": "Process Plant, General & Site Utilities 67.2 4.0",
+   "page": 259,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings Storage & Waste Rock Facilities (sustaining)",
+   "value": 14.5,
+   "quote": "Tailings Storage & Waste Rock Facilities 12.7 14.5",
+   "page": 259,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining Equipment (sustaining)",
+   "value": 2.9,
+   "quote": "Mining Equipment 2.9",
+   "page": 259,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining capital sub-total (incl. closure)",
+   "value": 30.2,
+   "quote": "Sub-total Capital 150.5 30.2",
+   "page": 259,
+   "is_total": true,
+   "partial_breakdown": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "review_note": "Report's 'Sustaining & Closure' 30.2 includes Reclamation & Closure 8.8, listed separately as closure; the 30.2 therefore overlaps the closure line."
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Reclamation & Closure",
+   "value": 8.8,
+   "quote": "Reclamation & Closure 8.8",
+   "page": 259,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 8.01,
+   "quote": "Mining* 8.01 107.7",
+   "page": 259,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 20.25,
+   "quote": "Processing 20.25 272.2",
+   "page": 259,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 2.56,
+   "quote": "G&A 2.56 34.4",
+   "page": 259,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total (Table 22-5)",
+   "value": 30.82,
+   "quote": "Total 30.82 414.3",
+   "page": 259,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "is_total": true,
+   "currency": "USD",
+   "review_note": "Report's Table 1-7 shows total 32.53/t (418.7 M) and text states 33.14/t (445.4 M) incl. royalties/TC; Table 22-5 lines sum to 30.82 and are used."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 107.7,
+   "quote": "Mining* 8.01 107.7",
+   "page": 259,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 272.2,
+   "quote": "Processing 20.25 272.2",
+   "page": 259,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 34.4,
+   "quote": "G&A 2.56 34.4",
+   "page": 259,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total (Table 22-5)",
+   "value": 414.3,
+   "quote": "Total 30.82 414.3",
+   "page": 259,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "currency": "USD"
+  }
+ ]
+}

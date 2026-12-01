@@ -1,0 +1,330 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Hollister",
+  "title": "Amended and Restated Technical Report and Pre-Feasibility Study for the Hollister Underground Mine",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2017-05-31",
+  "effective_date_quote": "May 31, 2017 Effective Date",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "USA",
+  "region": "Nevada",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2017,
+  "effective_date_page": 4
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "cil",
+   "cyanide_detox"
+  ],
+  "quote": "The slurry will be leached in the four leach tanks with the carbon present and pumped directly to cyanide detoxification",
+  "page": 173
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 240,
+   "unit": "st/d",
+   "quote": "240.00 6,095 6,990 7,886 8,781 9,676 10,571",
+   "page": 186,
+   "statistic": "design",
+   "context": {
+    "phase": "base case (NPV 8,781 row)"
+   },
+   "review_note": "Sensitivity table of NPV vs tons per day and Au recovery; the base case NPV $8,781k sits on the 240 tpd / 92% cell. Ore is milled at the existing Midas mill."
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 92,
+   "unit": "%",
+   "quote": "Metallurgical recoveries for gold and silver are 92% and 60% respectively",
+   "page": 20,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 60,
+   "unit": "%",
+   "quote": "Metallurgical recoveries for gold and silver are 92% and 60% respectively",
+   "page": 20,
+   "metal": "Ag",
+   "statistic": "design"
+  },
+  {
+   "parameter": "reserve_grade",
+   "value": 0.553,
+   "unit": "oz/st",
+   "quote": "Proven and Probable Reserves 199.5 0.553 3.125 0.582",
+   "page": 20,
+   "metal": "Au",
+   "context": {
+    "note": "P&P reserve grade, opt"
+   }
+  },
+  {
+   "parameter": "reserve_grade",
+   "value": 3.125,
+   "unit": "oz/st",
+   "quote": "Proven and Probable Reserves 199.5 0.553 3.125 0.582",
+   "page": 20,
+   "metal": "Ag",
+   "context": {
+    "note": "P&P reserve grade, opt"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1200,
+   "unit": "USD/oz",
+   "quote": "US$1,200/oz Au, US$17/oz Ag;",
+   "page": 21,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 17,
+   "unit": "USD/oz",
+   "quote": "US$1,200/oz Au, US$17/oz Ag;",
+   "page": 21,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 8781,
+   "unit": "kUSD",
+   "quote": "NPV $k $8,781",
+   "page": 185,
+   "context": {
+    "discount_rate_pct": 7
+   },
+   "review_note": "Executive summary text quotes NPV(7%) as 'US$657,000' but Tables 1-4 / 22-2 / 22-3 all give $8,781k; table value used"
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 110,
+   "unit": "%",
+   "quote": "IRR % 110%",
+   "page": 185
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 746,
+   "unit": "USD/oz",
+   "quote": "Cash cost $/oz $746",
+   "page": 185,
+   "metal": "Au",
+   "review_note": "Per ounce basis (Au vs gold-equivalent) not stated; model reports gold-equivalent (GE) ounces"
+  },
+  {
+   "parameter": "aisc",
+   "value": 1086,
+   "unit": "USD/oz",
+   "quote": "AISC $/oz $1,086",
+   "page": 185,
+   "metal": "Au",
+   "review_note": "Per ounce basis (Au vs gold-equivalent) not stated; model reports gold-equivalent (GE) ounces"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "it was decided to retrofit the Midas mill to include a CIL circuit.",
+   "page": 173,
+   "context": {
+    "evidence": "operating mine, ore processed at existing Midas mill"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Development",
+   "value": 11821,
+   "quote": "Mine Development 6,922 4,899 11,821",
+   "page": 183,
+   "l1": "mining",
+   "l2": "ug_development",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Environment",
+   "value": 1164,
+   "quote": "Environment 614 350 200 1,164",
+   "page": 183,
+   "l1": "other",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Site Facilities",
+   "value": 323,
+   "quote": "Site Facilities 23 300 323",
+   "page": 183,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Exploration Drilling",
+   "value": 5400,
+   "quote": "Exploration Drilling 2,400 3,000 5,400",
+   "page": 183,
+   "l1": "other",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining Equipment",
+   "value": 400,
+   "quote": "Mining Equipment 400 400",
+   "page": 183,
+   "l1": "mining",
+   "l2": "equipment",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total capital and pre-production costs",
+   "value": 19108,
+   "quote": "Total 10,359 8,549 200 19,108",
+   "page": 183,
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "USD",
+   "review_note": "Table 21-1 'Capital and Pre-Production Costs' for the Gloria/Main areas of the operating Hollister mine, 2017-2019; the cash-flow model (Table 22-2) labels most of it sustaining capital (14,998 of about 19,000)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining",
+   "value": 55845,
+   "quote": "Underground Mining $/t 284 (55 , 845)",
+   "page": 185,
+   "l1": "mining",
+   "l2": "mining",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mill Processing",
+   "value": 7760,
+   "quote": "Mill Processing $/t 42 (7 , 760)",
+   "page": 185,
+   "l1": "processing",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transport to Process facility",
+   "value": 1877,
+   "quote": "Transport to Process facility $/t 10 (1 , 877)",
+   "page": 185,
+   "l1": "mining",
+   "l2": "mining",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "USD",
+   "review_note": "Ore haulage to the Midas mill; kept in the stated Total CAS"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Allocated G&A",
+   "value": 2947,
+   "quote": "Allocated G&A % 5% (2 , 947)",
+   "page": 185,
+   "l1": "ga",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 5987,
+   "quote": "Royalties % 5% (5 , 987)",
+   "page": 185,
+   "l1": "royalties_taxes",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "USD",
+   "review_note": "Included in the stated Total CAS"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total CAS",
+   "value": 74415,
+   "quote": "Total CAS $k (74,415)",
+   "page": 185,
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining",
+   "value": 284,
+   "quote": "Underground Mining $/t 284",
+   "page": 185,
+   "l1": "mining",
+   "l2": "mining",
+   "basis_unit": "per_t_mined",
+   "multiplier": "",
+   "currency": "USD",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mill Processing",
+   "value": 42,
+   "quote": "Mill Processing $/t 42",
+   "page": 185,
+   "l1": "processing",
+   "l2": "other",
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "currency": "USD",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transport to Process facility",
+   "value": 10,
+   "quote": "Transport to Process facility $/t 10",
+   "page": 185,
+   "l1": "mining",
+   "l2": "mining",
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "currency": "USD",
+   "per_short_ton": true,
+   "partial_scope": true,
+   "review_note": "Ore haulage to Midas mill per short ton of ore"
+  }
+ ]
+}

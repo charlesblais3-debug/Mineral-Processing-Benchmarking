@@ -1,0 +1,348 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Porgera",
+  "title": "Technical Report on the Porgera Joint Venture, Enga Province, Papua New Guinea",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2011-12-31",
+  "effective_date_quote": "Mineral Reserve estimates at the Project as of December 31, 2011",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Papua New Guinea",
+  "region": "Enga Province",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2011,
+  "effective_date_page": 7
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_gyratory",
+   "secondary_crush",
+   "sag_mill",
+   "ball_mill",
+   "gravity",
+   "flotation",
+   "regrind",
+   "pox",
+   "cil"
+  ],
+  "quote": "The Porgera JV ore processing plant consists of crushing, grinding, flotation, pressure oxidation and leach/carbon-in-leach (CIL) operations. A simplified process flow sheet is shown in Figure 17-1. The crushing and grinding plant is at Tawisakale, which is physically separated from the concentrator at Anawe. Tawisakale is located immediately adjacent to the open pit and ground ore slurry is delivered by pipeline to the Anawe Concentrator. Run-of-mine (ROM) ore is delivered by trucks to the dump pocket of a gyratory crusher. Primary crushed ore is conveyed to a coarse ore stockpile. A portion of the primary crusher product is diverted to the secondary crusher.",
+  "page": 169
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 6,
+   "unit": "Mt/a",
+   "quote": "Six million tonnes per year capacity concentrator",
+   "page": 15,
+   "statistic": "name_plate",
+   "derived": true,
+   "context": {
+    "derived_note": "stated in words ('Six million tonnes per year capacity')"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 575,
+   "unit": "USD/oz",
+   "quote": "Open Pit Mineral Reserves are estimated using an average long-term gold price of US$575 per ounce",
+   "page": 9,
+   "metal": "Au",
+   "context": {
+    "note": "price stated for the open pit Mineral Reserves; resources use US$1,400/oz"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The Project is a producing open pit and underground gold mine",
+   "page": 7,
+   "context": {
+    "evidence": "producing mine with existing concentrator, airstrip and 73-km power line"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Open Pit Mining",
+   "value": 117.893,
+   "quote": "Open Pit Mining 117,893",
+   "page": 27,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "review_note": "Operating-mine sustaining capital, 2012-2024 totals in US$000 (2011 mid-year)."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Mining",
+   "value": 71.511,
+   "quote": "Underground Mining 71,511",
+   "page": 27,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "review_note": "Operating-mine sustaining capital, 2012-2024 totals in US$000 (2011 mid-year)."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Processing",
+   "value": 53.23,
+   "quote": "Processing 53,230",
+   "page": 27,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "processing",
+   "review_note": "Operating-mine sustaining capital, 2012-2024 totals in US$000 (2011 mid-year)."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "G&A",
+   "value": 176.423,
+   "quote": "G&A 176,423",
+   "page": 27,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "ga",
+   "review_note": "Operating-mine sustaining capital, 2012-2024 totals in US$000 (2011 mid-year)."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Other",
+   "value": 47.73,
+   "quote": "Other 47,730",
+   "page": 27,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "other",
+   "review_note": "Operating-mine sustaining capital, 2012-2024 totals in US$000 (2011 mid-year)."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total sustaining capital 2012-2024",
+   "value": 466.788,
+   "quote": "Total 466,788",
+   "page": 27,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "l1": "other",
+   "review_note": "Operating-mine sustaining capital, 2012-2024 totals in US$000 (2011 mid-year)."
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure cost",
+   "value": 170,
+   "quote": "estimated the closure cost as $170 million",
+   "page": 27,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "l1": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open Pit Total",
+   "value": 26.78,
+   "quote": "Open Pit Total 26.78",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "mining",
+   "review_note": "2011 actual cost by department, US$ per tonne milled (Table 1-4); departments are not split into mining/processing/G&A by the report."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Total",
+   "value": 8.3,
+   "quote": "Underground Total 8.30",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "mining",
+   "review_note": "2011 actual cost by department, US$ per tonne milled (Table 1-4); departments are not split into mining/processing/G&A by the report."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mill Total",
+   "value": 23.39,
+   "quote": "Mill Total 23.39",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "review_note": "2011 actual cost by department, US$ per tonne milled (Table 1-4); departments are not split into mining/processing/G&A by the report."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Maintenance Total",
+   "value": 6.04,
+   "quote": "Maintenance Total 6.04",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "other",
+   "review_note": "2011 actual cost by department, US$ per tonne milled (Table 1-4); departments are not split into mining/processing/G&A by the report."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sustainable Development Total",
+   "value": 0.86,
+   "quote": "Sustainable Development Total 0.86",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "other",
+   "review_note": "2011 actual cost by department, US$ per tonne milled (Table 1-4); departments are not split into mining/processing/G&A by the report."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Exploration Total",
+   "value": 0.01,
+   "quote": "Exploration Total 0.01",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "other",
+   "review_note": "2011 actual cost by department, US$ per tonne milled (Table 1-4); departments are not split into mining/processing/G&A by the report."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Strategic Total",
+   "value": 0.43,
+   "quote": "Strategic Total 0.43",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "review_note": "2011 actual cost by department, US$ per tonne milled (Table 1-4); departments are not split into mining/processing/G&A by the report."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Accounting Total",
+   "value": 0.18,
+   "quote": "Accounting Total 0.18",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "review_note": "2011 actual cost by department, US$ per tonne milled (Table 1-4); departments are not split into mining/processing/G&A by the report."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Supply Total",
+   "value": 1.2,
+   "quote": "Supply Total 1.20",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "review_note": "2011 actual cost by department, US$ per tonne milled (Table 1-4); departments are not split into mining/processing/G&A by the report."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Business Improvement Total",
+   "value": 1.04,
+   "quote": "Business Improvement Total 1.04",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "review_note": "2011 actual cost by department, US$ per tonne milled (Table 1-4); departments are not split into mining/processing/G&A by the report."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Security Total",
+   "value": 2.46,
+   "quote": "Security Total 2.46",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "review_note": "2011 actual cost by department, US$ per tonne milled (Table 1-4); departments are not split into mining/processing/G&A by the report."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Personnel Total",
+   "value": 0.96,
+   "quote": "Personnel Total 0.96",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "review_note": "2011 actual cost by department, US$ per tonne milled (Table 1-4); departments are not split into mining/processing/G&A by the report."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Occupational Health & Safety Total",
+   "value": 0.46,
+   "quote": "Occupational Health & Safety Total 0.46",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "review_note": "2011 actual cost by department, US$ per tonne milled (Table 1-4); departments are not split into mining/processing/G&A by the report."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Community Affairs Total",
+   "value": 1.5,
+   "quote": "Community Affairs Total 1.50",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "review_note": "2011 actual cost by department, US$ per tonne milled (Table 1-4); departments are not split into mining/processing/G&A by the report."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Admin General Services Total",
+   "value": 5.63,
+   "quote": "Admin General Services Total 5.63",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "review_note": "2011 actual cost by department, US$ per tonne milled (Table 1-4); departments are not split into mining/processing/G&A by the report."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Administration & Selling Total",
+   "value": 1.91,
+   "quote": "Administration & Selling Total 1.91",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "review_note": "2011 actual cost by department, US$ per tonne milled (Table 1-4); departments are not split into mining/processing/G&A by the report."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Indirect Costs Total",
+   "value": 0.62,
+   "quote": "Indirect Costs Total 0.62",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "review_note": "2011 actual cost by department, US$ per tonne milled (Table 1-4); departments are not split into mining/processing/G&A by the report."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total operating cost",
+   "value": 81.78,
+   "quote": "Total 81.78",
+   "page": 28,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "is_total": true,
+   "l1": "other"
+  }
+ ]
+}

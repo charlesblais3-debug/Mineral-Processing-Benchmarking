@@ -1,0 +1,165 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Driefontein",
+  "title": "Driefontein TRS 2021 Technical Report Summary on the Material Assets of the Driefontein Operation, Gauteng, South Africa",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2021-12-31",
+  "effective_date_quote": "31 December 2021 Prepared by: Sibanye-Stillwater, Southern African Gold Division",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "South Africa",
+  "region": "Gauteng",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "ZAR",
+  "cost_base_year": 2021,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "cip",
+   "elution_ew"
+  ],
+  "quote": "two single stage SAG mills operating in closed circuit with hydrocyclones replaced the conventional crushing and milling circuits. Cyclone overflow is screened to remove trash ahead of the two high-rate thickeners, air agitated leaching and Kemix Pump Cell CIP adsorption. The schematic process flow diagram for No.1 Plant is shown in Figure 71 below. Loaded carbon is transferred to the centralised elution facility located at No.1 Plant for acid treatment, Zadra elution and electrowinning.",
+  "page": 43
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 120,
+   "unit": "kt/month",
+   "quote": "No.1 Plant 240 120",
+   "page": 43,
+   "statistic": "design",
+   "context": {
+    "note": "operational capacity ktpm over LoM (one mill); design capacity 240 ktpm"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 97.0,
+   "unit": "%",
+   "quote": "Driefontein No. 1 Plant 120 97.0",
+   "page": 9,
+   "metal": "Au",
+   "statistic": "design",
+   "context": {
+    "note": "plant efficiency (% of extraction), Table 13"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 800000,
+   "unit": "ZAR/kg",
+   "quote": "Gold Price (ZAR/kg) 800,000 800,000",
+   "page": 59,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 3782,
+   "unit": "MZAR",
+   "quote": "NPV @ the base case Discount Rate (ZARm) (457) 1,729 3,782 5,692 7,592",
+   "page": 6,
+   "currency": "ZAR",
+   "context": {
+    "discount_rate_pct": 5,
+    "note": "base case = middle column (ZAR800,000/kg) of the post-tax NPV sensitivity row"
+   },
+   "review_note": "Base-case value taken as the middle of five columns (-10%,-5%,base,+5%,+10%); table header lists the prices but omits the first column label."
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The original plant was commissioned in 1972",
+   "page": 43,
+   "context": {
+    "evidence": "operating mine, plant since 1972, Eskom grid"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 4831,
+   "quote": "Total Operating Costs (ZAR/t) 4,831 3,905",
+   "page": 59,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "mining",
+   "review_note": "LoM unit cost per tonne processed (ore processed 11,865 kt); mining cost net of capitalised mining cost; processing not separately stated."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Other Costs",
+   "value": 201,
+   "quote": "Other Costs (ZAR/t) 201 23",
+   "page": 59,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "other",
+   "review_note": "Terminal benefits and royalty (central costs)."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Working Costs",
+   "value": 5032,
+   "quote": "Total Working Costs (ZAR/t) 5,032 3,928",
+   "page": 59,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "is_total": true,
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Capitalised Development",
+   "value": 5037,
+   "quote": "Capitalised Development (ZARm) 5,037",
+   "page": 59,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "review_note": "Operating-mine LoM totals from Table 81 (ZARm)."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital",
+   "value": 1959,
+   "quote": "Sustaining Capital (ZARm) 1,959",
+   "page": 59,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "other",
+   "review_note": "Operating-mine LoM totals from Table 81 (ZARm)."
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Direct Capex",
+   "value": 309,
+   "quote": "Direct Capex (ZARm) 309",
+   "page": 59,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "l1": "other",
+   "review_note": "Operating-mine LoM totals from Table 81 (ZARm). Direct (project) capital."
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Unscheduled closure cost estimate",
+   "value": 1124306949,
+   "quote": "an estimate of ZAR 1,124,306,949 has been calculated for unscheduled closure costs",
+   "page": 57,
+   "multiplier": "",
+   "basis_unit": "total",
+   "is_total": true,
+   "l1": "other"
+  }
+ ]
+}

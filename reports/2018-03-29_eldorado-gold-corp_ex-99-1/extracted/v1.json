@@ -1,0 +1,616 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Skouries",
+  "title": "Technical Report for the Skouries Project, Greece",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2018-01-01",
+  "effective_date_quote": "Effective Date: January 01, 2018",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Cu",
+   "Ag"
+  ],
+  "country": "Greece",
+  "region": "Chalkidiki",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "construction",
+  "currency": "USD",
+  "cost_base_year": 2018,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "pebble_crush",
+   "flotation",
+   "regrind",
+   "gravity",
+   "conc_thickener",
+   "tails_thickener",
+   "conc_filter",
+   "tails_filter"
+  ],
+  "quote": "Grinding and pebble crusher. · Flotation and regrind. · Gravity concentration and recovery. · Concentrate and tailings thickening. · Concentrate filtering storage and loadout. · Tailings filtration.",
+  "page": 26
+ },
+ "facts": [
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "The Skouries Project site substation is fed from a new overhead 6 km long 150 kV transmission line connected to the national power grid.",
+   "page": 29,
+   "context": {
+    "evidence": "highway access, 6 km line to national grid"
+   }
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 8.0,
+   "unit": "Mt/a",
+   "quote": "The process plant design provides for a nominal 8.0 Mtpa of ore throughput.",
+   "page": 26,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 1 years 1-10; 6.2 Mtpa from year 11"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.49,
+   "unit": "%",
+   "quote": "LOM average grade of 0.49% copper and 0.74 g/t gold",
+   "page": 26,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.74,
+   "unit": "g/t",
+   "quote": "LOM average grade of 0.49% copper and 0.74 g/t gold",
+   "page": 26,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 87.9,
+   "unit": "%",
+   "quote": "Expected LOM average recoveries are 87.9% for copper and 82.4% for gold",
+   "page": 26,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 82.4,
+   "unit": "%",
+   "quote": "Expected LOM average recoveries are 87.9% for copper and 82.4% for gold",
+   "page": 26,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1300,
+   "unit": "USD/oz",
+   "quote": "Project case metal prices of US$1,300/oz Au and US$2.75/lb Cu",
+   "page": 33,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2.75,
+   "unit": "USD/lb",
+   "quote": "Project case metal prices of US$1,300/oz Au and US$2.75/lb Cu",
+   "page": 33,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 925,
+   "unit": "MUSD",
+   "quote": "the net present value (NPV) of the Project is estimated to be US$925 M using a discount rate of 5%",
+   "page": 33,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 21.2,
+   "unit": "%",
+   "quote": "An internal rate of return (IRR) of 21.2% on an after tax basis",
+   "page": 33
+  },
+  {
+   "parameter": "payback_years",
+   "value": 3.4,
+   "unit": "years",
+   "quote": "with a payback of the remaining capital achieved in 3.4 years from the start of commercial production",
+   "page": 33
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "A - Overall Site",
+   "value": 14508,
+   "quote": "A - Overall Site 14,508 0",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "B - Open Pit Mine",
+   "value": 66694,
+   "quote": "B - Open Pit Mine 66,694 22,975",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "B - Open Pit Mine",
+   "value": 22975,
+   "quote": "B - Open Pit Mine 66,694 22,975",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "B - Underground Mine",
+   "value": 144019,
+   "quote": "B - Underground Mine 144,019 405,352",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "ug_development"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "B - Underground Mine",
+   "value": 405352,
+   "quote": "B - Underground Mine 144,019 405,352",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "ug_development"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "C - Stockpile and Materials Handling",
+   "value": 11801,
+   "quote": "C - Stockpile and Materials Handling 11,801 596",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "comminution"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "C - Stockpile and Materials Handling",
+   "value": 596,
+   "quote": "C - Stockpile and Materials Handling 11,801 596",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "comminution"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "D - Process Plant",
+   "value": 134833,
+   "quote": "D - Process Plant 134,833 41,400",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "D - Process Plant",
+   "value": 41400,
+   "quote": "D - Process Plant 134,833 41,400",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "E - Underground Backfill Plant",
+   "value": 27619,
+   "quote": "E - Underground Backfill Plant 0 27,619",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "F - Integrated Waste Management Facility (IWMF)",
+   "value": 22446,
+   "quote": "F - Integrated Waste Management Facility (IWMF) 22,446 21,948",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "tailings_water",
+   "l2": "tailings"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "F - Integrated Waste Management Facility (IWMF)",
+   "value": 21948,
+   "quote": "F - Integrated Waste Management Facility (IWMF) 22,446 21,948",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "tailings_water",
+   "l2": "tailings"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "G - In Pit Tailings",
+   "value": 40546,
+   "quote": "G - In Pit Tailings 0 40,546",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "tailings_water",
+   "l2": "tailings"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "I - Water Management",
+   "value": 15248,
+   "quote": "I - Water Management 15,248 3,486",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "tailings_water",
+   "l2": "water"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "I - Water Management",
+   "value": 3486,
+   "quote": "I - Water Management 15,248 3,486",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "tailings_water",
+   "l2": "water"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "H - Infrastructure",
+   "value": 49288,
+   "quote": "H - Infrastructure 49,288 5,993",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "H - Infrastructure",
+   "value": 5993,
+   "quote": "H - Infrastructure 49,288 5,993",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "J - Ancillary Facilities",
+   "value": 9001,
+   "quote": "J - Ancillary Facilities 9,001 2,146",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "buildings"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "J - Ancillary Facilities",
+   "value": 2146,
+   "quote": "J - Ancillary Facilities 9,001 2,146",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "buildings"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "K - Off Site Infrastructure",
+   "value": 4541,
+   "quote": "K - Off Site Infrastructure 4,541 0",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "offsite_infra"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "P - Environmental",
+   "value": 2708,
+   "quote": "P - Environmental 0 2,708",
+   "page": 32,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "l1": "other"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Direct",
+   "value": 472379,
+   "quote": "Direct 472,379 574,769",
+   "page": 32,
+   "is_subtotal": true,
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Indirects",
+   "value": 99563,
+   "quote": "Indirects 99,563 59,661",
+   "page": 32,
+   "l1": "other",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Owners Cost",
+   "value": 30340,
+   "quote": "Owners Cost 30,340 0",
+   "page": 32,
+   "l1": "other",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency",
+   "value": 86892,
+   "quote": "Contingency 86,892 123,587",
+   "page": 32,
+   "l1": "other",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Installed Cost",
+   "value": 689174,
+   "quote": "Total Installed Cost 689,174 758,016",
+   "page": 32,
+   "is_total": true,
+   "review_note": "Remaining capital to complete construction restarted in 2018; sunk costs since 2012 excluded, so not comparable to a full initial capital.",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Direct",
+   "value": 574769,
+   "quote": "Direct 472,379 574,769",
+   "page": 32,
+   "is_subtotal": true,
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Indirects",
+   "value": 59661,
+   "quote": "Indirects 99,563 59,661",
+   "page": 32,
+   "l1": "other",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency",
+   "value": 123587,
+   "quote": "Contingency 86,892 123,587",
+   "page": 32,
+   "l1": "other",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Installed Cost",
+   "value": 758016,
+   "quote": "Total Installed Cost 689,174 758,016",
+   "page": 32,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Mining",
+   "value": 11.75,
+   "quote": "Total Mining (US$ /t of LOM ore) 11.75 1,841,216",
+   "page": 33,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Stockpile Rehandling",
+   "value": 0.06,
+   "quote": "Stockpile Rehandling 0.06 9,818",
+   "page": 33,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Cost",
+   "value": 6.73,
+   "quote": "Processing Cost 6.73 1,055,007",
+   "page": 33,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Filter Plant",
+   "value": 0.76,
+   "quote": "Filter Plant 0.76 119,067",
+   "page": 33,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "IWMF and Water Management",
+   "value": 0.62,
+   "quote": "IWMF and Water Management 0.62 96,788",
+   "page": 33,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 1.39,
+   "quote": "G&A 1.39 218,317",
+   "page": 33,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Cost",
+   "value": 21.32,
+   "quote": "Operating Cost 21.32 3,340,213",
+   "page": 33,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open Pit Mining (LOM)",
+   "value": 238876,
+   "quote": "Open Pit Mining (US$/t of OP ore) 4.51 238,876",
+   "page": 33,
+   "l1": "mining",
+   "part_of": "Total Mining (LOM)",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining (LOM)",
+   "value": 1602340,
+   "quote": "Underground Mining (US$/t of UG ore) 16.50 1,602,340",
+   "page": 33,
+   "l1": "mining",
+   "part_of": "Total Mining (LOM)",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Mining (LOM)",
+   "value": 1841216,
+   "quote": "Total Mining (US$ /t of LOM ore) 11.75 1,841,216",
+   "page": 33,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Stockpile Rehandling (LOM)",
+   "value": 9818,
+   "quote": "Stockpile Rehandling 0.06 9,818",
+   "page": 33,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Cost (LOM)",
+   "value": 1055007,
+   "quote": "Processing Cost 6.73 1,055,007",
+   "page": 33,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Filter Plant (LOM)",
+   "value": 119067,
+   "quote": "Filter Plant 0.76 119,067",
+   "page": 33,
+   "l1": "processing",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "IWMF and Water Management (LOM)",
+   "value": 96788,
+   "quote": "IWMF and Water Management 0.62 96,788",
+   "page": 33,
+   "l1": "tailings_water",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A (LOM)",
+   "value": 218317,
+   "quote": "G&A 1.39 218,317",
+   "page": 33,
+   "l1": "ga",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Cost (LOM)",
+   "value": 3340213,
+   "quote": "Operating Cost 21.32 3,340,213",
+   "page": 33,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total"
+  }
+ ]
+}

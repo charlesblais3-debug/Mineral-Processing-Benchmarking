@@ -1,0 +1,19 @@
+{
+  "url": "https://www.sec.gov/Archives/edgar/data/771992/000110465923092375/tm2323233d1_ex99-1.htm",
+  "source": "edgar",
+  "issuer": "PAN AMERICAN SILVER CORP  (PAAS, PAASF)",
+  "cik": "771992",
+  "form": "6-K",
+  "exhibit": "EX-99.1",
+  "filed": "2023-08-16",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "project": "",
+  "commodity": "",
+  "report_id": "2023-08-16_pan-american-silver-corp_ex-99-1",
+  "sha256": "05b1977bdd476495cfbb0c62c424b95ea0ca78df07fd04f2b9fad4b130b5f754",
+  "bytes": 2554220,
+  "format": "html",
+  "pages": 110,
+  "parsed_on": "2026-12-01"
+}

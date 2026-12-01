@@ -1,0 +1,475 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "La Joya",
+  "title": "Preliminary Economic Assessment for the La Joya Property, Durango, Mexico",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2013-10-21",
+  "effective_date_quote": "EFFECTIVE DATE: OCTOBER 21, 2013",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Cu",
+   "Au"
+  ],
+  "country": "Mexico",
+  "region": "Durango",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2013,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation",
+   "cil",
+   "merrill_crowe",
+   "cyanide_detox"
+  ],
+  "quote": "ROM ore from the open pit will be crushed and conveyed to the concentrator. The ore feed will be ground to liberate the mineral values from the host rock, and then separated by industry-standard flotation processes. A bulk copper/silver/gold sulphide concentrate will be produced and bagged for transportation. The first cleaner scavenger tailings will be sent to a leaching circuit. The leaching circuit will recover silver and gold components by using the conventional carbon in leach (CIL) technology. The designed leaching circuit will have a nominal capacity of 300 t per day. It will be composed of leach feed thickening, cyanide leaching, zinc precipitation (Merrill Crowe process), and cyanide destruction stages.",
+  "page": 27
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 5000,
+   "unit": "t/d",
+   "quote": "Daily Rate tpd 5,000",
+   "page": 185,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 58,
+   "unit": "g/t",
+   "quote": "Head Grades - Copper %, Cu 0.41 - Silver gpt 58 - Gold gpt 0.2",
+   "page": 185,
+   "metal": "Ag",
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.2,
+   "unit": "g/t",
+   "quote": "Head Grades - Copper %, Cu 0.41 - Silver gpt 58 - Gold gpt 0.2",
+   "page": 185,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.41,
+   "unit": "%",
+   "quote": "Head Grades - Copper %, Cu 0.41 - Silver gpt 58 - Gold gpt 0.2",
+   "page": 185,
+   "metal": "Cu",
+   "statistic": "design"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 14.8,
+   "unit": "kWh/t",
+   "quote": "Bond Ball Mill Working Index, BWI kWh/t 14.8",
+   "page": 185,
+   "statistic": "design",
+   "context": {
+    "test": "Bond ball mill (process design criteria, 50% Manto / 50% Structure blend)"
+   }
+  },
+  {
+   "parameter": "ai",
+   "value": 0.12,
+   "unit": "g",
+   "quote": "Abrasion Index g 0.12",
+   "page": 185,
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 150,
+   "unit": "µm",
+   "quote": "The particle size of the ground ore will be reduced to a P80 of 150 µm from a F80 of 150 mm.",
+   "page": 183,
+   "statistic": "design"
+  },
+  {
+   "parameter": "regrind_p80_um",
+   "value": 20,
+   "unit": "µm",
+   "quote": "The floated copper rougher concentrate will be reground to a particle size of P80 of 20 µm",
+   "page": 183,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 22,
+   "unit": "USD/oz",
+   "quote": "Silver Price 1 US$22/troy oz.",
+   "page": 220,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1200,
+   "unit": "USD/oz",
+   "quote": "Gold Price 1 US$1,200/troy oz.",
+   "page": 220,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3,
+   "unit": "USD/lb",
+   "quote": "Copper Price 1 US$3/lb",
+   "page": 220,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 13,
+   "unit": "MXN/USD",
+   "quote": "Currency Exchange US$:MEX$ 2 1.00:13",
+   "page": 220,
+   "context": {
+    "pair": "MXN per USD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 92563,
+   "unit": "kUSD",
+   "quote": "Post-tax NPV 5% - Base Case US$’000 $92,563",
+   "page": 221,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 22,
+   "unit": "%",
+   "quote": "Post-tax IRR - Base case % 22%",
+   "page": 221
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.6,
+   "unit": "years",
+   "quote": "Payback period 2.6 Years",
+   "page": 221
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "The proximity of the La Joya property to a nearby power grid located 15 km from the site, favours the use of utility power for the mining operation.",
+   "page": 199,
+   "context": {
+    "evidence": "grid 15 km away; property accessible year-round by road"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 55.2,
+   "unit": "%",
+   "quote": "Silver Sales US$’000 $410,856",
+   "page": 221,
+   "metal": "Ag",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Silver sales 410,856 of Gross Sales before expenses US$743,884k (base case LOM)"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 8.5,
+   "unit": "%",
+   "quote": "Gold Sales US$’000 $63,024",
+   "page": 221,
+   "metal": "Au",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Gold sales 63,024 of Gross Sales before expenses US$743,884k (base case LOM)"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 36.3,
+   "unit": "%",
+   "quote": "Copper sales US$’000 $270,005",
+   "page": 221,
+   "metal": "Cu",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Copper sales 270,005 of Gross Sales before expenses US$743,884k (base case LOM)"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Overall Site",
+   "value": 17915,
+   "quote": "Overall Site $17,915",
+   "page": 202,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Open Pit Mining",
+   "value": 6700,
+   "quote": "Open Pit Mining $6,700",
+   "page": 202,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Ore Handling",
+   "value": 9095,
+   "quote": "Ore Handling $9,095",
+   "page": 202,
+   "l1": "process",
+   "l2": "comminution",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process",
+   "value": 44992,
+   "quote": "Process $44,992",
+   "page": 202,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings & Water Management",
+   "value": 6850,
+   "quote": "Tailings & Water Management $6,850",
+   "page": 202,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "On-Site Infrastructure",
+   "value": 9116,
+   "quote": "On-Site Infrastructure $9,116",
+   "page": 202,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Direct Costs",
+   "value": 94666,
+   "quote": "Total Direct Costs $94,666",
+   "page": 202,
+   "is_subtotal": true,
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Project Indirects",
+   "value": 24824,
+   "quote": "Total Project Indirects $24,824",
+   "page": 202,
+   "l1": "indirects",
+   "l2": "other",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Owner's Costs",
+   "value": 4733,
+   "quote": "Total Owner's Costs $4,733",
+   "page": 202,
+   "l1": "owners",
+   "l2": "owners",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Contingency",
+   "value": 16965,
+   "quote": "Total Contingency $16,965",
+   "page": 202,
+   "l1": "contingency",
+   "l2": "contingency",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Preproduction capital costs including indirect and contingency",
+   "value": 141190,
+   "quote": "Preproduction capital costs including indirect and contingency $141,190",
+   "page": 202,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Report notes subtotals and totals do not add exactly due to rounding to $000."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Sustaining capital",
+   "value": 6335869,
+   "quote": "Total Sustaining capital 6,335,869.00",
+   "page": 201,
+   "multiplier": "",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure and reclamation",
+   "value": 6,
+   "quote": "Closure and reclamation costs of $US 6 million have been estimated",
+   "page": 29,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Average mining cost per tonne processed",
+   "value": 8.09,
+   "quote": "Average mining cost per tonne processed $8.09",
+   "page": 209,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Costs per tonne processed (processing)",
+   "value": 13.86,
+   "quote": "Costs per tonne processed $13.86",
+   "page": 209,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Tailings per tonne processed",
+   "value": 0.49,
+   "quote": "Tailings per tonne processed $0.49",
+   "page": 209,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G & A per tonne processed",
+   "value": 1.81,
+   "quote": "G & A per tonne processed $1.81",
+   "page": 209,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total per tonne processed",
+   "value": 24.25,
+   "quote": "Total per tonne processed $24.25",
+   "page": 209,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (contract) per tonne rock handled",
+   "value": 2.16,
+   "quote": "Mining (contract) per tonne rock handled $2.16",
+   "page": 209,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_mined"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Freight, concentrate transport & Refining",
+   "value": 1.03,
+   "quote": "Freight, concentrate transport & Refining US$’000 $15,903 $1.03",
+   "page": 221,
+   "l1": "offsite",
+   "l2": "transport",
+   "outside_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Subtotal Manpower",
+   "value": 1.988,
+   "quote": "Subtotal Manpower 124 $3,579 $1.988",
+   "page": 213,
+   "l2": "labour",
+   "part_of": "Costs per tonne processed (processing)",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Operating Supplies",
+   "value": 7.543,
+   "quote": "Operating Supplies $13,577 $7.543",
+   "page": 213,
+   "l2": "other",
+   "part_of": "Costs per tonne processed (processing)",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Maintenance Supplies",
+   "value": 1.844,
+   "quote": "Maintenance Supplies $3,320 $1.844",
+   "page": 213,
+   "l2": "maintenance",
+   "part_of": "Costs per tonne processed (processing)",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Operating Power Supply",
+   "value": 2.481,
+   "quote": "Operating Power Supply $4,466 $2.481",
+   "page": 213,
+   "l2": "power",
+   "part_of": "Costs per tonne processed (processing)",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing"
+  }
+ ]
+}

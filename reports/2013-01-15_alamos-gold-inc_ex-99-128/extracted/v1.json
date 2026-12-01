@@ -1,0 +1,277 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Kirazlı & Ağı Dağı",
+  "title": "Kirazlı & Ağı Dağı Gold Project NI 43-101 Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2012-06-30",
+  "effective_date_quote": "Effective Date: 30 June 2012",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Turkey",
+  "region": "Çanakkale",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2012,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "secondary_crush",
+   "heap_leach"
+  ],
+  "quote": "secondary crushing to a nominal size of 26 mm. The secondary crushed ore will be agglomerated with a nominal 2.5 kg/t cement in an agglomeration drum, stacked on the heap leach pad by conveyor stacking and processed by heap leaching methods.",
+  "page": 43
+ },
+ "facts": [
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "Power connection for Kirazlı will be from an existing power line that feeds the village of Kirazlı.",
+   "page": 319,
+   "context": {
+    "evidence": "new sites; existing grid line 4.6 km and 20 km, access roads"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 81,
+   "unit": "%",
+   "quote": "Gold revenue is varied by plus and minus 20% from the base case recovery of 81%",
+   "page": 46,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1239,
+   "unit": "USD/oz",
+   "quote": "applying an average gold price assumption of $1,239 per ounce and $24.56 per ounce of silver",
+   "page": 45,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 24.56,
+   "unit": "USD/oz",
+   "quote": "applying an average gold price assumption of $1,239 per ounce and $24.56 per ounce of silver",
+   "page": 45,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 275.6,
+   "unit": "MUSD",
+   "quote": "5% $121.5 $154.1 $275.6",
+   "page": 46,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 22.3,
+   "unit": "%",
+   "quote": "Internal Rate of Return 22.3%",
+   "page": 46
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 579,
+   "unit": "USD/oz",
+   "quote": "Total Cash Costs (including royalties) $611 $515 $579",
+   "page": 46,
+   "metal": "Au",
+   "statistic": "lom_average"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Pre-Production Capital",
+   "value": 424.4,
+   "quote": "Total Pre-Production Capital $278.3 $146.1 $424.4",
+   "page": 45,
+   "is_total": true,
+   "partial_breakdown": true,
+   "review_note": "Combined Kirazlı + Ağı Dağı (two separate heap leach plants of 15,000 and 30,000 tpd); combined totals used. Table 22-2 lines do not add to the stated total.",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-production Mining",
+   "value": 114.639,
+   "quote": "Pre-production Mining 114,639",
+   "page": 426,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 62.747,
+   "quote": "Contingency 62,747",
+   "page": 426,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital",
+   "value": 26.9,
+   "quote": "Sustaining Capital $17.2 $9.7 $26.9",
+   "page": 45,
+   "is_total": true,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Reclamation (net of salvage values)",
+   "value": 41.0,
+   "quote": "Reclamation (net of salvage values) $31.1 $9.9 $41.0",
+   "page": 45,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Cost (excludes Pre-production Mining)",
+   "value": 6.21,
+   "quote": "Mining Cost (excludes Pre-production Mining) $ 6.21",
+   "page": 427,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Cost",
+   "value": 2.87,
+   "quote": "Processing Cost $ 2.87",
+   "page": 427,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General Administrative",
+   "value": 0.66,
+   "quote": "General Administrative $ 0.66",
+   "page": 427,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Selling Costs and Silver Credits",
+   "value": -1.15,
+   "quote": "Selling Costs and Silver Credits $ (1.15)",
+   "page": 427,
+   "l1": "offsite",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "review_note": "Net of silver by-product credit; included in the stated total."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 8.6,
+   "quote": "Total $ 8.60",
+   "page": 427,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Cost (per oz)",
+   "value": 393,
+   "quote": "Mining Cost $393 $393 $393",
+   "page": 46,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_oz_payable"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Cost (per oz)",
+   "value": 182,
+   "quote": "Processing Cost $168 $210 $182",
+   "page": 46,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_oz_payable"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administrative (per oz)",
+   "value": 42,
+   "quote": "General and Administrative $45 $36 $42",
+   "page": 46,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_oz_payable"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Selling Costs and Silver by-product Credits (per oz)",
+   "value": -73,
+   "quote": "Selling Costs and Silver by-product Credits $(37) $(145) $(73)",
+   "page": 46,
+   "l1": "offsite",
+   "multiplier": "",
+   "basis_unit": "per_oz_payable"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Cash Operating Costs (per oz)",
+   "value": 544,
+   "quote": "Total Cash Operating Costs $569 $494 $544",
+   "page": 46,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "per_oz_payable"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties (per oz)",
+   "value": 35,
+   "quote": "Royalties $42 $21 $35",
+   "page": 46,
+   "l1": "royalties_taxes",
+   "multiplier": "",
+   "basis_unit": "per_oz_payable"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Cash Costs including royalties (per oz)",
+   "value": 579,
+   "quote": "Total Cash Costs (including royalties) $611 $515 $579",
+   "page": 46,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_oz_payable"
+  }
+ ]
+}

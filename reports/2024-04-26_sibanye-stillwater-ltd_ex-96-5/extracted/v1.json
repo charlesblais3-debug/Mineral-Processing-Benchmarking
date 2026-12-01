@@ -1,0 +1,237 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Kloof",
+  "title": "Technical Report Summary on the Material Assets of the Kloof Operations, Gauteng, South Africa",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2023-12-31",
+  "effective_date_quote": "Situated near Carletonville, Gauteng, South Africa 31 December 2023",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "South Africa",
+  "region": "Gauteng",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "ZAR",
+  "cost_base_year": 2023,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "cip"
+  ],
+  "quote": "Reef is trucked and conveyed to a central stacker pad which feeds two SAG mills equipped with variable speed ring motor drives. The two SAG mills can be operated as fully autogenous units, or as currently being operated, as semi-autogenous units by adding steel grinding balls. Milled ore is thickened ahead of cyanide leaching in air-agitated tanks and adsorption onto activated carbon in a conventional CIP circuit.",
+  "page": 38
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 167,
+   "unit": "kt/month",
+   "quote": "The capacity of the Kloof plant is 167ktpm",
+   "page": 9,
+   "statistic": "design",
+   "context": {
+    "note": "Kloof No. 2 Plant, to close July 2024; thereafter ore treated at Driefontein No. 1 Plant (240 ktpm)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 98,
+   "unit": "%",
+   "quote": "Recovery (%) 98% 98% 98% 98% 98% 98% 98% 98% 98% 98%",
+   "page": 38,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "note": "underground ore, Driefontein No.1 Plant Table 51 (98 % in every year); Table 77 also shows 98 % for underground mining"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 987990,
+   "unit": "ZAR/kg",
+   "quote": "Gold Price (ZAR/kg) 987,990 1,179,872",
+   "page": 53,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "note": "LoM column of TEM Table 77"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 3628,
+   "unit": "MZAR",
+   "quote": "NPV@the base case Discount Rate (ZARm) (5,637 ) (932) 1,421 3,628 5.704 7,444 10,571",
+   "page": 55,
+   "currency": "ZAR",
+   "context": {
+    "discount_rate_pct": 5,
+    "note": "base case = '0' sensitivity column"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "Kloof No. 2 Plant, which was commissioned in 1990",
+   "page": 38,
+   "context": {
+    "evidence": "operating mine, plant commissioned 1990"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Capitalised Development",
+   "value": 3737,
+   "quote": "Capitalised Development (ZAR m) 930 620 912 3,737",
+   "page": 51,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "review_note": "Operating-mine LoM total (ZARm) from Table 74."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital",
+   "value": 1788,
+   "quote": "Sustaining Capital (ZAR m) 488 455 421 1,788",
+   "page": 51,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "other",
+   "review_note": "Operating-mine LoM total (ZARm) from Table 74."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total capital expenditure",
+   "value": 5525,
+   "quote": "Total (ZAR m) 1,616 1,285 1,450 5,525",
+   "page": 51,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "l1": "other",
+   "review_note": "Operating-mine LoM total (ZARm) from Table 74."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Direct Production cost",
+   "value": 28396,
+   "quote": "Direct Production cost (ZARm) 5,036 4,149 5,175 28,396",
+   "page": 52,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "review_note": "Operating-mine LoM total (ZARm) from Table 75 (LoM Total column)."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Allocated production cost",
+   "value": 4344,
+   "quote": "Alloated production cost (ZARm) 287 299 409 4,344",
+   "page": 52,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "review_note": "Operating-mine LoM total (ZARm) from Table 75 (LoM Total column). Shared costs (pumping, hoisting, tramming) and production overheads."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing cost",
+   "value": 2060,
+   "quote": "Processing cost (ZARm) 301 252 370 2,060",
+   "page": 52,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "processing",
+   "review_note": "Operating-mine LoM total (ZARm) from Table 75 (LoM Total column)."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Allocated overheads",
+   "value": 10347,
+   "quote": "Allocated overheads (ZARm) 1,392 1,323 1,420 10,347",
+   "page": 52,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "ga",
+   "review_note": "Operating-mine LoM total (ZARm) from Table 75 (LoM Total column). Includes rehabilitation, royalties, retrenchment and centralised costs."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total U/G Operating Cost",
+   "value": 45147,
+   "quote": "Total U/G Operating Cost (ZARm) 7,016 6,023 7,375 45,147",
+   "page": 52,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_subtotal": true,
+   "l1": "other",
+   "review_note": "Operating-mine LoM total (ZARm) from Table 75 (LoM Total column)."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface Operating Cost",
+   "value": 362,
+   "quote": "Surface Operating Cost (ZARm) 866 576 579 362",
+   "page": 7,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "review_note": "Operating-mine LoM total (ZARm) from Table 75 (LoM Total column). Surface source (SRD) transport and processing."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 45509,
+   "quote": "Total Operating Costs (ZARm) 7,882 6,599 7,954 45,509",
+   "page": 52,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "l1": "other",
+   "review_note": "Operating-mine LoM total (ZARm) from Table 75 (LoM Total column)."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total operating cost LoM average",
+   "value": 3922,
+   "quote": "Operating cost for the Mineral Reserves in the LoM plan is ZAR3,922/tonne",
+   "page": 52,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "is_total": true,
+   "partial_breakdown": true,
+   "l1": "other",
+   "review_note": "All-in LoM average per tonne milled including mining, processing and allocated costs."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing cost LoM average",
+   "value": 190,
+   "quote": "The LoM average is ZAR190/t",
+   "page": 52,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "review_note": "Treatment cost for underground material; reduced after Kloof No. 2 plant closure with ore treated at Driefontein; additional R60/t for ore transport is included in mining cost."
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Unscheduled closure cost estimate",
+   "value": 1312489941,
+   "quote": "an estimate of ZAR 1,312,489,941 has been calculated for unscheduled closure costs",
+   "page": 51,
+   "multiplier": "",
+   "basis_unit": "total",
+   "is_total": true,
+   "l1": "other"
+  }
+ ]
+}

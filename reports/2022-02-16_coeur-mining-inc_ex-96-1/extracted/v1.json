@@ -1,0 +1,293 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Palmarejo",
+  "title": "Palmarejo Operations Mexico Technical Report Summary",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2021-12-31",
+  "effective_date_quote": "Effective Date: December 31, 2021",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Mexico",
+  "region": "Chihuahua",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "sag_mill",
+   "ball_mill",
+   "flotation",
+   "tank_leach",
+   "merrill_crowe",
+   "cil",
+   "adr"
+  ],
+  "quote": "The flow sheet consists of a standard crushing and grinding circuit (jaw crusher, semi-autogenous grind (SAG) mill and ball mill), followed by flotation circuit, where the flotation concentrate is directed to a sequence of clarification tanks and treated in agitated cyanidation tanks. Floatation tailings are directed to and treated in agitated cyanidation tanks. A Merrill Crowe circuit recovers gold and silver from the leachates of concentrate solution and tailings solution through a carbon-in-leach (CIL) absorption, desorption, recovery (ADR) system.",
+  "page": 24
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 6000,
+   "unit": "t/d",
+   "quote": "The plant design mill throughput is 6,000 t/day of ore with upgrades providing a nominal throughput up to 7,000 t/day.",
+   "page": 24,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1644,
+   "unit": "USD/oz",
+   "quote": "Average gold price US$/oz 1,644",
+   "page": 30,
+   "metal": "Au",
+   "context": {
+    "note": "LOM average, cashflow analysis"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 22.56,
+   "unit": "USD/oz",
+   "quote": "Average silver price US$/oz 22.56",
+   "page": 30,
+   "metal": "Ag",
+   "context": {
+    "note": "LOM average, cashflow analysis"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 229.5,
+   "unit": "MUSD",
+   "quote": "Total After-Tax NPV (5% Discount Rate) US$M 229.5",
+   "page": 30,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The Palmarejo Operations have nine years of mine life remaining.",
+   "page": 24,
+   "context": {
+    "evidence": "operating mines and plant since 2007; CFE grid power"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine development",
+   "value": 71.7,
+   "quote": "Mine development 17.5 17.4 16.4 11.6 0.2 3.9 4.0 0.7 — 71.7",
+   "page": 175,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Infrastructure",
+   "value": 15.8,
+   "quote": "Infrastructure 6.4 3.6 4.7 3.4 - 2.8 0.8 0.4 — 15.8",
+   "page": 175,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mobile equipment",
+   "value": 34.0,
+   "quote": "Mobile equipment 5.2 5.2 6.5 6.5 5.3 5.3 — — — 34.0",
+   "page": 175,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "GPE substation",
+   "value": 4.3,
+   "quote": "GPE substation 1.8 2.5 — — — — — — — 4.3",
+   "page": 175,
+   "l1": "onsite_infra",
+   "l2": "power",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process equipment",
+   "value": 2.7,
+   "quote": "Process equipment 2.7 — — — — — — — — 2.7",
+   "page": 175,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process sustaining capital",
+   "value": 9.2,
+   "quote": "Process sustaining capital 1.9 2.1 1.5 1.5 1.5 0.75 — — — 9.2",
+   "page": 175,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine & site capital",
+   "value": 5.3,
+   "quote": "Mine & site capital 3.0 2.3 — — — — — — — 5.3",
+   "page": 175,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "G&A & others",
+   "value": 3.9,
+   "quote": "G&A & others 1.7 0.7 0.5 0.5 0.5 — — — — 3.9",
+   "page": 175,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings/water treatment",
+   "value": 20.1,
+   "quote": "Tailings/water treatment 15.8 4.3 — — — — — — — 20.1",
+   "page": 175,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Capital Cost Estimate",
+   "value": 167.0,
+   "quote": "Total Capital Cost Estimate 49.0 37.8 29.7 23.0 8.5 12.7 5.3 1.1 — 167.0",
+   "page": 175,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "review_note": "Operating mine: all 2022-2030 capital is mine development, equipment replacement and TSF raises; recorded as sustaining."
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Reclamation",
+   "value": 40.6,
+   "quote": "Reclamation US$M (40.6)",
+   "page": 180,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground mining",
+   "value": 711.8,
+   "quote": "Underground mining 91.0 92.0 97.9 103.8 102.4 81.7 82.9 63.9 28.4 711.8",
+   "page": 176,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface haulage",
+   "value": 48.2,
+   "quote": "Surface haulage 5.7 5.9 5.9 6.0 6.0 5.7 5.5 4.8 2.8 48.2",
+   "page": 176,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 490.1,
+   "quote": "Processing 59.3 59.7 63.6 64.3 61.8 60.2 56.5 44.7 19.9 490.1",
+   "page": 176,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and administrative",
+   "value": 226.8,
+   "quote": "General and administrative 27.6 27.6 28.4 28.9 28.1 28.3 26.6 21.3 10.0 226.8",
+   "page": 176,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transportation, refining, and sales costs",
+   "value": 23.4,
+   "quote": "Transportation, refining, and sales costs 2.9 3.0 3.0 3.0 2.8 2.9 2.6 2.4 0.8 23.4",
+   "page": 176,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 1500.3,
+   "quote": "Total Operating Costs 173.0 192.5 190.1 187.0 186.0 166.8 159.1 132.6 57.0 1,500.3",
+   "page": 176,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Total includes transportation, refining and sales costs (23.4); Franco-Nevada stream payments are not shown as a line."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine and transport unit cost",
+   "value": 53.8,
+   "quote": "Mine and transport unit costs are estimated at US$53.80/t milled",
+   "page": 174,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing unit cost",
+   "value": 34.05,
+   "quote": "The process operating cost is estimated to average US$34.05/t milled over the process LOM",
+   "page": 174,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Granny Smith",
+  "title": "Technical Report Summary for Mineral reserves and Mineral resources 31 December 2021 for Gold Fields Limited – Granny Smith Gold Mine – Australia",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2021-12-31",
+  "effective_date_quote": "The effective date of this technical report summary is 31 December 2021",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "gravity",
+   "cip",
+   "elution_ew"
+  ],
+  "quote": "This is followed by a standard semi-autogenous grinding (SAG) and ball mill (SABC) grinding circuit, a gravity circuit, a leach/carbon- in-pulp (CIP) train, a pressure Zadra elution circuit",
+  "page": 25
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 3.5,
+   "unit": "Mt/a",
+   "quote": "a 3.5 Mt per annum CIP process plant",
+   "page": 7,
+   "statistic": "name_plate"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 92,
+   "unit": "%",
+   "quote": "The approximate metallurgical recovery factor is 92 % for underground feed",
+   "page": 4,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1300,
+   "unit": "USD/oz",
+   "quote": "the reserve gold price of $1,300/oz",
+   "page": 4,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 204.3,
+   "unit": "MUSD",
+   "quote": "The NPV for Granny Smith based on the DCF forecast at a 3.8 % discount rate using the scheduled Mineral reserves in the LoM plan is $204.3 million",
+   "page": 31,
+   "context": {
+    "discount_rate_pct": 3.8,
+    "note": "post-tax, pre-finance DCF, real"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The Granny Smith processing plant was originally commissioned in 1990",
+   "page": 25,
+   "context": {
+    "evidence": "operating mine, plant commissioned 1990, accommodation village"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure liability",
+   "value": 65.5,
+   "quote": "closure liability of $65.5 million",
+   "page": 31,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "l1": "other"
+  }
+ ]
+}

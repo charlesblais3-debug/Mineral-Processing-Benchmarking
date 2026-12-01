@@ -1,0 +1,419 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Los Filos",
+  "title": "Updated Technical Report for the Los Filos Mine Complex, Guerrero State, Mexico",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2022-06-30",
+  "effective_date_quote": "EFFECTIVE DATE: June 30, 2022",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Mexico",
+  "region": "Guerrero",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "gravity",
+   "cil",
+   "tails_thickener",
+   "tails_filter"
+  ],
+  "quote": "The flowsheet of the new CIL plant includes crushing, milling, gravity, carbon in leach, carbon regeneration, and thickening and filtration of the CIL tailings for dry-stack storage.",
+  "page": 34
+ },
+ "facts": [
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "As the CIL plant is an addition to an existing operation, existing site services (power, water, etc.) will be used",
+   "page": 34,
+   "context": {
+    "evidence": "operating mine complex since 2007; CIL plant added to existing site"
+   }
+  },
+  {
+   "parameter": "throughput_tpd",
+   "value": 10000,
+   "unit": "t/d",
+   "quote": "10,000 t/d ( 3.65 Mt/a)",
+   "page": 34,
+   "statistic": "design",
+   "context": {
+    "phase": "new CIL plant",
+    "note": "complex also runs heap leach (up to ~15.8 Mt/a); costs in this report are complex-level"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.47,
+   "unit": "g/t",
+   "quote": "Au grade—ore processed g/t 0.47",
+   "page": 33,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "note": "heap leach ore, LOM"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.13,
+   "unit": "g/t",
+   "quote": "Au grade—ore processed g/t 2.13",
+   "page": 33,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "note": "CIL plant feed, LOM"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 55.1,
+   "unit": "%",
+   "quote": "Au recovery % 55.1%",
+   "page": 33,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "heap leach"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 87.7,
+   "unit": "%",
+   "quote": "Au recovery % 87.7%",
+   "page": 33,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "CIL plant"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1675,
+   "unit": "USD/oz",
+   "quote": "estimated at $625 million at the base-case gold price of $1,675/oz",
+   "page": 37,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 625,
+   "unit": "MUSD",
+   "quote": "Post-Tax NPV 5 625",
+   "page": 37,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 26.4,
+   "unit": "%",
+   "quote": "Internal Rate of Return (%) 26.4",
+   "page": 37
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.5,
+   "unit": "years",
+   "quote": "Payback Period (Years) 2.5",
+   "page": 37
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 981,
+   "unit": "USD/oz",
+   "quote": "Cash Cost per Ounce ($/oz) 981",
+   "page": 37,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "aisc",
+   "value": 1081,
+   "unit": "USD/oz",
+   "quote": "AISC per Ounce ($/oz) 1,081",
+   "page": 37,
+   "metal": "Au",
+   "statistic": "lom_average"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Open Pit Mobile Equipment and Workshop Upgrade (non-sustaining)",
+   "value": 125,
+   "quote": "Open Pit Mobile Equipment and Workshop Upgrade 125 133 255",
+   "page": 36,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Los Filos Open Pit—Capitalized Stripping",
+   "value": 112,
+   "quote": "Los Filos Open Pit—Capitalized Stripping 112 - 112",
+   "page": 36,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Bermejal Open Pit—Capitalized Stripping",
+   "value": 77,
+   "quote": "Bermejal Open Pit—Capitalized Stripping 77 - 77",
+   "page": 36,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Bermejal Underground (non-sustaining)",
+   "value": 35,
+   "quote": "Bermejal Underground 35 70 106",
+   "page": 36,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "CIL Plant",
+   "value": 318,
+   "quote": "CIL Plant 318 - 318",
+   "page": 36,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Non-Sustaining Capital",
+   "value": 718,
+   "quote": "Total 718 349 1,067",
+   "page": 36,
+   "is_total": true,
+   "partial_breakdown": true,
+   "review_note": "Non-sustaining column includes closure and reclamation 51 (recorded as closure), so listed growth lines do not add to the stated total.",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Open Pit Mobile Equipment and Workshop Upgrade (sustaining)",
+   "value": 133,
+   "quote": "Open Pit Mobile Equipment and Workshop Upgrade 125 133 255",
+   "page": 36,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Guadalupe Open Pit—Capitalized Stripping",
+   "value": 44,
+   "quote": "Guadalupe Open Pit—Capitalized Stripping - 44 44",
+   "page": 36,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Los Filos Underground",
+   "value": 16,
+   "quote": "Los Filos Underground - 16 16",
+   "page": 36,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Bermejal Underground (sustaining)",
+   "value": 70,
+   "quote": "Bermejal Underground 35 70 106",
+   "page": 36,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Heap Leach Pad Expansion",
+   "value": 86,
+   "quote": "Heap Leach Pad Expansion - 86 86",
+   "page": 36,
+   "l1": "process",
+   "l2": "recovery",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Sustaining Capital",
+   "value": 349,
+   "quote": "Total 718 349 1,067",
+   "page": 36,
+   "is_total": true,
+   "tolerance_pct": 2,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure and Reclamation",
+   "value": 51,
+   "quote": "Closure and Reclamation 51 - 51",
+   "page": 36,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open Pit mining (LOM)",
+   "value": 1118,
+   "quote": "Open Pit 1,118 28",
+   "page": 36,
+   "l1": "mining",
+   "part_of": "Mining (Open Pit and Underground) (LOM)",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground mining (LOM)",
+   "value": 954,
+   "quote": "Underground 954 24",
+   "page": 36,
+   "l1": "mining",
+   "part_of": "Mining (Open Pit and Underground) (LOM)",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (Open Pit and Underground) (LOM)",
+   "value": 2072,
+   "quote": "Mining (Open Pit and Underground) 2,072 52",
+   "page": 36,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (LOM)",
+   "value": 1288,
+   "quote": "Processing 1,288 32",
+   "page": 36,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administrative, Community, and Land Access (LOM)",
+   "value": 655,
+   "quote": "General and Administrative, Community, and Land Access 655 16",
+   "page": 36,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total (LOM)",
+   "value": 4015,
+   "quote": "Total 4,015 100",
+   "page": 36,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open Pit Mining",
+   "value": 1.38,
+   "quote": "Open Pit Mining 1.38 per tonne mined",
+   "page": 305,
+   "l1": "mining",
+   "basis_unit": "per_t_mined",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Heap Leach Processing",
+   "value": 4.76,
+   "quote": "Heap Leach Processing 4.76 Per tonne of heap leach ore processed",
+   "page": 305,
+   "l1": "processing",
+   "l2": "other",
+   "basis_unit": "per_t_milled",
+   "partial_scope": true,
+   "review_note": "Per tonne of heap leach ore only; CIL processing is costed per tonne of CIL ore.",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "CIL Processing",
+   "value": 12.81,
+   "quote": "CIL Processing 12.81 per tonne of CIL ore processed",
+   "page": 305,
+   "l1": "processing",
+   "l2": "other",
+   "basis_unit": "per_t_milled",
+   "partial_scope": true,
+   "review_note": "Per tonne of CIL ore only; heap leach processing is costed per tonne of heap leach ore.",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Land Payments and General and Administrative Costs",
+   "value": 3.39,
+   "quote": "Land Payments and General and Administrative Costs 3.39 per tonne of total ore processed",
+   "page": 305,
+   "l1": "ga",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Average Operating Cost",
+   "value": 20.78,
+   "quote": "Total Average Operating Cost 20.78 per tonne of total ore processed",
+   "page": 305,
+   "basis_unit": "per_t_milled",
+   "is_total": true,
+   "partial_breakdown": true,
+   "multiplier": ""
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Maud Creek",
+  "title": "Preliminary Economic Assessment of the Maud Creek Gold Project, Northern Territory, Australia",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2016-04-15",
+  "effective_date_quote": "Effective Date: 15 April 2016",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Australia",
+  "region": "Northern Territory",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2015,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ball_mill",
+   "gravity",
+   "flotation",
+   "conc_thickener",
+   "conc_filter"
+  ],
+  "quote": "Two closed circuit ball mills, each with a hydrocyclone (existing) • Gravity circuit including Knelson concentrators (existing) • Flotation circuit (new) • Concentrate thickening and filtration circuit (new)",
+  "page": 218
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 0.5,
+   "unit": "Mt/a",
+   "quote": "Production Rate ktpa 500",
+   "page": 291,
+   "statistic": "design",
+   "context": {
+    "note": "500 ktpa as printed; ore trucked to the existing Union Reefs plant"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 9.5,
+   "unit": "years",
+   "quote": "Mine Life Years 9.5",
+   "page": 291
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 4.2,
+   "unit": "g/t",
+   "quote": "Diluted Gold Grade g/t 4.2",
+   "page": 291,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 95,
+   "unit": "%",
+   "quote": "Gold Recovery (sulphide) % 95",
+   "page": 291,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "fresh / sulphide (96% of mill feed)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 85,
+   "unit": "%",
+   "quote": "Gold Recovery (oxide/transitional) % 85",
+   "page": 291,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "oxide / transitional (4% of mill feed)"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1200,
+   "unit": "USD/oz",
+   "quote": "Gold Price USD/oz 1,200",
+   "page": 291,
+   "metal": "Au"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.77,
+   "unit": "USD/AUD",
+   "quote": "Exchange Rate AUD:USD 0.77",
+   "page": 291,
+   "context": {
+    "pair": "USD per AUD (printed as AUD:USD)"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 137,
+   "unit": "MAUD",
+   "quote": "After Tax NPV (5) AUDM 137",
+   "page": 293,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 80,
+   "unit": "%",
+   "quote": "After Tax IRR % 80",
+   "page": 293
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 1101,
+   "unit": "AUD/oz",
+   "quote": "LOM Cash Operating Cost AUD/oz 1,101",
+   "page": 291,
+   "metal": "Au"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The Processing Plant description is provided below along with some indicative drawings of the plant and the proposed modifications.",
+   "page": 218,
+   "context": {
+    "evidence": "ore treated in existing Union Reefs plant with new flotation circuit"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Pre-Production Capital cost",
+   "value": 42,
+   "quote": "Pre-Production Capital cost AUDM 42",
+   "page": 291,
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "AUD",
+   "review_note": "Ore is treated at the existing Union Reefs plant, so classed as growth. Table 21-1 gives a total capital cost of AUD 55.5M (process plant 24.9, capital development 16.4 etc.), which covers pre-production plus sustaining; 21-1 area lines not used because the table is flattened in the parse."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital Cost (LOM)",
+   "value": 14,
+   "quote": "Sustaining Capital Cost (LOM) AUDM 14",
+   "page": 291,
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open pit Mining (LOM)",
+   "value": 29.1,
+   "quote": "Open pit Mining Underground Mining Processing Concentrate transport Site G&A, Indirects 29.1 167.6 125.1 66.7 19.5",
+   "page": 281,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "AUD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open pit Mining",
+   "value": 5,
+   "quote": "5 /t mined 55 /t mined 32 /t milled 234 /t con 5 /t milled",
+   "page": 281,
+   "basis_unit": "per_t_mined",
+   "multiplier": "",
+   "currency": "AUD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining (LOM)",
+   "value": 167.6,
+   "quote": "Open pit Mining Underground Mining Processing Concentrate transport Site G&A, Indirects 29.1 167.6 125.1 66.7 19.5",
+   "page": 281,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "AUD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining",
+   "value": 55,
+   "quote": "5 /t mined 55 /t mined 32 /t milled 234 /t con 5 /t milled",
+   "page": 281,
+   "basis_unit": "per_t_mined",
+   "multiplier": "",
+   "currency": "AUD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (LOM)",
+   "value": 125.1,
+   "quote": "Open pit Mining Underground Mining Processing Concentrate transport Site G&A, Indirects 29.1 167.6 125.1 66.7 19.5",
+   "page": 281,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "AUD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 32,
+   "quote": "5 /t mined 55 /t mined 32 /t milled 234 /t con 5 /t milled",
+   "page": 281,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "currency": "AUD",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Concentrate transport (LOM)",
+   "value": 66.7,
+   "quote": "Open pit Mining Underground Mining Processing Concentrate transport Site G&A, Indirects 29.1 167.6 125.1 66.7 19.5",
+   "page": 281,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "AUD",
+   "l1": "offsite",
+   "l2": "transport"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Concentrate transport",
+   "value": 234,
+   "quote": "5 /t mined 55 /t mined 32 /t milled 234 /t con 5 /t milled",
+   "page": 281,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "currency": "AUD",
+   "l1": "offsite",
+   "l2": "transport"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site G&A, Indirects (LOM)",
+   "value": 19.5,
+   "quote": "Open pit Mining Underground Mining Processing Concentrate transport Site G&A, Indirects 29.1 167.6 125.1 66.7 19.5",
+   "page": 281,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "AUD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site G&A, Indirects",
+   "value": 5,
+   "quote": "5 /t mined 55 /t mined 32 /t milled 234 /t con 5 /t milled",
+   "page": 281,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "currency": "AUD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating cost (LOM)",
+   "value": 408.1,
+   "quote": "Total Operating cost 408.1 105 /t milled 1,101",
+   "page": 281,
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "AUD",
+   "review_note": "Table 21-2 cells are flattened in the parse; row-to-number order checked against the stated total 408.1"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating cost",
+   "value": 105,
+   "quote": "Total Operating cost 408.1 105 /t milled 1,101",
+   "page": 281,
+   "is_total": true,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "currency": "AUD",
+   "partial_breakdown": true,
+   "review_note": "Total is per tonne milled; mining lines are per tonne mined and transport per tonne concentrate, so per-t lines do not add"
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Kensington",
+  "title": "Kensington Gold Operations Alaska Technical Report Summary",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2021-12-31",
+  "effective_date_quote": "Report current as at: December 31, 2021",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "United States",
+  "region": "Alaska",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ball_mill",
+   "flotation",
+   "conc_thickener",
+   "conc_filter"
+  ],
+  "quote": "ore is fed to a ball mill and then to a flotation circuit consisting of two rougher cells and four scavenger cells. Final cleaner concentrate reports to a concentrate thickener; flotation concentrates are thickened and filtered to approximately 10% moisture.",
+  "page": 24
+ },
+ "facts": [
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The mine has been operating since July 2010.",
+   "page": 23,
+   "context": {
+    "evidence": "operating underground mine since 2010 with existing mill and infrastructure"
+   }
+  },
+  {
+   "parameter": "throughput_tpd",
+   "value": 2000,
+   "unit": "st/d",
+   "quote": "The mine production schedule is based on a maximum mill throughput rate of 2,000 st per day.",
+   "page": 24,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 95,
+   "unit": "%",
+   "quote": "metallurgical recovery assumption of 95%",
+   "page": 23,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1738,
+   "unit": "USD/oz",
+   "quote": "Gold price US$/oz 1,750 1,750 1,700 0.0 1,738",
+   "page": 30,
+   "metal": "Au",
+   "statistic": "lom_average"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Capital mine development",
+   "value": 30.4,
+   "quote": "Capital mine development 14.8 15.6 0 30.4",
+   "page": 29,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "ug_development"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Capital equipment (fixed and mobile)",
+   "value": 7.4,
+   "quote": "Capital equipment (fixed and mobile) 6.5 0.9 0 7.4",
+   "page": 29,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "equipment"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Capital projects",
+   "value": 9.8,
+   "quote": "Capital projects 3.7 6.2 0 9.8",
+   "page": 29,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Capital Expenditures",
+   "value": 47.6,
+   "quote": "Total Capital Expenditures 25.0 22.6 0 47.6",
+   "page": 29,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (LOM)",
+   "value": 135.5,
+   "quote": "Mining 59.1 41.0 35.4 0 135.5",
+   "page": 29,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (LOM)",
+   "value": 62.9,
+   "quote": "Processing 28.7 20.7 13.6 0 62.9",
+   "page": 29,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A (LOM)",
+   "value": 52.3,
+   "quote": "G&A 23.7 17.1 11.4 0 52.3",
+   "page": 29,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Reclamation and closure (LOM)",
+   "value": 23.7,
+   "quote": "Reclamation and closure 7.4 6.4 3.6 6.2 23.7",
+   "page": 29,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Closure cost is included in the stated Total Operating Expenditures."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Expenditures (LOM)",
+   "value": 274.4,
+   "quote": "Total Operating Expenditures 118.8 85.2 64.1 6.2 274.4",
+   "page": 29,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Reclamation and long-term monitoring (LOM)",
+   "value": 23.7,
+   "quote": "The total LOM cost for physical reclamation and long-term monitoring of the Kensington Operations is currently estimated to be US$23.7 M.",
+   "page": 27,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process cost (reserve assumption)",
+   "value": 46.93,
+   "quote": "process costs of US$46.93/st processed",
+   "page": 23,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true,
+   "l1": "processing",
+   "l2": "other",
+   "review_note": "Cost assumption used for reserve cut-off grade, not the LOM budget."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A (reserve assumption)",
+   "value": 38.83,
+   "quote": "general and administrative costs of US$38.83/st processed",
+   "page": 23,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "per_short_ton": true,
+   "l1": "ga",
+   "review_note": "Cost assumption used for reserve cut-off grade, not the LOM budget."
+  }
+ ]
+}

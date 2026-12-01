@@ -1,0 +1,97 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Agnew",
+  "title": "Technical Report Summary of Mineral reserves and Mineral resources 31 December 2021 for Gold Fields Limited – Agnew Gold Mine – Australia",
+  "standard": "S-K 1300",
+  "study_level": "operating",
+  "effective_date": "2021-12-31",
+  "effective_date_quote": "The effective date of this technical report summary is 31 December 2021",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 8
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "secondary_crush",
+   "tertiary_crush",
+   "ball_mill",
+   "gravity",
+   "ilr",
+   "cip"
+  ],
+  "quote": "The 1.3 Mt per annum (approximate) Agnew CIP process plant is a conventional crush-grind-leach-CIP circuit as all ore sources are reasonably amenable to gold extraction using cyanide. A schematic process flow sheet for the process plant is shown Figure 14.1.1. Figure 14.1.1: Schematic flow diagram of Agnew process plant Source: Agnew CPR, 2021 The crushing circuit comprises of a primary jaw crusher followed by a secondary and two tertiary crushers in closed circuit with double deck screens. Crushed product is fed from the fine ore stockpile and ground to 80 % passing 125 μm using a two-stage closed circuit primary and secondary ball milling circuit with two overflow type ball mills and 1,200 kW motors. The gravity circuit comprises two 40” QS40 Knelson concentrators with dedicated InLine Leach Reactor",
+  "page": 104
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.3,
+   "unit": "Mt/a",
+   "quote": "The 1.3 Mt per annum (approximate) Agnew CIP process plant",
+   "page": 104,
+   "statistic": "name_plate"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 93.4,
+   "unit": "%",
+   "quote": "The approximate metallurgical recovery factor is 93.4 %",
+   "page": 11,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 125,
+   "unit": "µm",
+   "quote": "ground to 80 % passing 125 μm using a two-stage closed circuit primary and secondary ball milling circuit",
+   "page": 104,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1300,
+   "unit": "USD/oz",
+   "quote": "the reserve gold price of $1,300/oz",
+   "page": 14,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 23.7,
+   "unit": "MUSD",
+   "quote": "values the operation at a net present value of $23.7 million at a discount rate of 3.8 %",
+   "page": 14,
+   "context": {
+    "discount_rate_pct": 3.8,
+    "note": "post-tax, pre-finance DCF, real; 6-year LOM"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 6,
+   "unit": "years",
+   "quote": "support a 6-year life of mine reserve plan",
+   "page": 14
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "Agnew is a production stage property located in Western Australia",
+   "page": 8,
+   "context": {
+    "evidence": "operating underground mines and existing CIP plant, sealed road access"
+   }
+  }
+ ],
+ "costs": []
+}

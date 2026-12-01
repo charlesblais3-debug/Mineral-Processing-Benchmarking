@@ -1,0 +1,312 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Stawell Gold Mine",
+  "title": "Report on the Mineral Resources & Mineral Reserves of the Stawell Gold Mine, Victoria, Australia",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2015-12-31",
+  "effective_date_quote": "Effective Date December 31 st 2015",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Australia",
+  "region": "Victoria",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "operating",
+  "currency": "AUD",
+  "cost_base_year": 2016,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "cil",
+   "flotation"
+  ],
+  "quote": "comprise a standard Carbon-In-Leach (CIL) gold recovery circuit following crushing and grinding and sulphide flotation",
+  "page": 209
+ },
+ "facts": [
+  {
+   "parameter": "recovery_lom",
+   "value": 80.78,
+   "unit": "%",
+   "quote": "2015 JAN - DEC 80.78 36,321",
+   "page": 211,
+   "metal": "Au",
+   "statistic": "single",
+   "basis": "actual",
+   "context": {
+    "ore_type": "all ore, plant actual Jan-Dec 2015"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 90,
+   "unit": "%",
+   "quote": "Processing Recovery % 90",
+   "page": 234,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "Big Hill surface project (planned)"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1450,
+   "unit": "AUD/oz",
+   "quote": "Revenue @ A$1,450/oz gold price",
+   "page": 234,
+   "metal": "Au",
+   "currency": "AUD"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The Stawell Gold Mines has been operating for over thirty years and therefore has all major infrastructures in place.",
+   "page": 212,
+   "context": {
+    "evidence": "operating 30+ years, all infrastructure in place"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mobile Plant and Equipment",
+   "value": 200,
+   "quote": "Mobile Plant and Equipment 200",
+   "page": 225,
+   "l1": "mining",
+   "l2": "equipment",
+   "basis_unit": "per_year",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Processing Plant",
+   "value": 1016,
+   "quote": "Processing Plant 1,016",
+   "page": 225,
+   "l1": "process",
+   "l2": "general",
+   "basis_unit": "per_year",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Surface Infrastructure",
+   "value": 345,
+   "quote": "Surface Infrastructure 345",
+   "page": 225,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "basis_unit": "per_year",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Development",
+   "value": 1380,
+   "quote": "Underground Development 1,380",
+   "page": 225,
+   "l1": "mining",
+   "l2": "ug_development",
+   "basis_unit": "per_year",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total (2016 capital)",
+   "value": 2941,
+   "quote": "Underground Development 1,380 Total 2,941",
+   "page": 225,
+   "is_total": true,
+   "review_note": "2016 budget capital for the underground operation (one year); report says later years expected to be similar",
+   "basis_unit": "per_year",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "UG Mining",
+   "value": 22582,
+   "quote": "UG Mining 22,582",
+   "page": 226,
+   "l1": "mining",
+   "basis_unit": "per_year",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Geology",
+   "value": 1503,
+   "quote": "Geology 1,503",
+   "page": 226,
+   "l1": "mining",
+   "l2": "mining",
+   "basis_unit": "per_year",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface Trucking",
+   "value": 1281,
+   "quote": "Surface Trucking 1,281",
+   "page": 226,
+   "l1": "mining",
+   "l2": "mining",
+   "basis_unit": "per_year",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 17207,
+   "quote": "Processing 17,207",
+   "page": 226,
+   "l1": "processing",
+   "l2": "other",
+   "basis_unit": "per_year",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Administration",
+   "value": 4948,
+   "quote": "Administration 4,948",
+   "page": 226,
+   "l1": "ga",
+   "basis_unit": "per_year",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total (2016 operating cost)",
+   "value": 48072,
+   "quote": "Administration 4,948 Total 48,072",
+   "page": 226,
+   "is_total": true,
+   "review_note": "Printed lines sum to 47,521, 551 below the printed total (1.1%); 2016 budget year, no tonnes stated in the report",
+   "basis_unit": "per_year",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Big Hill: Project Site Set Up",
+   "value": 2704,
+   "quote": "Project Site Set Up 2,704",
+   "page": 227,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Big Hill: Environmental",
+   "value": 7229,
+   "quote": "Environmental 7,229",
+   "page": 227,
+   "l1": "other",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Big Hill: Public Infrastructure",
+   "value": 898,
+   "quote": "Public Infrastructure 898",
+   "page": 227,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Big Hill: GWM Infrastructure",
+   "value": 2798,
+   "quote": "GWM Infrastructure 2,798",
+   "page": 227,
+   "l1": "tailings_water",
+   "l2": "water",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Big Hill: Communications",
+   "value": 773,
+   "quote": "Communications 773",
+   "page": 227,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Big Hill: Mining Set Up",
+   "value": 1639,
+   "quote": "Mining Set Up 1,639",
+   "page": 227,
+   "l1": "mining",
+   "l2": "pre_production",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Big Hill: Mining Equipment",
+   "value": 1380,
+   "quote": "Mining Equipment 1,380",
+   "page": 227,
+   "l1": "mining",
+   "l2": "equipment",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Big Hill: Operation Fixed Capital",
+   "value": 187,
+   "quote": "Operation Fixed Capital 187",
+   "page": 227,
+   "l1": "other",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Big Hill: Total",
+   "value": 17608,
+   "quote": "Operation Fixed Capital 187 Total 17,608",
+   "page": 227,
+   "is_total": true,
+   "review_note": "Big Hill surface mining project (ore processed at the existing Stawell plant), treated as growth capital; based on 2014 feasibility estimates",
+   "basis_unit": "total",
+   "multiplier": "k",
+   "currency": "AUD"
+  }
+ ]
+}

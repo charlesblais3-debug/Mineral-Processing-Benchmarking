@@ -1,0 +1,259 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Guanaceví",
+  "title": "NI 43-101 Technical Report: Updated Mineral Resource and Reserve Estimates for the Guanaceví Project, Durango State, Mexico",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2022-11-05",
+  "effective_date_quote": "Effective Date: November 5, 2022",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Au"
+  ],
+  "country": "Mexico",
+  "region": "Durango",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "secondary_crush",
+   "tertiary_crush",
+   "ball_mill",
+   "tank_leach",
+   "merrill_crowe"
+  ],
+  "quote": "Primary Crushing: Dakota 200 HP primary jaw crusher. Secondary and tertiary Crushing: ore bins, a SYMONS 4-foot secondary cone and a SANDVIK CH-430 tertiary cone crusher with a SYMONS 4-¼ foot cone crusher as a backup tertiary crusher, a 5-foot x10-foot vibrating screen (minus ½ inch to minus 3/8 inch). Grinding: 4 ball mills including one 10.5-foot x 12-foot Hardinge, two 7-foot x7.5-foot Denver, one 5-foot x 6-foot Fimsa ball mill Cyanidation: 16 leach tanks",
+  "page": 141
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 1300,
+   "unit": "t/d",
+   "quote": "The beneficiation plant, including crushing, grinding, dynamic leaching and Merrill Crowe, can treat 1,300 tonnes per day.",
+   "page": 140,
+   "statistic": "design",
+   "review_note": "Section 21 states a processing capacity of 1,200 tonnes per day for 2021; 2021 actual throughput 414,355 t."
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 370,
+   "unit": "g/t",
+   "quote": "Plant throughput was 414,355 tonnes at an average grade of 370 g/t silver and 1.09 g/t gold",
+   "page": 140,
+   "metal": "Ag",
+   "statistic": "single",
+   "context": {
+    "note": "2021 actual plant feed"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.09,
+   "unit": "g/t",
+   "quote": "Plant throughput was 414,355 tonnes at an average grade of 370 g/t silver and 1.09 g/t gold",
+   "page": 140,
+   "metal": "Au",
+   "statistic": "single",
+   "context": {
+    "note": "2021 actual plant feed"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 86.4,
+   "unit": "%",
+   "quote": "Silver Recovery: 86.4%",
+   "page": 18,
+   "metal": "Ag",
+   "statistic": "design",
+   "context": {
+    "note": "assumption used for mineral reserve estimate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 91.0,
+   "unit": "%",
+   "quote": "Gold Recovery: 91.0%",
+   "page": 18,
+   "metal": "Au",
+   "statistic": "design",
+   "context": {
+    "note": "assumption used for mineral reserve estimate"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 21.8,
+   "unit": "USD/oz",
+   "quote": "Silver Price: US $21.80/oz.",
+   "page": 18,
+   "metal": "Ag",
+   "context": {
+    "note": "Mineral Reserve price"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1735,
+   "unit": "USD/oz",
+   "quote": "Gold Price: US $1,735/oz.",
+   "page": 18,
+   "metal": "Au",
+   "context": {
+    "note": "Mineral Reserve price"
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 12.12,
+   "unit": "USD/oz",
+   "quote": "The cash operating cost of silver produced at the Guanaceví mines project in fiscal year 2021 was $12.12 per oz",
+   "page": 162,
+   "metal": "Ag",
+   "statistic": "single",
+   "context": {
+    "basis": "net of gold credits and royalties",
+    "note": "2021 actual"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "EDR's Guanaceví Project consisted of a modest size underground mining operation with a processing capacity of 1,200 tonnes per day.",
+   "page": 162,
+   "context": {
+    "evidence": "operating underground mine and existing mill since 1970"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Development",
+   "value": 12264094,
+   "quote": "Mine Development 12,264,094 10,304,537",
+   "page": 162,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "",
+   "basis_unit": "per_year"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Equipment",
+   "value": 5656557,
+   "quote": "Mine Equipment 5,656,557 3,423,000",
+   "page": 162,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "",
+   "basis_unit": "per_year"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Plant",
+   "value": 2247134,
+   "quote": "Process Plant 2,247,134 4,834,200",
+   "page": 162,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "",
+   "basis_unit": "per_year"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Vehicles",
+   "value": 361505,
+   "quote": "Vehicles 361,505 418,000",
+   "page": 162,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_year"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Office and IT",
+   "value": 352229,
+   "quote": "Office and IT 352,229 313,100",
+   "page": 162,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_year"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Buildings",
+   "value": 1082528,
+   "quote": "Buildings 1,082,528 1,109,449",
+   "page": 162,
+   "l1": "onsite_infra",
+   "l2": "buildings",
+   "multiplier": "",
+   "basis_unit": "per_year"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total",
+   "value": 21964047,
+   "quote": "Total 21,964,047 20,402,106",
+   "page": 162,
+   "is_total": true,
+   "review_note": "Actual 2021 column (annual capital of the operating mine); the 2022 planned column does not sum exactly to its stated total.",
+   "multiplier": "",
+   "basis_unit": "per_year"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 48.73,
+   "quote": "Mining 80.41 51.96 57.94 48.73",
+   "page": 162,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "review_note": "Planned 2022 column (the Actual 2021 column does not sum to its total; report says per tonne of ore processed for actuals)."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 37.24,
+   "quote": "Processing 29.66 32.88 37.24 37.24",
+   "page": 162,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 26.56,
+   "quote": "G&A 17.04 17.47 27.00 26.56",
+   "page": 162,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 112.53,
+   "quote": "Total 127.11 102.31 118.43 112.53",
+   "page": 162,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

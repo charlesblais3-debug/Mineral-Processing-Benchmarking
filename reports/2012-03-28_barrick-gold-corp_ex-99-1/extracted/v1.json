@@ -1,0 +1,215 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Zaldívar",
+  "title": "Technical Report on the Zaldívar Mine, Region II, Chile",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2011-12-31",
+  "effective_date_quote": "estimates at the Project as of December 31, 2011",
+  "primary_commodity": "Cu",
+  "by_products": [],
+  "country": "Chile",
+  "region": "Antofagasta (Region II)",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2011,
+  "effective_date_page": 7
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "tertiary_crush",
+   "heap_leach",
+   "sx_ew",
+   "flotation"
+  ],
+  "quote": "department based on blasthole sample analysis. Primary processing is based on heap leaching a crushed material (80% passing 13 mm) utilizing a dynamic (on-off) heap leach facility. Additionally, marginal ores are processed through dump leaching at a ROM material size on a static pad. Pregnant solution from both leach pads is pumped to the SX/EW plant for metal extraction and production as copper cathodes. From the crushing circuit, 3% of the ore tonnage for the dynamic heap leach processing ends up in fines which are deposited in a sediment pond as a result of the washing system incorporated in the tertiary crushing system. These sediments are periodically processed through a small flotation plant and a copper concentrate is produced for sale.",
+  "page": 15
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 65000,
+   "unit": "t/d",
+   "quote": "The dynamic heap leach facility is based on a nominal 65,000 tpd operation (22 Mtpa).",
+   "page": 15,
+   "statistic": "design",
+   "context": {
+    "phase": "crushed dynamic heap leach ore; plus ~15 Mtpa ROM dump leach"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.52,
+   "unit": "%",
+   "quote": "A total of 578 million tonnes grading 0.52% Cu",
+   "page": 7,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "reserves 2012-2028, crushed + dump leach ore"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 59.7,
+   "unit": "%",
+   "quote": "Cu rec = 59.7% on average",
+   "page": 91,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "average of dynamic heap leach (62.6%) and dump leach (36.0%)"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2.75,
+   "unit": "USD/lb",
+   "quote": "Mineral Reserves are estimated using an average long-term copper price of US$2.75 per pound and a CLP/US$ exchange rate of 500.",
+   "page": 8,
+   "metal": "Cu",
+   "context": {
+    "note": "Mineral Reserve price"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 500,
+   "unit": "CLP/USD",
+   "quote": "a CLP/US$ exchange rate of 500",
+   "page": 7,
+   "context": {
+    "pair": "CLP per USD"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "Zaldívar Mine has been in production since November 1995.",
+   "page": 16,
+   "context": {
+    "evidence": "operating mine in production since 1995"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Engineered Capital",
+   "value": 214.0,
+   "quote": "Engineered Capital 10.7 0 9.0 4.1 4.1 1.4 0 214.0",
+   "page": 99,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Safety, Health & Environment",
+   "value": 1.8,
+   "quote": "Safety, Health & Environment 0 0 0 0 0 0 0 1.8",
+   "page": 99,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital Other",
+   "value": 225.1,
+   "quote": "Sustaining Capital Other 18.2 7.2 4.3 4.9 2.6 1.5 1.2 225.1",
+   "page": 99,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Capital Expenditure",
+   "value": 440.8,
+   "quote": "Total Capital Expenditure 28.9 7.2 13.3 9.0 6.7 2.8 1.2 440.8",
+   "page": 99,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Report states remaining capital is all sustaining (incl. mine equipment replacement and sulphide expansion studies); mine pre-stripping capital of US$193M is treated as operating cost and excluded."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine operating costs (per tonne ore processed)",
+   "value": 3.117,
+   "quote": "per tonne mined 3.117 per tonne ore processed",
+   "page": 100,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine operating costs (per tonne mined)",
+   "value": 1.468,
+   "quote": "Total 1.468 per tonne mined",
+   "page": 100,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_mined"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process operating costs",
+   "value": 7.35,
+   "quote": "Total 7.35",
+   "page": 100,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process - Overhead",
+   "value": 0.21,
+   "quote": "Overhead 0.21",
+   "page": 100,
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Process operating costs",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process - Leach Facility",
+   "value": 6.24,
+   "quote": "Leach Facility 6.24",
+   "page": 100,
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Process operating costs",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process - Maintenance",
+   "value": 0.9,
+   "quote": "Maintenance 0.90",
+   "page": 100,
+   "l1": "processing",
+   "l2": "maintenance",
+   "part_of": "Process operating costs",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 1.245,
+   "quote": "Total 1.245 per tonne ore processed",
+   "page": 101,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}
