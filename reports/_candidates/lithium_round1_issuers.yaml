@@ -1,0 +1,15 @@
+- { name: Liontown Resources, site: https://www.ltresources.com.au/, commodity: Li, projects: [Kathleen Valley], pages: [https://announcements.asx.com.au/] }
+- { name: Pilbara Minerals (PLS), site: https://pilbaraminerals.com.au/, commodity: Li, projects: [Pilgangoora], pages: [https://pilbaraminerals.com.au/investors/] }
+- { name: Firefinch / Leo Lithium, site: https://announcements.asx.com.au/, commodity: Li, projects: [Goulamina], pages: [https://announcements.asx.com.au/] }
+- { name: AVZ Minerals, site: https://avzminerals.com.au/, commodity: Li, projects: [Manono], pages: [https://announcements.asx.com.au/] }
+- { name: Vulcan Energy Resources, site: https://v-er.eu/, commodity: Li, projects: [Zero Carbon Lithium], pages: [https://v-er.eu/news] }
+- { name: Argosy Minerals, site: https://argosyminerals.com.au/, commodity: Li, projects: [Rincon], pages: [https://announcements.asx.com.au/] }
+- { name: Lake Resources, site: https://lakeresources.com.au/, commodity: Li, projects: [Kachi], pages: [https://lakeresources.com.au/] }
+- { name: Patriot Battery Metals, site: https://www.pmet.ca/, commodity: Li, projects: [Shaakichiuwaanaan], pages: [https://www.pmet.ca/resource-centre/] }
+- { name: Frontier Lithium, site: https://www.frontierlithium.com/, commodity: Li, projects: [PAK], pages: [https://www.frontierlithium.com/investors-1] }
+- { name: Critical Elements Lithium, site: https://www.cecorp.ca/, commodity: Li, projects: [Rose], pages: [https://www.cecorp.ca/en/investors/technical-reports/] }
+- { name: Savannah Resources, site: https://savannahresources.com/, commodity: Li, projects: [Barroso], pages: [https://savannahresources.com/media/press-releases/] }
+- { name: Global Lithium Resources, site: https://globallithium.com.au/, commodity: Li, projects: [Manna], pages: [https://announcements.asx.com.au/] }
+- { name: Prospect Resources, site: https://prospectresources.com.au/, commodity: Li, projects: [Arcadia], pages: [https://prospectresources.com.au/] }
+- { name: Core Lithium, site: https://corelithium.com.au/, commodity: Li, projects: [Finniss], pages: [https://corelithium.com.au/announcements/] }
+- { name: Kodal Minerals, site: https://kodalminerals.com/, commodity: Li, projects: [Bougouni], pages: [https://kodalminerals.com/] }
