@@ -1,0 +1,19 @@
+{
+  "url": "https://lundinmining.com/_resources/pdfs/technical_reports/technical_report_chapada.pdf",
+  "source": "agent_search",
+  "issuer": "Lundin Mining",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "project": "Chapada and Saúva",
+  "commodity": "Cu",
+  "report_id": "site-lundin-mining-chapada-and-sa-va",
+  "sha256": "5bdba8f741c3924a8cccc42f89ab847a78a64acbc4ab12ede3c60e44fb2ed09f",
+  "bytes": 17371852,
+  "format": "pdf",
+  "pages": 255,
+  "parsed_on": "2026-12-02"
+}

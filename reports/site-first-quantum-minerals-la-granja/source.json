@@ -1,0 +1,19 @@
+{
+  "url": "https://www.first-quantum.com/wp-content/uploads/2026/05/La-Granja-Technical-Report-2026-FINAL.pdf",
+  "source": "agent_search",
+  "issuer": "First Quantum Minerals",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "La Granja",
+  "commodity": "Cu",
+  "report_id": "site-first-quantum-minerals-la-granja",
+  "sha256": "618e5023548173fcaa31a3e7e50716c9b4d993499185d71c63ad71a7aed83bb4",
+  "bytes": 16063626,
+  "format": "pdf",
+  "pages": 180,
+  "parsed_on": "2026-12-02"
+}

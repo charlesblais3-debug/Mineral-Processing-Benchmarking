@@ -1,0 +1,19 @@
+{
+  "url": "https://www.centurylithium.com/_resources/technical-reports/ClaytonValley_NI-43-101.pdf",
+  "source": "agent_search",
+  "issuer": "Century Lithium",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "project": "Clayton Valley (Angel Island)",
+  "commodity": "Li",
+  "report_id": "site-century-lithium-clayton-valley-angel-island",
+  "sha256": "9573cee4337602a4b94eb4ad46884c75709d1a4bdc51173093efefd0dbce806f",
+  "bytes": 19151581,
+  "format": "pdf",
+  "pages": 301,
+  "parsed_on": "2026-12-02"
+}

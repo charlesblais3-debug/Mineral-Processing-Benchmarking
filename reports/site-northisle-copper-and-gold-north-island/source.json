@@ -1,0 +1,19 @@
+{
+  "url": "https://www.northisle.ca/wp-content/uploads/2025/04/NorthIsle-NI-43-101-Technical-Report-and-PEA_-Rev-0-compressed.pdf",
+  "source": "agent_search",
+  "issuer": "NorthIsle Copper and Gold",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "North Island",
+  "commodity": "Cu",
+  "report_id": "site-northisle-copper-and-gold-north-island",
+  "sha256": "2dd20236561d93ad699e8e3daff2b2519a662c329e7bc03d97e320976a180cfd",
+  "bytes": 9566842,
+  "format": "pdf",
+  "pages": 381,
+  "parsed_on": "2026-12-02"
+}
