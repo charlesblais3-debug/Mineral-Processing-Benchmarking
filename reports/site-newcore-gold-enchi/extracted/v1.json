@@ -171,14 +171,13 @@
   },
   {
    "parameter": "site_setting",
-   "value": "greenfield_connected",
+   "value": "greenfield_remote",
    "unit": "enum",
-   "quote": "A paved road crosses the central portion of the Project leading to the town of Enchi.",
-   "page": 77,
+   "page": 42,
+   "quote": "Based on preliminary information, the Genser Option 2 (onsite gas-fired generation) is the preferred power supply solution.",
    "context": {
-    "evidence": "paved road through project, town 10 km; power by on-site BOO gas supply"
-   },
-   "review_note": "Power: preferred option is onsite gas-fired BOO generation (Genser) with gas pipeline, alternative 161 kV line; no upfront power capex in estimate"
+    "evidence": "preferred power: dedicated onsite gas-fired station and gas pipeline (BOO)"
+   }
   }
  ],
  "costs": [

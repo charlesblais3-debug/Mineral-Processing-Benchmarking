@@ -1,0 +1,323 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Beartrack-Arnett",
+  "title": "Preliminary Feasibility Study NI 43-101 Technical Report on the Beartrack-Arnett Heap Leach Project, Lemhi County, Idaho, USA",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2023-06-30",
+  "effective_date_quote": "Report Effective Date: 30 June 2023",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "USA",
+  "region": "Idaho",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2023,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "heap_leach",
+   "adr",
+   "elution_ew"
+  ],
+  "quote": "Test work results completed to date indicate that the heap leachable Mineral Reserves for the Beartrack and Haidee pits are amenable to cyanide leaching for the recovery of gold. Based on the Mineral Reserve of 39.9 million tons and established processing rate of 13,200 tons per day, the project has an estimated life of 8.1 years. Ore from the Beartrack and Haidee pits will be crushed to 100% passing 1½” (38 mm) at an average rate of 13,200 tons (12,000 tonnes) per day using a two-stage closed crushing circuit. Lime will be added to the crushed ore for pH control before being stacked in 33-foot (10 m) lifts and leached with a dilute cyanide solution. Solution will flow by gravity to an existing pregnant solution pond before being pumped to a carbon adsorption circuit, which is part of an existing gold recovery plant. Gold values will be loaded onto activated carbon and then periodically stripped from the carbon in a desorption circuit and recovered by electrowinning.",
+  "page": 248
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 12000,
+   "unit": "t/d",
+   "quote": "Crushing Production Rate 13,200 tons/day average (12,000 T/d)",
+   "page": 248,
+   "statistic": "design"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 8.1,
+   "unit": "years",
+   "quote": "Life of Mine 8.1 yrs",
+   "page": 33
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.74,
+   "unit": "g/t",
+   "quote": "LOM Average Head Grade 0.022 0.74 oz/t g/T",
+   "page": 33,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 61.6,
+   "unit": "%",
+   "quote": "LOM Gold Recovery 61.6 %",
+   "page": 33,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1800,
+   "unit": "USD/oz",
+   "quote": "Gold Price $1,800 /ounce",
+   "page": 34,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 105,
+   "unit": "MUSD",
+   "quote": "Net Present Value @ 5%, Before Tax $130 million After Tax $105 million",
+   "page": 34,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 24.3,
+   "unit": "%",
+   "quote": "Internal Rate of Return, Before Tax 27.7 % After Tax 24.3 %",
+   "page": 34
+  },
+  {
+   "parameter": "payback_years",
+   "value": 3.4,
+   "unit": "years",
+   "quote": "Pay-Back Period 3.4 years",
+   "page": 34,
+   "review_note": "Report does not say whether payback is pre- or after-tax"
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 986,
+   "unit": "USD/oz",
+   "quote": "Total Cash Cost $986 /ounce",
+   "page": 33,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "aisc",
+   "value": 1235,
+   "unit": "USD/oz",
+   "quote": "All-in Sustaining Cost (ASIC) $1,235 /ounce",
+   "page": 33,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "which is part of an existing gold recovery plant",
+   "page": 248,
+   "context": {
+    "evidence": "former Beartrack mine; existing ADR plant, ponds, 69 kV line reused"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process & Infrastructure Capital",
+   "value": 56820,
+   "quote": "Process & Infrastructure Capital $56,820",
+   "page": 31,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining Capital & Mining Pre-Production",
+   "value": 28230,
+   "quote": "Mining Capital & Mining Pre-Production $28,230",
+   "page": 31,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirect & Owner's Costs",
+   "value": 4258,
+   "quote": "Indirect & Owner's Costs $4,258",
+   "page": 31,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "other"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Pre-Production",
+   "value": 2252,
+   "quote": "Process Pre-Production $2,252",
+   "page": 31,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "commissioning"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Engineering Procurement Construction Management (EPCM)",
+   "value": 5682,
+   "quote": "Engineering Procurement Construction Management (EPCM) $5,682",
+   "page": 31,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "epcm"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 12089,
+   "quote": "Contingency $12,089 Total Pre-Production Capital",
+   "page": 31,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Pre-Production Capital",
+   "value": 109331,
+   "quote": "Total Pre-Production Capital $109,331",
+   "page": 31,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "is_total": true,
+   "review_note": "Ore treated through refurbished existing ADR plant and existing site infrastructure (former Beartrack mine) but mine and heap leach pads are new build"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process & Infrastructure (sustaining)",
+   "value": 40663,
+   "quote": "Sustaining Capital Process & Infrastructure $40,663",
+   "page": 31,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Indirect & EPCM (sustaining)",
+   "value": 6099,
+   "quote": "Indirect & EPCM $6,099",
+   "page": 31,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining (sustaining)",
+   "value": 43916,
+   "quote": "Mining $43,916",
+   "page": 31,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency (sustaining)",
+   "value": 9352,
+   "quote": "Contingency $9,352",
+   "page": 31,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Sustaining Capital",
+   "value": 100031,
+   "quote": "Total Sustaining Capital $100,031",
+   "page": 31,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Total Reclamation & Closure Capital",
+   "value": 31802,
+   "quote": "Total Reclamation & Closure Capital $31,802",
+   "page": 32,
+   "is_total": true,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 8.3,
+   "quote": "Mine 7.53 8.30",
+   "page": 32,
+   "l1": "mining",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "review_note": "Report gives $/short ton (7.53) and $/metric tonne (8.30, 'T'); metric column used"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process & Support Services",
+   "value": 4.73,
+   "quote": "Process & Support Services 4.29 4.73",
+   "page": 32,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site G & A",
+   "value": 1.02,
+   "quote": "Site G & A 0.93 1.02",
+   "page": 32,
+   "l1": "ga",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Totals",
+   "value": 14.06,
+   "quote": "Totals 12.75 14.06",
+   "page": 32,
+   "is_total": true,
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}
