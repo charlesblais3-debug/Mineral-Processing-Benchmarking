@@ -1,0 +1,19 @@
+{
+  "url": "https://wp-alkane-2023.s3.ap-southeast-2.amazonaws.com/media/2025/08/R152.2025-0777984-Alkane-Tomingley-Peak-Hill-NI-43-101-Technical-Report-v2.0.pdf",
+  "source": "agent_search",
+  "issuer": "Alkane Resources",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "project": "Tomingley and Peak Hill",
+  "commodity": "Au",
+  "report_id": "site-alkane-resources-tomingley-and-peak-hill",
+  "sha256": "2f29b9b94af949db30f0393a5088d0eb20d99723a286743ebbc4ca32972a412c",
+  "bytes": 10237675,
+  "format": "pdf",
+  "pages": 201,
+  "parsed_on": "2026-12-02"
+}

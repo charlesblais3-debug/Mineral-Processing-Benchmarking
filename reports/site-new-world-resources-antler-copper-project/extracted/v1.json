@@ -1,0 +1,494 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Antler",
+  "title": "Antler Copper Project Pre-Feasibility Study (July 2024)",
+  "standard": "JORC",
+  "study_level": "PFS",
+  "effective_date": "2024-07-01",
+  "effective_date_quote": "J U L Y 2 0 2 4",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Zn",
+   "Pb",
+   "Ag",
+   "Au"
+  ],
+  "country": "USA",
+  "region": "Arizona",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "sag_mill",
+   "ball_mill",
+   "flotation"
+  ],
+  "quote": "Jaw crushing SAG & ball grinding Bulk flotation of copper and lead",
+  "page": 17
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.2,
+   "unit": "Mt/a",
+   "quote": "13.6Mt @1.2mtpa Ore Mined",
+   "page": 8,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.6,
+   "unit": "%",
+   "quote": "13.6Mt @ 1.6% Cu, 3.7% Zn, 0.6% Pb, 24.5 g/t Ag and 0.3 g/t Au (3.0% CuEq1)",
+   "page": 5,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "note": "mining inventory"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 3.7,
+   "unit": "%",
+   "quote": "13.6Mt @ 1.6% Cu, 3.7% Zn, 0.6% Pb, 24.5 g/t Ag and 0.3 g/t Au (3.0% CuEq1)",
+   "page": 5,
+   "metal": "Zn",
+   "statistic": "lom_average",
+   "context": {
+    "note": "mining inventory"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.6,
+   "unit": "%",
+   "quote": "13.6Mt @ 1.6% Cu, 3.7% Zn, 0.6% Pb, 24.5 g/t Ag and 0.3 g/t Au (3.0% CuEq1)",
+   "page": 5,
+   "metal": "Pb",
+   "statistic": "lom_average",
+   "context": {
+    "note": "mining inventory"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 24.5,
+   "unit": "g/t",
+   "quote": "13.6Mt @ 1.6% Cu, 3.7% Zn, 0.6% Pb, 24.5 g/t Ag and 0.3 g/t Au (3.0% CuEq1)",
+   "page": 5,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "note": "mining inventory"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.3,
+   "unit": "g/t",
+   "quote": "13.6Mt @ 1.6% Cu, 3.7% Zn, 0.6% Pb, 24.5 g/t Ag and 0.3 g/t Au (3.0% CuEq1)",
+   "page": 5,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "note": "mining inventory"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 89,
+   "unit": "%",
+   "quote": "89% Cu Recovery to Cu Conc.",
+   "page": 18,
+   "metal": "Cu",
+   "context": {
+    "to_product": "Cu concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 91,
+   "unit": "%",
+   "quote": "91% Zn Recovery to Zn Conc.",
+   "page": 18,
+   "metal": "Zn",
+   "context": {
+    "to_product": "Zn concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 49.3,
+   "unit": "%",
+   "quote": "49.3% Pb Recovery to Pb Conc.",
+   "page": 18,
+   "metal": "Pb",
+   "context": {
+    "to_product": "Pb/Ag concentrate"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.2,
+   "unit": "USD/lb",
+   "quote": "Copper US$/lb $4.20",
+   "page": 20,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.23,
+   "unit": "USD/lb",
+   "quote": "Zinc US$/lb $1.23",
+   "page": 20,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.0,
+   "unit": "USD/lb",
+   "quote": "Lead US$/lb $1.00",
+   "page": 20,
+   "metal": "Pb"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2055,
+   "unit": "USD/oz",
+   "quote": "Gold US$/oz $2,055",
+   "page": 20,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 25.0,
+   "unit": "USD/oz",
+   "quote": "Silver US$/oz $25.00",
+   "page": 20,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 498,
+   "unit": "MUSD",
+   "quote": "Post-Tax NPV (7%) $M 498 726",
+   "page": 20,
+   "context": {
+    "discount_rate_pct": 7
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 30.3,
+   "unit": "%",
+   "quote": "Post-Tax IRR % 30.3% 30.3%",
+   "page": 20
+  },
+  {
+   "parameter": "payback_years",
+   "value": 3.3,
+   "unit": "years",
+   "quote": "Post-Tax Payback years 3.3 3.3",
+   "page": 20
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 0.12,
+   "unit": "USD/lb",
+   "quote": "C1 Cu Cash Cost Net of Co-Products* US$/lb Cu 0.12",
+   "page": 19,
+   "metal": "Cu",
+   "context": {
+    "basis": "C1 net of co-products"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 0.51,
+   "unit": "USD/lb",
+   "quote": "AISC Net of Co-Products ** US$/lb Cu 0.51",
+   "page": 19,
+   "metal": "Cu",
+   "context": {
+    "basis": "net of co-products"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 56,
+   "unit": "%",
+   "quote": "Cu 56% Ag 4% Au 4% Zn 33% Pb 3%",
+   "page": 20,
+   "metal": "Cu",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 33,
+   "unit": "%",
+   "quote": "Cu 56% Ag 4% Au 4% Zn 33% Pb 3%",
+   "page": 20,
+   "metal": "Zn",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 4,
+   "unit": "%",
+   "quote": "Cu 56% Ag 4% Au 4% Zn 33% Pb 3%",
+   "page": 20,
+   "metal": "Ag",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 4,
+   "unit": "%",
+   "quote": "Cu 56% Ag 4% Au 4% Zn 33% Pb 3%",
+   "page": 20,
+   "metal": "Au",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 3,
+   "unit": "%",
+   "quote": "Cu 56% Ag 4% Au 4% Zn 33% Pb 3%",
+   "page": 20,
+   "metal": "Pb",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "15km from an interstate highway",
+   "page": 9,
+   "context": {
+    "evidence": "15 km from rail and interstate highway; local power and water access"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining & UG Infrastructure",
+   "value": 49.6,
+   "quote": "Mining & UG Infrastructure. $49.6",
+   "page": 19,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant",
+   "value": 100.5,
+   "quote": "Process Plant. $100.5",
+   "page": 19,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Paste Backfill Plant",
+   "value": 29.6,
+   "quote": "Paste Backfill Plant. $29.6",
+   "page": 19,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "On-site Infrastructure",
+   "value": 23.8,
+   "quote": "On-site Infrastructure. $23.8",
+   "page": 19,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site Access, Power & Water",
+   "value": 16.6,
+   "quote": "Site Access, Power & Water. $16.6",
+   "page": 19,
+   "l1": "offsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Preliminaries",
+   "value": 7.0,
+   "quote": "Project Preliminaries. $7.0",
+   "page": 19,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM",
+   "value": 22.5,
+   "quote": "EPCM. $22.5",
+   "page": 19,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 31.4,
+   "quote": "Contingency. $31.4",
+   "page": 19,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-Production Opex",
+   "value": 16.5,
+   "quote": "Pre-Production Opex. $16.5",
+   "page": 19,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-Production CAPEX",
+   "value": 297.6,
+   "quote": "Pre-Production CAPEX US$297.6m",
+   "page": 19,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital – Mining Development",
+   "value": 104.1,
+   "quote": "Sustaining Capital – Mining Development 104.1",
+   "page": 19,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital – DSTF Embankment Works",
+   "value": 17.6,
+   "quote": "Sustaining Capital – DSTF Embankment Works 17.6",
+   "page": 19,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital – Tailings Management",
+   "value": 18.7,
+   "quote": "Sustaining Capital – Tailings Management 18.7",
+   "page": 19,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital – Processing Plant",
+   "value": 10.1,
+   "quote": "Sustaining Capital – Processing Plant 10.1",
+   "page": 19,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital - Total",
+   "value": 150.6,
+   "quote": "Sustaining Capital - Total 150.6",
+   "page": 19,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure costs",
+   "value": 8.9,
+   "quote": "Closure costs 8.9",
+   "page": 19,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Cost",
+   "value": 48.9,
+   "quote": "Mining Cost US$/t milled 48.90",
+   "page": 19,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Cost",
+   "value": 23.89,
+   "quote": "Processing Cost US$/t milled 23.89",
+   "page": 19,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A Cost",
+   "value": 4.65,
+   "quote": "G&A Cost US$/t milled 4.65",
+   "page": 19,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 77.43,
+   "quote": "Total Operating Costs US$/t milled 77.43",
+   "page": 19,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}
