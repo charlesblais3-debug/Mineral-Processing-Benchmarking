@@ -1,0 +1,19 @@
+{
+  "url": "https://fortunebaycorp.com/files/Fortune_Bay_PEA_Technical_Report_Nov_2022.pdf",
+  "source": "agent_search",
+  "issuer": "Fortune Bay",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "Goldfields",
+  "commodity": "Au",
+  "report_id": "site-fortune-bay-goldfields",
+  "sha256": "efcea94e61048023a8553e215f6626c5124204b17802c9687aa8b53ba9d535b0",
+  "bytes": 16286929,
+  "format": "pdf",
+  "pages": 289,
+  "parsed_on": "2026-12-02"
+}
