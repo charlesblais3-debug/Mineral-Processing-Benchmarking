@@ -1,0 +1,303 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Mt Bevan Magnetite",
+  "title": "Mt Bevan Magnetite Joint Venture - Completion of Prefeasibility Study (ASX Announcement)",
+  "standard": "JORC",
+  "study_level": "PFS",
+  "effective_date": "2024-07-16",
+  "effective_date_quote": "16 July 2024",
+  "primary_commodity": "Fe",
+  "by_products": [],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "secondary_crush",
+   "hpgr",
+   "magnetic_sep",
+   "ball_mill",
+   "vertical_mill",
+   "flotation",
+   "regrind",
+   "conc_thickener",
+   "conc_filter"
+  ],
+  "quote": "The process steps are primary and secondary crushing of the ROM material to a size suitable for further grinding with dry High Pressure Grinding Rolls [HPGR]. After HPGR, material undergoes the first stage of wet magnetic separation, then two stages of wet comminution (ball mill and vertical tower mill) with magnetic separation after each stage. Flotation is used on the Cleaner Magnetic Separator concentrate to achieve target grade. A flotation regrind mill (vertical tower mill) and a scavenger float increase the process yield. The concentrate is thickened and pumped as a slurry to the filter plant where it is filtered, washed with potable water and then dewatered to reduce moisture content to <8.5% for transport.",
+  "page": 10
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 32.9,
+   "unit": "Mt/a",
+   "quote": "Plant ROM Feed (design) 32.9Mtpa(dry)",
+   "page": 5,
+   "statistic": "design"
+  },
+  {
+   "parameter": "mass_yield_pct",
+   "value": 36.4,
+   "unit": "%",
+   "quote": "Plant Mass Recovery (design) 36.4%",
+   "page": 5,
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 45,
+   "unit": "µm",
+   "quote": "Grind Size P80 45µm",
+   "page": 5,
+   "statistic": "design"
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 70.6,
+   "unit": "%",
+   "quote": "70.6 2.32 0.01 0.01 0.02 -3.24",
+   "page": 10,
+   "metal": "Fe",
+   "context": {
+    "concentrate": "Master Composite bench-scale test (Table 2); design target >70% Fe"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 111,
+   "unit": "USD/t",
+   "quote": "62% Fe Fines Benchmark Price US$, real / dmt, CFR 90 111 125",
+   "page": 13,
+   "metal": "Fe",
+   "context": {
+    "product": "62% Fe fines CFR benchmark, JV Mid case (Low 90 / High 125)"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1674,
+   "unit": "MAUD",
+   "quote": "mid-point of A$1,674M",
+   "page": 13,
+   "currency": "AUD",
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 99,
+   "unit": "AUD/t",
+   "quote": "C1 operating costs of AUD $99/DMT (USD $64/DMT) for a 12mtpa operation",
+   "page": 1,
+   "metal": "Fe",
+   "statistic": "steady_state",
+   "currency": "AUD",
+   "context": {
+    "basis": "per dmt concentrate, 12 Mtpa nameplate"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.65,
+   "unit": "USD/AUD",
+   "quote": "FX - rate USD / AUD USD / AUD 0.65",
+   "page": 14,
+   "context": {
+    "pair": "USD per AUD"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "quote": "Construction of a new 125km slurry pipeline to a new filter plant and rail siding on the Leanora Branch Line",
+   "page": 11,
+   "context": {
+    "evidence": "new 125 km slurry pipeline, islanded gas-hybrid power, new borefields, 800-room village"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine",
+   "value": 1046,
+   "quote": "Mine $1,046",
+   "page": 12,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Processing",
+   "value": 2048,
+   "quote": "Processing $2,048",
+   "page": 12,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Rail",
+   "value": 29,
+   "quote": "Rail $29",
+   "page": 12,
+   "l1": "offsite_infra",
+   "l2": "port_rail",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure and Services",
+   "value": 550,
+   "quote": "Infrastructure and Services $550",
+   "page": 12,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirect Costs",
+   "value": 740,
+   "quote": "Indirect Costs $740",
+   "page": 12,
+   "l1": "indirects",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency and Escalation",
+   "value": 618,
+   "quote": "Contingency and Escalation $618",
+   "page": 12,
+   "l1": "contingency",
+   "l2": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TOTAL",
+   "value": 5031,
+   "quote": "TOTAL $5,031",
+   "page": 13,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining capital",
+   "value": 1.4,
+   "quote": "Sustaining capital A$B, real 1.4",
+   "page": 14,
+   "is_total": true,
+   "multiplier": "B",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 32.6,
+   "quote": "Mine $32.6",
+   "page": 13,
+   "l1": "mining",
+   "review_note": "Per dry metric tonne of concentrate (12 Mtpa nameplate), not per tonne of ore.",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Plant",
+   "value": 32.1,
+   "quote": "Processing Plant $32.1",
+   "page": 13,
+   "l1": "processing",
+   "l2": "other",
+   "review_note": "Per dry metric tonne of concentrate (12 Mtpa nameplate), not per tonne of ore.",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Rail",
+   "value": 20.5,
+   "quote": "Rail $20.5",
+   "page": 13,
+   "l1": "offsite",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Port",
+   "value": 8.1,
+   "quote": "Port $8.1",
+   "page": 13,
+   "l1": "offsite",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Infrastructure and Services",
+   "value": 2.6,
+   "quote": "Infrastructure and Services $2.6",
+   "page": 13,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Owners Costs",
+   "value": 3.0,
+   "quote": "Owners Costs $3.0",
+   "page": 13,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TOTAL",
+   "value": 98.8,
+   "quote": "AUD$98.8",
+   "page": 13,
+   "is_total": true,
+   "review_note": "Per dry metric tonne of concentrate (12 Mtpa nameplate), not per tonne of ore.",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "AUD"
+  }
+ ]
+}
