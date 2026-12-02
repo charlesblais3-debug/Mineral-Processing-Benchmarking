@@ -1,0 +1,459 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Clearwater (Bashaw District)",
+  "title": "NI 43-101 Technical Report on Pre-Feasibility Study, Clearwater Project, Bashaw District Mineral Property, Central Alberta, Canada",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2024-06-20",
+  "effective_date_page": 1,
+  "effective_date_quote": "Effective date: June 20, 2024",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "Canada",
+  "region": "Alberta",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2024
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "dle",
+   "li_refinery"
+  ],
+  "quote": "combined lithium processing recovery of 90.4% from the direct lithium extraction technology, lithium refining and conversion processes",
+  "page": 42
+ },
+ "facts": [
+  {
+   "parameter": "recovery_lom",
+   "value": 90.4,
+   "unit": "%",
+   "quote": "Lithium recovery % 90.4",
+   "page": 242,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "to_product": "lithium hydroxide monohydrate",
+    "ore_type": "brine, DLE + refining + conversion"
+   }
+  },
+  {
+   "parameter": "payable_production",
+   "value": 25850,
+   "unit": "t/y",
+   "quote": "Average annual production of lithium hydroxide monohydrate of life of project2 t/a 25,8503",
+   "page": 242,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "derived": true,
+   "context": {
+    "product": "lithium hydroxide monohydrate",
+    "period": "50-year average",
+    "derived_note": "table prints 25,850 with footnote marker 3 appended ('25,8503'); same value in Table 1-7"
+   }
+  },
+  {
+   "parameter": "payable_production",
+   "value": 32250,
+   "unit": "t/y",
+   "quote": "the initial facility production rate is 32,250 t/a",
+   "page": 42,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "product": "lithium hydroxide monohydrate",
+    "period": "initial facility rate"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 50,
+   "unit": "years",
+   "quote": "The planned production life is 50 years",
+   "page": 42
+  },
+  {
+   "parameter": "metal_price",
+   "value": 31344,
+   "unit": "USD/t",
+   "quote": "Lithium hydroxide monohydrate price US$/t 31,601 31,344",
+   "page": 52,
+   "metal": "Li",
+   "context": {
+    "product": "lithium hydroxide monohydrate",
+    "basis": "weighted average, 50-year production life"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 3720.301,
+   "unit": "MUSD",
+   "quote": "Project NPV @ 8% (after-tax) US$ x1,000 3,720,301",
+   "page": 52,
+   "derived": true,
+   "context": {
+    "discount_rate_pct": 8,
+    "derived_note": "table prints US$ x1,000 3,720,301; converted to MUSD"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 24.65,
+   "unit": "%",
+   "quote": "Project unlevered IRR (after-tax) % 24.65",
+   "page": 52
+  },
+  {
+   "parameter": "payback_years",
+   "value": 4,
+   "unit": "years",
+   "quote": "Payback period Years 4 4",
+   "page": 52
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 1.34,
+   "unit": "CAD/USD",
+   "quote": "Foreign exchange rate C$/US$ 1.34",
+   "page": 242,
+   "context": {
+    "pair": "CAD per USD"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "proximity to existing infrastructure including roads, and rail",
+   "page": 43,
+   "context": {
+    "evidence": "previously disturbed site; existing roads, rail, grid tie-in"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Brine production and brine injection wells",
+   "value": 378496,
+   "quote": "Brine production and brine injection wells 378,496",
+   "page": 234,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Brine production and injection pipelines",
+   "value": 448134,
+   "quote": "Brine production and injection pipelines 448,134",
+   "page": 234,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Brine treatment",
+   "value": 448146,
+   "quote": "Brine treatment 448,146",
+   "page": 234,
+   "l1": "process",
+   "l2": "recovery",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Lithium extraction, purification and carbonation",
+   "value": 403971,
+   "quote": "Lithium extraction, purification and carbonation 403,971",
+   "page": 234,
+   "l1": "process",
+   "l2": "recovery",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Lithium hydroxide, crystallization and packaging",
+   "value": 255144,
+   "quote": "Lithium hydroxide, crystallization and packaging 255,144",
+   "page": 234,
+   "l1": "process",
+   "l2": "recovery",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Chemical handling",
+   "value": 52741,
+   "quote": "Chemical handling 52,741",
+   "page": 234,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site preparation (allowance)",
+   "value": 31095,
+   "quote": "Site preparation (allowance) 31,095",
+   "page": 234,
+   "l1": "onsite_infra",
+   "l2": "roads",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Buildings (allowance)",
+   "value": 49751,
+   "quote": "Buildings (allowance) 49,751",
+   "page": 234,
+   "l1": "onsite_infra",
+   "l2": "buildings",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "First fills",
+   "value": 55970,
+   "quote": "First fills 55,970",
+   "page": 234,
+   "l1": "indirects",
+   "l2": "first_fills_spares",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 342028,
+   "quote": "Contingency 342,028",
+   "page": 234,
+   "l1": "contingency",
+   "l2": "contingency",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total",
+   "value": 2465476,
+   "quote": "Total 2,465,476",
+   "page": 234,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Brine wellfield (about 200 km each of production and injection pipelines) plus central processing facility producing lithium hydroxide monohydrate; Class 4 estimate"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Well sustaining capital (Years 1-25)",
+   "value": 6911,
+   "quote": "Well sustaining capital 6,911",
+   "page": 234,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Central processing facility maintenance (Years 1-25)",
+   "value": 368844,
+   "quote": "Central processing facility maintenance 368,844",
+   "page": 234,
+   "l1": "process",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Major maintenance (Years 1-25)",
+   "value": 282022,
+   "quote": "Major maintenance 282,022",
+   "page": 234,
+   "l1": "process",
+   "multiplier": "k",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total sustaining capital (Years 1-25)",
+   "value": 657777,
+   "quote": "Total sustaining capital 657,777",
+   "page": 234,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Years 1-25 only (facility operating life 25 yr); the 50-year total is 1,771,339 k (sustaining 1,263,699 + major maintenance 507,640 per Table 22-1/22-3)"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Total abandonment capital",
+   "value": 27404,
+   "quote": "Abandonment cost 27,404 32,885 21,923",
+   "page": 248,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "review_note": "Abandonment, decommissioning and reclamation for wells and Central Processing Facility; Table 22-3 prints 27,407"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Well fixed costs",
+   "value": 3640,
+   "quote": "Well fixed costs 3,640",
+   "page": 239,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "per_year",
+   "context": {
+    "period": "average annual over 50-year production life"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Well variable costs",
+   "value": 1749,
+   "quote": "Well variable costs 1,749",
+   "page": 239,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "per_year",
+   "context": {
+    "period": "average annual over 50-year production life"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Maintenance",
+   "value": 26491,
+   "quote": "Maintenance 26,491",
+   "page": 239,
+   "l1": "processing",
+   "l2": "maintenance",
+   "multiplier": "k",
+   "basis_unit": "per_year",
+   "context": {
+    "period": "average annual over 50-year production life"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Pipeline leak detection",
+   "value": 109,
+   "quote": "Pipeline leak detection 109",
+   "page": 239,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "per_year",
+   "context": {
+    "period": "average annual over 50-year production life"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Chemicals and trucking",
+   "value": 48512,
+   "quote": "Chemicals and trucking 48,512",
+   "page": 239,
+   "l1": "processing",
+   "l2": "reagents",
+   "multiplier": "k",
+   "basis_unit": "per_year",
+   "context": {
+    "period": "average annual over 50-year production life"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Power and natural gas",
+   "value": 79667,
+   "quote": "Power and natural gas 79,667",
+   "page": 239,
+   "l1": "processing",
+   "l2": "power",
+   "multiplier": "k",
+   "basis_unit": "per_year",
+   "context": {
+    "period": "average annual over 50-year production life"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Waste disposal",
+   "value": 2484,
+   "quote": "Waste disposal 2,484",
+   "page": 239,
+   "l1": "tailings_water",
+   "multiplier": "k",
+   "basis_unit": "per_year",
+   "context": {
+    "period": "average annual over 50-year production life"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operations personnel",
+   "value": 19372,
+   "quote": "Operations personnel 19,372",
+   "page": 239,
+   "l1": "processing",
+   "l2": "labour",
+   "multiplier": "k",
+   "basis_unit": "per_year",
+   "context": {
+    "period": "average annual over 50-year production life"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Miscellaneous cost",
+   "value": 5380,
+   "quote": "Miscellaneous cost 5,380",
+   "page": 239,
+   "l1": "other",
+   "multiplier": "k",
+   "basis_unit": "per_year",
+   "context": {
+    "period": "average annual over 50-year production life"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Average Annual Operating Cost",
+   "value": 187404,
+   "quote": "Total Average Annual Operating Cost 187,404",
+   "page": 239,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "per_year",
+   "context": {
+    "period": "average annual over 50-year production life"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Average operating cost per tonne of LiOH monohydrate",
+   "value": 7250,
+   "quote": "Average operating cost US$/t 6,582 7,250",
+   "page": 52,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "lithium hydroxide monohydrate",
+    "period": "50-year production life"
+   }
+  }
+ ]
+}

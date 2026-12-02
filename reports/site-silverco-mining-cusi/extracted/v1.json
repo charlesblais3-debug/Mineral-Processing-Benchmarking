@@ -1,0 +1,543 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Cusi",
+  "title": "Preliminary Economic Assessment, Cusi Project, Chihuahua, Mexico (Silverco Mining)",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2026-03-31",
+  "effective_date_page": 1,
+  "effective_date_quote": "EFFECTIVE DATE – March 31, 2026",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Au",
+   "Pb",
+   "Zn"
+  ],
+  "country": "Mexico",
+  "region": "Chihuahua",
+  "mine_type": "underground",
+  "project_status": "care_maintenance",
+  "currency": "USD",
+  "cost_base_year": 2026
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "secondary_crush",
+   "tertiary_crush",
+   "ball_mill",
+   "flotation"
+  ],
+  "quote": "The processing facility uses conventional jaw secondary and tertiary crushers, grinding using three ball mills and bulk sulphide flotation",
+  "page": 32
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 1200,
+   "unit": "t/d",
+   "quote": "Processing Rate t/d 1,200",
+   "page": 294,
+   "statistic": "design",
+   "context": {
+    "phase": "restart plan, Malpaso plant nominal"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 8.3,
+   "unit": "years",
+   "quote": "Mine Life Years 8.3",
+   "page": 293
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 151,
+   "unit": "g/t",
+   "quote": "Silver (Ag) Grade g/t 151",
+   "page": 293,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.15,
+   "unit": "g/t",
+   "quote": "Gold (Au) Grade g/t 0.15",
+   "page": 293,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.85,
+   "unit": "%",
+   "quote": "Lead (Pb) Grade % 0.85",
+   "page": 293,
+   "metal": "Pb",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.1,
+   "unit": "%",
+   "quote": "Zinc (Zn) Grade % 1.10",
+   "page": 293,
+   "metal": "Zn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 84.0,
+   "unit": "%",
+   "quote": "Silver (Ag) Recovery % 84.0",
+   "page": 295,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Pb concentrate (NSR parameter)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 79.0,
+   "unit": "%",
+   "quote": "Gold (Au) Recovery % 79.0",
+   "page": 295,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Pb concentrate (NSR parameter)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 91.5,
+   "unit": "%",
+   "quote": "Lead (Pb) Recovery % 91.5",
+   "page": 295,
+   "metal": "Pb",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Pb concentrate (NSR parameter)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 73.0,
+   "unit": "%",
+   "quote": "Zinc (Zn) Recovery % 73.0",
+   "page": 295,
+   "metal": "Zn",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Pb concentrate (NSR parameter)"
+   }
+  },
+  {
+   "parameter": "mass_yield_pct",
+   "value": 5.25,
+   "unit": "%",
+   "quote": "Mass Pull % 5.25",
+   "page": 260,
+   "statistic": "lom_average",
+   "context": {
+    "product": "Pb concentrate"
+   }
+  },
+  {
+   "parameter": "payable_production",
+   "value": 1656,
+   "unit": "koz/y",
+   "quote": "Silver (Ag) Payable koz 13,777 koz/a 1,656",
+   "page": 294,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "period": "LOM annual average"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 38,
+   "unit": "USD/oz",
+   "quote": "Silver (Ag) Price US$/oz 65 60 55 45 40 38",
+   "page": 295,
+   "metal": "Ag",
+   "context": {
+    "period": "long-term Y5+; schedule Y-1 65, Y1 60, Y2 55, Y3 45, Y4 40"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3000,
+   "unit": "USD/oz",
+   "quote": "Gold (Au) Price US$/oz 3,000 3,000",
+   "page": 295,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 0.91,
+   "unit": "USD/lb",
+   "quote": "Lead (Pb) Price US$/lb 0.91",
+   "page": 295,
+   "metal": "Pb"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.29,
+   "unit": "USD/lb",
+   "quote": "Zinc (Zn) Price US$/lb 1.29",
+   "page": 295,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 88,
+   "unit": "%",
+   "quote": "The project receives 88% of its revenue from Silver",
+   "page": 296,
+   "metal": "Ag",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 104.1,
+   "unit": "MUSD",
+   "quote": "After-Tax NPV5% M$ 104.1",
+   "page": 35,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 94.8,
+   "unit": "%",
+   "quote": "After-Tax IRR % 94.8",
+   "page": 35
+  },
+  {
+   "parameter": "payback_years",
+   "value": 0.9,
+   "unit": "years",
+   "quote": "After-Tax Payback Years 0.9",
+   "page": 35
+  },
+  {
+   "parameter": "aisc",
+   "value": 26.75,
+   "unit": "USD/oz",
+   "quote": "AISC * US$/AgEq oz 26.75",
+   "page": 35,
+   "metal": "Ag",
+   "context": {
+    "basis": "AgEq"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "providing a foundation for Project development in a brownfield setting",
+   "page": 33,
+   "context": {
+    "evidence": "restart of care-and-maintenance complex; existing mill, TSF, roads, grid"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "UG Mining (pre-production)",
+   "value": 19.7,
+   "quote": "UG Mining 19.7 73.8 93.5",
+   "page": 34,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Restart (care and maintenance since 2023) pre-production capital; treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Process Plant (pre-production)",
+   "value": 5.1,
+   "quote": "Process Plant 5.1 - 5.1",
+   "page": 34,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Restart (care and maintenance since 2023) pre-production capital; treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Tailings Storage Facility (pre-production)",
+   "value": 0.2,
+   "quote": "Tailings Storage Facility 0.2 11.3 11.5",
+   "page": 34,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Restart (care and maintenance since 2023) pre-production capital; treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "On-Site Infrastructure (pre-production)",
+   "value": 2.0,
+   "quote": "On-Site Infrastructure 2.0 - 2.0",
+   "page": 34,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Restart (care and maintenance since 2023) pre-production capital; treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Project Indirects (pre-production)",
+   "value": 1.9,
+   "quote": "Project Indirects 1.9 - 1.9",
+   "page": 34,
+   "l1": "indirects",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Restart (care and maintenance since 2023) pre-production capital; treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Engineering & EPCM (pre-production)",
+   "value": 2.4,
+   "quote": "Engineering & EPCM 2.4 - 2.4",
+   "page": 34,
+   "l1": "indirects",
+   "l2": "epcm",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Restart (care and maintenance since 2023) pre-production capital; treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Owner's Costs (pre-production)",
+   "value": 6.9,
+   "quote": "Owner's Costs 6.9 - 6.9",
+   "page": 34,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Restart (care and maintenance since 2023) pre-production capital; treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Subtotal (pre-production)",
+   "value": 38.1,
+   "quote": "Subtotal 38.1 114.8 152.9",
+   "page": 34,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Restart (care and maintenance since 2023) pre-production capital; treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency (pre-production)",
+   "value": 9.4,
+   "quote": "Contingency 9.4 25.8 35.2",
+   "page": 34,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Restart (care and maintenance since 2023) pre-production capital; treated as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Capital Costs (pre-production)",
+   "value": 47.5,
+   "quote": "Total Capital Costs 47.5 140.6 188.1",
+   "page": 34,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Restart (care and maintenance since 2023) pre-production capital before 28.3 M commissioning revenues (net 19.2 M); treated as growth"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "UG Mining (sustaining / closure)",
+   "value": 73.8,
+   "quote": "UG Mining 19.7 73.8 93.5",
+   "page": 34,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings Storage Facility (sustaining / closure)",
+   "value": 11.3,
+   "quote": "Tailings Storage Facility 0.2 11.3 11.5",
+   "page": 34,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Infill Drill Programs (sustaining / closure)",
+   "value": 4.7,
+   "quote": "Infill Drill Programs - 4.7 4.7",
+   "page": 34,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Closure (sustaining / closure)",
+   "value": 25.0,
+   "quote": "Closure - 25.0 25.0",
+   "page": 34,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency (sustaining / closure)",
+   "value": 25.8,
+   "quote": "Contingency 9.4 25.8 35.2",
+   "page": 34,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Sustaining / Closure Capital",
+   "value": 140.6,
+   "quote": "Total Capital Costs 47.5 140.6 188.1",
+   "page": 34,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Report column 'Sustaining / Closure' includes the 25.0 M closure allowance and contingency; not separable into sustaining and closure types without recomputation"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 139,
+   "quote": "Mining 139 17.4 40.27",
+   "page": 34,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 40.27,
+   "quote": "Mining 139 17.4 40.27",
+   "page": 34,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 80,
+   "quote": "Processing 80 10.1 23.23",
+   "page": 34,
+   "l1": "processing",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 23.23,
+   "quote": "Processing 80 10.1 23.23",
+   "page": 34,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 31,
+   "quote": "G&A 31 3.9 9.03",
+   "page": 34,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 9.03,
+   "quote": "G&A 31 3.9 9.03",
+   "page": 34,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Contingency",
+   "value": 13,
+   "quote": "Contingency 13 1.6 3.63",
+   "page": 34,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Contingency",
+   "value": 3.63,
+   "quote": "Contingency 13 1.6 3.63",
+   "page": 34,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 263,
+   "quote": "Total 263 33.0 76.15",
+   "page": 34,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 76.15,
+   "quote": "Total 263 33.0 76.15",
+   "page": 34,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "review_note": "Report states unit cost $/t without naming the tonnage basis; per tonne milled assumed"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "LOM TC/RC & Royalty Costs",
+   "value": 4.7,
+   "quote": "LOM TC/RC & Royalty Costs M US$ 4.7",
+   "page": 296,
+   "l1": "offsite",
+   "l2": "tc_rc",
+   "outside_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  }
+ ]
+}

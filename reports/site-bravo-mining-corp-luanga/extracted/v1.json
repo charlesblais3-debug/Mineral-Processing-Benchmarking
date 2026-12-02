@@ -1,0 +1,951 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Luanga",
+  "title": "NI 43-101 Technical Report Pre-Feasibility Study on the Luanga Project, Para State, Brazil",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2026-09-16",
+  "effective_date_quote": "Effective date: September 16, 2026.",
+  "primary_commodity": "PGM",
+  "by_products": [
+   "Ni",
+   "Au",
+   "Rh"
+  ],
+  "country": "Brazil",
+  "region": "Para",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2026,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_gyratory",
+   "secondary_crush",
+   "hpgr",
+   "ball_mill",
+   "vertical_mill",
+   "flotation"
+  ],
+  "quote": "The Run of Mine (ROM) is fed into a primary crushing unit, consisting of a Metso 60' × 90 gyratory crusher or similar, rated at 1,631 t/h. The crushed material is fed to two Weir Enduron double-deck screens, measuring 3.05 m × 6.10 m with screen appuratures of 80 mm and 50 mm. The undersize from the second deck is transferred to a buffer pile, while the oversize feeds two Weir Enduron EP900 cone crushers operating in parallel. The secondary crushing product returns to the screens in a closed circuit. The ore is reclaimed from the stockpile by apron feeders and fed to a Weir Enduron RPM24 220/200 High Pressure Grinding Rolls (HPGR) via a conveyor belt. The HPGR output is classified on a double-deck Weir Enduron vibrating screen, measuring 3.7 m × 8.5 m. Oversize material is returned to the HPGR in a closed circuit. The undersize feeds a bank of 10 Weir 650CVD13 hydrocyclones, of which 8 are in operation, and the cluster underflow is fed to an 18 MW ball mill. The mill product returns to the cyclone feed box in a closed circuit. The cluster’s overflow is pumped to a new cluster with 6 Weir 500CVD10 cyclones, 4 of which are in operation. The underflow feeds a vertical stirred mill, whose product is combined with the overflow from that cluster in an open circuit and feeds the thickener in the flotation circuit.",
+  "page": 254
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 10,
+   "unit": "Mt/a",
+   "quote": "The mine schedule considers 10 Mtpa of plant feed",
+   "page": 48,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.93,
+   "unit": "g/t",
+   "quote": "averaging 2.77 g/t PdEq (0.93 g/t Pd, 0.68 g/t Pt, 0.11 g/t Rh, 0.07 g/t Au and 1,781 ppm Ni)",
+   "page": 48,
+   "metal": "Pd",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.68,
+   "unit": "g/t",
+   "quote": "averaging 2.77 g/t PdEq (0.93 g/t Pd, 0.68 g/t Pt, 0.11 g/t Rh, 0.07 g/t Au and 1,781 ppm Ni)",
+   "page": 48,
+   "metal": "Pt",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.11,
+   "unit": "g/t",
+   "quote": "averaging 2.77 g/t PdEq (0.93 g/t Pd, 0.68 g/t Pt, 0.11 g/t Rh, 0.07 g/t Au and 1,781 ppm Ni)",
+   "page": 48,
+   "metal": "Rh",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.07,
+   "unit": "g/t",
+   "quote": "averaging 2.77 g/t PdEq (0.93 g/t Pd, 0.68 g/t Pt, 0.11 g/t Rh, 0.07 g/t Au and 1,781 ppm Ni)",
+   "page": 48,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 81.5,
+   "unit": "%",
+   "quote": "Palladium (Pd) % 81.5",
+   "page": 254,
+   "metal": "Pd",
+   "statistic": "design",
+   "context": {
+    "to_product": "flotation concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 80.0,
+   "unit": "%",
+   "quote": "Platinum (Pt) % 80.0",
+   "page": 254,
+   "metal": "Pt",
+   "statistic": "design",
+   "context": {
+    "to_product": "flotation concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 55.0,
+   "unit": "%",
+   "quote": "Rhodium (Rh) % 55.0",
+   "page": 254,
+   "metal": "Rh",
+   "statistic": "design",
+   "context": {
+    "to_product": "flotation concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 88.0,
+   "unit": "%",
+   "quote": "Gold (Au) % 88.0",
+   "page": 254,
+   "metal": "Au",
+   "statistic": "design",
+   "context": {
+    "to_product": "flotation concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 70.6,
+   "unit": "%",
+   "quote": "Nickel (Ni) % 70.6",
+   "page": 254,
+   "metal": "Ni",
+   "statistic": "design",
+   "context": {
+    "to_product": "flotation concentrate"
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 19,
+   "unit": "kWh/t",
+   "quote": "Ball mill Bond index (BWi) kWh/t 19",
+   "page": 254,
+   "statistic": "design",
+   "context": {
+    "test": "Bond ball mill (process design criterion, Weir)"
+   }
+  },
+  {
+   "parameter": "axb",
+   "value": 32,
+   "unit": "",
+   "quote": "Axb 32",
+   "page": 254,
+   "statistic": "design"
+  },
+  {
+   "parameter": "mass_yield_pct",
+   "value": 1.7,
+   "unit": "%",
+   "quote": "Mass recovery in flotation % 1.7",
+   "page": 254,
+   "context": {
+    "product": "flotation concentrate"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 100,
+   "unit": "g/t",
+   "quote": "3E PGM grade in concentrate Gpt 100",
+   "page": 254,
+   "metal": "PGM",
+   "context": {
+    "concentrate": "flotation concentrate",
+    "basis": "3E"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1245,
+   "unit": "USD/oz",
+   "quote": "US$ 1,245/oz Pd, US$ 1,700/oz Pt, US$ 8,000/oz Rh, US$ 3,500/oz Au",
+   "page": 51,
+   "metal": "Pd"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1700,
+   "unit": "USD/oz",
+   "quote": "US$ 1,245/oz Pd, US$ 1,700/oz Pt, US$ 8,000/oz Rh, US$ 3,500/oz Au",
+   "page": 51,
+   "metal": "Pt"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 8000,
+   "unit": "USD/oz",
+   "quote": "US$ 1,245/oz Pd, US$ 1,700/oz Pt, US$ 8,000/oz Rh, US$ 3,500/oz Au",
+   "page": 51,
+   "metal": "Rh"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3500,
+   "unit": "USD/oz",
+   "quote": "US$ 1,245/oz Pd, US$ 1,700/oz Pt, US$ 8,000/oz Rh, US$ 3,500/oz Au",
+   "page": 51,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 17000,
+   "unit": "USD/t",
+   "quote": "and US$ 17,000/t Ni",
+   "page": 51,
+   "metal": "Ni"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1448.7,
+   "unit": "MUSD",
+   "quote": "After-tax NPV at 8% (real) US$ M 1,448.7",
+   "page": 55,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 35.1,
+   "unit": "%",
+   "quote": "After-tax IRR (real) % 35.1",
+   "page": 55
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.0,
+   "unit": "years",
+   "quote": "Payback period, post-tax, from start of production years 2.0",
+   "page": 55
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 478,
+   "unit": "USD/oz",
+   "quote": "C1 cash cost, net of by-product credits US$/oz 4E 478",
+   "page": 55,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "4E"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 706,
+   "unit": "USD/oz",
+   "quote": "All-in sustaining cost (AISC) US$/oz 4E 706",
+   "page": 55,
+   "metal": "PGM",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "4E"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 5.5,
+   "unit": "BRL/USD",
+   "quote": "Exchange rate R$ : US$ 5.50",
+   "page": 326,
+   "context": {
+    "pair": "BRL per USD"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "Carajás Substation at 230 kV via a dedicated transmission line approximately 34 km long",
+   "page": 262,
+   "context": {
+    "evidence": "new site, 34 km line to national grid, existing Carajas logistics corridor"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 27.9,
+   "unit": "%",
+   "quote": "Payable palladium koz 2,089",
+   "page": 325,
+   "metal": "Pd",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Payable Pd 2,089 koz x US$1,245/oz = 2,601 US$M of gross revenue US$ 9,322.9 M (Table 22-3)"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 27.5,
+   "unit": "%",
+   "quote": "Payable platinum koz 1,507",
+   "page": 325,
+   "metal": "Pt",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Payable Pt 1,507 koz x US$1,700/oz = 2,562 US$M of gross revenue US$ 9,322.9 M (Table 22-3)"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 13.8,
+   "unit": "%",
+   "quote": "Payable rhodium koz 161",
+   "page": 325,
+   "metal": "Rh",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Payable Rh 161 koz x US$8,000/oz = 1,288 US$M of gross revenue US$ 9,322.9 M (Table 22-3)"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 6.8,
+   "unit": "%",
+   "quote": "Payable gold koz 181",
+   "page": 325,
+   "metal": "Au",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Payable Au 181 koz x US$3,500/oz = 634 US$M of gross revenue US$ 9,322.9 M (Table 22-3)"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 17.9,
+   "unit": "%",
+   "quote": "Payable nickel t 98,247",
+   "page": 325,
+   "metal": "Ni",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Payable Ni 98,247 t x US$17,000/t = 1,670 US$M of gross revenue US$ 9,322.9 M (Table 22-3); sulphuric acid (US$570.8M) is the remainder"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining and pre-production",
+   "value": 19.7,
+   "quote": "Mining and pre-production 19.7",
+   "page": 312,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process plant, mechanical equipment",
+   "value": 280.6,
+   "quote": "Process plant, mechanical equipment 280.6",
+   "page": 312,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Civil works, buildings and earthworks",
+   "value": 51.6,
+   "quote": "Civil works, buildings and earthworks 51.6",
+   "page": 312,
+   "l1": "onsite_infra",
+   "l2": "roads",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Electrical, substation and distribution",
+   "value": 65.3,
+   "quote": "Electrical, substation and distribution 65.3",
+   "page": 312,
+   "l1": "onsite_infra",
+   "l2": "power",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings storage facility (starter stage)",
+   "value": 14.5,
+   "quote": "Tailings storage facility (starter stage) 14.5",
+   "page": 312,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Water storage dam",
+   "value": 15.2,
+   "quote": "Water storage dam 15.2",
+   "page": 312,
+   "l1": "tailings_water",
+   "l2": "water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirect costs (freight, imports, first fill)",
+   "value": 30.2,
+   "quote": "Indirect costs (freight, imports, first fill) 30.2",
+   "page": 312,
+   "l1": "indirects",
+   "l2": "construction",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's costs",
+   "value": 47.7,
+   "quote": "Owner’s costs 47.7",
+   "page": 312,
+   "l1": "owners",
+   "l2": "owners",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM",
+   "value": 71.6,
+   "quote": "EPCM 71.6",
+   "page": 312,
+   "l1": "indirects",
+   "l2": "epcm",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Financial costs (insurance and taxes)",
+   "value": 7.2,
+   "quote": "Financial costs (insurance and taxes) 7.2",
+   "page": 312,
+   "l1": "indirects",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal - mine site and plant growth capital",
+   "value": 603.6,
+   "quote": "Subtotal – mine site and plant growth capital 603.6",
+   "page": 312,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Barcarena ZPE smelter - growth capital",
+   "value": 181.3,
+   "quote": "Barcarena ZPE smelter – growth capital 181.3",
+   "page": 312,
+   "l1": "process",
+   "l2": "recovery",
+   "review_note": "Smelter (Barcarena ZPE, roasting/acid plant/DC arc furnace/converting/atomization) is included in project capital by the report; 15% contingency embedded in all lines.",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Pre-Production CAPEX",
+   "value": 784.9,
+   "quote": "Total Pre-Production CAPEX 784.9",
+   "page": 312,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Sustaining Capital",
+   "value": 98.2,
+   "quote": "Total Sustaining Capital 98.2",
+   "page": 312,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Mine closure and rehabilitation (LOM)",
+   "value": 25.6,
+   "quote": "Mine closure and rehabilitation (LOM) 25.6",
+   "page": 312,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Ore mining",
+   "value": 362.8,
+   "quote": "Ore mining 362.8",
+   "page": 319,
+   "l1": "mining",
+   "part_of": "Total mining cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Waste rock mining",
+   "value": 2039.3,
+   "quote": "Waste rock mining 2,039.3",
+   "page": 319,
+   "l1": "mining",
+   "part_of": "Total mining cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Marginal material mining",
+   "value": 46.8,
+   "quote": "Marginal material mining 46.8",
+   "page": 319,
+   "l1": "mining",
+   "part_of": "Total mining cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Oxide / weathered material mining",
+   "value": 67.3,
+   "quote": "Oxide / weathered material mining 67.3",
+   "page": 319,
+   "l1": "mining",
+   "part_of": "Total mining cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Grade control, geology and mine management",
+   "value": 24.5,
+   "quote": "Grade control, geology and mine management 24.5",
+   "page": 319,
+   "l1": "mining",
+   "part_of": "Total mining cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total mining cost",
+   "value": 2540.7,
+   "quote": "Total mining cost 2,540.7",
+   "page": 319,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Labour",
+   "value": 55.1,
+   "quote": "Labour 55.1",
+   "page": 319,
+   "l1": "processing",
+   "l2": "labour",
+   "part_of": "Total processing cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Power",
+   "value": 124.0,
+   "quote": "Power 124.0",
+   "page": 319,
+   "l1": "processing",
+   "l2": "power",
+   "part_of": "Total processing cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Reagents (flotation and others)",
+   "value": 159.3,
+   "quote": "Reagents (flotation and others) 159.3",
+   "page": 319,
+   "l1": "processing",
+   "l2": "reagents",
+   "part_of": "Total processing cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Laboratory",
+   "value": 20.8,
+   "quote": "Laboratory 20.8",
+   "page": 319,
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Total processing cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Media and liners",
+   "value": 197.9,
+   "quote": "Media and liners 197.9",
+   "page": 319,
+   "l1": "processing",
+   "l2": "media_liners",
+   "part_of": "Total processing cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Plant maintenance supplies",
+   "value": 59.3,
+   "quote": "Plant maintenance supplies 59.3",
+   "page": 319,
+   "l1": "processing",
+   "l2": "maintenance",
+   "part_of": "Total processing cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Plant maintenance services",
+   "value": 65.2,
+   "quote": "Plant maintenance services 65.2",
+   "page": 319,
+   "l1": "processing",
+   "l2": "maintenance",
+   "part_of": "Total processing cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Equipment rental",
+   "value": 15.6,
+   "quote": "Equipment rental 15.6",
+   "page": 319,
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Total processing cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Tailings and water dams",
+   "value": 37.9,
+   "quote": "Tailings and water dams 37.9",
+   "page": 319,
+   "l1": "tailings_water",
+   "part_of": "Total processing cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing - Other costs (10% of total)",
+   "value": 68.2,
+   "quote": "Other costs (10% of total) 68.2",
+   "page": 319,
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Total processing cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total processing cost",
+   "value": 803.3,
+   "quote": "Total processing cost 803.3",
+   "page": 319,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Smelting - Energy",
+   "value": 70.9,
+   "quote": "Energy – electricity and natural gas 70.9",
+   "page": 319,
+   "l1": "offsite",
+   "part_of": "Total smelting cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Smelting - Consumables",
+   "value": 34.7,
+   "quote": "Consumables – electrodes, reductant, flux, oxygen, refractories 34.7",
+   "page": 319,
+   "l1": "offsite",
+   "part_of": "Total smelting cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Smelting - Labour",
+   "value": 46.3,
+   "quote": "Labour 46.3",
+   "page": 319,
+   "l1": "offsite",
+   "part_of": "Total smelting cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Smelting - Maintenance",
+   "value": 27.3,
+   "quote": "Maintenance – materials and contracted services 27.3",
+   "page": 319,
+   "l1": "offsite",
+   "part_of": "Total smelting cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Smelting - Smelter G&A",
+   "value": 11.4,
+   "quote": "Smelter G&A – insurance, environmental, legal, IT, travel 11.4",
+   "page": 319,
+   "l1": "offsite",
+   "part_of": "Total smelting cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Smelting - Concentrate logistics, mine to ZPE",
+   "value": 50.2,
+   "quote": "Concentrate logistics – mine to ZPE 50.2",
+   "page": 319,
+   "l1": "offsite",
+   "part_of": "Total smelting cost",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total smelting cost",
+   "value": 240.8,
+   "quote": "Total smelting cost 240.8",
+   "page": 319,
+   "l1": "offsite",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A - mine site",
+   "value": 316.8,
+   "quote": "G&A – mine site 316.8",
+   "page": 319,
+   "l1": "ga",
+   "part_of": "Total G&A",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A - corporate / head office",
+   "value": 84.0,
+   "quote": "G&A – Bravo Mining corporate / head office 84.0",
+   "page": 319,
+   "l1": "ga",
+   "part_of": "Total G&A",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A - Bravo Metals ZPE entity",
+   "value": 35.0,
+   "quote": "G&A – Bravo Metals ZPE entity 35.0",
+   "page": 319,
+   "l1": "ga",
+   "part_of": "Total G&A",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Community and social investment",
+   "value": 9.3,
+   "quote": "Community and social investment 9.3",
+   "page": 319,
+   "l1": "ga",
+   "part_of": "Total G&A",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Exploration expensed during operations",
+   "value": 30.0,
+   "quote": "Exploration expensed during operations 30.0",
+   "page": 319,
+   "l1": "ga",
+   "part_of": "Total G&A",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total G&A",
+   "value": 475.1,
+   "quote": "Total G&A 475.1",
+   "page": 319,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Irrecoverable taxes (PIS/COFINS and ICMS) on operating costs",
+   "value": 64.3,
+   "quote": "operating costs 64.3",
+   "page": 319,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost (LOM)",
+   "value": 4124.2,
+   "quote": "Total Operating Cost (LOM) 4,124.2",
+   "page": 319,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total mining cost (per t moved)",
+   "value": 3.83,
+   "quote": "US$ 3.83/t moved",
+   "page": 319,
+   "l1": "mining",
+   "basis_unit": "per_t_mined",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total mining cost (per t processed)",
+   "value": 29.3,
+   "quote": "US$ 29.30/t processed",
+   "page": 319,
+   "l1": "mining",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total processing cost (per t processed)",
+   "value": 9.26,
+   "quote": "Total processing cost 803.3 US$ 9.26/t processed",
+   "page": 319,
+   "l1": "processing",
+   "l2": "other",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total G&A (per t processed)",
+   "value": 5.48,
+   "quote": "Total G&A 475.1 US$ 5.48/t processed",
+   "page": 319,
+   "l1": "ga",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Irrecoverable taxes (per t processed)",
+   "value": 0.74,
+   "quote": "US$ 0.74/t processed",
+   "page": 319,
+   "l1": "other",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost (per t processed)",
+   "value": 47.56,
+   "quote": "US$ 47.56/t processed",
+   "page": 319,
+   "is_total": true,
+   "partial_breakdown": true,
+   "basis_unit": "per_t_milled",
+   "review_note": "Smelting is not given per tonne processed, so the per-tonne lines do not add to the stated total.",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total smelting cost (per t concentrate)",
+   "value": 164.2,
+   "quote": "Total smelting cost 240.8 US$ 164.20/t concentrate",
+   "page": 319,
+   "l1": "offsite",
+   "basis_unit": "per_t_concentrate",
+   "partial_scope": true,
+   "review_note": "Smelter cost per tonne of concentrate (Barcarena ZPE smelter).",
+   "multiplier": ""
+  }
+ ]
+}

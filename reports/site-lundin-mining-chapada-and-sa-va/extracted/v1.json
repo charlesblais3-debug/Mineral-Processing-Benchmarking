@@ -1,0 +1,336 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Chapada and Saúva",
+  "title": "Independent Technical Report for the Chapada Mine and Saúva Copper-Gold Project, Northern Goiás State, Brazil",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2024-12-31",
+  "effective_date_quote": "Effective Date: December 31, 2024",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Au",
+   "Ag"
+  ],
+  "country": "Brazil",
+  "region": "Goiás",
+  "mine_type": "open_pit",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2025,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_gyratory",
+   "sag_mill",
+   "pebble_crush",
+   "ball_mill",
+   "flotation",
+   "regrind"
+  ],
+  "quote": "Primary grinding is an SABC circuit",
+  "page": 208
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 65000,
+   "unit": "t/d",
+   "quote": "Nominal plant capacity is 65,000 tpd (24 Mtpa equivalent)",
+   "page": 208,
+   "statistic": "design",
+   "context": {
+    "phase": "existing Chapada plant"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3.85,
+   "unit": "USD/lb",
+   "quote": "Mineral Reserves have been prepared using metal prices of US$3.85 per pound of copper",
+   "page": 22,
+   "metal": "Cu",
+   "context": {
+    "note": "reserve price"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1600,
+   "unit": "USD/oz",
+   "quote": "and US$1,600 per ounce of gold",
+   "page": 22,
+   "metal": "Au",
+   "context": {
+    "note": "reserve price"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 5.5,
+   "unit": "BRL/USD",
+   "quote": "using an exchange rate of 5.50BRL",
+   "page": 233,
+   "context": {
+    "pair": "BRL per USD"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "As of the effective date of the report, Lundin is a producing issuer, the Chapada Mine is in production",
+   "page": 236,
+   "context": {
+    "evidence": "operating mine since 2007 with existing plant and TSF"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Building & Infrastructure",
+   "value": 132.8,
+   "quote": "Building & Infrastructure 22.0 33.5 22.1 14.0 9.9 31.3 132.8",
+   "page": 233,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Furniture & Fixture",
+   "value": 0.7,
+   "quote": "Furniture & Fixture 0.2 0.0 0.0 0.0 0.0 0.4 0.7",
+   "page": 233,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Hardware & Software",
+   "value": 7.6,
+   "quote": "Hardware & Software 1.4 0.6 1.2 0.1 0.3 3.9 7.6",
+   "page": 233,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Land Acquisition",
+   "value": 12.3,
+   "quote": "Land Acquisition 2.0 6.7 3.6 0.0 0.0 0.0 12.3",
+   "page": 233,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Machinery & Equipment",
+   "value": 419.1,
+   "quote": "Machinery & Equipment 16.7 25.6 13.9 11.7 35.2 315.9 419.1",
+   "page": 233,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining - Other",
+   "value": 13.0,
+   "quote": "Sustaining - Other 2.8 2.8 3.1 1.4 0.4 2.4 13.0",
+   "page": 233,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings Dam Maintenance",
+   "value": 145.3,
+   "quote": "Tailings Dam Maintenance 7.4 14.9 12.9 14.4 10.4 85.2 145.3",
+   "page": 233,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Technical Studies",
+   "value": 7.0,
+   "quote": "Technical Studies 0.5 1.0 0.9 0.0 0.1 4.6 7.0",
+   "page": 233,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Development",
+   "value": 563.6,
+   "quote": "Mine Development 30.1 1.9 11.9 25.2 30.1 464.4 563.6",
+   "page": 233,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sub-Total Sustaining",
+   "value": 1301.5,
+   "quote": "Sub-Total Sustaining 83.1 87.0 69.7 67.0 86.6 908.2 1,301.5",
+   "page": 233,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Infrastructure Relocation for Sucupira mining",
+   "value": 202.4,
+   "quote": "Infrastructure Relocation for Sucupira mining 0.0 0.0 0.0 0.0 0.0 202.4 202.4",
+   "page": 233,
+   "l1": "other",
+   "review_note": "Listed below Sub-Total Sustaining in Table 20-1 (non-sustaining; classed as growth by extractor). Report 'Total Capital' 1,629.2 includes sub-total + this + waste insourcing leasing.",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Waste Insourcing Project - Leasing",
+   "value": 125.3,
+   "quote": "Waste Insourcing Project - Leasing 0.0 1.2 11.0 21.2 21.1 70.9 125.3",
+   "page": 233,
+   "l1": "mining",
+   "review_note": "Capital leasing for mobile mining equipment; listed below Sub-Total Sustaining in Table 20-1.",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 4.06,
+   "quote": "Mining $/t milled 5.06 6.09 5.18 3.63 3.59 3.90 4.06",
+   "page": 235,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 4.1,
+   "quote": "Processing $/t milled 4.47 4.26 4.26 4.13 4.02 4.06 4.10",
+   "page": 235,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Water Management",
+   "value": 0.25,
+   "quote": "Water Management $/t milled 0.63 0.26 0.25 0.29 0.28 0.23 0.25",
+   "page": 235,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transportation",
+   "value": 1.31,
+   "quote": "Transportation $/t milled 1.32 1.49 1.45 1.37 1.38 1.29 1.31",
+   "page": 235,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 0.88,
+   "quote": "G&A $/t milled 1.30 1.14 1.07 1.03 1.02 0.82 0.88",
+   "page": 235,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 10.6,
+   "quote": "Total $/t milled 12.78 13.23 12.21 10.45 10.30 10.30 10.60",
+   "page": 235,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining LOM",
+   "value": 2361,
+   "quote": "Mining $M 116.8 146.5 121.6 87.2 86.3 1,803 2,361",
+   "page": 235,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing LOM",
+   "value": 2381,
+   "quote": "Processing $M 103.1 102.4 100.2 99.1 96.6 1,880 2,381",
+   "page": 235,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Water Management LOM",
+   "value": 148,
+   "quote": "Water Management $M 14.6 6.2 5.9 6.8 6.8 108 148",
+   "page": 235,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transportation LOM",
+   "value": 762,
+   "quote": "Transportation $M 30.5 35.8 34.2 32.8 33.2 596 762",
+   "page": 235,
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A LOM",
+   "value": 510,
+   "quote": "G&A $M 30.1 27.4 25 24.8 24.5 378 510",
+   "page": 235,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total LOM",
+   "value": 6162,
+   "quote": "Total $M 295.1 318.3 286.9 250.6 247.5 4,764 6,162",
+   "page": 235,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  }
+ ]
+}

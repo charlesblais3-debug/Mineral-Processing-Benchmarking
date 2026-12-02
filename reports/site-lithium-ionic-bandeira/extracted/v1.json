@@ -1,0 +1,431 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Bandeira",
+  "title": "NI 43-101 Technical Report - Definitive Feasibility Study Update, Bandeira Lithium Project, Araçuaí-Itinga, Minas Gerais, Brazil",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2025-09-17",
+  "effective_date_page": 1,
+  "effective_date_quote": "Effective Date: September 17, 2025",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "Brazil",
+  "region": "Minas Gerais",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2025
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "secondary_crush",
+   "tertiary_crush",
+   "screening",
+   "dms"
+  ],
+  "quote": "ROM will be comminuted through a primary jaw crusher, a secondary cone crusher, and one tertiary crusher. The crushed ROM will be –16 mm and feed a prep screen to remove −0.6 mm. The fraction between −16 mm + 0.6 mm will be concentrated in a four-stage modular DMS plant",
+  "page": 36
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.3,
+   "unit": "Mt/a",
+   "quote": "The plant will process 1.3 Mt/a of ROM (average LOM)",
+   "page": 36,
+   "statistic": "design",
+   "context": {
+    "phase": "nominal, from second year after commissioning"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 18.5,
+   "unit": "years",
+   "quote": "The expected LOM is 18.5 years, including ramp-up and -down",
+   "page": 408,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.1,
+   "unit": "%",
+   "quote": "1.3 Mt/a of ROM (average LOM) containing 1.10% Li2O",
+   "page": 36,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 65.3,
+   "unit": "%",
+   "quote": "The calculated lithium oxide recovery is 65.3%",
+   "page": 36,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "to_product": "spodumene concentrate 5.2% Li2O",
+    "ore_type": "DMS plant"
+   }
+  },
+  {
+   "parameter": "mass_yield_pct",
+   "value": 13.81,
+   "unit": "%",
+   "quote": "Non Magnetic 177.90 13.81 5.20 9.25 65.29",
+   "page": 333,
+   "statistic": "lom_average",
+   "context": {
+    "product": "spodumene concentrate 5.2% Li2O"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 5.2,
+   "unit": "%",
+   "quote": "produce 177 kt/a of concentrate containing 5.2% Li2O",
+   "page": 36,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "concentrate": "SC5.2",
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "payable_production",
+   "value": 177,
+   "unit": "kt/y",
+   "quote": "produce 177 kt/a of concentrate containing 5.2% Li2O",
+   "page": 36,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "product": "spodumene concentrate 5.2% Li2O",
+    "period": "annual average"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1917.0,
+   "unit": "USD/t",
+   "quote": "0 1,917.0 61.2 5.85 61.2 42.35",
+   "page": 420,
+   "metal": "Li",
+   "context": {
+    "product": "spodumene concentrate 5.2% Li2O (SC5.2), CIF Shanghai",
+    "basis": "base case (0% row of Table 22-10 sensitivity); long-term price 1,993.3 $/t"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1447.5,
+   "unit": "MUSD",
+   "quote": "post-tax, unlevered net present value (NPV) is $1,447.5 million using a discount rate of 8.0%",
+   "page": 43,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 61.2,
+   "unit": "%",
+   "quote": "The post-tax, unlevered Internal Rate of Return (IRR) is 61.2%",
+   "page": 43
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.2,
+   "unit": "years",
+   "quote": "payback period after the startup of the operations is 2.2 years",
+   "page": 43
+  },
+  {
+   "parameter": "aisc",
+   "value": 613,
+   "unit": "USD/t",
+   "quote": "All-In Sustaining Cost (AISC) 613",
+   "page": 403,
+   "metal": "Li",
+   "context": {
+    "basis": "per tonne SC5.2 concentrate, includes transport CIF China, royalties and deductions"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 5.85,
+   "unit": "BRL/USD",
+   "quote": "US$1.00 = R$5.85",
+   "page": 397,
+   "context": {
+    "pair": "BRL per USD"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "easy highway access, readily available low-carbon power",
+   "page": 38,
+   "context": {
+    "evidence": "BR-367 highway year-round; new 3 km 138 kV line to grid"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine",
+   "value": 59.2,
+   "quote": "Mine 59.2",
+   "page": 398,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining Equipment",
+   "value": 18.5,
+   "quote": "Mining Equipment 18.5",
+   "page": 398,
+   "l1": "mining",
+   "l2": "equipment",
+   "part_of": "Mine",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Net of 9.6 M equipment financing drawdown (purchase 27.2 less 9.6 plus 0.9 capitalized interest)"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Underground Development and Infrastructure",
+   "value": 37.9,
+   "quote": "Underground Development and Infrastructure 37.9",
+   "page": 398,
+   "l1": "mining",
+   "l2": "ug_development",
+   "part_of": "Mine",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining Pre-Operational Costs",
+   "value": 2.8,
+   "quote": "Mining Pre-Operational Costs 2.8",
+   "page": 398,
+   "l1": "mining",
+   "l2": "other",
+   "part_of": "Mine",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Surface",
+   "value": 107.3,
+   "quote": "Surface 107.3",
+   "page": 398,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Surface = services (66.9: EPCM, civil, assembly, temporary, indirects), supply (35.2: equipment/materials) and pre-operational (5.2); includes plant and site infrastructure, not split here"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Cost",
+   "value": 4.9,
+   "quote": "Owner’s Cost 4.9",
+   "page": 398,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 19.6,
+   "quote": "Contingency 19.6",
+   "page": 398,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Initial CAPEX",
+   "value": 191.0,
+   "quote": "Initial CAPEX 191.0",
+   "page": 398,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Net of 9.6 M mining equipment financing"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining CAPEX (LOM)",
+   "value": 100.2,
+   "quote": "Sustaining CAPEX 100.2",
+   "page": 402,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Mine closure",
+   "value": 10.0,
+   "quote": "End-of-life mine closure was estimated at $10 million",
+   "page": 402,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 26.16,
+   "quote": "Mining 31.95 26.16 61.77",
+   "page": 411,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 13.54,
+   "quote": "Processing 16.54 13.54 31.97",
+   "page": 411,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administrative",
+   "value": 2.65,
+   "quote": "General & Administrative 3.24 2.65 6.26",
+   "page": 411,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total OPEX",
+   "value": 42.35,
+   "quote": "Total OPEX 51.73 42.35 100.00",
+   "page": 411,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "review_note": "Excludes capitalized underground development (9.70 $/t ROM), transport, royalties"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (per t SC)",
+   "value": 190,
+   "quote": "Mining 190",
+   "page": 403,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "spodumene concentrate 5.2% Li2O"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (per t SC)",
+   "value": 98,
+   "quote": "Processing 98",
+   "page": 403,
+   "l1": "processing",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "spodumene concentrate 5.2% Li2O"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A Sales (per t SC)",
+   "value": 19,
+   "quote": "General and Administrative (G&A) Sales 19",
+   "page": 403,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "spodumene concentrate 5.2% Li2O"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Subtotal (per t SC)",
+   "value": 307,
+   "quote": "Subtotal 307",
+   "page": 403,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "spodumene concentrate 5.2% Li2O"
+   },
+   "review_note": "Subtotal of site OPEX before capitalized mining (70 $/t SC); total including capitalized mining 378"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Capitalized Mining (per t SC)",
+   "value": 70,
+   "quote": "Capitalized Mining 70",
+   "page": 403,
+   "l1": "mining",
+   "outside_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "spodumene concentrate 5.2% Li2O"
+   },
+   "review_note": "Underground primary development that the report treats as capital but shows within OPEX per tonne of concentrate"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transportation Costs (CIF China Port) (per t SC)",
+   "value": 119,
+   "quote": "Transportation Costs (CIF China Port) 119",
+   "page": 403,
+   "l1": "offsite",
+   "l2": "transport",
+   "outside_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "spodumene concentrate 5.2% Li2O"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties and Deductions (per t SC)",
+   "value": 81,
+   "quote": "Royalties and Deductions 81",
+   "page": 403,
+   "l1": "royalties_taxes",
+   "l2": "royalties",
+   "outside_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "product": "spodumene concentrate 5.2% Li2O"
+   }
+  }
+ ]
+}

@@ -1,0 +1,629 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "North Island",
+  "title": "North Island Project NI 43-101 Technical Report and Preliminary Economic Assessment",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2025-02-12",
+  "effective_date_quote": "Effective date: February 12, 2025",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Au",
+   "Mo",
+   "Re"
+  ],
+  "country": "Canada",
+  "region": "British Columbia",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "CAD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "flotation"
+  ],
+  "quote": "SAG milling, ball milling, bulk flotation, and separate rougher and cleaner tailings leaching",
+  "page": 41
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 40000,
+   "unit": "t/d",
+   "quote": "Plant capacity t/d 40,000 80,000",
+   "page": 269,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 1"
+   }
+  },
+  {
+   "parameter": "throughput_tpd",
+   "value": 80000,
+   "unit": "t/d",
+   "quote": "Plant capacity t/d 40,000 80,000",
+   "page": 269,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 2"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 150,
+   "unit": "µm",
+   "quote": "Grinding product size, P80 μm 150 150",
+   "page": 270,
+   "statistic": "design"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 10.4,
+   "unit": "kWh/t",
+   "quote": "Bond ball work index, design kWh/t 10.4 14.2",
+   "page": 269,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 1",
+    "test": "Bond ball mill (design value)"
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 14.2,
+   "unit": "kWh/t",
+   "quote": "Bond ball work index, design kWh/t 10.4 14.2",
+   "page": 269,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 2",
+    "test": "Bond ball mill (design value)"
+   }
+  },
+  {
+   "parameter": "axb",
+   "value": 67,
+   "unit": "",
+   "quote": "JK Axb, design - 67 49",
+   "page": 269,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 1"
+   }
+  },
+  {
+   "parameter": "axb",
+   "value": 49,
+   "unit": "",
+   "quote": "JK Axb, design - 67 49",
+   "page": 269,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 2"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 80.1,
+   "unit": "%",
+   "quote": "Total Recovery Copper % 86.7 79.3 80.1",
+   "page": 49,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 62.3,
+   "unit": "%",
+   "quote": "Total Recovery Gold % 83.1 57.4 62.3",
+   "page": 49,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 51.4,
+   "unit": "%",
+   "quote": "Total Recovery Molybdenum % - 51.4 51.4",
+   "page": 49,
+   "metal": "Mo",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.2,
+   "unit": "USD/lb",
+   "quote": "Copper Price US$/lb 4.20 4.20 4.20",
+   "page": 49,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2150,
+   "unit": "USD/oz",
+   "quote": "Gold Price US$/oz 2,150 2,150 2,150",
+   "page": 49,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 21.0,
+   "unit": "USD/lb",
+   "quote": "Molybdenum Price US$/lb 21.00 21.00 21.00",
+   "page": 49,
+   "metal": "Mo"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1950,
+   "unit": "USD/kg",
+   "quote": "Rhenium Price US$/kg 1,950 1,950 1,950",
+   "page": 49,
+   "metal": "Re"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.74,
+   "unit": "USD/CAD",
+   "quote": "FX rate CAD:USD 0.74 0.74 0.74",
+   "page": 49,
+   "context": {
+    "pair": "USD per CAD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1996.4,
+   "unit": "MCAD",
+   "quote": "the NPV discounted at 7% is $1,996.4M",
+   "page": 340,
+   "currency": "CAD",
+   "context": {
+    "discount_rate_pct": 7
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 28.6,
+   "unit": "%",
+   "quote": "the IRR is 28.6%; and payback period is 1.9 years",
+   "page": 340
+  },
+  {
+   "parameter": "payback_years",
+   "value": 1.9,
+   "unit": "years",
+   "quote": "the IRR is 28.6%; and payback period is 1.9 years",
+   "page": 340
+  },
+  {
+   "parameter": "cash_cost",
+   "value": -0.29,
+   "unit": "USD/lb",
+   "quote": "C1 Cost (by-product)1 US$/lb Cu (4.30) 0.21 (0.29)",
+   "page": 50,
+   "metal": "Cu",
+   "context": {
+    "basis": "C1 by-product, LOM"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 0.47,
+   "unit": "USD/lb",
+   "quote": "AISC (by-product)3 US$/lb Cu (3.23) 0.93 0.47",
+   "page": 50,
+   "metal": "Cu",
+   "context": {
+    "basis": "by-product, LOM"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 48,
+   "unit": "%",
+   "quote": "Copper Revenue (as % of Gross Revenue) % 32 51 48",
+   "page": 50,
+   "metal": "Cu",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 44,
+   "unit": "%",
+   "quote": "Gold Revenue (as % of Gross Revenue) % 68 39 44",
+   "page": 50,
+   "metal": "Au",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "Permanent electrical power is provided by a new 138 kV transmission line connecting to the BC Hydro electrical grid.",
+   "page": 45,
+   "context": {
+    "evidence": "paved and logging roads; BC Hydro grid; Port Hardy nearby"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 144.3,
+   "quote": "Mining 144.3 0 698.0 842.3",
+   "page": 322,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant",
+   "value": 449.8,
+   "quote": "Process Plant 449.8 359.3 0 809.1",
+   "page": 322,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailing Facilities",
+   "value": 53.5,
+   "quote": "Tailing Facilities 53.5 0 579.8 633.3",
+   "page": 322,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "On Site Infrastructure",
+   "value": 92.7,
+   "quote": "On Site Infrastructure 92.7 46.0 0 138.7",
+   "page": 322,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Off Site Infrastructure",
+   "value": 73.0,
+   "quote": "Off Site Infrastructure 73.0 62.4 0 135.4",
+   "page": 322,
+   "l1": "offsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Direct Costs",
+   "value": 813.3,
+   "quote": "Total Direct Costs 813.3",
+   "page": 322,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirects",
+   "value": 40.2,
+   "quote": "Indirects 40.2 28.2 0 68.4",
+   "page": 322,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM Services",
+   "value": 93.7,
+   "quote": "EPCM Services 93.7 65.1 0 158.8",
+   "page": 322,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Indirect Costs",
+   "value": 133.9,
+   "quote": "Total Indirect Costs 133.9",
+   "page": 322,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Owner's Costs",
+   "value": 16.3,
+   "quote": "Total Owner's Costs 16.3 9.4 0 25.7",
+   "page": 322,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Provisions",
+   "value": 180.2,
+   "quote": "Total Provisions 180.2 123.4 0 303.6",
+   "page": 322,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Project Costs",
+   "value": 1143.6,
+   "quote": "Total Project Costs 1,143.6 693.8 1,277.8",
+   "page": 322,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Process Plant (Phase 2)",
+   "value": 359.3,
+   "quote": "Process Plant 449.8 359.3 0 809.1",
+   "page": 322,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "On Site Infrastructure (Phase 2)",
+   "value": 46.0,
+   "quote": "On Site Infrastructure 92.7 46.0 0 138.7",
+   "page": 322,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Off Site Infrastructure (Phase 2)",
+   "value": 62.4,
+   "quote": "Off Site Infrastructure 73.0 62.4 0 135.4",
+   "page": 322,
+   "l1": "offsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Direct Costs (Phase 2)",
+   "value": 467.7,
+   "quote": "Total Direct Costs 813.3 467.7",
+   "page": 322,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Indirects (Phase 2)",
+   "value": 28.2,
+   "quote": "Indirects 40.2 28.2 0 68.4",
+   "page": 322,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "EPCM Services (Phase 2)",
+   "value": 65.1,
+   "quote": "EPCM Services 93.7 65.1 0 158.8",
+   "page": 322,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Owner's Costs (Phase 2)",
+   "value": 9.4,
+   "quote": "Total Owner's Costs 16.3 9.4 0 25.7",
+   "page": 322,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Provisions (Phase 2)",
+   "value": 123.4,
+   "quote": "Total Provisions 180.2 123.4 0 303.6",
+   "page": 322,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Phase 2 Expansion Capital",
+   "value": 693.8,
+   "quote": "Total Project Costs 1,143.6 693.8 1,277.8",
+   "page": 322,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining (LOM sustaining)",
+   "value": 698.0,
+   "quote": "Mining 144.3 0 698.0 842.3",
+   "page": 322,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailing Facilities (LOM sustaining)",
+   "value": 579.8,
+   "quote": "Tailing Facilities 53.5 0 579.8 633.3",
+   "page": 322,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total LOM sustaining capital",
+   "value": 1277.8,
+   "quote": "Total Project Costs 1,143.6 693.8 1,277.8",
+   "page": 322,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure Cost (20% of Initial + Expansion Capex)",
+   "value": 367.4,
+   "quote": "Closure Cost (20% of Initial + Expansion Capex) $M - 367.4 367.4",
+   "page": 50,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 5.64,
+   "quote": "Mining 4,249 5.64 569 8.03 3,680 5.40",
+   "page": 48,
+   "l1": "mining",
+   "review_note": "LOM column; Phase 1 8.03 and Phase 2 5.40 also stated",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process",
+   "value": 9.36,
+   "quote": "Process 7,047 9.36 746 10.39 6,312 9.25",
+   "page": 48,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 0.68,
+   "quote": "G&A 514 0.68 89 1.25 426 0.62",
+   "page": 48,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 15.69,
+   "quote": "Total 11,810 15.69 1,393 19.67 10,417 15.27",
+   "page": 48,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining LOM",
+   "value": 4249,
+   "quote": "Mining 4,249 5.64 569 8.03 3,680 5.40",
+   "page": 48,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process LOM",
+   "value": 7047,
+   "quote": "Process 7,047 9.36 746 10.39 6,312 9.25",
+   "page": 48,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A LOM",
+   "value": 514,
+   "quote": "G&A 514 0.68 89 1.25 426 0.62",
+   "page": 48,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total LOM",
+   "value": 11810,
+   "quote": "Total 11,810 15.69 1,393 19.67 10,417 15.27",
+   "page": 48,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  }
+ ]
+}

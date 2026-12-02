@@ -1,0 +1,604 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Warintza",
+  "title": "Warintza Project Pre-Feasibility Study and Updated Mineral Resource Estimate",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2025-11-01",
+  "effective_date_quote": "The effective date of the 2025 Technical Report is 1 November 2025.",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Mo",
+   "Au",
+   "Ag"
+  ],
+  "country": "Ecuador",
+  "region": "Morona Santiago",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2025,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "secondary_crush",
+   "sag_mill",
+   "ball_mill",
+   "flotation",
+   "regrind"
+  ],
+  "quote": "secondary crushing, semi-autogenous grinding (SAG) and ball milling to produce a milled product size with a P80 of 150 µm. Secondary crushing was selected, due to the projected high ore competency (high DWi), to increase SAG mill throughput. Two grinding lines will be installed, each comprising a dual pinion 24 megawatts (MW) SAG mill and two dual pinion 22 MW ball mills. A rougher flotation circuit will produce a rougher flotation concentrate that will be reground to a P80 of 25 µm",
+  "page": 14
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 165000,
+   "unit": "t/d",
+   "quote": "designed for a throughput rate of 165,000 tonnes per day",
+   "page": 13,
+   "statistic": "design"
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 60.2,
+   "unit": "Mt/a",
+   "quote": "(60.2 Mt/y)",
+   "page": 13,
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 150,
+   "unit": "µm",
+   "quote": "milled product size with a P80 of 150 µm",
+   "page": 14,
+   "statistic": "design"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 13.8,
+   "unit": "kWh/t",
+   "quote": "moderately hard (average BWI = 13.8 kilowatt hours per tonne (kWh/t))",
+   "page": 8,
+   "statistic": "mean",
+   "context": {
+    "test": "Bond ball mill (average of PFS samples)"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.31,
+   "unit": "%",
+   "quote": "Cu head grade % 0.31",
+   "page": 18,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.04,
+   "unit": "g/t",
+   "quote": "Au head grade g/t 0.04",
+   "page": 18,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.3,
+   "unit": "g/t",
+   "quote": "Ag head grade g/t 1.30",
+   "page": 18,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.016,
+   "unit": "%",
+   "quote": "Mo head grade % 0.016",
+   "page": 18,
+   "metal": "Mo",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 84.2,
+   "unit": "%",
+   "quote": "Cu 88.3% 84.2%",
+   "page": 200,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 71.9,
+   "unit": "%",
+   "quote": "Mo 74.6% 71.9%",
+   "page": 200,
+   "metal": "Mo",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 60.4,
+   "unit": "%",
+   "quote": "Au 68.4% 60.4%",
+   "page": 200,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 49.1,
+   "unit": "%",
+   "quote": "Ag 55.8% 49.1%",
+   "page": 200,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.5,
+   "unit": "USD/lb",
+   "quote": "Cu price US$/lb 4.50",
+   "page": 18,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2500,
+   "unit": "USD/oz",
+   "quote": "US$2,800/oz is used, with US$2,500/oz for the remainder of the mine life",
+   "page": 19,
+   "metal": "Au",
+   "context": {
+    "note": "US$2,800/oz for first three years of production, US$2,500/oz thereafter"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 28,
+   "unit": "USD/oz",
+   "quote": "Ag price US$/oz 28",
+   "page": 18,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 20,
+   "unit": "USD/lb",
+   "quote": "Mo price US$/lb 20",
+   "page": 18,
+   "metal": "Mo"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 4617,
+   "unit": "MUSD",
+   "quote": "the post-tax NPV is estimated at approximately US$4,617M",
+   "page": 346,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 26,
+   "unit": "%",
+   "quote": "post-tax IRR of 26%",
+   "page": 346
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.6,
+   "unit": "years",
+   "quote": "recovered 2.6 years after",
+   "page": 346
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 1.01,
+   "unit": "USD/lb",
+   "quote": "The average C1 Cash Cost is estimated at US$1.01/lb of payable copper",
+   "page": 345,
+   "metal": "Cu",
+   "context": {
+    "basis": "C1, by-product credits, LOM"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 1.25,
+   "unit": "USD/lb",
+   "quote": "while the average AISC is estimated at US$1.25/lb of payable copper",
+   "page": 345,
+   "metal": "Cu",
+   "context": {
+    "basis": "LOM"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 77.3,
+   "unit": "%",
+   "quote": "Cu revenue US$M 32,803",
+   "page": 18,
+   "metal": "Cu",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Cu 32,803 / Au 2,140 / Ag 677 / Mo 6,792 US$M LOM revenue; total 42,412 US$M"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 16.0,
+   "unit": "%",
+   "quote": "Mo revenue US$M 6,792",
+   "page": 18,
+   "metal": "Mo",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Cu 32,803 / Au 2,140 / Ag 677 / Mo 6,792 US$M LOM revenue; total 42,412 US$M"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 5.0,
+   "unit": "%",
+   "quote": "Au revenue US$M 2,140",
+   "page": 18,
+   "metal": "Au",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Cu 32,803 / Au 2,140 / Ag 677 / Mo 6,792 US$M LOM revenue; total 42,412 US$M"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 1.6,
+   "unit": "%",
+   "quote": "Ag revenue US$M 677",
+   "page": 18,
+   "metal": "Ag",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Cu 32,803 / Au 2,140 / Ag 677 / Mo 6,792 US$M LOM revenue; total 42,412 US$M"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "quote": "system will be via a 62.1 km overhead 230 kV transmission line from the Bomboiza substation",
+   "page": 15,
+   "context": {
+    "evidence": "new 62.1 km transmission line and new site access road"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Processing plant (including earthworks)",
+   "value": 1063,
+   "quote": "Processing plant (including earthworks) 1,063",
+   "page": 328,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Camp and site infrastructure",
+   "value": 273,
+   "quote": "Camp and site infrastructure 273",
+   "page": 328,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Engineering, Procurement & Construction Management",
+   "value": 256,
+   "quote": "Engineering, Procurement & Construction Management 256",
+   "page": 328,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine equipment",
+   "value": 304,
+   "quote": "Mining equipment 304",
+   "page": 328,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TMF and water management",
+   "value": 509,
+   "quote": "TMF and water management 509",
+   "page": 328,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-stripping and haul road construction",
+   "value": 179,
+   "quote": "Pre-stripping and haul road construction 179",
+   "page": 328,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Other (preliminary works, project team and G&A, IT, and light vehicle fleet)",
+   "value": 89,
+   "quote": "Other (preliminary works, project team and G&A, IT, and light vehicle fleet) 89",
+   "page": 328,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirect costs",
+   "value": 310,
+   "quote": "Indirect costs 310",
+   "page": 328,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 505,
+   "quote": "Contingency 505",
+   "page": 328,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Value-added tax",
+   "value": 242,
+   "quote": "Value-added tax 242",
+   "page": 328,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total initial capital",
+   "value": 3729,
+   "quote": "Total initial capital 3,729",
+   "page": 328,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Open pit",
+   "value": 736,
+   "quote": "Open pit 736",
+   "page": 328,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Infrastructure",
+   "value": 356,
+   "quote": "Infrastructure 356",
+   "page": 328,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TMF",
+   "value": 239,
+   "quote": "TMF 239",
+   "page": 328,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Water management",
+   "value": 211,
+   "quote": "Water management 211",
+   "page": 328,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Processing plant",
+   "value": 65,
+   "quote": "Processing plant 65",
+   "page": 328,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Indirect and studies",
+   "value": 106,
+   "quote": "Indirect and studies 106",
+   "page": 328,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total sustaining capital",
+   "value": 1713,
+   "quote": "Total sustaining capital 1,713",
+   "page": 328,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure cost",
+   "value": 200,
+   "quote": "An estimated US$200M has been allocated for the closure of the Warintza Project",
+   "page": 345,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 2.4,
+   "quote": "Mining 3,116 1.38 2.40",
+   "page": 335,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 5.58,
+   "quote": "Processing 7,250 3.21 5.58",
+   "page": 335,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 0.78,
+   "quote": "G&A 1,010 0.45 0.78",
+   "page": 335,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total operating cost",
+   "value": 8.75,
+   "quote": "Total operating cost 11,376 5.04 8.75",
+   "page": 335,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 1.38,
+   "quote": "Mining 3,116 1.38 2.40",
+   "page": 335,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_moved"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 3.21,
+   "quote": "Processing 7,250 3.21 5.58",
+   "page": 335,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_moved"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 0.45,
+   "quote": "G&A 1,010 0.45 0.78",
+   "page": 335,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_moved"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total operating cost",
+   "value": 5.04,
+   "quote": "Total operating cost 11,376 5.04 8.75",
+   "page": 335,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_moved"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining LOM",
+   "value": 3116,
+   "quote": "Mining 3,116 1.38 2.40",
+   "page": 335,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing LOM",
+   "value": 7250,
+   "quote": "Processing 7,250 3.21 5.58",
+   "page": 335,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A LOM",
+   "value": 1010,
+   "quote": "G&A 1,010 0.45 0.78",
+   "page": 335,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total operating cost LOM",
+   "value": 11376,
+   "quote": "Total operating cost 11,376 5.04 8.75",
+   "page": 335,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  }
+ ]
+}

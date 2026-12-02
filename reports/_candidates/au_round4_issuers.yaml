@@ -1,0 +1,24 @@
+- { name: Osisko Development, site: https://www.osiskogold.ca, commodity: Au, projects: [Cariboo Gold], pages: [https://www.osiskogold.ca/projects/cariboo-gold/] }
+- { name: Probe Gold, site: https://probegold.com, commodity: Au, projects: [Novador], pages: [https://probegold.com/novador-project/] }
+- { name: Artemis Gold, site: https://www.artemisgoldinc.com, commodity: Au, projects: [Blackwater], pages: [https://www.artemisgoldinc.com/blackwater-project/blackwater-gold-project/technical-reports/] }
+- { name: Alkane Resources, site: https://alkres.com, commodity: Au, projects: [Tomingley, Peak Hill], pages: [https://alkres.com/projects/tomingley-gold-project/tomingley-document-hub/] }
+- { name: Tietto Minerals, site: https://www.tietto.com, commodity: Au, projects: [Abujar], pages: [https://www.tietto.com/] }
+- { name: Newcore Gold, site: https://newcoregold.com, commodity: Au, projects: [Enchi], pages: [https://newcoregold.com/enchi-project/technical-reports/] }
+- { name: Equinox Gold, site: https://www.equinoxgold.com, commodity: Au, projects: [Castle Mountain], pages: [https://www.equinoxgold.com/] }
+- { name: Revival Gold, site: https://revival-gold.com, commodity: Au, projects: [Beartrack-Arnett], pages: [https://revival-gold.com/beartrack-arnett-gold-project/] }
+- { name: Liberty Gold, site: https://libertygold.ca, commodity: Au, projects: [Black Pine], pages: [https://libertygold.ca/projects/black-pine/] }
+- { name: Serabi Gold, site: https://www.serabigold.com, commodity: Au, projects: [Coringa], pages: [https://www.serabigold.com/operations/coringa-gold-project/] }
+- { name: West African Resources, site: https://www.westafricanresources.com, commodity: Au, projects: [Sanbrado, Kiaka], pages: [https://www.westafricanresources.com/] }
+- { name: West Red Lake Gold, site: https://westredlakegold.com, commodity: Au, projects: [Madsen], pages: [https://westredlakegold.com/madsen-mine/] }
+- { name: B2Gold, site: https://www.b2gold.com, commodity: Au, projects: [Goose], pages: [https://www.b2gold.com/] }
+- { name: Minera IRL, site: https://minera-irl.com, commodity: Au, projects: [Ollachea], pages: [https://minera-irl.com/] }
+- { name: Soma Gold, site: https://somagoldcorp.com, commodity: Au, projects: [El Bagre], pages: [https://somagoldcorp.com/] }
+- { name: Spanish Mountain Gold, site: https://spanishmountaingold.com, commodity: Au, projects: [Spanish Mountain], pages: [https://spanishmountaingold.com/] }
+- { name: Mining Americas, site: https://miningamericas.gold, commodity: Au, projects: [Cerro de Oro, Copperstone], pages: [https://miningamericas.gold/] }
+- { name: Dundee Precious Metals, site: https://dpmmetals.com, commodity: Au, projects: [Coka Rakita], pages: [https://dpmmetals.com/] }
+- { name: Mandalay Resources, site: https://www.mandalayresources.com, commodity: Au, projects: [Bjorkdal, Tomingley], pages: [https://www.mandalayresources.com/] }
+- { name: Fortune Bay, site: https://fortunebaycorp.com, commodity: Au, projects: [Goldfields], pages: [https://fortunebaycorp.com/] }
+- { name: Amarillo Gold, site: https://www.amarillogold.com, commodity: Au, projects: [Posse], pages: [https://www.amarillogold.com/] }
+- { name: Goldsky Resources, site: https://goldskyresources.com, commodity: Au, projects: [Rajapalot], pages: [https://goldskyresources.com/technical-reports/] }
+- { name: Dalradian Resources, site: https://www.dalradian.com, commodity: Au, projects: [Curraghinalt], pages: [https://www.dalradian.com/] }
+- { name: Heliostar Metals, site: https://www.heliostarmetals.com, commodity: Au, projects: [Ana Paula], pages: [https://www.heliostarmetals.com/] }

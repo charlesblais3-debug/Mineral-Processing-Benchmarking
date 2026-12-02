@@ -1,0 +1,19 @@
+{
+  "url": "https://novador.ca/wp-content/uploads/ni-43-101-technical-report.pdf",
+  "source": "agent_search",
+  "issuer": "Probe Gold",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "Novador",
+  "commodity": "Au",
+  "report_id": "site-probe-gold-novador",
+  "sha256": "456885f9b4715d004a8ed6fcad8e4b084ec50e18f39f2f688c96e080b3fb1963",
+  "bytes": 16466454,
+  "format": "pdf",
+  "pages": 425,
+  "parsed_on": "2026-12-02"
+}

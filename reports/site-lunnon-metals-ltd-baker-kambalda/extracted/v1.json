@@ -1,0 +1,512 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Baker (Kambalda Nickel Project)",
+  "title": "Baker Preliminary Feasibility Study - A Rising Star in the Making (ASX Announcement)",
+  "standard": "JORC",
+  "study_level": "PFS",
+  "effective_date": "2023-05-22",
+  "effective_date_quote": "22 MAY 2023",
+  "primary_commodity": "Ni",
+  "by_products": [
+   "Cu",
+   "Co",
+   "Pt",
+   "Pd"
+  ],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2023,
+  "effective_date_page": 1
+ },
+ "flowsheet": null,
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 17500,
+   "unit": "t/month",
+   "quote": "an average mining rate of approximately 17,500 tonnes of ore per month",
+   "page": 24,
+   "statistic": "lom_average",
+   "context": {
+    "phase": "ore trucked to third-party Kambalda Nickel Concentrator"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.86,
+   "unit": "%",
+   "quote": "Total 612,000 2.86 0.24 0.052 0.49 0.20 110 17,500",
+   "page": 14,
+   "metal": "Ni",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.24,
+   "unit": "%",
+   "quote": "Total 612,000 2.86 0.24 0.052 0.49 0.20 110 17,500",
+   "page": 14,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.052,
+   "unit": "%",
+   "quote": "Total 612,000 2.86 0.24 0.052 0.49 0.20 110 17,500",
+   "page": 14,
+   "metal": "Co",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.49,
+   "unit": "g/t",
+   "quote": "Total 612,000 2.86 0.24 0.052 0.49 0.20 110 17,500",
+   "page": 14,
+   "metal": "Pd",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.2,
+   "unit": "g/t",
+   "quote": "Total 612,000 2.86 0.24 0.052 0.49 0.20 110 17,500",
+   "page": 14,
+   "metal": "Pt",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 91.2,
+   "unit": "%",
+   "quote": "Average nickel recovery % 91.2",
+   "page": 28,
+   "metal": "Ni",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Ni concentrate (Kambalda Nickel Concentrator, indicative)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 96,
+   "unit": "%",
+   "quote": "Average copper recovery % 96",
+   "page": 28,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Ni concentrate (Kambalda Nickel Concentrator, indicative)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 88,
+   "unit": "%",
+   "quote": "Average cobalt recovery % 88",
+   "page": 28,
+   "metal": "Co",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Ni concentrate (Kambalda Nickel Concentrator, indicative)"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 14.6,
+   "unit": "%",
+   "quote": "Average nickel grade in concentrate % Ni 14.6",
+   "page": 28,
+   "metal": "Ni",
+   "context": {
+    "concentrate": "Ni concentrate"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 1.29,
+   "unit": "%",
+   "quote": "Average copper grade in concentrate % Cu 1.29",
+   "page": 28,
+   "metal": "Cu",
+   "context": {
+    "concentrate": "Ni concentrate"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 24000,
+   "unit": "USD/t",
+   "quote": "Nickel price1 US$/t 24,000",
+   "page": 41,
+   "metal": "Ni"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 7500,
+   "unit": "USD/t",
+   "quote": "Copper price1 US$/t 7,500",
+   "page": 41,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 40000,
+   "unit": "USD/t",
+   "quote": "Cobalt price1 US$/t 40,000",
+   "page": 41,
+   "metal": "Co"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 850,
+   "unit": "USD/oz",
+   "quote": "Platinum price1 US$/oz 850",
+   "page": 41,
+   "metal": "Pt"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1250,
+   "unit": "USD/oz",
+   "quote": "Palladium price1 US$/oz 1,250",
+   "page": 41,
+   "metal": "Pd"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 121,
+   "unit": "MAUD",
+   "quote": "NPV8% (Post-Tax)5,6 A$ M 121",
+   "page": 42,
+   "currency": "AUD",
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 219,
+   "unit": "%",
+   "quote": "IRR (Post-Tax)5 % 219",
+   "page": 42
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 4.84,
+   "unit": "AUD/lb",
+   "quote": "C1 Cash Cost 170.5 279 4.84",
+   "page": 40,
+   "metal": "Ni",
+   "statistic": "lom_average",
+   "currency": "AUD",
+   "context": {
+    "basis": "per lb Ni contained in concentrate"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 5.92,
+   "unit": "AUD/lb",
+   "quote": "All-in Sustaining Costs 208.3 340 5.92",
+   "page": 40,
+   "metal": "Ni",
+   "statistic": "lom_average",
+   "currency": "AUD",
+   "context": {
+    "basis": "per lb Ni contained in concentrate"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.68,
+   "unit": "USD/AUD",
+   "quote": "AUD:USD A$1:US$ 0.68",
+   "page": 2,
+   "context": {
+    "pair": "USD per AUD"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 96.8,
+   "unit": "%",
+   "quote": "Nickel Revenue % of Gross Revenue 96.8%",
+   "page": 43,
+   "metal": "Ni",
+   "context": {
+    "basis": "gross revenue"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The Baker PFS assumes an OTCPA will be executed with Nickel West, enabling processing of nickel ore at the KNC",
+   "page": 29,
+   "context": {
+    "evidence": "ore toll-treated at existing Kambalda Nickel Concentrator; existing pit and site facilities"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Foster Area",
+   "value": 1.8,
+   "quote": "Foster Area1 A$ M 1.8",
+   "page": 38,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Baker Area",
+   "value": 4.7,
+   "quote": "Baker Area2 A$ M 4.7",
+   "page": 38,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Lateral Capital Development",
+   "value": 8.8,
+   "quote": "Lateral Capital Development3 A$ M 8.8",
+   "page": 38,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency",
+   "value": 1.3,
+   "quote": "Contingency5 A$ M 1.3",
+   "page": 38,
+   "l1": "contingency",
+   "l2": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Pre-Production Operating Costs",
+   "value": 1.9,
+   "quote": "Pre-Production Operating Costs A$ M 1.9",
+   "page": 38,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total pre-production capital",
+   "value": 18.6,
+   "quote": "Total A$ M 18.6",
+   "page": 38,
+   "is_total": true,
+   "review_note": "Ore is processed at a third-party (existing) concentrator under an OTCPA, so no process plant capital; pre-production capital is recorded as growth. Report states it as pre-production capital.",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Lateral Capital Development",
+   "value": 17.2,
+   "quote": "Lateral Capital Development1 A$ M 17.2",
+   "page": 39,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Vertical Capital Development",
+   "value": 1.2,
+   "quote": "Vertical Capital Development2 A$ M 1.2",
+   "page": 39,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Closure Cost",
+   "value": 1.0,
+   "quote": "Closure Cost3 A$ M 1.0",
+   "page": 39,
+   "l1": "other",
+   "review_note": "Closure cost listed within the report's sustaining capital table; part of the 19.5 total (lines sum to 19.4, rounding).",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total sustaining capital",
+   "value": 19.5,
+   "quote": "Total A$ M 19.5",
+   "page": 39,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 131.2,
+   "quote": "Mining 131.2 214 3.73",
+   "page": 40,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (including Surface Haulage)",
+   "value": 46.1,
+   "quote": "Haulage)2 46.1 75 1.31",
+   "page": 40,
+   "l1": "processing",
+   "l2": "other",
+   "review_note": "Toll-treatment charge at third-party concentrator plus surface haulage; penalties excluded.",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administration",
+   "value": 7.2,
+   "quote": "Administration3 7.2 12 0.20",
+   "page": 40,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "By-product credits",
+   "value": -14.0,
+   "quote": "By-product credits4 (14.0) (23) (0.40)",
+   "page": 40,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 18.4,
+   "quote": "Royalties5 18.4 30 0.52",
+   "page": 40,
+   "l1": "royalties_taxes",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 188.9,
+   "quote": "Total Operating Costs 188.9 309 5.36",
+   "page": 40,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (per t ore mined)",
+   "value": 214,
+   "quote": "Mining 131.2 214 3.73",
+   "page": 40,
+   "l1": "mining",
+   "review_note": "Unit cost per tonne of ore mined (all ore mined is treated); the report's total includes by-product credits and royalties.",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (including Surface Haulage) (per t)",
+   "value": 75,
+   "quote": "Haulage)2 46.1 75 1.31",
+   "page": 40,
+   "l1": "processing",
+   "l2": "other",
+   "review_note": "Unit cost per tonne of ore mined (all ore mined is treated); the report's total includes by-product credits and royalties.",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administration (per t)",
+   "value": 12,
+   "quote": "Administration3 7.2 12 0.20",
+   "page": 40,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "By-product credits (per t)",
+   "value": -23,
+   "quote": "By-product credits4 (14.0) (23) (0.40)",
+   "page": 40,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties (per t)",
+   "value": 30,
+   "quote": "Royalties5 18.4 30 0.52",
+   "page": 40,
+   "l1": "royalties_taxes",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs (per t)",
+   "value": 309,
+   "quote": "Total Operating Costs 188.9 309 5.36",
+   "page": 40,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  }
+ ]
+}

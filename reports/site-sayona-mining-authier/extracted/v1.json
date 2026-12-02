@@ -1,0 +1,566 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Authier",
+  "title": "Positive Authier Definitive Feasibility Study Reaffirms Potential of Sustainable New Lithium Mine (ASX announcement)",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2018-09-24",
+  "effective_date_page": 1,
+  "effective_date_quote": "24 SEPTEMBER 2018",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "Canada",
+  "region": "Quebec",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "CAD",
+  "cost_base_year": 2018
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ball_mill",
+   "magnetic_sep",
+   "flotation"
+  ],
+  "quote": "conveyed to a ball mill in closed-circuit with hydrocyclones. Crushed ore will be ground to a particle size (P80) of 180 µm. The ground ore will be passed through a magnetic separation circuit to remove iron-bearing silicate minerals and then de-slimed prior to mica flotation",
+  "page": 13
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 0.6755,
+   "unit": "Mt/a",
+   "quote": "Average Annual Ore Feed to the Plant tonnes 675,500",
+   "page": 3,
+   "derived": true,
+   "statistic": "design",
+   "context": {
+    "derived_note": "stated 675,500 t/a; expressed in Mt/a"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 18,
+   "unit": "years",
+   "quote": "Life-of-Mine years 18",
+   "page": 3
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.0,
+   "unit": "%",
+   "quote": "Total Reserves 12.10 1.00",
+   "page": 2,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "Li2O, Proven + Probable Reserve"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 78,
+   "unit": "%",
+   "quote": "Metallurgical recovery % 78%",
+   "page": 14,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "to_product": "spodumene concentrate 6% Li2O"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 6.0,
+   "unit": "%",
+   "quote": "Spodumene concentrate grade Li2O 6.00%",
+   "page": 14,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "concentrate": "SC6",
+    "basis": "Li2O"
+   }
+  },
+  {
+   "parameter": "payable_production",
+   "value": 87400,
+   "unit": "t/y",
+   "quote": "Concentrate production tpa 87,400",
+   "page": 14,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "product": "spodumene concentrate 6% Li2O",
+    "period": "LOM annual average"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 180,
+   "unit": "µm",
+   "quote": "ground to a particle size (P80) of 180 µm",
+   "page": 13,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 675,
+   "unit": "USD/t",
+   "quote": "The real LOM average price assumption is US$675/tonne for a 6% Li2O concentrate",
+   "page": 3,
+   "metal": "Li",
+   "context": {
+    "product": "spodumene concentrate 6% Li2O, FOB Montreal"
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 366,
+   "unit": "USD/t",
+   "quote": "FOB Port cash costs of C$482/t (US$366/t)",
+   "page": 1,
+   "metal": "Li",
+   "context": {
+    "basis": "FOB Montreal, per tonne of spodumene concentrate; includes royalties and transport; C$482/t"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.76,
+   "unit": "USD/CAD",
+   "quote": "Exchange Rate CAD:USD 0.76",
+   "page": 3,
+   "context": {
+    "pair": "USD per CAD"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "power lines (5 kilometres), sealed national highways (5 kilometres), rail (20 kilometres)",
+   "page": 20,
+   "context": {
+    "evidence": "power line 5 km, sealed highway 5 km, rail 20 km; no camp or power plant"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Civil",
+   "value": 8.62,
+   "quote": "Civil 46,351 6.77 1.12 0.73 - 8.62",
+   "page": 20,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Concrete",
+   "value": 4.23,
+   "quote": "Concrete 22,798 2.48 1.75 - - 4.23",
+   "page": 20,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Structural",
+   "value": 6.42,
+   "quote": "Structural 13,216 1.99 4.43 - - 6.42",
+   "page": 20,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Architectural",
+   "value": 5.48,
+   "quote": "Architectural 25,270 2.69 2.79 - - 5.48",
+   "page": 20,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mechanical",
+   "value": 28.76,
+   "quote": "Mechanical 49,669 6.41 1.74 20.61 - 28.76",
+   "page": 20,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Piping",
+   "value": 3.18,
+   "quote": "Piping 19,672 2.29 0.89 - - 3.18",
+   "page": 20,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Electrical",
+   "value": 5.7,
+   "quote": "Electrical 15,471 1.94 1.30 2.46 - 5.70",
+   "page": 20,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Auto. & telecom",
+   "value": 2.39,
+   "quote": "Auto. & telecom 8,060 0.92 0.54 0.94 - 2.39",
+   "page": 20,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 4.34,
+   "quote": "Mining - - - - 4.34 4.34",
+   "page": 20,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's teams",
+   "value": 1.3,
+   "quote": "Owner's teams - - - - 1.30 1.30",
+   "page": 20,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM",
+   "value": 7.22,
+   "quote": "EPCM - - - - 7.22 7.22",
+   "page": 20,
+   "l1": "indirects",
+   "l2": "epcm",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Prelim/general",
+   "value": 3.18,
+   "quote": "Prelim/general - - - - 3.18 3.18",
+   "page": 20,
+   "l1": "indirects",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 9.18,
+   "quote": "Contingency - - - - 9.18 9.18",
+   "page": 20,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Grand Total",
+   "value": 89.99,
+   "quote": "Grand Total 200,507 25.49 14.55 24.74 25.22 89.99",
+   "page": 20,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "review_note": "Report text and highlights state initial capex as C$89.9 M; the table grand total prints 89.99; the process plant and infrastructure are not split out by area (discipline split only)"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total sustaining capital",
+   "value": 83.6,
+   "quote": "The total sustaining capital cost is estimated at C$83.6M through the mine life",
+   "page": 20,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "review_note": "Per the report, composition includes reclamation and closure and mine equipment; not split in the extracted text"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining costs",
+   "value": 305.6,
+   "quote": "Mining costs 305.6 193.7 147.2",
+   "page": 21,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining costs (per t conc)",
+   "value": 193.7,
+   "quote": "Mining costs 305.6 193.7 147.2",
+   "page": 21,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "currency": "CAD",
+   "context": {
+    "product": "spodumene concentrate 6% Li2O"
+   },
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 67.3,
+   "quote": "G&A 67.3 42.6 32.4",
+   "page": 21,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A (per t conc)",
+   "value": 42.6,
+   "quote": "G&A 67.3 42.6 32.4",
+   "page": 21,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "currency": "CAD",
+   "context": {
+    "product": "spodumene concentrate 6% Li2O"
+   },
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 228.8,
+   "quote": "Processing 228.8 145.0 110.2",
+   "page": 21,
+   "l1": "processing",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (per t conc)",
+   "value": 145.0,
+   "quote": "Processing 228.8 145.0 110.2",
+   "page": 21,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "currency": "CAD",
+   "context": {
+    "product": "spodumene concentrate 6% Li2O"
+   },
+   "l1": "processing"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Onsite laboratory",
+   "value": 12.2,
+   "quote": "Onsite laboratory 12.2 7.7 5.9",
+   "page": 21,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Onsite laboratory (per t conc)",
+   "value": 7.7,
+   "quote": "Onsite laboratory 12.2 7.7 5.9",
+   "page": 21,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "currency": "CAD",
+   "context": {
+    "product": "spodumene concentrate 6% Li2O"
+   },
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process mobile equipment",
+   "value": 14.4,
+   "quote": "Process mobile equipment 14.4 9.1 6.9",
+   "page": 21,
+   "l1": "processing",
+   "l2": "maintenance",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process mobile equipment (per t conc)",
+   "value": 9.1,
+   "quote": "Process mobile equipment 14.4 9.1 6.9",
+   "page": 21,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "currency": "CAD",
+   "context": {
+    "product": "spodumene concentrate 6% Li2O"
+   },
+   "l1": "processing",
+   "l2": "maintenance"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Tailings & water management",
+   "value": 9.2,
+   "quote": "Tailings & water management 9.2 5.8 4.4",
+   "page": 21,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Tailings & water management (per t conc)",
+   "value": 5.8,
+   "quote": "Tailings & water management 9.2 5.8 4.4",
+   "page": 21,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "currency": "CAD",
+   "context": {
+    "product": "spodumene concentrate 6% Li2O"
+   },
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 19.5,
+   "quote": "Royalties 19.5 12.4 9.4",
+   "page": 21,
+   "l1": "royalties_taxes",
+   "l2": "royalties",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties (per t conc)",
+   "value": 12.4,
+   "quote": "Royalties 19.5 12.4 9.4",
+   "page": 21,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "currency": "CAD",
+   "context": {
+    "product": "spodumene concentrate 6% Li2O"
+   },
+   "l1": "royalties_taxes",
+   "l2": "royalties"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost - Mine Gate",
+   "value": 656.9,
+   "quote": "Total Operating Cost - Mine Gate 656.9 416.4 316.4",
+   "page": 21,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD",
+   "review_note": "Mine-gate total includes royalties (19.5)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost - Mine Gate (per t conc)",
+   "value": 416.4,
+   "quote": "Total Operating Cost - Mine Gate 656.9 416.4 316.4",
+   "page": 21,
+   "is_total": true,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "currency": "CAD",
+   "context": {
+    "product": "spodumene concentrate 6% Li2O"
+   }
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transport cost",
+   "value": 103.7,
+   "quote": "Transport cost 103.7 65.7 49.9",
+   "page": 21,
+   "l1": "offsite",
+   "l2": "transport",
+   "outside_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transport cost (per t conc)",
+   "value": 65.7,
+   "quote": "Transport cost 103.7 65.7 49.9",
+   "page": 21,
+   "l1": "offsite",
+   "l2": "transport",
+   "outside_total": true,
+   "basis_unit": "per_t_concentrate",
+   "multiplier": "",
+   "currency": "CAD",
+   "context": {
+    "product": "spodumene concentrate 6% Li2O"
+   }
+  }
+ ]
+}

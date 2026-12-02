@@ -1,0 +1,738 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Thunder Bay North",
+  "title": "NI 43-101 Technical Report, Thunder Bay North Project, Ontario, Canada (PEA)",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2025-10-09",
+  "effective_date_quote": "Effective Date: October 9, 2025",
+  "primary_commodity": "PGM",
+  "by_products": [
+   "Cu",
+   "Ni",
+   "Au",
+   "Ag"
+  ],
+  "country": "Canada",
+  "region": "Ontario",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "CAD",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": null,
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 2500,
+   "unit": "t/d",
+   "quote": "to support a production rate of 2,500 tpd",
+   "page": 25,
+   "statistic": "design",
+   "context": {
+    "phase": "mine production rate, ore trucked to third-party toll mill"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.43,
+   "unit": "g/t",
+   "quote": "1.43 g/t Pt, 1.54 g/t Pd, 0.11 g/t Au, 2.89 g/t Ag, 0.47% Cu, and 0.26% Ni",
+   "page": 16,
+   "metal": "Pt",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.54,
+   "unit": "g/t",
+   "quote": "1.43 g/t Pt, 1.54 g/t Pd, 0.11 g/t Au, 2.89 g/t Ag, 0.47% Cu, and 0.26% Ni",
+   "page": 16,
+   "metal": "Pd",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.11,
+   "unit": "g/t",
+   "quote": "1.43 g/t Pt, 1.54 g/t Pd, 0.11 g/t Au, 2.89 g/t Ag, 0.47% Cu, and 0.26% Ni",
+   "page": 16,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.89,
+   "unit": "g/t",
+   "quote": "1.43 g/t Pt, 1.54 g/t Pd, 0.11 g/t Au, 2.89 g/t Ag, 0.47% Cu, and 0.26% Ni",
+   "page": 16,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.47,
+   "unit": "%",
+   "quote": "1.43 g/t Pt, 1.54 g/t Pd, 0.11 g/t Au, 2.89 g/t Ag, 0.47% Cu, and 0.26% Ni",
+   "page": 16,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.26,
+   "unit": "%",
+   "quote": "1.43 g/t Pt, 1.54 g/t Pd, 0.11 g/t Au, 2.89 g/t Ag, 0.47% Cu, and 0.26% Ni",
+   "page": 16,
+   "metal": "Ni",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 18.5,
+   "unit": "kWh/t",
+   "quote": "with an index of approximately 18.5 kWh/t at a closing size of 80 µm",
+   "page": 25,
+   "statistic": "mean",
+   "context": {
+    "test": "Bond ball mill (standard BBWi)",
+    "closing_screen_um": 80
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1425,
+   "unit": "USD/oz",
+   "quote": "Platinum US$1,425.00/oz",
+   "page": 280,
+   "metal": "Pt"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1225,
+   "unit": "USD/oz",
+   "quote": "Palladium US$1,225.00/oz",
+   "page": 280,
+   "metal": "Pd"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2800,
+   "unit": "USD/oz",
+   "quote": "Gold US$2,800.00/oz",
+   "page": 280,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 30,
+   "unit": "USD/oz",
+   "quote": "Silver US$30.00/oz",
+   "page": 280,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.8,
+   "unit": "USD/lb",
+   "quote": "Copper US$4.80/lb",
+   "page": 280,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 6.8,
+   "unit": "USD/lb",
+   "quote": "Nickel US$6.80/lb",
+   "page": 280,
+   "metal": "Ni"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 157.5,
+   "unit": "MCAD",
+   "quote": "Net Present Value (8%) $219.4M $157.5M",
+   "page": 283,
+   "currency": "CAD",
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 32,
+   "unit": "%",
+   "quote": "Internal Rate of Return 39% 32%",
+   "page": 283
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.5,
+   "unit": "years",
+   "quote": "Payback Period 2.5 years 2.5 years",
+   "page": 283
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 1.37,
+   "unit": "CAD/USD",
+   "quote": "a foreign exchange rate of C$1.37 to US$1.00 has been used",
+   "page": 280,
+   "context": {
+    "pair": "CAD per USD"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The mill feed will be crushed and sampled on site prior to being hauled to a third-party processing facility.",
+   "page": 25,
+   "context": {
+    "evidence": "ore toll-milled at existing third-party concentrator; mine site itself is greenfield"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Surface Infrastructure",
+   "value": 21.5,
+   "quote": "Surface Infrastructure 21.5 7.5 29.0",
+   "page": 270,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Lateral Development",
+   "value": 16.2,
+   "quote": "Lateral Development 16.2 48.8 65.0",
+   "page": 270,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Vertical Development",
+   "value": 1.2,
+   "quote": "Vertical Development 1.2 8.3 9.5",
+   "page": 270,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Underground Infrastructure",
+   "value": 2.0,
+   "quote": "Infrastructure 2.0 19.1 21.1",
+   "page": 270,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Mobile Equipment",
+   "value": 4.8,
+   "quote": "Mobile Equipment 4.8 72.0 76.8",
+   "page": 270,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Underground Haulage",
+   "value": 2.3,
+   "quote": "Underground Haulage 2.3 7.0 9.4",
+   "page": 270,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Project Indirects",
+   "value": 18.7,
+   "quote": "Project Indirects 18.7 — 18.7",
+   "page": 270,
+   "l1": "indirects",
+   "l2": "construction",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Engineering and Procurement",
+   "value": 4.8,
+   "quote": "Procurement 4.8 — 4.8",
+   "page": 270,
+   "l1": "indirects",
+   "l2": "epcm",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Sub-Total Capital Cost",
+   "value": 71.6,
+   "quote": "Sub-Total Capital Cost 71.6 167.7 246.3",
+   "page": 270,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency",
+   "value": 17.9,
+   "quote": "Contingency 17.9 — 17.9",
+   "page": 270,
+   "l1": "contingency",
+   "l2": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Capital Cost (initial)",
+   "value": 89.5,
+   "quote": "Total Capital Cost 89.5 167.7 257.2",
+   "page": 270,
+   "is_total": true,
+   "review_note": "Ore is toll-milled at a third-party (existing) concentrator, so the pre-production mine capital is recorded as growth (no process plant built); the report calls it Initial Capital.",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Surface Infrastructure",
+   "value": 7.5,
+   "quote": "Surface Infrastructure 21.5 7.5 29.0",
+   "page": 270,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Lateral Development",
+   "value": 48.8,
+   "quote": "Lateral Development 16.2 48.8 65.0",
+   "page": 270,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Vertical Development",
+   "value": 8.3,
+   "quote": "Vertical Development 1.2 8.3 9.5",
+   "page": 270,
+   "l1": "mining",
+   "l2": "ug_development",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Infrastructure",
+   "value": 19.1,
+   "quote": "Infrastructure 2.0 19.1 21.1",
+   "page": 270,
+   "l1": "mining",
+   "l2": "infrastructure",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mobile Equipment",
+   "value": 72.0,
+   "quote": "Mobile Equipment 4.8 72.0 76.8",
+   "page": 270,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Haulage",
+   "value": 7.0,
+   "quote": "Underground Haulage 2.3 7.0 9.4",
+   "page": 270,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Closure",
+   "value": 5.0,
+   "quote": "Closure — 5.0 5.0",
+   "page": 270,
+   "l1": "other",
+   "review_note": "Closure (C$5.0M) is listed in the sustaining column of the report's capital table and is part of the 167.7 sustaining total.",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Sustaining Capital",
+   "value": 167.7,
+   "quote": "Total Capital Cost 89.5 167.7 257.2",
+   "page": 270,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Lateral Development",
+   "value": 61.1,
+   "quote": "Lateral Development 7.00 61.1",
+   "page": 275,
+   "l1": "mining",
+   "part_of": "Total Mining",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Production",
+   "value": 110.0,
+   "quote": "Production 12.60 110.0",
+   "page": 275,
+   "l1": "mining",
+   "part_of": "Total Mining",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Haulage",
+   "value": 65.7,
+   "quote": "Underground Haulage 7.50 65.7",
+   "page": 275,
+   "l1": "mining",
+   "part_of": "Total Mining",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Indirects",
+   "value": 280.1,
+   "quote": "Indirects 32.20 280.1",
+   "page": 275,
+   "l1": "mining",
+   "part_of": "Total Mining",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Mining",
+   "value": 516.8,
+   "quote": "Total Mining 59.40 516.8",
+   "page": 275,
+   "l1": "mining",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface Haulage",
+   "value": 127.0,
+   "quote": "Surface Haulage 14.60 127.0",
+   "page": 275,
+   "l1": "offsite",
+   "part_of": "Total Transportation and Processing",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Toll-Milling",
+   "value": 165.4,
+   "quote": "Toll-Milling 19.00 165.4",
+   "page": 275,
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Total Transportation and Processing",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Transportation and Processing",
+   "value": 292.4,
+   "quote": "Processing 33.60 292.4",
+   "page": 275,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "CAD",
+   "review_note": "Transportation (surface haulage to third-party mill) plus toll-milling fee; no owned processing plant.",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Management, Administrative, and Technical Labour",
+   "value": 51.4,
+   "quote": "and Technical Labour 5.90 51.4",
+   "page": 275,
+   "l1": "ga",
+   "part_of": "Total General and Administrative",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Office supplies, IT, Legal, Environmental, and Consulting",
+   "value": 7.8,
+   "quote": "Environmental, and Consulting 0.90 7.8",
+   "page": 275,
+   "l1": "ga",
+   "part_of": "Total General and Administrative",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Corporate",
+   "value": 9.8,
+   "quote": "Corporate 1.10 9.8",
+   "page": 275,
+   "l1": "ga",
+   "part_of": "Total General and Administrative",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total General and Administrative",
+   "value": 64.5,
+   "quote": "Total General and Administrative 7.40 64.5",
+   "page": 275,
+   "l1": "ga",
+   "currency": "CAD",
+   "partial_breakdown": true,
+   "review_note": "Report's G&A lines (51.4+7.8+9.8=69.0; 5.90+0.90+1.10=7.90/t) do not add to the stated total 64.5 (7.40/t); stated total kept.",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 873.7,
+   "quote": "Total Operating Cost 100.40 873.7",
+   "page": 275,
+   "is_total": true,
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Lateral Development (per t)",
+   "value": 7.0,
+   "quote": "Lateral Development 7.00 61.1",
+   "page": 275,
+   "l1": "mining",
+   "part_of": "Total Mining (per t)",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Production (per t)",
+   "value": 12.6,
+   "quote": "Production 12.60 110.0",
+   "page": 275,
+   "l1": "mining",
+   "part_of": "Total Mining (per t)",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Haulage (per t)",
+   "value": 7.5,
+   "quote": "Underground Haulage 7.50 65.7",
+   "page": 275,
+   "l1": "mining",
+   "part_of": "Total Mining (per t)",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Indirects (per t)",
+   "value": 32.2,
+   "quote": "Indirects 32.20 280.1",
+   "page": 275,
+   "l1": "mining",
+   "part_of": "Total Mining (per t)",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Mining (per t)",
+   "value": 59.4,
+   "quote": "Total Mining 59.40 516.8",
+   "page": 275,
+   "l1": "mining",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface Haulage (per t)",
+   "value": 14.6,
+   "quote": "Surface Haulage 14.60 127.0",
+   "page": 275,
+   "l1": "offsite",
+   "part_of": "Total Transportation and Processing (per t)",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Toll-Milling (per t)",
+   "value": 19.0,
+   "quote": "Toll-Milling 19.00 165.4",
+   "page": 275,
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Total Transportation and Processing (per t)",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Transportation and Processing (per t)",
+   "value": 33.6,
+   "quote": "Processing 33.60 292.4",
+   "page": 275,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "CAD",
+   "review_note": "Transportation (surface haulage to third-party mill) plus toll-milling fee; no owned processing plant.",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Management, Administrative, and Technical Labour (per t)",
+   "value": 5.9,
+   "quote": "and Technical Labour 5.90 51.4",
+   "page": 275,
+   "l1": "ga",
+   "part_of": "Total General and Administrative (per t)",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Office supplies, IT, Legal, Environmental, and Consulting (per t)",
+   "value": 0.9,
+   "quote": "Environmental, and Consulting 0.90 7.8",
+   "page": 275,
+   "l1": "ga",
+   "part_of": "Total General and Administrative (per t)",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Corporate (per t)",
+   "value": 1.1,
+   "quote": "Corporate 1.10 9.8",
+   "page": 275,
+   "l1": "ga",
+   "part_of": "Total General and Administrative (per t)",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total General and Administrative (per t)",
+   "value": 7.4,
+   "quote": "Total General and Administrative 7.40 64.5",
+   "page": 275,
+   "l1": "ga",
+   "currency": "CAD",
+   "partial_breakdown": true,
+   "review_note": "Report's G&A lines do not add to the stated total; stated total kept.",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost (per t)",
+   "value": 100.4,
+   "quote": "Total Operating Cost 100.40 873.7",
+   "page": 275,
+   "is_total": true,
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

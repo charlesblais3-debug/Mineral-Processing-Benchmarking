@@ -1,0 +1,497 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Clayton Valley (Angel Island)",
+  "title": "Updated NI 43-101 Technical Report on the Feasibility Study of the Clayton Valley Lithium Project, Esmeralda County, Nevada, USA",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2026-01-03",
+  "effective_date_quote": "with an effective date of January 3, 2026",
+  "primary_commodity": "Li",
+  "by_products": [],
+  "country": "USA",
+  "region": "Nevada",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2026,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "tank_leach",
+   "dle",
+   "li_refinery"
+  ],
+  "quote": "leach and neutralization tanks, pressure filters, DLE and lithium carbonate plants",
+  "page": 32
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 7500,
+   "unit": "t/d",
+   "quote": "Nominal processing rate t/d 7,500 15,000",
+   "page": 195,
+   "statistic": "design",
+   "context": {
+    "phase": "Project Phase 1 (7,500 t/d)"
+   }
+  },
+  {
+   "parameter": "throughput_tpd",
+   "value": 15000,
+   "unit": "t/d",
+   "quote": "Nominal processing rate t/d 7,500 15,000",
+   "page": 195,
+   "statistic": "design",
+   "context": {
+    "phase": "Project Phase 2 (15,000 t/d, from year 5)"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 62,
+   "unit": "years",
+   "quote": "resulting in a mine life of 62 years",
+   "page": 31
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1149,
+   "unit": "ppm",
+   "quote": "Total Proven and Probable 287.65 1,149",
+   "page": 31,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "Li, reserve grade (ppm)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 84,
+   "unit": "%",
+   "quote": "Overall Lithium Recovery % 84 84",
+   "page": 196,
+   "metal": "Li",
+   "statistic": "design",
+   "context": {
+    "to_product": "lithium carbonate",
+    "ore_type": "Project Phases 1 and 2 design"
+   }
+  },
+  {
+   "parameter": "payable_production",
+   "value": 15000,
+   "unit": "t/y",
+   "quote": "Average annual production of 15,000 tonnes of lithium carbonate",
+   "page": 266,
+   "metal": "Li",
+   "statistic": "lom_average",
+   "context": {
+    "product": "lithium carbonate (LCE)",
+    "period": "average annual"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 24000,
+   "unit": "USD/t",
+   "quote": "The price for lithium carbonate product used in the economic model is $24,000/t",
+   "page": 264,
+   "metal": "Li",
+   "context": {
+    "product": "lithium carbonate (LCE)"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 4007,
+   "unit": "MUSD",
+   "quote": "After-tax NPV at 8% discount rate of $4.007 billion",
+   "page": 266,
+   "derived": true,
+   "context": {
+    "discount_rate_pct": 8,
+    "derived_note": "printed as $4.007 billion (DCF over first 40 years); converted to MUSD"
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 27.4,
+   "unit": "%",
+   "quote": "After-tax IRR of 27.4%",
+   "page": 266
+  },
+  {
+   "parameter": "payback_years",
+   "value": 4.9,
+   "unit": "years",
+   "quote": "Payback years 4.9",
+   "page": 266
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 4056,
+   "unit": "USD/t",
+   "quote": "$4,056/t Li2CO3 for operating costs only, no credit for NaOH",
+   "page": 266,
+   "metal": "Li",
+   "context": {
+    "basis": "operating costs only, no NaOH credit, per t Li2CO3"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "The Project areas are located near existing and planned infrastructure.",
+   "page": 32,
+   "context": {
+    "evidence": "new 1.8 km road to county road; grid power; short water pipeline"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining (Phase 1)",
+   "value": 23.5,
+   "quote": "Mining 23.5 43.7",
+   "page": 250,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site Preparation and Roads (Phase 1)",
+   "value": 3.0,
+   "quote": "Site Preparation and Roads 3.0 4.5",
+   "page": 250,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Facilities (Phase 1)",
+   "value": 611.6,
+   "quote": "Process Facilities 611.6 341.1",
+   "page": 250,
+   "l1": "process",
+   "review_note": "Includes the chlor-alkali plant (lump sum, about 482 M of Phase 1 process capital) and lithium carbonate/DLE plant",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure (Phase 1)",
+   "value": 167.5,
+   "quote": "Infrastructure 167.5 135.2",
+   "page": 250,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Working Capital (Phase 1)",
+   "value": 14.0,
+   "quote": "Working Capital 14.0 0.0",
+   "page": 250,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Costs (Phase 1)",
+   "value": 88.2,
+   "quote": "Owner’s Costs 88.2 62.8",
+   "page": 250,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM (Phase 1)",
+   "value": 24.1,
+   "quote": "EPCM 24.1 19.5",
+   "page": 250,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Freight (Phase 1)",
+   "value": 4.7,
+   "quote": "Freight 4.7 3.4",
+   "page": 250,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency (Phase 1)",
+   "value": 60.7,
+   "quote": "Contingency 60.7 50.0",
+   "page": 250,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Capital Cost (Phase 1)",
+   "value": 997.4,
+   "quote": "Total Capital Costs 997.4 660.2",
+   "page": 251,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Phase 1 initial column; includes 14.0 M working capital; Phase 2 (660.2 M) loaded as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Mining (Phase 2 expansion)",
+   "value": 43.7,
+   "quote": "Mining 23.5 43.7",
+   "page": 250,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Site Preparation and Roads (Phase 2 expansion)",
+   "value": 4.5,
+   "quote": "Site Preparation and Roads 3.0 4.5",
+   "page": 250,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Process Facilities (Phase 2 expansion)",
+   "value": 341.1,
+   "quote": "Process Facilities 611.6 341.1",
+   "page": 250,
+   "l1": "process",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Infrastructure (Phase 2 expansion)",
+   "value": 135.2,
+   "quote": "Infrastructure 167.5 135.2",
+   "page": 250,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Owner's Costs (Phase 2 expansion)",
+   "value": 62.8,
+   "quote": "Owner’s Costs 88.2 62.8",
+   "page": 250,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "EPCM (Phase 2 expansion)",
+   "value": 19.5,
+   "quote": "EPCM 24.1 19.5",
+   "page": 250,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Freight (Phase 2 expansion)",
+   "value": 3.4,
+   "quote": "Freight 4.7 3.4",
+   "page": 250,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency (Phase 2 expansion)",
+   "value": 50.0,
+   "quote": "Contingency 60.7 50.0",
+   "page": 250,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Capital Cost (Phase 2 expansion)",
+   "value": 660.2,
+   "quote": "Total Capital Costs 997.4 660.2",
+   "page": 251,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Project Phase 2 expansion to 15,000 t/d (year 5)"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Reclamation cost estimate",
+   "value": 13.4,
+   "quote": "preliminary reclamation cost estimate of $13.4 million",
+   "page": 34,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (Phase 1)",
+   "value": 5.25,
+   "quote": "Mining 12,648 5.25",
+   "page": 259,
+   "l1": "mining",
+   "basis_unit": "per_t_milled",
+   "context": {
+    "phase": "Project Phase 1 (7,500 t/d)"
+   },
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process (Phase 1)",
+   "value": 9.24,
+   "quote": "Process 22,272 9.24",
+   "page": 259,
+   "l1": "processing",
+   "basis_unit": "per_t_milled",
+   "context": {
+    "phase": "Project Phase 1 (7,500 t/d)"
+   },
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process (chlor-alkali plant) (Phase 1)",
+   "value": 13.79,
+   "quote": "Process (chlor-alkali plant) 33,254 13.79",
+   "page": 259,
+   "l1": "processing",
+   "basis_unit": "per_t_milled",
+   "context": {
+    "phase": "Project Phase 1 (7,500 t/d)"
+   },
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A (Phase 1)",
+   "value": 2.32,
+   "quote": "G&A 5,583 2.32",
+   "page": 259,
+   "l1": "ga",
+   "basis_unit": "per_t_milled",
+   "context": {
+    "phase": "Project Phase 1 (7,500 t/d)"
+   },
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total (Phase 1)",
+   "value": 30.59,
+   "quote": "Total 73,757 30.59",
+   "page": 259,
+   "is_total": true,
+   "basis_unit": "per_t_milled",
+   "context": {
+    "phase": "Project Phase 1 (7,500 t/d)"
+   },
+   "multiplier": "",
+   "review_note": "Phase 1 averages; Phase 2 (15,000 t/d) is 22.16 $/t feed; sustaining capital is included in opex per report; NaOH by-product credit NOT deducted"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (Phase 1, per t LCE)",
+   "value": 1092,
+   "quote": "Mining 12,648 5.25 1,092",
+   "page": 259,
+   "l1": "mining",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "phase": "Project Phase 1 (7,500 t/d)",
+    "product": "lithium carbonate (LCE)"
+   },
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process (Phase 1, per t LCE)",
+   "value": 1829,
+   "quote": "Process 22,272 9.24 1,829",
+   "page": 259,
+   "l1": "processing",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "phase": "Project Phase 1 (7,500 t/d)",
+    "product": "lithium carbonate (LCE)"
+   },
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process (chlor-alkali plant) (Phase 1, per t LCE)",
+   "value": 2730,
+   "quote": "Process (chlor-alkali plant) 33,254 13.79 2,730",
+   "page": 259,
+   "l1": "processing",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "phase": "Project Phase 1 (7,500 t/d)",
+    "product": "lithium carbonate (LCE)"
+   },
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A (Phase 1, per t LCE)",
+   "value": 458,
+   "quote": "G&A 5,583 2.32 458",
+   "page": 259,
+   "l1": "ga",
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "phase": "Project Phase 1 (7,500 t/d)",
+    "product": "lithium carbonate (LCE)"
+   },
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total (Phase 1, per t LCE)",
+   "value": 6110,
+   "quote": "Total 73,757 30.59 6,110",
+   "page": 259,
+   "is_total": true,
+   "basis_unit": "per_t_concentrate",
+   "context": {
+    "phase": "Project Phase 1 (7,500 t/d)",
+    "product": "lithium carbonate (LCE)"
+   },
+   "multiplier": ""
+  }
+ ]
+}

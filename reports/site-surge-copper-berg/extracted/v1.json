@@ -1,0 +1,628 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Berg",
+  "title": "Berg Copper Project NI 43-101 Technical Report and Pre-Feasibility Study",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2026-06-12",
+  "effective_date_quote": "Effective Date June 12, 2026",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Mo",
+   "Ag",
+   "Au"
+  ],
+  "country": "Canada",
+  "region": "British Columbia",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "CAD",
+  "cost_base_year": 2026,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "flotation",
+   "regrind"
+  ],
+  "quote": "SAG milling with trommel screen and pebbl e recycle followed by ball milling with cyclone classification  Copper and molybdenum bulk flotation with coarse and fine regrinding",
+  "page": 270
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 120000,
+   "unit": "t/d",
+   "quote": "Nominal throughput of 120,000 t/d or 43.8 Mt/a",
+   "page": 270,
+   "statistic": "design"
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 43.8,
+   "unit": "Mt/a",
+   "quote": "Nominal throughput of 120,000 t/d or 43.8 Mt/a",
+   "page": 270,
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 160,
+   "unit": "µm",
+   "quote": "Grinding circuit product s ize, P 80 µm 160",
+   "page": 271,
+   "statistic": "design"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 17.7,
+   "unit": "kWh/t",
+   "quote": "Bond ball mill work index – design kWh/t 17.7",
+   "page": 271,
+   "statistic": "design",
+   "context": {
+    "test": "Bond ball mill (design value)"
+   }
+  },
+  {
+   "parameter": "axb",
+   "value": 26.2,
+   "unit": "",
+   "quote": "JK Drop Weight Axb value – design - 26.2",
+   "page": 271,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.22,
+   "unit": "%",
+   "quote": "LOM Cu grade % 0.22%",
+   "page": 44,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.03,
+   "unit": "%",
+   "quote": "LOM Mo grade % 0.03%",
+   "page": 44,
+   "metal": "Mo",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 4.11,
+   "unit": "g/t",
+   "quote": "LOM Ag grade g/t 4.11",
+   "page": 44,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.02,
+   "unit": "g/t",
+   "quote": "LOM Au grade g/t 0.02",
+   "page": 44,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 84.1,
+   "unit": "%",
+   "quote": "Cu recovery % 84.1%",
+   "page": 45,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 87.7,
+   "unit": "%",
+   "quote": "Mo recovery % 87.7%",
+   "page": 45,
+   "metal": "Mo",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 55.5,
+   "unit": "%",
+   "quote": "Ag recovery % 55.5%",
+   "page": 45,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 52.0,
+   "unit": "%",
+   "quote": "Au recovery % 52.0%",
+   "page": 45,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4.75,
+   "unit": "USD/lb",
+   "quote": "Copper price US$ /lbs 4.75",
+   "page": 44,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 20.0,
+   "unit": "USD/lb",
+   "quote": "Molybdenum price US$ /lbs 20.00",
+   "page": 44,
+   "metal": "Mo"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 45.0,
+   "unit": "USD/oz",
+   "quote": "Silver price US$/oz 45.00",
+   "page": 44,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3500,
+   "unit": "USD/oz",
+   "quote": "Gold price US$/oz 3,500.00",
+   "page": 44,
+   "metal": "Au"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.73,
+   "unit": "USD/CAD",
+   "quote": "Foreign exchange rate CAD:USD 0.73",
+   "page": 44,
+   "context": {
+    "pair": "USD per CAD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 4592,
+   "unit": "MCAD",
+   "quote": "the NPV discounted at 8% is C$4,592 million",
+   "page": 44,
+   "currency": "CAD",
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 23.79,
+   "unit": "%",
+   "quote": "IRR % 23.79%",
+   "page": 46
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.9,
+   "unit": "years",
+   "quote": "the post -tax payback period is 2.9 years",
+   "page": 44
+  },
+  {
+   "parameter": "cash_cost",
+   "value": -0.17,
+   "unit": "USD/lb",
+   "quote": "C1 cost – by-product basis⁽¹⁾ US$ /lb Cu (0.17)",
+   "page": 46,
+   "metal": "Cu",
+   "context": {
+    "basis": "C1 by-product, LOM"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 56.9,
+   "unit": "%",
+   "quote": "Total payable Cu Mlbs 4,695",
+   "page": 45,
+   "metal": "Cu",
+   "derived": true,
+   "context": {
+    "basis": "payable value",
+    "derived_note": "Payable Cu 4,695 Mlb x US$4.75 = 22,301; Mo 596 Mlb x US$20 = 11,920; Ag 79,776 koz x US$45 = 3,590; Au 396 koz x US$3,500 = 1,386; total 39,197 US$M"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 30.4,
+   "unit": "%",
+   "quote": "Total payable Mo Mlbs 596",
+   "page": 45,
+   "metal": "Mo",
+   "derived": true,
+   "context": {
+    "basis": "payable value",
+    "derived_note": "Payable Cu 4,695 Mlb x US$4.75 = 22,301; Mo 596 Mlb x US$20 = 11,920; Ag 79,776 koz x US$45 = 3,590; Au 396 koz x US$3,500 = 1,386; total 39,197 US$M"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 9.2,
+   "unit": "%",
+   "quote": "Total payable Ag koz 79,776",
+   "page": 45,
+   "metal": "Ag",
+   "derived": true,
+   "context": {
+    "basis": "payable value",
+    "derived_note": "Payable Cu 4,695 Mlb x US$4.75 = 22,301; Mo 596 Mlb x US$20 = 11,920; Ag 79,776 koz x US$45 = 3,590; Au 396 koz x US$3,500 = 1,386; total 39,197 US$M"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 3.5,
+   "unit": "%",
+   "quote": "Total paya ble Au koz 396",
+   "page": 45,
+   "metal": "Au",
+   "derived": true,
+   "context": {
+    "basis": "payable value",
+    "derived_note": "Payable Cu 4,695 Mlb x US$4.75 = 22,301; Mo 596 Mlb x US$20 = 11,920; Ag 79,776 koz x US$45 = 3,590; Au 396 koz x US$3,500 = 1,386; total 39,197 US$M"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "Access to the site is via forest service roads, specifically the Morice Forest Service Road (FSR) and Sibola Forest Service Road.",
+   "page": 40,
+   "context": {
+    "evidence": "existing forest service roads; BC Hydro grid tie; new 16 km access road"
+   },
+   "review_note": "Length of new 230 kV line from BC Hydro Telkwa substation not stated; new 16 km access road; classed greenfield_connected, could be remote if line is long."
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining and waste rock handling",
+   "value": 1689.8,
+   "quote": "Mining and waste rock handling 1,689.8 916.4 2,606.0",
+   "page": 43,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process plant",
+   "value": 1078.7,
+   "quote": "Process plant 1,078.7 - 1,078.7",
+   "page": 43,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings facilities",
+   "value": 449.0,
+   "quote": "Tailings facilities 449.0 629.2 1,078.2",
+   "page": 43,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "On-Site infrastructure",
+   "value": 223.2,
+   "quote": "On -Site infrastructure 223.2 26.4 249.6",
+   "page": 43,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Off-Site infrastructure",
+   "value": 129.8,
+   "quote": "Off-Site infrastructure 129.8 - 129.8",
+   "page": 43,
+   "l1": "offsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Directs",
+   "value": 3570.3,
+   "quote": "Total Directs 3,570.3 1,572.0 5,142.3",
+   "page": 43,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirects",
+   "value": 188.7,
+   "quote": "Indirects 188.7 16.0 204.7",
+   "page": 43,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM services",
+   "value": 243.3,
+   "quote": "EPCM services 243.3 - 243.3",
+   "page": 43,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's cost",
+   "value": 101.4,
+   "quote": "Owner’s cost 101.4 - 101.4",
+   "page": 43,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Indirects",
+   "value": 533.6,
+   "quote": "Total Indirects 533.6 16.0 549.6",
+   "page": 43,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 574.1,
+   "quote": "Contingency 574.1 140.6 714.7",
+   "page": 43,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Total",
+   "value": 4677.8,
+   "quote": "Project Total 4,677.8 1,728.6",
+   "page": 329,
+   "is_total": true,
+   "review_note": "Table 1-4 (p.43) prints 4,67 7.9 (split digits) and Table 1-3 4,67 7.9; Table 21-2 prints 4,677.8",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining and waste rock handling",
+   "value": 916.4,
+   "quote": "Mining and waste rock handling 1,689.8 916.4 2,606.0",
+   "page": 43,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings facilities",
+   "value": 629.2,
+   "quote": "Tailings facilities 449.0 629.2 1,078.2",
+   "page": 43,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "On-Site infrastructure",
+   "value": 26.4,
+   "quote": "On -Site infrastructure 223.2 26.4 249.6",
+   "page": 43,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Directs",
+   "value": 1572.0,
+   "quote": "Total Directs 3,570.3 1,572.0 5,142.3",
+   "page": 43,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Indirects",
+   "value": 16.0,
+   "quote": "Indirects 188.7 16.0 204.7",
+   "page": 43,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency",
+   "value": 140.6,
+   "quote": "Contingency 574.1 140.6 714.7",
+   "page": 43,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Project Total",
+   "value": 1728.6,
+   "quote": "Project Total 4,67 7.9 1,728.6 6,40 6.6",
+   "page": 43,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure cost",
+   "value": 235.7,
+   "quote": "The closure cost for the project is estimated at C$235.7 million",
+   "page": 335,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 6.86,
+   "quote": "Mining 296.0 6.86",
+   "page": 44,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process",
+   "value": 7.0,
+   "quote": "Process 304.7 7.00",
+   "page": 44,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TWMF",
+   "value": 0.24,
+   "quote": "TWMF 10.6 0.24",
+   "page": 44,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 0.9,
+   "quote": "G&A 39.2 0.90",
+   "page": 44,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 15.0,
+   "quote": "Total 650.5 15.00",
+   "page": 44,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (annual)",
+   "value": 296.0,
+   "quote": "Mining 296.0 6.86",
+   "page": 44,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "per_year",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process (annual)",
+   "value": 304.7,
+   "quote": "Process 304.7 7.00",
+   "page": 44,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "per_year",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TWMF (annual)",
+   "value": 10.6,
+   "quote": "TWMF 10.6 0.24",
+   "page": 44,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "per_year",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A (annual)",
+   "value": 39.2,
+   "quote": "G&A 39.2 0.90",
+   "page": 44,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "per_year",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total (annual)",
+   "value": 650.5,
+   "quote": "Total 650.5 15.00",
+   "page": 44,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "per_year",
+   "currency": "CAD"
+  }
+ ]
+}
