@@ -142,3 +142,22 @@ issuers:
   - { name: Silver Bull Resources, site: https://silverbullresources.com/, commodity: Ag, projects: [Sierra Mojada (resource-only reports, 2018 NI 43-101 and 2022 S-K 1300)], pages: [https://silverbullresources.com/projects/technical-reports/] }
   - { name: Fireweed Metals, site: https://fireweedmetals.com/, commodity: Zn, projects: [Macpass], pages: [https://fireweedmetals.com/macpass-project/] }
   - { name: Trevali Mining, site: https://www.trevali.com/, commodity: Zn, projects: [Caribou], pages: [https://www.trevali.com/operations/caribou-mine/] }
+  # added from search-agent candidates
+  - { name: Century Lithium, site: https://www.centurylithium.com, commodity: Li, projects: [Clayton Valley], pages: [https://www.centurylithium.com/projects/technical-report/] }
+  - { name: E3 Lithium, site: https://www.e3lithium.ca, commodity: Li, projects: [Clearwater], pages: [https://www.e3lithium.ca] }
+  - { name: New World Resources, site: https://newworldres.com, commodity: Cu, projects: [Antler], pages: [https://newworldres.com] }
+  - { name: NorthIsle Copper and Gold, site: https://www.northisle.ca, commodity: Cu, projects: [North Island], pages: [https://www.northisle.ca/north-island-project/technical-reports/] }
+  - { name: Surge Copper, site: https://surgecopper.com, commodity: Cu, projects: [Berg], pages: [https://surgecopper.com/] }
+  - { name: Lithium Ionic, site: https://www.lithiumionic.com, commodity: Li, projects: [Bandeira], pages: [https://www.lithiumionic.com/investors/reports-filings/] }
+  - { name: Sayona Mining, site: https://sayonamining.com.au, commodity: Li, projects: [Authier], pages: [https://announcements.asx.com.au] }
+  - { name: Bravo Mining Corp., site: https://bravomining.com, commodity: PGM, projects: [Luanga], pages: [https://bravomining.com/luanga-project/technical-reports/] }
+  - { name: Clean Air Metals Inc., site: https://cleanairmetals.ca, commodity: PGM, projects: [Thunder Bay North], pages: [https://cleanairmetals.ca/projects/thunder-bay-north-critical-metals/, https://cleanairmetals.ca/investors/filings/] }
+  - { name: Genmin Ltd, site: https://www.genmin.com.au, commodity: Fe, projects: [Baniaka], pages: [https://announcements.asx.com.au/] }
+  - { name: Legacy Iron Ore Ltd, site: https://www.legacyiron.com.au, commodity: Fe, projects: [Mt Bevan Magnetite], pages: [https://announcements.asx.com.au/] }
+  - { name: Lunnon Metals Ltd, site: https://www.lunnonmetals.com.au, commodity: Ni, projects: [Baker], pages: [https://announcements.asx.com.au/] }
+  - { name: Estrella Resources Ltd, site: https://www.estrellaresources.com.au, commodity: Ni, projects: [Spargoville 5A], pages: [https://announcements.asx.com.au/] }
+  - { name: Sphere Minerals Ltd, site: https://announcements.asx.com.au, commodity: Fe, projects: [El Aouj East], pages: [https://announcements.asx.com.au/] }
+  - { name: BC Iron Ltd, site: https://announcements.asx.com.au, commodity: Fe, projects: [Nullagine], pages: [https://announcements.asx.com.au/] }
+  - { name: Iron Road Ltd, site: https://ironroadlimited.com.au, commodity: Fe, projects: [Central Eyre Iron Project], pages: [https://ironroadlimited.com.au/index.php/central-eyre-iron-project/definitive-feasibility] }
+  - { name: Aya Gold & Silver, site: https://ayagoldsilver.com, commodity: Ag, projects: [Boumadine], pages: [https://ayagoldsilver.com/portfolio/boumadine/] }
+  - { name: Silverco Mining, site: https://silvercomining.com, commodity: Ag, projects: [Cusi, La Negra], pages: [https://silvercomining.com/projects/cusi-mine-complex/technical-reports/, https://silvercomining.com/projects/la-negra-mine/technical-reports/] }
