@@ -1,0 +1,19 @@
+{
+  "url": "https://wp-alkane-2023.s3.ap-southeast-2.amazonaws.com/media/2025/07/slr_20250328_mandalay_bjorkdal_ni43101_rev1.pdf",
+  "source": "agent_search",
+  "issuer": "Mandalay Resources",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "project": "Bjorkdal",
+  "commodity": "Au",
+  "report_id": "site-mandalay-resources-bjorkdal",
+  "sha256": "c31212fb54b6d16019590947e84ee40ba06a67f049dbf1e58c20f2d79fcbf362",
+  "bytes": 16958190,
+  "format": "pdf",
+  "pages": 272,
+  "parsed_on": "2026-12-02"
+}

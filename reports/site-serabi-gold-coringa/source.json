@@ -1,0 +1,19 @@
+{
+  "url": "https://wp-serabi-2023.s3.eu-west-2.amazonaws.com/media/2024/11/2024-11-13-Technical-Report-Coringa.pdf",
+  "source": "agent_search",
+  "issuer": "Serabi Gold",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "Coringa",
+  "commodity": "Au",
+  "report_id": "site-serabi-gold-coringa",
+  "sha256": "175909090718d79d8b089c3b76a48b81a8505e7af72b03af148b489a88f8a652",
+  "bytes": 8492458,
+  "format": "pdf",
+  "pages": 172,
+  "parsed_on": "2026-12-02"
+}

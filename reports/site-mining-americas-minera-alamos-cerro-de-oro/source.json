@@ -1,0 +1,19 @@
+{
+  "url": "https://miningamericas.gold/site/assets/files/4004/ni-43-101_tech_report_preliminary_economic_assessement.pdf",
+  "source": "agent_search",
+  "issuer": "Mining Americas (Minera Alamos)",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "Cerro de Oro",
+  "commodity": "Au",
+  "report_id": "site-mining-americas-minera-alamos-cerro-de-oro",
+  "sha256": "7a6dad2b11f9e32ed9e859ad9bf3f8811e65fd9d761f48dd48b947fb120a24df",
+  "bytes": 10413566,
+  "format": "pdf",
+  "pages": 177,
+  "parsed_on": "2026-12-02"
+}

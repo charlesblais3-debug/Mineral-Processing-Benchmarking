@@ -1,0 +1,19 @@
+{
+  "url": "https://minera-irl.com/site/assets/files/7393/ollachea-ni-43-101-report-august-2021-final-medium-res-with-certs.pdf",
+  "source": "agent_search",
+  "issuer": "Minera IRL",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "project": "Ollachea",
+  "commodity": "Au",
+  "report_id": "site-minera-irl-ollachea",
+  "sha256": "2238b77cd77c4423dd3c27dd0a335feb4bbfa04b0577df764d4ba37c39395813",
+  "bytes": 9998853,
+  "format": "pdf",
+  "pages": 228,
+  "parsed_on": "2026-12-02"
+}

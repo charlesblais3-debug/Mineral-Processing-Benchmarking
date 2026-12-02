@@ -1,0 +1,351 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Baniaka",
+  "title": "Positive PFS outcome for scalable 5Mtpa mining operation at Baniaka (ASX Announcement and PFS Executive Summary)",
+  "standard": "JORC",
+  "study_level": "PFS",
+  "effective_date": "2022-11-16",
+  "effective_date_quote": "16 November 2022",
+  "primary_commodity": "Fe",
+  "by_products": [],
+  "country": "Gabon",
+  "region": "Haut-Ogooue",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "secondary_crush",
+   "dms",
+   "tails_thickener",
+   "tails_filter"
+  ],
+  "quote": "primary and secondary crushing, scrubbing and size classification; a beneficiation section comprising of four (4) x DMS modules, a spiral separation module, products and rejects handling (thickening and filtration prior to stacking in a valley fill storage facility)",
+  "page": 22
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 9.2,
+   "unit": "Mt/a",
+   "quote": "Over the LOM, ROM ore production averages 9.2Mtpa.",
+   "page": 21,
+   "statistic": "lom_average",
+   "context": {
+    "phase": "ROM ore to plant; plant sized for 5 Mtpa of product"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 46.9,
+   "unit": "%",
+   "quote": "Fe ROM Grade % 46.9",
+   "page": 37,
+   "metal": "Fe",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 61.2,
+   "unit": "%",
+   "quote": "Lump Ore - Fe Grade % 61.2",
+   "page": 37,
+   "metal": "Fe",
+   "context": {
+    "concentrate": "Lump"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 61.8,
+   "unit": "%",
+   "quote": "Fines - Fe Grade % 61.8",
+   "page": 37,
+   "metal": "Fe",
+   "context": {
+    "concentrate": "Fines"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 61.2,
+   "unit": "%",
+   "quote": "Pellet Feed - Fe Grade % 61.2",
+   "page": 37,
+   "metal": "Fe",
+   "context": {
+    "concentrate": "Pellet Feed"
+   }
+  },
+  {
+   "parameter": "mass_yield_pct",
+   "value": 62,
+   "unit": "%",
+   "quote": "for an overall average yield of 62%",
+   "page": 21,
+   "statistic": "mean",
+   "context": {
+    "product": "Lump + Fines, DID pilot-scale test work (Bond)"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 97,
+   "unit": "USD/t",
+   "quote": "averaging US$97 per dmt over that period",
+   "page": 39,
+   "metal": "Fe",
+   "context": {
+    "product": "AME 62% Fe CFR North China forecast, average 2024-2035"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 391,
+   "unit": "MUSD",
+   "quote": "NPV Post Tax US$M (AU$M*) 391 (601)",
+   "page": 38,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 38.0,
+   "unit": "%",
+   "quote": "Post-Tax IRR % 38.0",
+   "page": 38
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.7,
+   "unit": "years",
+   "quote": "Post-Tax Payback Period Years 2.7",
+   "page": 38
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 59,
+   "unit": "USD/t",
+   "quote": "C1 Costs US$ / dmt product 59",
+   "page": 38,
+   "metal": "Fe",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "per dmt product, incl. road haulage, rail, port and transhipment"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 67,
+   "unit": "USD/t",
+   "quote": "AISC US$ / dmt product 67",
+   "page": 38,
+   "metal": "Fe",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "per dmt product"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.65,
+   "unit": "USD/AUD",
+   "quote": "a flat exchange rate of 0.65 AU$ per US$ used for presentation",
+   "page": 36,
+   "context": {
+    "pair": "USD per AUD (US$610M = AU$938M)"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "Grand Poubara was built by Sinohydro in 2016 and is located approximately 35km north north-east from Baniaka",
+   "page": 27,
+   "context": {
+    "evidence": "new site; 35 km power line to hydro, existing access road, rail siding at TGR"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Accommodation village and processing facility site preparation",
+   "value": 12.0,
+   "quote": "Accommodation village and processing facility site preparation 12.0",
+   "page": 35,
+   "l1": "onsite_infra",
+   "l2": "camp",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Processing facility",
+   "value": 82.0,
+   "quote": "Processing facility 82.0",
+   "page": 35,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Non-process Infrastructure",
+   "value": 21.7,
+   "quote": "Non-process Infrastructure 21.7",
+   "page": 35,
+   "l1": "onsite_infra",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Power supply and transmission",
+   "value": 20.7,
+   "quote": "Power supply and transmission 20.7",
+   "page": 35,
+   "l1": "offsite_infra",
+   "l2": "power",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Haul road & fleet, and rail siding",
+   "value": 44.8,
+   "quote": "Haul road & fleet, and rail siding 44.8",
+   "page": 35,
+   "l1": "offsite_infra",
+   "l2": "port_rail",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Surface water management and rejects storage",
+   "value": 3.3,
+   "quote": "Surface water management and rejects storage 3.3",
+   "page": 35,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPC",
+   "value": 6.2,
+   "quote": "EPC 6.2",
+   "page": 35,
+   "l1": "indirects",
+   "l2": "epcm",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Costs",
+   "value": 10.1,
+   "quote": "Owner’s Costs 10.1",
+   "page": 35,
+   "l1": "owners",
+   "l2": "owners",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total",
+   "value": 200.8,
+   "quote": "Total 200.8",
+   "page": 35,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "LOM sustaining capital",
+   "value": 26,
+   "quote": "A LOM sustaining capital estimate of US$26 million",
+   "page": 35,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (in pit) and ex-pit material movements",
+   "value": 12.2,
+   "quote": "Mining (in pit) and ex-pit material movements 12.20",
+   "page": 36,
+   "l1": "mining",
+   "review_note": "Per dry metric tonne of product sold (lump, fines, pellet feed), not per tonne of ore.",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 4.15,
+   "quote": "Processing 4.15",
+   "page": 36,
+   "l1": "processing",
+   "l2": "other",
+   "review_note": "Per dry metric tonne of product sold (lump, fines, pellet feed), not per tonne of ore.",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A costs",
+   "value": 1.3,
+   "quote": "G&A costs 1.30",
+   "page": 36,
+   "l1": "ga",
+   "review_note": "Per dry metric tonne of product sold (lump, fines, pellet feed), not per tonne of ore.",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sub-Total Mine Costs",
+   "value": 17.65,
+   "quote": "Sub-Total Mine Costs 17.65",
+   "page": 36,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Ex-mine logistics costs",
+   "value": 42.1,
+   "quote": "Ex-mine logistics costs 42.10",
+   "page": 36,
+   "l1": "offsite",
+   "review_note": "Haulage to rail siding, rail, port and transhipment; included in the stated total.",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 59.75,
+   "quote": "Total 59.75",
+   "page": 36,
+   "is_total": true,
+   "review_note": "Per dry metric tonne of product sold (lump, fines, pellet feed), not per tonne of ore.",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate"
+  }
+ ]
+}
