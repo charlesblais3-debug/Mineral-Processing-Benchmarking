@@ -1,0 +1,403 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "El Aouj East",
+  "title": "Completion of the El Aouj East Feasibility Study and Updates to the Ore Reserves at El Aouj East (ASX Release, with BBA Ore Reserves Statement)",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2015-11-26",
+  "effective_date_quote": "26 November 2015",
+  "primary_commodity": "Fe",
+  "by_products": [],
+  "country": "Mauritania",
+  "region": "",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2015,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "magnetic_sep"
+  ],
+  "quote": "The process flow sheet used to beneficiate the ore is based on dry magnetic separation.",
+  "page": 2
+ },
+ "facts": [
+  {
+   "parameter": "head_grade_lom",
+   "value": 34.8,
+   "unit": "%",
+   "quote": "Total 931.1 34.8 43.6 69.2 50.0",
+   "page": 21,
+   "metal": "Fe",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "mass_yield_pct",
+   "value": 45,
+   "unit": "%",
+   "quote": "Grand Total 931 143 378 420 722 680 45%",
+   "page": 16,
+   "statistic": "lom_average",
+   "context": {
+    "product": "66.5% Fe concentrate (LOM mine plan, Table 10)"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 66.5,
+   "unit": "%",
+   "quote": "a target concentrate grade of 66.5% Fe",
+   "page": 1,
+   "metal": "Fe",
+   "context": {
+    "concentrate": "sinter feed concentrate (target)"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 80,
+   "unit": "USD/t",
+   "quote": "US$80 Base Case IODEX 62 Price. (Inferred treated as waste)",
+   "page": 6,
+   "metal": "Fe",
+   "context": {
+    "product": "IODEX 62 base-case price used for pit optimisation (Case 2, selected for the Feasibility Study)"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Loading Equipment",
+   "value": 56.7,
+   "quote": "Loading Equipment M$ 56.7 0.0 134.4",
+   "page": 19,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Hauling Equipment",
+   "value": 93.8,
+   "quote": "Hauling Equipment M$ 93.8 100.4 247.9",
+   "page": 19,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Drilling & Blasting Equipment",
+   "value": 24.2,
+   "quote": "Drilling & Blasting Equipment M$ 24.2 0.0 67.2",
+   "page": 19,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Auxiliary Equipment",
+   "value": 42.5,
+   "quote": "Auxiliary Equipment M$ 42.5 8.1 139.6",
+   "page": 19,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Other Equipment",
+   "value": 7.0,
+   "quote": "Other Equipment M$ 7.0 0.0 10.3",
+   "page": 19,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Mine CAPEX (initial)",
+   "value": 224.1,
+   "quote": "Total Mine CAPEX M$ 224.1 108.4 599.41",
+   "page": 19,
+   "is_subtotal": true,
+   "review_note": "Mining-equipment capital only (loading, hauling, drilling & blasting, auxiliary); the document gives no process plant or infrastructure capital, so this is not total project capex.",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Hauling Equipment",
+   "value": 100.4,
+   "quote": "Hauling Equipment M$ 93.8 100.4 247.9",
+   "page": 19,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Auxiliary Equipment",
+   "value": 8.1,
+   "quote": "Auxiliary Equipment M$ 42.5 8.1 139.6",
+   "page": 19,
+   "l1": "mining",
+   "l2": "equipment",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Mine CAPEX (sustaining LOM)",
+   "value": 108.4,
+   "quote": "Total Mine CAPEX M$ 224.1 108.4 599.41",
+   "page": 19,
+   "is_subtotal": true,
+   "review_note": "Mining-equipment sustaining capital only; a separate 'replacement CAPEX' column (599.41 M$) is not extracted.",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Loading",
+   "value": 545268128,
+   "quote": "Loading $545 268 128",
+   "page": 20,
+   "l1": "mining",
+   "part_of": "Total OPEX (mine)",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Hauling",
+   "value": 2353989437,
+   "quote": "Hauling $2 353 989 437",
+   "page": 20,
+   "l1": "mining",
+   "part_of": "Total OPEX (mine)",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Blasting",
+   "value": 738055073,
+   "quote": "Blasting $738 055 073",
+   "page": 20,
+   "l1": "mining",
+   "part_of": "Total OPEX (mine)",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Drilling",
+   "value": 488584137,
+   "quote": "Drilling $488 584 137",
+   "page": 20,
+   "l1": "mining",
+   "part_of": "Total OPEX (mine)",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Auxiliary Equipment",
+   "value": 615126345,
+   "quote": "Auxiliary Equipment $615 126 345",
+   "page": 20,
+   "l1": "mining",
+   "part_of": "Total OPEX (mine)",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Maintenance Personnel",
+   "value": 317854178,
+   "quote": "Maintenance Personnel $317 854 178",
+   "page": 20,
+   "l1": "mining",
+   "part_of": "Total OPEX (mine)",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Salaried Personnel",
+   "value": 198023045,
+   "quote": "Salaried Personnel $198 023 045",
+   "page": 20,
+   "l1": "mining",
+   "part_of": "Total OPEX (mine)",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Services",
+   "value": 36290083,
+   "quote": "Services $36 290 083",
+   "page": 20,
+   "l1": "mining",
+   "part_of": "Total OPEX (mine)",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Contract Mining",
+   "value": 48595200,
+   "quote": "Contract Mining $48 595 200",
+   "page": 20,
+   "l1": "mining",
+   "part_of": "Total OPEX (mine)",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total OPEX (mine)",
+   "value": 5341785626,
+   "quote": "Total OPEX $5 341 785 626",
+   "page": 20,
+   "l1": "mining",
+   "is_total": true,
+   "review_note": "Mine operating cost only (loading to contract mining); processing, G&A and logistics costs are not in this document.",
+   "multiplier": "",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Loading (per t)",
+   "value": 0.24,
+   "quote": "Loading $545 268 128 $0.24",
+   "page": 20,
+   "l1": "mining",
+   "part_of": "Total OPEX (mine) per t",
+   "review_note": "Basis of 'cost per tonne' not stated in the table; LOM total / total material moved (2,274 Mt in Table 10) reproduces it, so recorded as per tonne moved.",
+   "multiplier": "",
+   "basis_unit": "per_t_moved"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Hauling (per t)",
+   "value": 1.03,
+   "quote": "Hauling $2 353 989 437 $1.03",
+   "page": 20,
+   "l1": "mining",
+   "part_of": "Total OPEX (mine) per t",
+   "review_note": "Basis of 'cost per tonne' not stated in the table; LOM total / total material moved (2,274 Mt in Table 10) reproduces it, so recorded as per tonne moved.",
+   "multiplier": "",
+   "basis_unit": "per_t_moved"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Blasting (per t)",
+   "value": 0.32,
+   "quote": "Blasting $738 055 073 $0.32",
+   "page": 20,
+   "l1": "mining",
+   "part_of": "Total OPEX (mine) per t",
+   "review_note": "Basis of 'cost per tonne' not stated in the table; LOM total / total material moved (2,274 Mt in Table 10) reproduces it, so recorded as per tonne moved.",
+   "multiplier": "",
+   "basis_unit": "per_t_moved"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Drilling (per t)",
+   "value": 0.21,
+   "quote": "Drilling $488 584 137 $0.21",
+   "page": 20,
+   "l1": "mining",
+   "part_of": "Total OPEX (mine) per t",
+   "review_note": "Basis of 'cost per tonne' not stated in the table; LOM total / total material moved (2,274 Mt in Table 10) reproduces it, so recorded as per tonne moved.",
+   "multiplier": "",
+   "basis_unit": "per_t_moved"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Auxiliary Equipment (per t)",
+   "value": 0.27,
+   "quote": "Auxiliary Equipment $615 126 345 $0.27",
+   "page": 20,
+   "l1": "mining",
+   "part_of": "Total OPEX (mine) per t",
+   "review_note": "Basis of 'cost per tonne' not stated in the table; LOM total / total material moved (2,274 Mt in Table 10) reproduces it, so recorded as per tonne moved.",
+   "multiplier": "",
+   "basis_unit": "per_t_moved"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Maintenance Personnel (per t)",
+   "value": 0.14,
+   "quote": "Maintenance Personnel $317 854 178 $0.14",
+   "page": 20,
+   "l1": "mining",
+   "part_of": "Total OPEX (mine) per t",
+   "review_note": "Basis of 'cost per tonne' not stated in the table; LOM total / total material moved (2,274 Mt in Table 10) reproduces it, so recorded as per tonne moved.",
+   "multiplier": "",
+   "basis_unit": "per_t_moved"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Salaried Personnel (per t)",
+   "value": 0.09,
+   "quote": "Salaried Personnel $198 023 045 $0.09",
+   "page": 20,
+   "l1": "mining",
+   "part_of": "Total OPEX (mine) per t",
+   "review_note": "Basis of 'cost per tonne' not stated in the table; LOM total / total material moved (2,274 Mt in Table 10) reproduces it, so recorded as per tonne moved.",
+   "multiplier": "",
+   "basis_unit": "per_t_moved"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Services (per t)",
+   "value": 0.02,
+   "quote": "Services $36 290 083 $0.02",
+   "page": 20,
+   "l1": "mining",
+   "part_of": "Total OPEX (mine) per t",
+   "review_note": "Basis of 'cost per tonne' not stated in the table; LOM total / total material moved (2,274 Mt in Table 10) reproduces it, so recorded as per tonne moved.",
+   "multiplier": "",
+   "basis_unit": "per_t_moved"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Contract Mining (per t)",
+   "value": 0.02,
+   "quote": "Contract Mining $48 595 200 $0.02",
+   "page": 20,
+   "l1": "mining",
+   "part_of": "Total OPEX (mine) per t",
+   "review_note": "Basis of 'cost per tonne' not stated in the table; LOM total / total material moved (2,274 Mt in Table 10) reproduces it, so recorded as per tonne moved.",
+   "multiplier": "",
+   "basis_unit": "per_t_moved"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total OPEX (mine) per t",
+   "value": 2.35,
+   "quote": "Total OPEX $5 341 785 626 $2.35",
+   "page": 20,
+   "l1": "mining",
+   "is_total": true,
+   "review_note": "Basis of 'cost per tonne' not stated in the table; LOM total / total material moved (2,274 Mt in Table 10) reproduces it, so recorded as per tonne moved.",
+   "multiplier": "",
+   "basis_unit": "per_t_moved"
+  }
+ ]
+}
