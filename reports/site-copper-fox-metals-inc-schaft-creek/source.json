@@ -1,0 +1,19 @@
+{
+  "url": "https://cvufeuoetoiibxunvezh.supabase.co/storage/v1/object/public/build-assets/49b52636-b5af-49b9-96bd-5af16291dbed/files/5706c895-copper-fox-metals-feasibility-study-january-23-2013.pdf",
+  "source": "agent_search",
+  "issuer": "Copper Fox Metals Inc",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "project": "Schaft Creek",
+  "commodity": "Cu",
+  "report_id": "site-copper-fox-metals-inc-schaft-creek",
+  "sha256": "5ecbc3ae61032b4078f6b6f0da76b79c1d0ba7ded62129e5b05577d6fd0d03ac",
+  "bytes": 15159730,
+  "format": "pdf",
+  "pages": 604,
+  "parsed_on": "2026-12-02"
+}

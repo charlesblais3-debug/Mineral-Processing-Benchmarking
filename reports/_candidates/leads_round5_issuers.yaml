@@ -1,0 +1,12 @@
+- { name: Boab Metals, site: https://www.boabmetals.com.au, commodity: Zn, projects: [Sorby Hills], pages: [https://www.boabmetals.com.au/investors] }
+- { name: Ora Banda Mining, site: https://orabandamining.com.au, commodity: Au, projects: [Davyhurst], pages: [https://orabandamining.com.au/investors/] }
+- { name: Develop Global, site: https://developglobal.com, commodity: Zn, projects: [Sulphur Springs], pages: [https://developglobal.com/investors/] }
+- { name: Ramelius Resources, site: https://www.rameliusresources.com.au, commodity: Au, projects: [Rebecca-Roe], pages: [https://www.rameliusresources.com.au/assets/rebecca-roe-project/] }
+- { name: Toubani Resources, site: https://www.toubaniresources.com, commodity: Au, projects: [Kobada], pages: [https://www.toubaniresources.com/investors/] }
+- { name: West African Resources, site: https://www.westafricanresources.com, commodity: Au, projects: [Kiaka], pages: [https://www.westafricanresources.com/investors/] }
+- { name: Cyprium Metals, site: https://cypriummetals.com, commodity: Cu, projects: [Nifty Copper Complex], pages: [https://cypriummetals.com/investors/] }
+- { name: Tinka Resources, site: https://tinkaresources.com, commodity: Zn, projects: [Ayawilca], pages: [https://tinkaresources.com/investors/] }
+- { name: Kuya Silver, site: https://kuyasilver.com, commodity: Ag, projects: [Bethania], pages: [https://kuyasilver.com/investor/reports] }
+- { name: Copper Fox Metals, site: https://www.copperfoxmetals.com, commodity: Cu, projects: [Schaft Creek], pages: [https://www.copperfoxmetals.com/projects/schaft-creek-project/technical-reports] }
+- { name: Black Iron, site: https://blackiron.com, commodity: Fe, projects: [Shymanivske], pages: [https://blackiron.com/preliminary-economic-assessment-pea/] }
+- { name: Excellon Resources, site: https://excellonresources.com, commodity: Ag, projects: [Platosa], pages: [https://excellonresources.com/] }

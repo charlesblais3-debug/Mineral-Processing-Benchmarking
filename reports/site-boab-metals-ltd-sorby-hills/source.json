@@ -1,0 +1,19 @@
+{
+  "url": "https://announcements.asx.com.au/asxpdf/20230119/pdf/45ks9kxdxq5603.pdf",
+  "source": "agent_search",
+  "issuer": "Boab Metals Ltd",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "JORC",
+  "study_level": "FS",
+  "project": "Sorby Hills",
+  "commodity": "Zn",
+  "report_id": "site-boab-metals-ltd-sorby-hills",
+  "sha256": "d77aaa09fcfadf1bc42924adfa6d4f84a6b00037dfb51332a073421f54f65b3b",
+  "bytes": 2749548,
+  "format": "pdf",
+  "pages": 43,
+  "parsed_on": "2026-12-02"
+}
