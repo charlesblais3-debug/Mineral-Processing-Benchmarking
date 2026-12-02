@@ -64,10 +64,11 @@ python -m pipeline map-cost initial_capex "Area 200 - Grinding"
 python -m pipeline export-web
 ```
 
-This rebuilds `app/web/dist/index.html` from the database. Open that file in any browser: no server is needed. It has three parts:
+This rebuilds `app/web/dist/index.html` from the database. Open that file in any browser: no server is needed. It has four parts:
 
-- **Explore**: preset charts (initial CAPEX, process plant CAPEX, site and process OPEX per tonne, Bond work index) against throughput, with a fitted power-law curve, filters by commodity, stage and flowsheet, and a sortable project table.
-- **Estimate**: describe a project (commodity, flowsheet, t/d, optional BWi) and get peer-based ranges for CAPEX and OPEX, plus the closest comparable projects.
+- **Explore**: preset charts (initial CAPEX, process plant CAPEX, site and process OPEX per tonne, Bond work index) against throughput, with a fitted power-law curve, filters by commodity, by-product / co-product, stage, site setting, flowsheet and region, and a sortable project table. Points can be coloured by metal or by site setting.
+- **Map**: the same filters on a world map; drag a box ("Select area") to restrict the charts and table to the projects inside it.
+- **Estimate**: describe a project (commodity, flowsheet, site setting, t/d, optional BWi) and get peer-based ranges for CAPEX and OPEX, plus the closest comparable projects. The site setting scales the fitted curve by the median ratio of that setting's peers to it (for copper studies, remote greenfield peers sit near 1.4x the curve for initial CAPEX).
 - **Project sheet**: click any project or chart point. Every number has a page reference; click it to see the verbatim quote and open the report.
 
 
@@ -87,3 +88,16 @@ This rebuilds `app/web/dist/index.html` from the database. Open that file in any
   "By-product" filter listing only the by-products that occur for it (at least 3 projects), e.g. Copper:
   Gold, Silver, Molybdenum, Zinc. Picking one narrows charts, map and table to that combination (Cu-Mo, Cu-Au).
   The list is the report's payable metals, so it does not distinguish a major co-product from a minor credit.
+  Where the report states its revenue split by metal (or its LOM revenue or payable production and prices by
+  metal, recorded as derived), a by-product with at least 10 % of revenue (5 % for molybdenum) is a co-product;
+  the "Co-products only" switch narrows the filter to those. Without a stated split, the share is estimated from
+  head grade x recovery x price and labelled as an estimate.
+
+- **Site setting.** Each project is tagged brownfield (operating mine, restart, expansion, or ore to an existing
+  plant), remote greenfield (must build major off-site works: no year-round road, its own power or a power line
+  over ~50 km, a new port, rail line or pipeline, or a new access road over ~50 km) or connected greenfield
+  (year-round road and grid nearby), with a quote from the report.
+
+- **Partial unit costs.** A per-tonne line that covers only part of its category (for example crushing alone,
+  when the concentrator is costed per tonne of concentrate) is kept on the project sheet but left out of the
+  benchmark sums (`partial_scope`).
