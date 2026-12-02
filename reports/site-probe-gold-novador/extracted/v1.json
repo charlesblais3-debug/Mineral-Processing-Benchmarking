@@ -1,0 +1,539 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Novador",
+  "title": "Novador Project NI 43-101 Technical Report and Preliminary Economic Assessment, Val-d'Or, Quebec",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2024-02-13",
+  "effective_date_quote": "Effective Date: February 13, 2024",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Canada",
+  "region": "Quebec",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "study",
+  "currency": "CAD",
+  "cost_base_year": 2023,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "gravity",
+   "cil",
+   "elution_ew",
+   "cyanide_detox",
+   "tails_thickener",
+   "tails_filter"
+  ],
+  "quote": "Phase 1 (5.7 Mt/a) – Primary crushing of run-of-mine material, SAG and ball milling with cyclone classification, gravity recovery, followed by leach/carbon-in-leach (CIL) of the gravity tails and desorption with electrowinning to recover doré. Leach-adsorption tails will be treated to destroy the cyanide, before being thickened, filtered, and deposited onto a dry stack tailings stockpile.",
+  "page": 40
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 15500,
+   "unit": "t/d",
+   "quote": "Daily Process Plant Throughput t/d 15,500 19,201",
+   "page": 308,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 1 (initial capital basis)"
+   }
+  },
+  {
+   "parameter": "throughput_tpd",
+   "value": 19201,
+   "unit": "t/d",
+   "quote": "Daily Process Plant Throughput t/d 15,500 19,201",
+   "page": 308,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 2 (expansion from Year 6)"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 12.6,
+   "unit": "years",
+   "quote": "Mine Life years 12.6",
+   "page": 46
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.3,
+   "unit": "g/t",
+   "quote": "Mill Head Grade g/t 1.30",
+   "page": 46,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 95.7,
+   "unit": "%",
+   "quote": "Mill Recovery Rate % 95.70",
+   "page": 46,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 13.1,
+   "unit": "kWh/t",
+   "quote": "Bond Ball Mill Work Index, 75th percentile (BWi) kWh/t 13.1 13.1",
+   "page": 308,
+   "statistic": "p75",
+   "context": {
+    "test": "Bond ball mill, 75th percentile (design)"
+   }
+  },
+  {
+   "parameter": "bwi_rod",
+   "value": 15.3,
+   "unit": "kWh/t",
+   "quote": "Bond Rod Mill Work Index, 75th percentile (RWi) kWh/t 15.3 15.3",
+   "page": 308,
+   "statistic": "p75",
+   "context": {
+    "test": "Bond rod mill, 75th percentile (design)"
+   }
+  },
+  {
+   "parameter": "cwi",
+   "value": 20.3,
+   "unit": "kWh/t",
+   "quote": "Bond Crusher Work Index (CWi) kWh/t 20.3 20.3",
+   "page": 308,
+   "statistic": "design"
+  },
+  {
+   "parameter": "axb",
+   "value": 34.4,
+   "unit": "",
+   "quote": "SMC Axb, 25th Percentile - 34.4 34.4",
+   "page": 308,
+   "statistic": "p25",
+   "context": {
+    "test": "SMC"
+   }
+  },
+  {
+   "parameter": "ai",
+   "value": 0.141,
+   "unit": "g",
+   "quote": "Bond Abrasion Index g 0.141 0.141",
+   "page": 308,
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 70,
+   "unit": "µm",
+   "quote": "Primary Grind Size (K80) µm 70 90",
+   "page": 308,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 1; stated as K80 (Phase 2 90 um)"
+   }
+  },
+  {
+   "parameter": "plant_availability",
+   "value": 92.0,
+   "unit": "%",
+   "quote": "Operating Availability, Grinding % 92.0 92.0",
+   "page": 308,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1750,
+   "unit": "USD/oz",
+   "quote": "Gold Price US$/oz 1,750",
+   "page": 46,
+   "metal": "Au"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.74,
+   "unit": "USD/CAD",
+   "quote": "Exchange Rate USD/CAD 0.74",
+   "page": 46,
+   "context": {
+    "pair": "USD per CAD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 910,
+   "unit": "MCAD",
+   "quote": "Post-Tax NPV @ 5% C$M 910",
+   "page": 46,
+   "currency": "CAD",
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 24.4,
+   "unit": "%",
+   "quote": "Post-Tax IRR % 24.4",
+   "page": 46
+  },
+  {
+   "parameter": "payback_years",
+   "value": 4.4,
+   "unit": "years",
+   "quote": "Post-Tax Payback years 4.4",
+   "page": 46
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 841,
+   "unit": "USD/oz",
+   "quote": "Cash Costs*1 US$/oz Au 841",
+   "page": 46,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "aisc",
+   "value": 1038,
+   "unit": "USD/oz",
+   "quote": "All-In Sustaining Cost (AISC)**2 US$/oz Au 1,038",
+   "page": 46,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "With the project’s proximity to the site, there is access to multiple all-season roads, highways, and Canadian National (CN) railway paths.",
+   "page": 42,
+   "context": {
+    "evidence": "all-season roads, highways, rail; 4.98 C$M high-voltage supply"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 118.4,
+   "quote": "1000 Mining 118.4 709.5 827.9",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "On-Site Infrastructure",
+   "value": 78.5,
+   "quote": "2000 On-Site Infrastructure 78.5 27.3 105.8",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant",
+   "value": 259.7,
+   "quote": "3000 Process Plant 259.7 10.2 269.9",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Off-Site Infrastructure",
+   "value": 8.5,
+   "quote": "4000 Off-Site Infrastructure 8.5 2.9 11.3",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "offsite_infra"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Directs",
+   "value": 465.1,
+   "quote": "Total Directs 465.1 749.9 1215.0",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Indirects",
+   "value": 11.5,
+   "quote": "5000 Project Indirects 11.5 3.3 14.8",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "construction"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Delivery",
+   "value": 32.4,
+   "quote": "6000 Project Delivery 32.4 2.2 34.6",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "epcm"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Cost",
+   "value": 23.2,
+   "quote": "7000 Owner’s Cost 23.2 - 23.2",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "owners"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 70.0,
+   "quote": "8000 Contingency 70.0 62.1 132.1",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Indirects",
+   "value": 137.1,
+   "quote": "Total Indirects 137.1 67.7 204.8",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Totals (initial)",
+   "value": 602.2,
+   "quote": "Project Totals 602.2 817.5 1419.7",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining (sustaining)",
+   "value": 709.5,
+   "quote": "1000 Mining 118.4 709.5 827.9",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "On-Site Infrastructure (sustaining)",
+   "value": 27.3,
+   "quote": "2000 On-Site Infrastructure 78.5 27.3 105.8",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Plant (sustaining)",
+   "value": 10.2,
+   "quote": "3000 Process Plant 259.7 10.2 269.9",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Off-Site Infrastructure (sustaining)",
+   "value": 2.9,
+   "quote": "4000 Off-Site Infrastructure 8.5 2.9 11.3",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "offsite_infra"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Directs (sustaining)",
+   "value": 749.9,
+   "quote": "Total Directs 465.1 749.9 1215.0",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Project Indirects (sustaining)",
+   "value": 3.3,
+   "quote": "5000 Project Indirects 11.5 3.3 14.8",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "construction"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Project Delivery (sustaining)",
+   "value": 2.2,
+   "quote": "6000 Project Delivery 32.4 2.2 34.6",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "epcm"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency (sustaining)",
+   "value": 62.1,
+   "quote": "8000 Contingency 70.0 62.1 132.1",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Indirects (sustaining)",
+   "value": 67.7,
+   "quote": "Total Indirects 137.1 67.7 204.8",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Project Totals (sustaining)",
+   "value": 817.5,
+   "quote": "Project Totals 602.2 817.5 1419.7",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure costs",
+   "value": 63.7,
+   "quote": "Closure costs are estimated at C$63.7 million",
+   "page": 44,
+   "is_total": true,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 33.03,
+   "quote": "Mining 219.4 40.38 194.5 29.27 2,653 33.03",
+   "page": 45,
+   "l1": "mining",
+   "multiplier": "",
+   "currency": "CAD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process",
+   "value": 9.8,
+   "quote": "Process 68.4 12.08 59.8 8.54 787 9.80",
+   "page": 45,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "currency": "CAD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 1.69,
+   "quote": "G&A 10.8 1.91 10.8 1.54 136 1.69",
+   "page": 45,
+   "l1": "ga",
+   "multiplier": "",
+   "currency": "CAD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total operating cost",
+   "value": 44.52,
+   "quote": "Total 298.6 54.38 265.1 39.35 3,576 44.52",
+   "page": 45,
+   "is_total": true,
+   "multiplier": "",
+   "currency": "CAD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open Pit Mining Cost",
+   "value": 2.88,
+   "quote": "Open Pit Mining Cost C$/t mined 2.88",
+   "page": 46,
+   "l1": "mining",
+   "multiplier": "",
+   "currency": "CAD",
+   "basis_unit": "per_t_mined"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining Cost",
+   "value": 88.07,
+   "quote": "Underground Mining Cost C$/t mined 88.07",
+   "page": 46,
+   "l1": "mining",
+   "multiplier": "",
+   "currency": "CAD",
+   "basis_unit": "per_t_mined"
+  }
+ ]
+}
