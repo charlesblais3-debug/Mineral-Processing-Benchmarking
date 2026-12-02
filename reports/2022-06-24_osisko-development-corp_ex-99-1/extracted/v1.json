@@ -168,15 +168,16 @@
  ],
  "costs": [
   {
-   "cost_type": "initial_capex",
-   "raw_label": "Mobile Equipment (non- mining)",
+   "cost_type": "growth",
+   "raw_label": "Mobile Equipment (non- mining) (Phase I)",
    "value": 3.2,
    "quote": "Mobile Equipment (non- mining) 3.2 1.8 5.6 10.6",
    "page": 440,
    "l1": "onsite_infra",
    "l2": "other",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (initial capital)"
   },
   {
    "cost_type": "growth",
@@ -187,7 +188,8 @@
    "l1": "onsite_infra",
    "l2": "other",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (expansion capital)"
   },
   {
    "cost_type": "sustaining",
@@ -201,15 +203,16 @@
    "multiplier": "M"
   },
   {
-   "cost_type": "initial_capex",
-   "raw_label": "Underground Mine",
+   "cost_type": "growth",
+   "raw_label": "Underground Mine (Phase I)",
    "value": 16.2,
    "quote": "Underground Mine 16.2 114.9 375.9 507.0",
    "page": 440,
    "l1": "mining",
    "l2": "ug_development",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (initial capital)"
   },
   {
    "cost_type": "growth",
@@ -220,7 +223,8 @@
    "l1": "mining",
    "l2": "ug_development",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (expansion capital)"
   },
   {
    "cost_type": "sustaining",
@@ -234,15 +238,16 @@
    "multiplier": "M"
   },
   {
-   "cost_type": "initial_capex",
-   "raw_label": "Water & Waste Management",
+   "cost_type": "growth",
+   "raw_label": "Water & Waste Management (Phase I)",
    "value": 2.6,
    "quote": "Water & Waste Management 2.6 88.6 9.9 101.1",
    "page": 440,
    "l1": "tailings_water",
    "l2": "water",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (initial capital)"
   },
   {
    "cost_type": "growth",
@@ -253,7 +258,8 @@
    "l1": "tailings_water",
    "l2": "water",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (expansion capital)"
   },
   {
    "cost_type": "sustaining",
@@ -267,15 +273,16 @@
    "multiplier": "M"
   },
   {
-   "cost_type": "initial_capex",
-   "raw_label": "Electrical & Communication",
+   "cost_type": "growth",
+   "raw_label": "Electrical & Communication (Phase I)",
    "value": 13.1,
    "quote": "Electrical & Communication 13.1 57.4 67.0 137.5",
    "page": 440,
    "l1": "onsite_infra",
    "l2": "power",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (initial capital)"
   },
   {
    "cost_type": "growth",
@@ -286,7 +293,8 @@
    "l1": "onsite_infra",
    "l2": "power",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (expansion capital)"
   },
   {
    "cost_type": "sustaining",
@@ -300,15 +308,16 @@
    "multiplier": "M"
   },
   {
-   "cost_type": "initial_capex",
-   "raw_label": "Surface Infrastructure",
+   "cost_type": "growth",
+   "raw_label": "Surface Infrastructure (Phase I)",
    "value": 3.8,
    "quote": "Surface Infrastructure 3.8 53.3 60.6 117.7",
    "page": 440,
    "l1": "onsite_infra",
    "l2": "other",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (initial capital)"
   },
   {
    "cost_type": "growth",
@@ -319,7 +328,8 @@
    "l1": "onsite_infra",
    "l2": "other",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (expansion capital)"
   },
   {
    "cost_type": "sustaining",
@@ -333,15 +343,16 @@
    "multiplier": "M"
   },
   {
-   "cost_type": "initial_capex",
-   "raw_label": "Mine Surface Infrastructure",
+   "cost_type": "growth",
+   "raw_label": "Mine Surface Infrastructure (Phase I)",
    "value": 2.1,
    "quote": "Mine Surface Infrastructure 2.1 2.5 5.7 10.4",
    "page": 440,
    "l1": "onsite_infra",
    "l2": "other",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (initial capital)"
   },
   {
    "cost_type": "growth",
@@ -352,7 +363,8 @@
    "l1": "onsite_infra",
    "l2": "other",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (expansion capital)"
   },
   {
    "cost_type": "sustaining",
@@ -366,15 +378,16 @@
    "multiplier": "M"
   },
   {
-   "cost_type": "initial_capex",
-   "raw_label": "Process Plant - Wells",
+   "cost_type": "growth",
+   "raw_label": "Process Plant - Wells (Phase I)",
    "value": 1.5,
    "quote": "Process Plant - Wells 1.5 189.1 - 190.6",
    "page": 440,
    "l1": "process",
    "l2": "general",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (initial capital)"
   },
   {
    "cost_type": "growth",
@@ -385,18 +398,20 @@
    "l1": "process",
    "l2": "general",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (expansion capital)"
   },
   {
-   "cost_type": "initial_capex",
-   "raw_label": "Process Plant - QR Mill",
+   "cost_type": "growth",
+   "raw_label": "Process Plant - QR Mill (Phase I)",
    "value": 37.6,
    "quote": "Process Plant - QR Mill 37.6 17.1 2.4 57.0",
    "page": 440,
    "l1": "process",
    "l2": "general",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (initial capital)"
   },
   {
    "cost_type": "growth",
@@ -407,7 +422,8 @@
    "l1": "process",
    "l2": "general",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (expansion capital)"
   },
   {
    "cost_type": "sustaining",
@@ -421,15 +437,16 @@
    "multiplier": "M"
   },
   {
-   "cost_type": "initial_capex",
-   "raw_label": "Construction Indirect Costs",
+   "cost_type": "growth",
+   "raw_label": "Construction Indirect Costs (Phase I)",
    "value": 20.8,
    "quote": "Construction Indirect Costs 20.8 66.1 0 86.9",
    "page": 440,
    "l1": "indirects",
    "l2": "construction",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (initial capital)"
   },
   {
    "cost_type": "growth",
@@ -440,7 +457,8 @@
    "l1": "indirects",
    "l2": "construction",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (expansion capital)"
   },
   {
    "cost_type": "sustaining",
@@ -454,15 +472,16 @@
    "multiplier": "M"
   },
   {
-   "cost_type": "initial_capex",
-   "raw_label": "Owner's Costs",
+   "cost_type": "growth",
+   "raw_label": "Owner's Costs (Phase I)",
    "value": 3.7,
    "quote": "Owner's Costs 3.7 27.2 0.1 31.0",
    "page": 440,
    "l1": "owners",
    "l2": "owners",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (initial capital)"
   },
   {
    "cost_type": "growth",
@@ -473,7 +492,8 @@
    "l1": "owners",
    "l2": "owners",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (expansion capital)"
   },
   {
    "cost_type": "sustaining",
@@ -487,15 +507,16 @@
    "multiplier": "M"
   },
   {
-   "cost_type": "initial_capex",
-   "raw_label": "Contingency",
+   "cost_type": "growth",
+   "raw_label": "Contingency (Phase I)",
    "value": 0.5,
    "quote": "Contingency 0.5 98.1 - 98.7",
    "page": 440,
    "l1": "contingency",
    "l2": "contingency",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (initial capital)"
   },
   {
    "cost_type": "growth",
@@ -506,29 +527,31 @@
    "l1": "contingency",
    "l2": "contingency",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (expansion capital)"
   },
   {
-   "cost_type": "initial_capex",
-   "raw_label": "Capitalized Operating Costs",
+   "cost_type": "growth",
+   "raw_label": "Capitalized Operating Costs (Phase I)",
    "value": 16.4,
    "quote": "Capitalized Operating Costs 16.4 - - 16.4",
    "page": 440,
    "l1": "other",
    "l2": "unallocated",
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "part_of": "Total (initial capital)"
   },
   {
-   "cost_type": "initial_capex",
+   "cost_type": "growth",
    "raw_label": "Total (initial capital)",
    "value": 121.5,
    "quote": "Total 121.5 716.1 527.2 1,364.8",
    "page": 440,
-   "is_total": true,
    "basis_unit": "total",
    "multiplier": "M",
-   "review_note": "Initial capital covers Phase I (2,000 tpd, QR Mill upgrade + Bonanza Ledge pre-concentrator) ; Phase II expansion is separate (growth). Ore is treated partly at the existing QR Mill."
+   "review_note": "Phase I capital (2,000 tpd, QR Mill upgrade and Bonanza Ledge pre-concentrator; ore treated at the existing QR Mill) recorded as growth, like the Phase II expansion, so Phase I capex is not plotted against the 8,000 tpd LOM rate.",
+   "is_subtotal": true
   },
   {
    "cost_type": "growth",
@@ -536,9 +559,9 @@
    "value": 716.1,
    "quote": "Total 121.5 716.1 527.2 1,364.8",
    "page": 440,
-   "is_total": true,
    "basis_unit": "total",
-   "multiplier": "M"
+   "multiplier": "M",
+   "is_subtotal": true
   },
   {
    "cost_type": "sustaining",

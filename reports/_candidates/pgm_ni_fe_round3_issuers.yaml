@@ -1,0 +1,9 @@
+- { name: Bravo Mining Corp., site: https://bravomining.com, commodity: PGM, projects: [Luanga], pages: [https://bravomining.com/luanga-project/technical-reports/] }
+- { name: Clean Air Metals Inc., site: https://cleanairmetals.ca, commodity: PGM, projects: [Thunder Bay North], pages: [https://cleanairmetals.ca/projects/thunder-bay-north-critical-metals/, https://cleanairmetals.ca/investors/filings/] }
+- { name: Genmin Ltd, site: https://www.genmin.com.au, commodity: Fe, projects: [Baniaka], pages: [https://announcements.asx.com.au/] }
+- { name: Legacy Iron Ore Ltd, site: https://www.legacyiron.com.au, commodity: Fe, projects: [Mt Bevan Magnetite], pages: [https://announcements.asx.com.au/] }
+- { name: Lunnon Metals Ltd, site: https://www.lunnonmetals.com.au, commodity: Ni, projects: [Baker], pages: [https://announcements.asx.com.au/] }
+- { name: Estrella Resources Ltd, site: https://www.estrellaresources.com.au, commodity: Ni, projects: [Spargoville 5A], pages: [https://announcements.asx.com.au/] }
+- { name: Sphere Minerals Ltd, site: https://announcements.asx.com.au, commodity: Fe, projects: [El Aouj East], pages: [https://announcements.asx.com.au/] }
+- { name: BC Iron Ltd, site: https://announcements.asx.com.au, commodity: Fe, projects: [Nullagine], pages: [https://announcements.asx.com.au/] }
+- { name: Iron Road Ltd, site: https://ironroadlimited.com.au, commodity: Fe, projects: [Central Eyre Iron Project], pages: [https://ironroadlimited.com.au/index.php/central-eyre-iron-project/definitive-feasibility] }
