@@ -1,0 +1,373 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Čoka Rakita",
+  "title": "NI 43-101 Technical Report Preliminary Economic Assessment Čoka Rakita Project, Eastern Serbia",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2023-11-16",
+  "effective_date_quote": "Effective Date: November 16, 2023",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Serbia",
+  "region": "Eastern Serbia",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "sag_mill",
+   "gravity",
+   "flotation"
+  ],
+  "quote": "The proposed process plant consists of surface facilities including: jaw crusher, SAG mill, gravity concentrators, flotation cells, thickeners, filtration, and paste backfill.",
+  "page": 284
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 0.85,
+   "unit": "Mt/a",
+   "quote": "Annual Throughput tpa 850,000",
+   "page": 42,
+   "statistic": "design",
+   "context": {
+    "phase": "nominal"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 5.68,
+   "unit": "g/t",
+   "quote": "Average Grade Processed (LOM) g/t 5.68",
+   "page": 352,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 88.8,
+   "unit": "%",
+   "quote": "Average Metallurgical Recovery % 88.8",
+   "page": 352,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 10,
+   "unit": "years",
+   "quote": "Mine Life years 10",
+   "page": 352
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 13.4,
+   "unit": "kWh/t",
+   "quote": "Bond Ball Mill Work Index (BWi) kWh/t 13.3 13.4",
+   "page": 284,
+   "statistic": "design",
+   "context": {
+    "test": "Bond ball mill (process design criteria, design column)"
+   }
+  },
+  {
+   "parameter": "ai",
+   "value": 0.146,
+   "unit": "g",
+   "quote": "Abrasion Index (Ai) g 0.138 0.146",
+   "page": 284,
+   "statistic": "design"
+  },
+  {
+   "parameter": "plant_availability",
+   "value": 92,
+   "unit": "%",
+   "quote": "Milling Plant Availability % 92 92",
+   "page": 284,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1700,
+   "unit": "USD/oz",
+   "quote": "Gold Price US$ per oz 1,700",
+   "page": 352,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 588.2,
+   "unit": "MUSD",
+   "quote": "NPV @ 5% US$ M 588.2 588.2",
+   "page": 352,
+   "context": {
+    "discount_rate_pct": 5
+   },
+   "review_note": "Pre-tax and after-tax NPV are identical (0% effective tax under Serbian large-investment tax relief)."
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 33.0,
+   "unit": "%",
+   "quote": "IRR % 33.0 33.0",
+   "page": 352
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.4,
+   "unit": "years",
+   "quote": "Payback Period Years 2.4 2.4",
+   "page": 352
+  },
+  {
+   "parameter": "aisc",
+   "value": 715,
+   "unit": "USD/oz",
+   "quote": "LOM Average All-in Sustaining Cost 3 US$ per oz gold 715",
+   "page": 353,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "Electricity will be sourced from the local grid via overhead power lines.",
+   "page": 289,
+   "context": {
+    "evidence": "local grid power and site access road to national road"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Underground Mine",
+   "value": 76.2,
+   "quote": "2000 Underground Mine 76.2 49.5",
+   "page": 337,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Processing Plant",
+   "value": 91.1,
+   "quote": "4000 Processing Plant 91.1 1.2",
+   "page": 337,
+   "l1": "process",
+   "l2": "general",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Filtered Tailings / Water Treatment Facilities",
+   "value": 31.3,
+   "quote": "5000 Filtered Tailings / Water Treatment Facilities 31.3 18.0",
+   "page": 337,
+   "l1": "tailings_water",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "On-Site Infrastructure, Site-Wide General",
+   "value": 25.6,
+   "quote": "6000 On-Site Infrastructure, Site-Wide General 25.6",
+   "page": 337,
+   "l1": "onsite_infra",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Off-Site Infrastructure",
+   "value": 9.7,
+   "quote": "7000 Off-Site Infrastructure 9.7",
+   "page": 337,
+   "l1": "offsite_infra",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Operational Readiness",
+   "value": 11.5,
+   "quote": "8000 Operational Readiness 11.5",
+   "page": 337,
+   "l1": "owners",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirect Costs",
+   "value": 52.8,
+   "quote": "9000 Indirect Costs 52.8 3.4",
+   "page": 337,
+   "l1": "indirects",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Costs",
+   "value": 13.5,
+   "quote": "9100 Owner's Costs 13.5",
+   "page": 337,
+   "l1": "owners",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Contingency",
+   "value": 69.2,
+   "quote": "9900 Project Contingency 69.2 20.3",
+   "page": 337,
+   "l1": "contingency",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Major Area Capex (initial)",
+   "value": 380.9,
+   "quote": "Total Major Area Capex 380.9 111.7",
+   "page": 337,
+   "is_total": true,
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital (LOM)",
+   "value": 83,
+   "quote": "Sustaining Capital (LOM) US$ M 83",
+   "page": 42,
+   "is_total": true,
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "review_note": "Table 21.2 sustaining column totals 111.7 incl. closure 19.3 and contingency; the text splits it as sustaining 83 + closure 28. Area lines not recorded to avoid a conflicting breakdown."
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure Costs",
+   "value": 28,
+   "quote": "Closure Costs2 US$ M 28",
+   "page": 42,
+   "is_total": true,
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 294.8,
+   "quote": "Mining 294.8 37.13",
+   "page": 40,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing and Tailings",
+   "value": 175.6,
+   "quote": "Processing and Tailings 175.6 22.11",
+   "page": 40,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 99.0,
+   "quote": "G&A 99.0 12.46",
+   "page": 40,
+   "l1": "ga",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Opex",
+   "value": 569.4,
+   "quote": "Total 569.4 71.70",
+   "page": 40,
+   "is_total": true,
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (per t treated)",
+   "value": 37.13,
+   "quote": "Mining 294.8 37.13",
+   "page": 40,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing and Tailings (per t treated)",
+   "value": 22.11,
+   "quote": "Processing and Tailings 175.6 22.11",
+   "page": 40,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A (per t treated)",
+   "value": 12.46,
+   "quote": "G&A 99.0 12.46",
+   "page": 40,
+   "l1": "ga",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Opex (per t treated)",
+   "value": 71.7,
+   "quote": "Total 569.4 71.70",
+   "page": 40,
+   "is_total": true,
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  }
+ ]
+}

@@ -1,0 +1,535 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Castle Mountain Phase 2",
+  "title": "Technical Report on the Castle Mountain Project Feasibility Study, San Bernardino County, California, USA",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2021-02-26",
+  "effective_date_quote": "Effective Date: February 26, 2021",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "USA",
+  "region": "California",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2020,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "heap_leach",
+   "ball_mill",
+   "gravity",
+   "ilr",
+   "cil",
+   "elution_ew",
+   "cyanide_detox",
+   "tails_filter"
+  ],
+  "quote": "ROM heap leach ore will be loaded into haul trucks and stacked in 25 ft (8 m) lifts on the heap leach pad to be leached with a dilute cyanide solution using a drip irrigation system for 80 days. After percolating through the ore, the pregnant gold and silver bearing solution will flow by gravity to a pregnant solution tank where it is pumped to a 12,000 gpm (750 L/s) carbon-in-column (CIC) circuit to recover the precious metal from solution. The carbon adsorption circuit will consist of two trains of five cascading carbon columns. ROM mill ore will be loaded into haul trucks and dumped on the ROM storage pad for recovery by a front-end loader and feed to a two-stage crushing plant intended to reduce ore to 80% passing ½ in prior to feeding a single ball mill. The ball mill will be a 16.5 ft x 21 ft long (5 m x 6.4 m) mill equipped with a single 3,300 hp (2,460 kW) wound rotor induction motor with a VFD. The mill will process a nominal throughput of 162 ton/h (fresh feed), producing a final product P80 of 150 μm. A batch gravity concentrator will treat a portion of the grinding circuit circulating load to recover any gravity recoverable gold with the concentrate being processed in a batch intensive leach reactor (ILR). Cyclone overflow will flow by gravity to a 68 ft (21 m) diameter high-rate pre-leach thickener which will thicken the slurry to 45-50% solids. Thickened slurry will be pumped to a hybrid leach/CIL circuit using a series of seven agitated tanks (30 hours retention time) using cyanide solution in the presence of activated carbon to extract the gold. The thickener overflow will flow by gravity to the non-cyanide solution tank to be used as make-up water in the grinding circuit. The carbon handling circuit is designed to handle carbon from both the heap leach CIC circuit and the mill-CIL circuit in separate batch processes. Loaded carbon at an average of approximately 15 tons/day (13.6 t/d) will be washed with hydrochloric acid and stripped under pressure. An indirect propane-fired rotary carbon regeneration kiln will treat up to 18 tons (16 t) of carbon per day, equivalent to 100% regeneration of stripped carbon. The resulting pregnant solution from the carbon handling and ILR circuits will undergo electrowinning (EW) in four cells operating in parallel and the recovered precious metal sludge will be dried in a retort furnace to recover any mercury present. The dried sludge will be refined in an induction furnace to produce gold and silver doré. Doré bars will be the final product and will be stored in a vault within a secure area prior to shipment. Leached slurry from the leach/CIL circuit will report to a cyanide recovery thickener to recycle as much water and cyanide as possible back to the process. Flocculant will be added to aid in settling solids to produce a thickened product at approximately 60% solids, which will be treated in an SO2/Oxygen cyanide destruction process. The final tailings will be pressure filtered in two of three tailing filters",
+  "page": 43
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 53500,
+   "unit": "st/d",
+   "quote": "The Phase 2 expansion will increase production to 53,500 ton/d",
+   "page": 38,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 2 mine production (50,000 st/d heap leach + 3,500 st/d mill)"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.0157,
+   "unit": "oz/ton",
+   "quote": "Gold Grade (oz/ton) 0.0157",
+   "page": 55,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 74,
+   "unit": "%",
+   "quote": "Recovery % 74",
+   "page": 52,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "heap leach ore (ROM)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 94,
+   "unit": "%",
+   "quote": "Recovery % 94",
+   "page": 52,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "ore_type": "mill ore (CIL)"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 150,
+   "unit": "µm",
+   "quote": "producing a final product P80 of 150 μm",
+   "page": 43,
+   "statistic": "design"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 15.2,
+   "unit": "kWh/st",
+   "quote": "bond ball work index of 15.2 kWh/ton was selected for",
+   "page": 182,
+   "statistic": "design",
+   "context": {
+    "test": "Bond ball mill, design value selected from testwork",
+    "ore_type": "mill grade ore composites"
+   }
+  },
+  {
+   "parameter": "ai",
+   "value": 0.264,
+   "unit": "g",
+   "quote": "an abrasion index of 0.264 g was selected to be used in the design",
+   "page": 182,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1500,
+   "unit": "USD/oz",
+   "quote": "resulting project economics at a gold price of $1,500/oz",
+   "page": 50,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 639,
+   "unit": "MUSD",
+   "quote": "The Project after-tax NPV at a discount rate of 5% is estimated to be $639 million",
+   "page": 51,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 17.5,
+   "unit": "%",
+   "quote": "after-tax IRR of 17.5%",
+   "page": 51
+  },
+  {
+   "parameter": "payback_years",
+   "value": 5.3,
+   "unit": "years",
+   "quote": "5.3-year payback",
+   "page": 51
+  },
+  {
+   "parameter": "aisc",
+   "value": 858,
+   "unit": "USD/oz",
+   "quote": "All in Sustaining Cost (AISC) 2,736 858",
+   "page": 50,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The Phase 2 expansion will continue to utilize existing facilities including the recently built Phase 1 facilities",
+   "page": 45,
+   "context": {
+    "evidence": "Phase 2 expansion of operating Phase 1 mine and facilities"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Mine Mobile Equipment",
+   "value": 154,
+   "quote": "Mine Mobile Equipment1 154 70 224",
+   "page": 49,
+   "l1": "mining",
+   "l2": "equipment"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Mine Development",
+   "value": 41,
+   "quote": "Mine Development 41 11 52",
+   "page": 49,
+   "l1": "mining",
+   "l2": "ug_development"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Mine Total",
+   "value": 195,
+   "quote": "Mine Total 195 81 276",
+   "page": 49,
+   "is_subtotal": true,
+   "l1": "mining"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "General Siteworks",
+   "value": 11,
+   "quote": "General Siteworks 11",
+   "page": 49,
+   "l1": "onsite_infra",
+   "l2": "roads"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Heap Leach and Solution Handling",
+   "value": 38,
+   "quote": "Heap Leach and Solution Handling 38 56 94",
+   "page": 49,
+   "l1": "process",
+   "l2": "recovery"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Process Plant",
+   "value": 62,
+   "quote": "Process Plant 62",
+   "page": 49,
+   "l1": "process"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Tailings Filtration and Storage",
+   "value": 16,
+   "quote": "Tailings Filtration and Storage 16 1 17",
+   "page": 49,
+   "l1": "tailings_water",
+   "l2": "tailings"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Infrastructure",
+   "value": 41,
+   "quote": "Infrastructure 41",
+   "page": 49,
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Freight",
+   "value": 8,
+   "quote": "Freight 8",
+   "page": 49,
+   "l1": "indirects",
+   "l2": "construction"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Direct Plant and Infrastructure Total",
+   "value": 176,
+   "quote": "Direct Plant and Infrastructure Total 176 57 233",
+   "page": 49,
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "EPCM, Vendor Support and Other Indirects",
+   "value": 51,
+   "quote": "EPCM, Vendor Support and Other Indirects 51",
+   "page": 49,
+   "l1": "indirects",
+   "l2": "epcm"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Transmission Line",
+   "value": 15,
+   "quote": "Transmission Line 15",
+   "page": 49,
+   "l1": "offsite_infra",
+   "l2": "power"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Owner's Cost, Working Cap and Taxes",
+   "value": 40,
+   "quote": "Owner’s Cost, Working Cap and Taxes 40",
+   "page": 49,
+   "l1": "owners"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Sub-total Plant and Infrastructure",
+   "value": 282,
+   "quote": "Sub-total Plant and Infrastructure 282",
+   "page": 49,
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency",
+   "value": 33,
+   "quote": "Contingency 33 9 42",
+   "page": 49,
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total CAPEX",
+   "value": 510,
+   "quote": "Total CAPEX 510 147 657",
+   "page": 49,
+   "is_total": true,
+   "review_note": "Phase 2 expansion of operating Phase 1 heap leach mine, so recorded as growth. Total with purchased mining fleet; 121 of leased fleet is excluded (Total CAPEX with leased equipment is 389)."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Mobile Equipment (sustaining)",
+   "value": 70,
+   "quote": "Mine Mobile Equipment1 154 70 224",
+   "page": 49,
+   "l1": "mining",
+   "l2": "equipment"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Development (sustaining)",
+   "value": 11,
+   "quote": "Mine Development 41 11 52",
+   "page": 49,
+   "l1": "mining",
+   "l2": "ug_development"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Total (sustaining)",
+   "value": 81,
+   "quote": "Mine Total 195 81 276",
+   "page": 49,
+   "is_subtotal": true,
+   "l1": "mining"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Heap Leach and Solution Handling (sustaining)",
+   "value": 56,
+   "quote": "Heap Leach and Solution Handling 38 56 94",
+   "page": 49,
+   "l1": "process",
+   "l2": "recovery"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings Filtration and Storage (sustaining)",
+   "value": 1,
+   "quote": "Tailings Filtration and Storage 16 1 17",
+   "page": 49,
+   "l1": "tailings_water",
+   "l2": "tailings"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Direct Plant and Infrastructure Total (sustaining)",
+   "value": 57,
+   "quote": "Direct Plant and Infrastructure Total 176 57 233",
+   "page": 49,
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency (sustaining)",
+   "value": 9,
+   "quote": "Contingency 33 9 42",
+   "page": 49,
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total sustaining capital",
+   "value": 147,
+   "quote": "Total CAPEX 510 147 657",
+   "page": 49,
+   "is_total": true
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Reclamation and Closure",
+   "value": 22,
+   "quote": "Reclamation and Closure 22 7",
+   "page": 50,
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (per ton mined)",
+   "value": 1.75,
+   "quote": "Unit Cost ($/ton mined) Mining 1.75",
+   "page": 50,
+   "basis_unit": "per_t_mined",
+   "l1": "mining",
+   "multiplier": "",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (per ton ore)",
+   "value": 6.2,
+   "quote": "Mining 6.20 Processing (Total) 2.45",
+   "page": 50,
+   "basis_unit": "per_t_milled",
+   "l1": "mining",
+   "multiplier": "",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (Total)",
+   "value": 2.45,
+   "quote": "Processing (Total) 2.45 G&A 0.65",
+   "page": 50,
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 0.65,
+   "quote": "G&A 0.65 Sub-Total 9.30",
+   "page": 50,
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "multiplier": "",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sub-Total",
+   "value": 9.3,
+   "quote": "Sub-Total 9.30",
+   "page": 50,
+   "basis_unit": "per_t_milled",
+   "is_subtotal": true,
+   "multiplier": "",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Refining and Transportation",
+   "value": 0.02,
+   "quote": "Refining and Transportation 0.02 Total 9.32",
+   "page": 50,
+   "basis_unit": "per_t_milled",
+   "l1": "offsite",
+   "l2": "transport",
+   "multiplier": "",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total operating cost",
+   "value": 9.32,
+   "quote": "Total 9.32",
+   "page": 50,
+   "basis_unit": "per_t_milled",
+   "is_total": true,
+   "multiplier": "",
+   "per_short_ton": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (LOM)",
+   "value": 1567,
+   "quote": "Mining 1,567 492",
+   "page": 50,
+   "l1": "mining",
+   "part_of": "Operating Cost (LOM)",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing – Heap Leach (LOM)",
+   "value": 365,
+   "quote": "Processing – Heap Leach 365 115",
+   "page": 50,
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Operating Cost (LOM)",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing – Mill/CIL (LOM)",
+   "value": 255,
+   "quote": "Processing – Mill/CIL 255 80",
+   "page": 50,
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Operating Cost (LOM)",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A (LOM)",
+   "value": 164,
+   "quote": "G&A 164 51",
+   "page": 50,
+   "l1": "ga",
+   "part_of": "Operating Cost (LOM)",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Cost (LOM)",
+   "value": 2351,
+   "quote": "Operating Cost 2,351 738",
+   "page": 50,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties (LOM)",
+   "value": 214,
+   "quote": "Royalties 214 67",
+   "page": 50,
+   "l1": "royalties_taxes",
+   "outside_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Refining and Transportation (LOM)",
+   "value": 5,
+   "quote": "Refining and Transportation 5 2",
+   "page": 50,
+   "l1": "offsite",
+   "outside_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  }
+ ]
+}

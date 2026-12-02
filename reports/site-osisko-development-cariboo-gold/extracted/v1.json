@@ -1,0 +1,418 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Cariboo Gold",
+  "title": "NI 43-101 Technical Report Feasibility Study for the Cariboo Gold Project, District of Wells, British Columbia, Canada",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2025-04-25",
+  "effective_date_quote": "Effective Date: April 25, 2025",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Canada",
+  "region": "British Columbia",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "CAD",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ball_mill",
+   "gravity",
+   "flotation",
+   "regrind",
+   "conc_thickener",
+   "conc_filter"
+  ],
+  "quote": "Grinding is performed in a ball mill, reducing the ore to a P80 of 190 microns (“µm”). The circuit includes primary gravity concentration, which recovers a portion of gold. The remaining material is processed through flotation, including rougher, regrind, and cleaner stages. The regrind mill reduces particle size to 25 µm to improve liberation. Secondary gravity concentration is also employed, and the combined gravity concentrates are refined into doré. Flotation concentrate is thickened and filtered before shipment.",
+  "page": 82
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 4900,
+   "unit": "t/d",
+   "quote": "ROM Tonnage tpd 4,900",
+   "page": 466,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 3.62,
+   "unit": "g/t",
+   "quote": "Average Gold Grade g/t 3.62",
+   "page": 89,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 92.6,
+   "unit": "%",
+   "quote": "Overall Gold Metallurgical Recovery % 92.6",
+   "page": 89,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 190,
+   "unit": "µm",
+   "quote": "Grind Size to Rougher Flotation µm 190",
+   "page": 467,
+   "statistic": "design"
+  },
+  {
+   "parameter": "regrind_p80_um",
+   "value": 25,
+   "unit": "µm",
+   "quote": "Grind Size to Cleaner Flotation µm 25",
+   "page": 467,
+   "statistic": "design"
+  },
+  {
+   "parameter": "ai",
+   "value": 0.26,
+   "unit": "g",
+   "quote": "Fine Ore Abrasion Index g 0.26",
+   "page": 466,
+   "statistic": "design",
+   "context": {
+    "ore_type": "fine ore"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2400,
+   "unit": "USD/oz",
+   "quote": "Long Term Gold Price USD/oz 2,400",
+   "page": 89,
+   "metal": "Au"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.74,
+   "unit": "USD/CAD",
+   "quote": "Exchange Rate USD:CAD 0.74",
+   "page": 89,
+   "context": {
+    "pair": "USD per CAD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 943.5,
+   "unit": "MCAD",
+   "quote": "a NPV of $943.5M using a 5% discount rate",
+   "page": 89,
+   "currency": "CAD",
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 22.1,
+   "unit": "%",
+   "quote": "Internal Rate of Return % 22.1 Simple Payback Period year 5.8 Payback Period (after start of operations) year 2.8",
+   "page": 90
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.8,
+   "unit": "years",
+   "quote": "Payback Period (after start of operations) year 2.8",
+   "page": 90,
+   "context": {
+    "basis": "after start of operations"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 1157,
+   "unit": "USD/oz",
+   "quote": "The AISC including royalties over the LOM are USD1,157/oz.",
+   "page": 89,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 10,
+   "unit": "years",
+   "quote": "Mine Life year 10",
+   "page": 89
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "a new 69 kV transmission line (“TL”) between the Barlow substation, near Quesnel, BC, and the MSC",
+   "page": 482,
+   "context": {
+    "evidence": "Wells has road access; new 69 kV line to existing Barlow substation"
+   },
+   "review_note": "Transmission line length not stated; Wells is 74 km east of Quesnel. Site also includes existing Bonanza Ledge site."
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Underground Mine",
+   "value": 313,
+   "quote": "Underground Mine 313 397 710",
+   "page": 87,
+   "l1": "mining",
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Water and Waste Management",
+   "value": 98,
+   "quote": "Water and Waste Management 98 24 123",
+   "page": 87,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Electrical and Communication",
+   "value": 19,
+   "quote": "Electrical and Communication 19 0 19",
+   "page": 87,
+   "l1": "onsite_infra",
+   "review_note": "Includes 69 kV line from Barlow substation per scope; split on/off-site not stated",
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Surface Infrastructure",
+   "value": 42,
+   "quote": "Surface Infrastructure 42 1 43",
+   "page": 87,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant - Wells",
+   "value": 180,
+   "quote": "Process Plant - Wells 180 0 180",
+   "page": 87,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction Indirect Costs",
+   "value": 95,
+   "quote": "Construction Indirect Costs 95 0 95",
+   "page": 87,
+   "l1": "indirects",
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency (16.5%)",
+   "value": 72,
+   "quote": "Contingency (16.5%) 72 4 76",
+   "page": 87,
+   "l1": "contingency",
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total direct+indirect+contingency",
+   "value": 819,
+   "quote": "Total 819 426 1,246",
+   "page": 87,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-production Revenue",
+   "value": -150,
+   "quote": "Pre-production Revenue -150 0 -150",
+   "page": 87,
+   "l1": "other",
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-production Operating Costs",
+   "value": 212,
+   "quote": "Pre-production Operating Costs 212 0 212",
+   "page": 87,
+   "l1": "other",
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Total (initial)",
+   "value": 881,
+   "quote": "Project Total 881 525 1,406",
+   "page": 87,
+   "is_total": true,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Mine (sustaining)",
+   "value": 397,
+   "quote": "Underground Mine 313 397 710",
+   "page": 87,
+   "l1": "mining",
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Water and Waste Management (sustaining)",
+   "value": 24,
+   "quote": "Water and Waste Management 98 24 123",
+   "page": 87,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Surface Infrastructure (sustaining)",
+   "value": 1,
+   "quote": "Surface Infrastructure 42 1 43",
+   "page": 87,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency (sustaining)",
+   "value": 4,
+   "quote": "Contingency (16.5%) 72 4 76",
+   "page": 87,
+   "l1": "contingency",
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total sustaining capital",
+   "value": 426,
+   "quote": "Total 819 426 1,246",
+   "page": 87,
+   "is_total": true,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Site Reclamation and Closure",
+   "value": 135,
+   "quote": "Site Reclamation and Closure 0 135 135",
+   "page": 87,
+   "is_total": true,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground mining",
+   "value": 62.3,
+   "quote": "Underground mining 62.3 1,080 98 570 56",
+   "page": 88,
+   "l1": "mining",
+   "multiplier": "",
+   "currency": "CAD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Water and waste management",
+   "value": 5.0,
+   "quote": "Water and waste management 5.0 86 8 45 4",
+   "page": 88,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "currency": "CAD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Electrical transmission line",
+   "value": 4.9,
+   "quote": "Electrical transmission line 4.9 86 8 45 4",
+   "page": 88,
+   "l1": "other",
+   "multiplier": "",
+   "currency": "CAD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 23.2,
+   "quote": "Processing 23.2 403 37 213 21",
+   "page": 88,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "currency": "CAD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and administration",
+   "value": 15.4,
+   "quote": "General and administration 15.4 266 24 141 14",
+   "page": 88,
+   "l1": "ga",
+   "multiplier": "",
+   "currency": "CAD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total operating cost",
+   "value": 110.7,
+   "quote": "Total 110.7 1,921 175 1,014 100%",
+   "page": 88,
+   "is_total": true,
+   "multiplier": "",
+   "currency": "CAD",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

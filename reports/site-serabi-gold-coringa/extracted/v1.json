@@ -1,0 +1,327 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Coringa",
+  "title": "Coringa Gold Project, Pará State, Brazil, Preliminary Economic Assessment NI 43-101 Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2024-04-16",
+  "effective_date_quote": "Effective Date: April 16, 2024",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Brazil",
+  "region": "Pará",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ore_sorting",
+   "gravity",
+   "ilr",
+   "cip",
+   "cyanide_detox"
+  ],
+  "quote": "The Coringa mined from Coringa underground mine, will be crushed and processed through an ore sorting facility to upgrade the ore. The upgraded ore is hauled to the Palito plant where the ore is processed in a separate grinding circuit that includes gravity concentration and intensive cyanide leaching of the gravity concentrate and CIP of the gravity concentration tails. The finals tailings from the CIP circuit are detoxified in a cyanide destruction step",
+  "page": 144
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 575,
+   "unit": "t/d",
+   "quote": "Serabi operates a 575 t/d plant to process ore from both the Palito and Coringa mines.",
+   "page": 134,
+   "statistic": "design",
+   "context": {
+    "phase": "existing Palito plant (Coringa and Palito ore)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 97,
+   "unit": "%",
+   "quote": "Gold recovery is expected to average 97%.",
+   "page": 157,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 8.46,
+   "unit": "g/t",
+   "quote": "Grade Sorter g/t Au 8.46",
+   "page": 159,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "ore sent to plant after sorting"
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 18.2,
+   "unit": "kWh/t",
+   "quote": "Serra & Galena 18.2 96 57 1.3 1.6",
+   "page": 14,
+   "statistic": "single",
+   "context": {
+    "ore_type": "Serra & Galena"
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 19.0,
+   "unit": "kWh/t",
+   "quote": "Meio 19.0 94 74 1.7 2.0",
+   "page": 14,
+   "statistic": "single",
+   "context": {
+    "ore_type": "Meio"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 100,
+   "unit": "µm",
+   "quote": "milling at P80=100 micron",
+   "page": 130,
+   "statistic": "single"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2100,
+   "unit": "USD/oz",
+   "quote": "The Base Case utilises a constant gold price of $2,100/oz",
+   "page": 157,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 145,
+   "unit": "MUSD",
+   "quote": "Post tax NPV (10%) US$m $125 $145 $169 $211",
+   "page": 157,
+   "context": {
+    "discount_rate_pct": 10
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 1241,
+   "unit": "USD/oz",
+   "quote": "AISC $1,241 $202",
+   "page": 158,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 965,
+   "unit": "USD/oz",
+   "quote": "Total Cash Costs $965 $157",
+   "page": 158,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 5.5,
+   "unit": "BRL/USD",
+   "quote": "constant exchange rate of 5.5 BRL per 1.00 USD",
+   "page": 157,
+   "context": {
+    "pair": "BRL per USD"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "Serabi operates a 575 t/d plant to process ore from both the Palito and Coringa mines.",
+   "page": 134,
+   "context": {
+    "evidence": "ore trucked to existing operating Palito plant; mine already in operation"
+   }
+  },
+  {
+   "parameter": "mine_type",
+   "value": "underground",
+   "unit": "enum",
+   "quote": "The Project is planned to be an underground mine with carbon and pulp leaching of the ore.",
+   "page": 157
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Development",
+   "value": 67,
+   "quote": "Development 67 Equipment 4",
+   "page": 155,
+   "l1": "mining",
+   "l2": "ug_development",
+   "part_of": "Total Capital Costs"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Equipment",
+   "value": 4,
+   "quote": "Equipment 4 Closure 1",
+   "page": 155,
+   "l1": "mining",
+   "l2": "equipment",
+   "part_of": "Total Capital Costs"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Closure",
+   "value": 1,
+   "quote": "Closure 1 Contingency 15",
+   "page": 155,
+   "l1": "other",
+   "part_of": "Total Capital Costs"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency",
+   "value": 15,
+   "quote": "Contingency 15 Total Capital Costs 87",
+   "page": 155,
+   "l1": "contingency",
+   "part_of": "Total Capital Costs"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Capital Costs",
+   "value": 87,
+   "quote": "Total Capital Costs 87",
+   "page": 155,
+   "is_total": true,
+   "review_note": "Report calls this LOM sustaining capital (mine already operating); includes 1 closure and 15 contingency."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine",
+   "value": 46.6,
+   "quote": "Mine 256.6 46.6",
+   "page": 156,
+   "basis_unit": "per_t_mined",
+   "multiplier": "",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Plant",
+   "value": 30.6,
+   "quote": "Plant 168.1 30.6",
+   "page": 156,
+   "basis_unit": "per_t_milled",
+   "multiplier": "",
+   "l1": "processing",
+   "l2": "other",
+   "review_note": "Palito plant cost applied to sorted ore sent to plant."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine (LOM)",
+   "value": 118.95,
+   "quote": "Mine MUS$ $-118.95",
+   "page": 159,
+   "l1": "mining",
+   "part_of": "Total Operating Costs (LOM)",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Crusher (LOM)",
+   "value": 14.71,
+   "quote": "Crusher MUS$ $-14.71",
+   "page": 159,
+   "l1": "mining",
+   "part_of": "Total Operating Costs (LOM)",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sorter (LOM)",
+   "value": 12.68,
+   "quote": "Sorter MUS$ $-12.68",
+   "page": 159,
+   "l1": "mining",
+   "part_of": "Total Operating Costs (LOM)",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site (LOM)",
+   "value": 79.91,
+   "quote": "Site MUS$ $-79.91",
+   "page": 159,
+   "l1": "ga",
+   "part_of": "Total Operating Costs (LOM)",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Ore Haulage to Palito (LOM)",
+   "value": 25.76,
+   "quote": "Ore Haulage to Palito MUS$ $-25.76",
+   "page": 159,
+   "l1": "mining",
+   "part_of": "Total Operating Costs (LOM)",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Plant (LOM)",
+   "value": 39.97,
+   "quote": "Plant MUS$ $-39.97",
+   "page": 159,
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Total Operating Costs (LOM)",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs (LOM)",
+   "value": 291.99,
+   "quote": "Total Operating Costs MUS$ $-291.99",
+   "page": 159,
+   "is_total": true,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Off-Site Costs (LOM)",
+   "value": 43.54,
+   "quote": "Total Off-Site Costs MUS$ $-43.54",
+   "page": 159,
+   "l1": "offsite",
+   "outside_total": true,
+   "basis_unit": "total",
+   "multiplier": "M",
+   "currency": "USD"
+  }
+ ]
+}

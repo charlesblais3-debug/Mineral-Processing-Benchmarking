@@ -1,0 +1,428 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Enchi",
+  "title": "Enchi Gold Project Pre-Feasibility Study National Instrument 43-101 Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2026-06-23",
+  "effective_date_quote": "The effective date of the technical report is 23 June 2026.",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Ghana",
+  "region": "Western North",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2026,
+  "effective_date_page": 64
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "sag_mill",
+   "ball_mill",
+   "gravity",
+   "cil",
+   "elution_ew"
+  ],
+  "quote": "Harder fresh and blasted transition (Blast) ores are processed through a primary jaw crushing circuit, where ROM ore is screened, crushed to a P80 of 152 mm, and routed via a surge bin and transfer conveyors to the SAG mill feed conveyor. The milling circuit will be an SAB circuit (SAG and Ball mill), operating in closed circuit with classification cyclones. Ball mill trommel screen undersize will flow by gravity to the gravity feed standpipe in which a portion of this slurry will be pumped to the gravity circuit, while the standpipe will overflow to the mill discharge hopper which feeds the classification cyclones. Cyclone underflow will be returned to the ball mill, while cyclone overflow will flow by gravity to a trash screen for removal of coarse debris ahead of the pre-leach thickener. The thickener overflow will be reused as process water, while the pre-leach thickener underflow will be pumped to the CIL circuit as leach feed. The leaching circuit will consist of a single train of seven CIL tanks. Lead nitrate solution will be added to improve the leach kinetics in this circuit. Carbon elution will utilize a split-AARL elution method with a carbon capacity of 18 tonnes. Gold will be recovered from the pregnant eluate by electrowinning",
+  "page": 40
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 5.5,
+   "unit": "Mt/a",
+   "quote": "Throughput (mtpa) 5.5",
+   "page": 47,
+   "statistic": "design"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 9.3,
+   "unit": "years",
+   "quote": "Mine Life (years) 9.3",
+   "page": 47
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.64,
+   "unit": "g/t",
+   "quote": "Gold Grade Processed (g/t Au) 0.64",
+   "page": 47,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 90.5,
+   "unit": "%",
+   "quote": "Gold Recovery 90.5%",
+   "page": 47,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 16.7,
+   "unit": "kWh/t",
+   "quote": "Bond Ball Mill Work Index (BWi) - Design kWh/t 11.0 11.0 16.7",
+   "page": 372,
+   "statistic": "design",
+   "context": {
+    "test": "Bond ball mill, design at 85th percentile",
+    "ore_type": "Blast (fresh and blasted transition) ore; Dig ore 11.0"
+   }
+  },
+  {
+   "parameter": "cwi",
+   "value": 17.1,
+   "unit": "kWh/t",
+   "quote": "Crushing Work Index (CWi) - Design kWh/t 11.9 11.9 17.1",
+   "page": 372,
+   "statistic": "design",
+   "context": {
+    "ore_type": "Blast (fresh and blasted transition) ore; Dig ore 11.9"
+   }
+  },
+  {
+   "parameter": "ai",
+   "value": 0.316,
+   "unit": "g",
+   "quote": "Abrasion Index (Ai) - Design g N/A N/A 0.316",
+   "page": 372,
+   "statistic": "design",
+   "context": {
+    "ore_type": "Blast (fresh) ore"
+   }
+  },
+  {
+   "parameter": "axb",
+   "value": 47.2,
+   "unit": "",
+   "quote": "A x b - Design - 150 150 47.2",
+   "page": 372,
+   "statistic": "design",
+   "context": {
+    "ore_type": "Blast (fresh) ore; Dig ore 150"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 53,
+   "unit": "µm",
+   "quote": "Grinding Circuit Product Size, P80 µm 75 53 53",
+   "page": 372,
+   "statistic": "design",
+   "context": {
+    "ore_type": "Dig ore 75 um; fresh ore 53 um"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3800,
+   "unit": "USD/oz",
+   "quote": "At the base case gold price of $3,800/oz",
+   "page": 47,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 496,
+   "unit": "MUSD",
+   "quote": "On an after-tax basis, the NPV5% is $496M, the IRR is 37%, and the payback period is 1.6 years.",
+   "page": 47,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 37,
+   "unit": "%",
+   "quote": "On an after-tax basis, the NPV5% is $496M, the IRR is 37%, and the payback period is 1.6 years.",
+   "page": 47
+  },
+  {
+   "parameter": "payback_years",
+   "value": 1.6,
+   "unit": "years",
+   "quote": "On an after-tax basis, the NPV5% is $496M, the IRR is 37%, and the payback period is 1.6 years.",
+   "page": 47
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 2149,
+   "unit": "USD/oz",
+   "quote": "LOM Average Cash Cost (3) (US$/oz Au) $2,149",
+   "page": 48,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "aisc",
+   "value": 2290,
+   "unit": "USD/oz",
+   "quote": "LOM AISC (Cash Cost plus Sustaining Cost) (4) (US$/oz Au) $2,290",
+   "page": 48,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "A paved road crosses the central portion of the Project leading to the town of Enchi.",
+   "page": 77,
+   "context": {
+    "evidence": "paved road through project, town 10 km; power by on-site BOO gas supply"
+   },
+   "review_note": "Power: preferred option is onsite gas-fired BOO generation (Genser) with gas pipeline, alternative 161 kV line; no upfront power capex in estimate"
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction Distributables",
+   "value": 34.3,
+   "quote": "Construction Distributables $34.3 - - $34.3",
+   "page": 43,
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "construction"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Treatment Plant Costs",
+   "value": 113.5,
+   "quote": "Treatment Plant Costs $113.5 - - $113.5",
+   "page": 43,
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "recovery"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Reagents and Plant Services",
+   "value": 18.7,
+   "quote": "Reagents and Plant Services $18.7 - - $18.7",
+   "page": 43,
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure - Tailings Dam",
+   "value": 25.8,
+   "quote": "Infrastructure - Tailings Dam $25.8 $108.4 - $134.3",
+   "page": 43,
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "tailings_water",
+   "l2": "tailings"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure - Power Supply",
+   "value": 4.9,
+   "quote": "Infrastructure - Power Supply $4.9 - - $4.9",
+   "page": 43,
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "power"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Other Site Infrastructure and Services",
+   "value": 16.9,
+   "quote": "Other Site Infrastructure and Services $16.9 - - $16.9",
+   "page": 43,
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "other"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining (Incl. Pre-Production)",
+   "value": 23.3,
+   "quote": "Mining (Incl. Pre-Production) $23.3 $8.6 - $32.0",
+   "page": 43,
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "pre_production"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "EPCM Costs",
+   "value": 38.6,
+   "quote": "EPCM Costs $38.6 - - $38.6",
+   "page": 43,
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "epcm"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners Projects Costs",
+   "value": 37.4,
+   "quote": "Owners Projects Costs $37.4 - - $37.4",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "owners"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 37.7,
+   "quote": "Contingency $37.7 $17.7 $2.8 $58.2",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Capital Costs (initial)",
+   "value": 351.2,
+   "quote": "Total Capital Costs $351.2 $134.8 $21.3 $507.2",
+   "page": 44,
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Infrastructure - Tailings Dam (sustaining)",
+   "value": 108.4,
+   "quote": "Infrastructure - Tailings Dam $25.8 $108.4 - $134.3",
+   "page": 43,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining (sustaining)",
+   "value": 8.6,
+   "quote": "Mining (Incl. Pre-Production) $23.3 $8.6 - $32.0",
+   "page": 43,
+   "l1": "mining",
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency (sustaining)",
+   "value": 17.7,
+   "quote": "Contingency $37.7 $17.7 $2.8 $58.2",
+   "page": 43,
+   "l1": "contingency",
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total sustaining capital",
+   "value": 134.8,
+   "quote": "Total Capital Costs $351.2 $134.8 $21.3 $507.2",
+   "page": 44,
+   "is_total": true,
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total",
+   "review_note": "Table 1.15.3 lists sustaining mining as 8.7 (vs 8.6 in Table 1.15.1); total 134.8 in both"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Total Closure Capital Costs",
+   "value": 21.3,
+   "quote": "Total Closure Capital Costs $21.3",
+   "page": 46,
+   "is_total": true,
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 17.15,
+   "quote": "Mining $880 $17.15/t",
+   "page": 506,
+   "l1": "mining",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 12.61,
+   "quote": "Processing $647 $12.61/t",
+   "page": 506,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mine Site G&A",
+   "value": 1.63,
+   "quote": "Mine Site G&A $84 $1.63/t",
+   "page": 506,
+   "l1": "ga",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Cash Cost (LOM operating)",
+   "value": 31.39,
+   "quote": "Total Cash Cost $1,610 $31.39/t",
+   "page": 506,
+   "is_total": true,
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Mining Operating Costs (per t mined)",
+   "value": 3.24,
+   "quote": "Total Mining Operating Costs $879.1 $3.24",
+   "page": 507,
+   "l1": "mining",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_mined"
+  }
+ ]
+}

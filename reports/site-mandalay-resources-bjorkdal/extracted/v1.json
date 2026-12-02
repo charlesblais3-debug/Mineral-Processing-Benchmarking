@@ -1,0 +1,269 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Björkdal",
+  "title": "Björkdal Gold Mine, Sweden NI 43-101 Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2024-12-31",
+  "effective_date_quote": "Effective Date: 31 December 2024",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Sweden",
+  "region": "Västerbotten",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "secondary_crush",
+   "tertiary_crush",
+   "gravity",
+   "regrind",
+   "flotation"
+  ],
+  "quote": "The concentrator includes primary, secondary, and tertiary crushing, primary and secondary grinding, a series of gravity concentration steps, regrinding, and flotation to produce three gravity concentrates and a flotation concentrate.",
+  "page": 28
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 3850,
+   "unit": "t/d",
+   "quote": "The plant capacity is 3,850 tonnes per day (tpd)",
+   "page": 31,
+   "statistic": "design"
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.4,
+   "unit": "Mt/a",
+   "quote": "Currently, the concentrator throughput is 1.4 Mtpa",
+   "page": 28
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 12.2,
+   "unit": "kWh/t",
+   "quote": "The result is 12.2 kWh/t",
+   "page": 130,
+   "statistic": "single",
+   "context": {
+    "test": "Bond ball mill",
+    "n_samples": 1,
+    "ore_type": "Norrberget Master Composite"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2100,
+   "unit": "USD/oz",
+   "quote": "Mineral Reserves are estimated using an average long-term gold price of US$2,100/oz",
+   "page": 14,
+   "metal": "Au"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 10.35,
+   "unit": "SEK/USD",
+   "quote": "an exchange rate of 10.35 SEK/US$",
+   "page": 201,
+   "context": {
+    "pair": "SEK per USD"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The mineral processing plant at Björkdal commenced operation in 1989.",
+   "page": 28,
+   "context": {
+    "evidence": "operating mine and plant since 1989"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital Fixed Assets",
+   "value": 81400,
+   "quote": "Sustaining Capital Fixed Assets 81,400",
+   "page": 247,
+   "l1": "other",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Capital Development Underground",
+   "value": 61000,
+   "quote": "Capital Development Underground 61,000",
+   "page": 247,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Pre-Strip Open Pit",
+   "value": 81100,
+   "quote": "Pre-Strip Open Pit 81,100",
+   "page": 247,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Exploration",
+   "value": 700,
+   "quote": "Sustaining Exploration 700",
+   "page": 247,
+   "l1": "other",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Sustaining Capital",
+   "value": 224200,
+   "quote": "Total Sustaining Capital 224,200",
+   "page": 247,
+   "is_total": true,
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Growth Capital",
+   "value": 2000,
+   "quote": "Growth Capital 2,000",
+   "page": 247,
+   "is_total": true,
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining and Rehandle",
+   "value": 283030,
+   "quote": "Mining and Rehandle 283,030 27,613 20.68",
+   "page": 248,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 126160,
+   "quote": "Processing 126,160 12,308 9.22",
+   "page": 248,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 114800,
+   "quote": "G&A 114,800 11,200 8.39",
+   "page": 248,
+   "l1": "ga",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 523990,
+   "quote": "Total Operating Cost 523,990 51,121 38.29",
+   "page": 248,
+   "is_total": true,
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining and Rehandle (per t processed)",
+   "value": 20.68,
+   "quote": "Mining and Rehandle 283,030 27,613 20.68",
+   "page": 248,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (per t processed)",
+   "value": 9.22,
+   "quote": "Processing 126,160 12,308 9.22",
+   "page": 248,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A (per t processed)",
+   "value": 8.39,
+   "quote": "G&A 114,800 11,200 8.39",
+   "page": 248,
+   "l1": "ga",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost (per t processed)",
+   "value": 38.29,
+   "quote": "Total Operating Cost 523,990 51,121 38.29",
+   "page": 248,
+   "is_total": true,
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open Pit Mining (per t moved)",
+   "value": 3.04,
+   "quote": "Open Pit Mining US$/t moved 3.04",
+   "page": 248,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "per_t_moved",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining (per t ore)",
+   "value": 30.47,
+   "quote": "Underground Mining US$/t ore 30.47",
+   "page": 248,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "per_t_mined",
+   "multiplier": ""
+  }
+ ]
+}

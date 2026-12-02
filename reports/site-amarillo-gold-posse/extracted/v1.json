@@ -1,0 +1,518 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Posse",
+  "title": "NI 43-101 Technical Report Definitive Feasibility Study Posse Gold Project, Brazil",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2020-06-15",
+  "effective_date_quote": "Effective Date: June 15, 2020",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Brazil",
+  "region": "Goiás",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2019,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "cil",
+   "elution_ew",
+   "cyanide_detox",
+   "tails_filter"
+  ],
+  "quote": "pre-oxidation and CIL adsorption, desorption, regeneration and gold room (Figure 1-2). The process plant also includes tailings detoxification and filtration.",
+  "page": 25
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 6930,
+   "unit": "t/d",
+   "quote": "Plant Throughput, Average t/d 6,930",
+   "page": 189,
+   "statistic": "design"
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 2.5,
+   "unit": "Mt/a",
+   "quote": "Ore Throughput Mt/a 2.5",
+   "page": 189,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 89.9,
+   "unit": "%",
+   "quote": "89.9% (LOM Average)",
+   "page": 30,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.18,
+   "unit": "g/t",
+   "quote": "Grade of ore processed g/t 1.63 1.42 1.18",
+   "page": 30,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 53,
+   "unit": "µm",
+   "quote": "Product Particle Size, at 80% passing (P80) µm 53",
+   "page": 189,
+   "statistic": "design"
+  },
+  {
+   "parameter": "plant_availability",
+   "value": 90,
+   "unit": "%",
+   "quote": "Process Plant Availability % 90",
+   "page": 189,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1400,
+   "unit": "USD/oz",
+   "quote": "A Base Case gold price of US$1,400/oz",
+   "page": 28,
+   "metal": "Au"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 4.2,
+   "unit": "BRL/USD",
+   "quote": "An exchange rate of R$4.20/US$",
+   "page": 28,
+   "context": {
+    "pair": "BRL per USD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 183.1,
+   "unit": "MUSD",
+   "quote": "After-tax NPV (US$M) 183.1 140.9 117.8 73.1",
+   "page": 29,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 25,
+   "unit": "%",
+   "quote": "After-tax IRR (%) 25% 22% 19% 14%",
+   "page": 29
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.6,
+   "unit": "years",
+   "quote": "The payback period based on the undiscounted cash flow is 2.6 years",
+   "page": 29
+  },
+  {
+   "parameter": "aisc",
+   "value": 738,
+   "unit": "USD/oz",
+   "quote": "AISC (including sustaining capital & closure) US$/oz 627 655 738",
+   "page": 30,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 706,
+   "unit": "USD/oz",
+   "quote": "Cash operating cost (including royalty & refining) US$/oz 603 633 706",
+   "page": 30,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "quote": "The construction of 67 km of a 138 kV transmission line to link Porangatu and the mine site will be required.",
+   "page": 26,
+   "context": {
+    "evidence": "new 67 km 138 kV line; access via existing roads"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Processing plant and infrastructure",
+   "value": 87145,
+   "quote": "Processing plant and infrastructure 87,145 - 87,145",
+   "page": 251,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Power line",
+   "value": 7778,
+   "quote": "Power line 7,778 - 7,778",
+   "page": 251,
+   "l1": "offsite_infra",
+   "l2": "power",
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining (pre-stripping)",
+   "value": 8751,
+   "quote": "Mining (pre-stripping) 8,751 264 9,015",
+   "page": 251,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Waste dumps and low grade stockpile",
+   "value": 5199,
+   "quote": "Waste dumps and low grade stockpile 5,199 11,255 16,454",
+   "page": 251,
+   "l1": "mining",
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Water dam",
+   "value": 1203,
+   "quote": "Water dam 1,203 - 1,203",
+   "page": 251,
+   "l1": "tailings_water",
+   "l2": "water",
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Filtered tailings pile",
+   "value": 5732,
+   "quote": "Filtered tailings pile 5,732 6,409 12,141",
+   "page": 251,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner costs",
+   "value": 11492,
+   "quote": "Owner costs 11,492 - 11,492",
+   "page": 251,
+   "l1": "owners",
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal (before contingency)",
+   "value": 127301,
+   "quote": "Subtotal 127,301 18,034 145,335",
+   "page": 251,
+   "is_subtotal": true,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 11588,
+   "quote": "Contingency 11,588 2,482 14,070",
+   "page": 251,
+   "l1": "contingency",
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal (with contingency)",
+   "value": 138889,
+   "quote": "Subtotal 138,889 20,516 159,405",
+   "page": 251,
+   "is_subtotal": true,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Working Capital",
+   "value": 6320,
+   "quote": "Working Capital 6,320 - 6,320",
+   "page": 251,
+   "l1": "other",
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total capital cost",
+   "value": 145209,
+   "quote": "Total capital cost 145,209 20,516 165,725",
+   "page": 251,
+   "is_total": true,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "review_note": "Total includes 6,320 working capital."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining (pre-stripping) (sustaining)",
+   "value": 264,
+   "quote": "Mining (pre-stripping) 8,751 264 9,015",
+   "page": 251,
+   "l1": "mining",
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Waste dumps and low grade stockpile (sustaining)",
+   "value": 11255,
+   "quote": "Waste dumps and low grade stockpile 5,199 11,255 16,454",
+   "page": 251,
+   "l1": "mining",
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Araras creek diversion",
+   "value": 106,
+   "quote": "Araras creek diversion - 106 106",
+   "page": 251,
+   "l1": "tailings_water",
+   "l2": "water",
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Filtered tailings pile (sustaining)",
+   "value": 6409,
+   "quote": "Filtered tailings pile 5,732 6,409 12,141",
+   "page": 251,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Subtotal (sustaining)",
+   "value": 18034,
+   "quote": "Subtotal 127,301 18,034 145,335",
+   "page": 251,
+   "is_subtotal": true,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency (sustaining)",
+   "value": 2482,
+   "quote": "Contingency 11,588 2,482 14,070",
+   "page": 251,
+   "l1": "contingency",
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total sustaining capital",
+   "value": 20516,
+   "quote": "Total capital cost 145,209 20,516 165,725",
+   "page": 251,
+   "is_total": true,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Mine closure w/ 10% contingency",
+   "value": 4920,
+   "quote": "Mine closure w/ 10% contingency - - 4,920",
+   "page": 251,
+   "is_total": true,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 8.71,
+   "quote": "Mining US$/t processed 8.71",
+   "page": 254,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing w/ 5% contingency",
+   "value": 10.45,
+   "quote": "Processing w/ 5% contingency US$/t processed 10.45",
+   "page": 254,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A w/ 5% contingency",
+   "value": 0.79,
+   "quote": "G&A w/ 5% contingency US$/t processed 0.79",
+   "page": 254,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Tailings Haulage and Disposal",
+   "value": 1.0,
+   "quote": "Tailings Haulage and Disposal US$/t processed 1.00",
+   "page": 254,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 20.94,
+   "quote": "Total US$/t processed 20.94",
+   "page": 254,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (LOM)",
+   "value": 207302,
+   "quote": "Mining 207,302 255.6",
+   "page": 254,
+   "l1": "mining",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing w/ 5% contingency (LOM)",
+   "value": 248767,
+   "quote": "Processing w/ 5% contingency 248,767 306.7",
+   "page": 254,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A w/ 5% contingency (LOM)",
+   "value": 18707,
+   "quote": "G&A w/ 5% contingency 18,707 23.1",
+   "page": 254,
+   "l1": "ga",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Tailings Haulage and Disposal (LOM)",
+   "value": 23805,
+   "quote": "Tailings Haulage and Disposal 23,805 29.4",
+   "page": 254,
+   "l1": "tailings_water",
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Operating Cost (LOM)",
+   "value": 498580,
+   "quote": "Operating Cost 498,580 614.8",
+   "page": 254,
+   "is_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Refining, Transportation, Insurance (LOM)",
+   "value": 9732,
+   "quote": "Refining, Transportation, Insurance 9,732 12.0",
+   "page": 254,
+   "l1": "offsite",
+   "outside_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties (LOM)",
+   "value": 64496,
+   "quote": "Royalties 64,496 79.5",
+   "page": 254,
+   "l1": "royalties_taxes",
+   "outside_total": true,
+   "multiplier": "k",
+   "basis_unit": "total",
+   "currency": "USD"
+  }
+ ]
+}

@@ -1,0 +1,329 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Abujar",
+  "title": "Abujar Gold Project Definitive Feasibility Study (Tietto Minerals ASX announcement)",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2021-10-05",
+  "effective_date_quote": "5 October 2021",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Côte d'Ivoire",
+  "region": "Haut-Sassandra",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2021,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "gravity",
+   "cil"
+  ],
+  "quote": "The proposed plant comprises a conventional SAG milling circuit, gravity and carbon in leach",
+  "page": 10
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 4.0,
+   "unit": "Mt/a",
+   "quote": "The process plant has been designed for an annual throughput of 4.0 Mtpa of fresh ore.",
+   "page": 108,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 95.8,
+   "unit": "%",
+   "quote": "Gold Recovery % 96.8 96.2 95.5 95.9 96.2 96.0 94.5 94.3 95.9 95.1 93.0 95.8",
+   "page": 13,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.22,
+   "unit": "g/t",
+   "quote": "Grade g/t 2.0 1.5 1.2 1.6 1.6 1.4 0.8 0.7 1.3 0.9 0.4 1.22",
+   "page": 13,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 10.2,
+   "unit": "kWh/t",
+   "quote": "BWi kWh/t 10.2",
+   "page": 108,
+   "statistic": "design",
+   "context": {
+    "test": "Bond ball mill, design value"
+   }
+  },
+  {
+   "parameter": "cwi",
+   "value": 15.4,
+   "unit": "kWh/t",
+   "quote": "Bond Impact CWI kWh/t 15.4",
+   "page": 108,
+   "statistic": "design"
+  },
+  {
+   "parameter": "ai",
+   "value": 0.35,
+   "unit": "g",
+   "quote": "Ai 0.35",
+   "page": 108,
+   "statistic": "design"
+  },
+  {
+   "parameter": "axb",
+   "value": 40.1,
+   "unit": "",
+   "quote": "A*b 40.1",
+   "page": 105,
+   "statistic": "design",
+   "context": {
+    "test": "DMCC comminution model input"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 115,
+   "unit": "µm",
+   "quote": "Grinding Circuit Transfer P80 µm 115",
+   "page": 107,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1700,
+   "unit": "USD/oz",
+   "quote": "Financial evaluation on a 100% equity basis using a US$1,700/oz gold price",
+   "page": 171,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 722,
+   "unit": "MUSD",
+   "quote": "NPV5% (post-tax) US$722M",
+   "page": 1,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 95,
+   "unit": "%",
+   "quote": "IRR (post-tax) 95%",
+   "page": 1
+  },
+  {
+   "parameter": "payback_years",
+   "value": 0.9,
+   "unit": "years",
+   "quote": "0.9 years",
+   "page": 171
+  },
+  {
+   "parameter": "aisc",
+   "value": 832,
+   "unit": "USD/oz",
+   "quote": "Average AISC of US$832/oz LOM",
+   "page": 1,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.74,
+   "unit": "USD/AUD",
+   "quote": "A$=US$0.74",
+   "page": 1,
+   "context": {
+    "pair": "USD per AUD"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "Power for the mine will be supplied from the 90kV Daloa substation located approximately 30km away from the site.",
+   "page": 126,
+   "context": {
+    "evidence": "grid via 30 km line; 19 km access road from A6 highway"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "4.0Mtpa Process Plant",
+   "value": 69.7,
+   "quote": "4.0Mtpa Process Plant $69.7M $10.4M $80.0M",
+   "page": 168,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure (TSF, Plant Vehicles, Mobile Equipment, Process Plant Infrastructure, Powerline and Camp)",
+   "value": 52.3,
+   "quote": "$52.3M $8.0M $60.3M",
+   "page": 168,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners Costs (Insurance, Construction Facilities, Land Purchase, First Fills and Capital Spares)",
+   "value": 34.6,
+   "quote": "$34.6M $5.2M $39.8M",
+   "page": 168,
+   "l1": "owners",
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-production mining including mine contractor establishment",
+   "value": 19,
+   "quote": "Pre-production mining including mine contractor establishment $19M $19M",
+   "page": 168,
+   "l1": "mining",
+   "l2": "pre_production",
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 23.6,
+   "quote": "Total Plant and Infrastructure $156.6M $23.6M $180.2M",
+   "page": 168,
+   "l1": "contingency",
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Plant and Infrastructure (before contingency)",
+   "value": 156.6,
+   "quote": "Total Plant and Infrastructure $156.6M $23.6M $180.2M",
+   "page": 168,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total",
+   "value": 200,
+   "quote": "Total $175.6M $23.6M $200M",
+   "page": 168,
+   "is_total": true,
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total",
+   "review_note": "Stated total US$200M; lines before contingency 175.6 + 23.6 = 199.2 (rounding in the report)."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital",
+   "value": 37,
+   "quote": "Sustaining Capital $37M $0.8 $22",
+   "page": 167,
+   "is_total": true,
+   "multiplier": "M",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 16.9,
+   "quote": "Mining $755M $16.9 $447",
+   "page": 167,
+   "l1": "mining",
+   "review_note": "LOM cost per tonne of ore (waste mining cost included).",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 6.5,
+   "quote": "Processing $292M $6.5 $173",
+   "page": 167,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Maintenance",
+   "value": 1.3,
+   "quote": "Maintenance $59M $1.3 $35",
+   "page": 167,
+   "l1": "processing",
+   "l2": "maintenance",
+   "review_note": "Report lists Maintenance as its own line; assumed to be plant maintenance.",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administration",
+   "value": 2.3,
+   "quote": "General & Administration $101M $2.3 $60",
+   "page": 167,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Transport, Insurance and Refining",
+   "value": 0.1,
+   "quote": "Transport, Insurance and Refining $4M $0.1 $2",
+   "page": 167,
+   "l1": "offsite",
+   "outside_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalty & Statutory Cost",
+   "value": 2.4,
+   "quote": "Royalty & Statutory Cost $107M $2.4 $63",
+   "page": 167,
+   "l1": "royalties_taxes",
+   "outside_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  }
+ ]
+}

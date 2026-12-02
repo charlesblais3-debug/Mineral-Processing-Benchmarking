@@ -1,0 +1,526 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Goldfields",
+  "title": "Goldfields Project NI 43-101 Technical Report on Preliminary Economic Assessment, Saskatchewan, Canada",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2022-10-31",
+  "effective_date_quote": "Effective Date: October 31, 2022",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Canada",
+  "region": "Saskatchewan",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "CAD",
+  "cost_base_year": 2022,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ball_mill",
+   "gravity",
+   "ilr",
+   "cip",
+   "elution_ew",
+   "cyanide_detox"
+  ],
+  "quote": "Ball mill with trommel screen followed by cyclone classification • Gravity recovery of cyclone underflow followed by intensive cyanidation of the gravity concentrate and electrowinning of the pregnant leach solution. • Trash screening • Leach + Carbon in pulp adsorption (L/CIP) • Acid washing of loaded carbon and Pressure Zadra type elution followed by electrowinning and smelting to produce doré • Carbon regeneration of rotary kiln • Cyanide destruction of tailings using the SO",
+  "page": 217
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 7500,
+   "unit": "t/d",
+   "quote": "Throughput t/d 7,500",
+   "page": 216,
+   "statistic": "design"
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 2.7,
+   "unit": "Mt/a",
+   "quote": "Throughput Mt/a 2.7",
+   "page": 216,
+   "statistic": "design"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 8.3,
+   "unit": "years",
+   "quote": "Mine Life Years 8.3",
+   "page": 38
+  },
+  {
+   "parameter": "strip_ratio",
+   "value": 3.0,
+   "unit": "t:t",
+   "quote": "Strip Ratio waste tonnes:resource tonnes 3.0:1",
+   "page": 38
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.2,
+   "unit": "g/t",
+   "quote": "Mill Head Grade g/t 1.2",
+   "page": 38,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 95.3,
+   "unit": "%",
+   "quote": "Mill Recovery Rate % 95.3",
+   "page": 38,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "plant_availability",
+   "value": 92,
+   "unit": "%",
+   "quote": "Process Plant Availability % 92",
+   "page": 216,
+   "statistic": "design"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 16.0,
+   "unit": "kWh/t",
+   "quote": "Bond Ball Mill Work Index (BWi) kWh/t 16.0",
+   "page": 216,
+   "statistic": "design",
+   "context": {
+    "test": "Bond ball mill (process design criteria)"
+   }
+  },
+  {
+   "parameter": "ai",
+   "value": 0.95,
+   "unit": "g",
+   "quote": "Bond Abrasion Index (Ai) g 0.950",
+   "page": 216,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1650,
+   "unit": "USD/oz",
+   "quote": "Gold Price US$/oz 1,650",
+   "page": 38,
+   "metal": "Au"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.77,
+   "unit": "USD/CAD",
+   "quote": "Exchange Rate $US: $CAD 0.77",
+   "page": 38,
+   "context": {
+    "pair": "USD per CAD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 285,
+   "unit": "MCAD",
+   "quote": "Post-Tax NPV (5%) C$M 285",
+   "page": 38,
+   "currency": "CAD",
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 35.2,
+   "unit": "%",
+   "quote": "Post-Tax IRR % 35.2",
+   "page": 38
+  },
+  {
+   "parameter": "payback_years",
+   "value": 1.7,
+   "unit": "years",
+   "quote": "Post-Tax Payback (Years) Years 1.7",
+   "page": 38
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 778,
+   "unit": "USD/oz",
+   "quote": "Cash Costs US$/oz Au 778",
+   "page": 38,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "aisc",
+   "value": 889,
+   "unit": "USD/oz",
+   "quote": "AISC US$/oz Au 889",
+   "page": 38,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "The project site is located 25 km from Uranium City and can be accessed year-round by road via Highway 962.",
+   "page": 33,
+   "context": {
+    "evidence": "year-round Highway 962 access; existing 115 kV grid line"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine",
+   "value": 40.2,
+   "quote": "Mine 1000 40.2 69.0 109.2",
+   "page": 247,
+   "l1": "mining",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant",
+   "value": 72.0,
+   "quote": "Process Plant 2000 72.0 0.0 72.0",
+   "page": 247,
+   "l1": "process",
+   "l2": "general",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "On Site Infrastructure",
+   "value": 22.1,
+   "quote": "On Site Infrastructure 3000 22.1 24.7 46.8",
+   "page": 247,
+   "l1": "onsite_infra",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Off Site Infrastructure",
+   "value": 5.7,
+   "quote": "Off Site Infrastructure 4000 5.7 0.0 5.7",
+   "page": 247,
+   "l1": "offsite_infra",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings Storage Facility",
+   "value": 20.8,
+   "quote": "Tailings Storage Facility 5000 20.8 16.0 36.8",
+   "page": 247,
+   "l1": "tailings_water",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Directs",
+   "value": 160.7,
+   "quote": "Total Directs 160.7 109.7 270.5",
+   "page": 247,
+   "is_subtotal": true,
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Indirects",
+   "value": 10.3,
+   "quote": "Project Indirects 6000 10.3 2.9 13.1",
+   "page": 247,
+   "l1": "indirects",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Delivery",
+   "value": 22.1,
+   "quote": "Project Delivery 7000 22.1 6.6 28.8",
+   "page": 247,
+   "l1": "indirects",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Costs",
+   "value": 6.3,
+   "quote": "Owner's Costs 8000 6.3 0.0 6.3",
+   "page": 247,
+   "l1": "owners",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Provisions (Contingency)",
+   "value": 34.0,
+   "quote": "Provisions 9000 34.0 9.5 43.5",
+   "page": 247,
+   "l1": "contingency",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Indirect",
+   "value": 72.8,
+   "quote": "Total Indirect 72.8 19.0 91.8",
+   "page": 247,
+   "is_subtotal": true,
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Total",
+   "value": 233.5,
+   "quote": "Project Total 233.5 128.7 362.2",
+   "page": 247,
+   "is_total": true,
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine (sustaining)",
+   "value": 69.0,
+   "quote": "Mine 1000 40.2 69.0 109.2",
+   "page": 247,
+   "l1": "mining",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "On Site Infrastructure (sustaining)",
+   "value": 24.7,
+   "quote": "On Site Infrastructure 3000 22.1 24.7 46.8",
+   "page": 247,
+   "l1": "onsite_infra",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings Storage Facility (sustaining)",
+   "value": 16.0,
+   "quote": "Tailings Storage Facility 5000 20.8 16.0 36.8",
+   "page": 247,
+   "l1": "tailings_water",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Directs (sustaining)",
+   "value": 109.7,
+   "quote": "Total Directs 160.7 109.7 270.5",
+   "page": 247,
+   "is_subtotal": true,
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Project Indirects (sustaining)",
+   "value": 2.9,
+   "quote": "Project Indirects 6000 10.3 2.9 13.1",
+   "page": 247,
+   "l1": "indirects",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Project Delivery (sustaining)",
+   "value": 6.6,
+   "quote": "Project Delivery 7000 22.1 6.6 28.8",
+   "page": 247,
+   "l1": "indirects",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Provisions (Contingency) (sustaining)",
+   "value": 9.5,
+   "quote": "Provisions 9000 34.0 9.5 43.5",
+   "page": 247,
+   "l1": "contingency",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Indirect (sustaining)",
+   "value": 19.0,
+   "quote": "Total Indirect 72.8 19.0 91.8",
+   "page": 247,
+   "is_subtotal": true,
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Project Total (sustaining)",
+   "value": 128.7,
+   "quote": "Project Total 233.5 128.7 362.2",
+   "page": 247,
+   "is_total": true,
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure costs",
+   "value": 9.0,
+   "quote": "closure costs were applied in Y9 to cover site remediation scope, to a value of $9.0M CAD",
+   "page": 247,
+   "is_total": true,
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Cost",
+   "value": 346.8,
+   "quote": "Mining Cost 346.8 41.8 15.27",
+   "page": 37,
+   "l1": "mining",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Cost",
+   "value": 341.1,
+   "quote": "Processing Cost 341.1 41.1 15.02",
+   "page": 37,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A Cost",
+   "value": 115.1,
+   "quote": "G&A Cost 115.1 13.9 5.07",
+   "page": 37,
+   "l1": "ga",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 803.0,
+   "quote": "Total Operating Costs 803.0 96.8 35.36",
+   "page": 37,
+   "is_total": true,
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Cost (per t milled)",
+   "value": 15.27,
+   "quote": "Mining Cost 346.8 41.8 15.27",
+   "page": 37,
+   "l1": "mining",
+   "currency": "CAD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing Cost (per t milled)",
+   "value": 15.02,
+   "quote": "Processing Cost 341.1 41.1 15.02",
+   "page": 37,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "CAD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A Cost (per t milled)",
+   "value": 5.07,
+   "quote": "G&A Cost 115.1 13.9 5.07",
+   "page": 37,
+   "l1": "ga",
+   "currency": "CAD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs (per t milled)",
+   "value": 35.36,
+   "quote": "Total Operating Costs 803.0 96.8 35.36",
+   "page": 37,
+   "is_total": true,
+   "currency": "CAD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Cost per t mined",
+   "value": 3.9,
+   "quote": "Mining Cost C$/t Mined 3.90",
+   "page": 38,
+   "l1": "mining",
+   "currency": "CAD",
+   "basis_unit": "per_t_mined",
+   "multiplier": ""
+  }
+ ]
+}

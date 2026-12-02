@@ -1,0 +1,491 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Goose Project and Back River District",
+  "title": "Goose Project and Back River District Nunavut, Canada NI 43-101 Technical Report",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2024-12-31",
+  "effective_date_quote": "EFFECTIVE DATE December 31, 2024",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Canada",
+  "region": "Nunavut",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "construction",
+  "currency": "USD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "gravity",
+   "cip",
+   "elution_ew",
+   "cyanide_detox"
+  ],
+  "quote": "crushing; grinding; gravity concentration; leaching; carbon adsorption; cyanide destruction; carbon elution and regeneration",
+  "page": 43
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 4000,
+   "unit": "t/d",
+   "quote": "The mill is designed with a nominal capacity of 4,000 t/d",
+   "page": 43,
+   "statistic": "design"
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.46,
+   "unit": "Mt/a",
+   "quote": "mill throughput capacity of 1.46 Mt/a",
+   "page": 43,
+   "statistic": "design"
+  },
+  {
+   "parameter": "plant_availability",
+   "value": 92,
+   "unit": "%",
+   "quote": "Process plant availability % 92",
+   "page": 310,
+   "statistic": "design"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 8.5,
+   "unit": "years",
+   "quote": "Mill life Years 8.5",
+   "page": 50
+  },
+  {
+   "parameter": "strip_ratio",
+   "value": 14.1,
+   "unit": "t:t",
+   "quote": "Surface waste to ore strip ratio Waste: Ore 14.1",
+   "page": 50,
+   "context": {}
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 92.5,
+   "unit": "%",
+   "quote": "Gold recovery % 92.5",
+   "page": 356,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 6.82,
+   "unit": "g/t",
+   "quote": "Average gold grade g/t 6.82",
+   "page": 356,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "cwi",
+   "value": 14.6,
+   "unit": "kWh/t",
+   "quote": "Crusher work index (CWi) kWh/t 14.6",
+   "page": 310,
+   "statistic": "design"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 17.2,
+   "unit": "kWh/t",
+   "quote": "BWi (106 µm), 75th percentile kWh/t 17.2",
+   "page": 310,
+   "statistic": "p75",
+   "context": {
+    "test": "Bond ball mill (design table)",
+    "closing_screen_um": 106
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 45,
+   "unit": "µm",
+   "quote": "Fine-grind mill product size (P80) µm 45",
+   "page": 310,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2345,
+   "unit": "USD/oz",
+   "quote": "Goose Mine Economics - US$2,345 /oz project average gold price",
+   "page": 356,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1305,
+   "unit": "MUSD",
+   "quote": "NPV6.0% (after tax) US$ M 1,305",
+   "page": 356,
+   "context": {
+    "discount_rate_pct": 6.0
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 214,
+   "unit": "%",
+   "quote": "IRR (after tax) % 214",
+   "page": 356
+  },
+  {
+   "parameter": "payback_years",
+   "value": 1.5,
+   "unit": "years",
+   "quote": "Payback years 1.5",
+   "page": 356
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 1129,
+   "unit": "USD/oz",
+   "quote": "LOM cash operating costs (mining, processing, and site G&A) US$/oz Au 1,129",
+   "page": 356,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "aisc",
+   "value": 1547,
+   "unit": "USD/oz",
+   "quote": "LOM AISC (cash operating costs + royalties, corporate G&A, selling costs and excluding pre-production capital costs) US$/oz Au 1,547",
+   "page": 356,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "quote": "The 163 km-long ice road, annually constructed and operated from approximately December through April, connects the marine laydown area with Goose Mine",
+   "page": 44,
+   "context": {
+    "evidence": "163 km winter ice road, marine laydown, own power plant"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Construction - all site development prior to first gold production",
+   "value": 150,
+   "quote": "Construction - all site development prior to first gold production US$ M 150",
+   "page": 352,
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Construction - all site development after first gold production",
+   "value": 37,
+   "quote": "Construction - all site development after first gold production US$ M 37",
+   "page": 352,
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Subtotal non-sustaining capital",
+   "value": 187,
+   "quote": "Subtotal non-sustaining capital US$ M 187",
+   "page": 352,
+   "is_total": true,
+   "review_note": "Remaining non-sustaining capital for a mine already in construction / first production (cost to complete), recorded as growth. Capitalized surface stripping (US$175M) and UG development (US$148M) are excluded from this table.",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining - surface",
+   "value": 81,
+   "quote": "Mining - surface US$ M 81",
+   "page": 352,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining - underground",
+   "value": 45,
+   "quote": "Mining - underground US$ M 45",
+   "page": 352,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Processing",
+   "value": 10,
+   "quote": "Processing US$ M 10",
+   "page": 352,
+   "l1": "process",
+   "l2": "general",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "General and administrative",
+   "value": 19,
+   "quote": "General and administrative US$ M 19",
+   "page": 352,
+   "l1": "other",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Distributable (power, marine laydown area)",
+   "value": 124,
+   "quote": "Distributable (power, marine laydown area) US$ M 124",
+   "page": 352,
+   "l1": "other",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Subtotal sustaining capital",
+   "value": 279,
+   "quote": "Subtotal sustaining capital US$ M 279",
+   "page": 352,
+   "is_total": true,
+   "review_note": "Excludes mine capital stripping and development (sustaining incl. these = US$601M per Table 22-1).",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure costs",
+   "value": 34,
+   "quote": "US$ M US$ M 34",
+   "page": 352,
+   "is_total": true,
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface mining cost",
+   "value": 625,
+   "quote": "Surface mining cost US$ M 625",
+   "page": 354,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface mine pre-strip (capitalized waste) credit",
+   "value": -175,
+   "quote": "Surface mine pre-strip (capitalized waste) credit US$ M -175",
+   "page": 354,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground mining cost",
+   "value": 639,
+   "quote": "Underground mining cost US$ M 639",
+   "page": 354,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground capital development credit",
+   "value": -148,
+   "quote": "Underground capital development credit US$ M -148",
+   "page": 354,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 739,
+   "quote": "Processing US$ M 739",
+   "page": 354,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and administrative",
+   "value": 850,
+   "quote": "General and administrative US$ M 850",
+   "page": 354,
+   "l1": "ga",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Change in stockpiles",
+   "value": 22,
+   "quote": "Change in stockpiles US$ M 22",
+   "page": 354,
+   "l1": "other",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Selling costs",
+   "value": 4,
+   "quote": "Selling costs US$ M 4",
+   "page": 354,
+   "l1": "offsite",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Property tax",
+   "value": 25,
+   "quote": "Property tax US$ M 25",
+   "page": 354,
+   "l1": "royalties_taxes",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Inuit Impact Benefit Agreement",
+   "value": 8,
+   "quote": "Inuit Impact Benefit Agreement US$ M 8",
+   "page": 354,
+   "l1": "royalties_taxes",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 2590,
+   "quote": "Total Operating Costs US$ M 2,590",
+   "page": 354,
+   "is_total": true,
+   "review_note": "Distributable winter-ice-road/marine-laydown costs are included in area lines per the table note.",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (all areas) per t processed",
+   "value": 95.69,
+   "quote": "Mining (all areas) 95.69 471.49",
+   "page": 354,
+   "l1": "mining",
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing per t processed",
+   "value": 45.04,
+   "quote": "Processing 45.04 221.93",
+   "page": 354,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and administrative per t processed",
+   "value": 68.31,
+   "quote": "General and administrative 68.31 336.57",
+   "page": 354,
+   "l1": "ga",
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Distributable (winter ice road and marine laydown area)",
+   "value": 43.44,
+   "quote": "Distributable (winter ice road and marine laydown area) 43.44 214.06",
+   "page": 354,
+   "l1": "other",
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total unit operating cost",
+   "value": 252.48,
+   "quote": "Total 252.48 1,244.05",
+   "page": 354,
+   "is_total": true,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface mining per t rock mined",
+   "value": 4.62,
+   "quote": "Average LOM surface mining cost US$/t rock mined 4.62",
+   "page": 356,
+   "l1": "mining",
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_mined"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground mining per t ore mined",
+   "value": 116.76,
+   "quote": "Average LOM underground mining cost US$/t ore mined 116.76",
+   "page": 356,
+   "l1": "mining",
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_mined"
+  }
+ ]
+}

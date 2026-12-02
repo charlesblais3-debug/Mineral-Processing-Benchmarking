@@ -1,0 +1,327 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "El Bagre and Nechí",
+  "title": "Technical Report on the El Bagre Gold Mining Complex and Nechí Project, Department of Antioquia, Colombia",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2022-12-31",
+  "effective_date_quote": "Effective Date: December 31, 2022",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Colombia",
+  "region": "Antioquia",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "CAD",
+  "cost_base_year": 2022,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "secondary_crush",
+   "ball_mill",
+   "gravity",
+   "flotation",
+   "tank_leach",
+   "merrill_crowe"
+  ],
+  "quote": "has a similar flowsheet, comprising two stage crushing, ball milling, gravity concentration, flotation, cyanidation, Merrill Crowe precipitation, and smelting to produce doré",
+  "page": 25
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 500,
+   "unit": "t/d",
+   "quote": "El Bagre Plant has a nominal capacity of 500 tonnes per day (tpd)",
+   "page": 12,
+   "statistic": "design",
+   "context": {
+    "phase": "El Bagre Plant"
+   }
+  },
+  {
+   "parameter": "throughput_tpd",
+   "value": 225,
+   "unit": "t/d",
+   "quote": "The El Limon Mill has a capacity of 225 tpd",
+   "page": 12,
+   "statistic": "design",
+   "context": {
+    "phase": "El Limon Mill (restart)"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 3.23,
+   "unit": "years",
+   "quote": "Project life: 3.23 years (2023 to early 2026)",
+   "page": 18
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 7.31,
+   "unit": "g/t",
+   "quote": "Cordero underground mineralized material tonnes processed: 666 kt at 7.31 g/t Au",
+   "page": 18,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 87,
+   "unit": "%",
+   "quote": "Average LOM Mill Recovery 87%",
+   "page": 18,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 15.97,
+   "unit": "kWh/st",
+   "quote": "The ball mill work index (BWI) was 16.93 kWh/st for La Ye, 15.39 kWh/st for Los Mangos, and 15.97 kWh/st for the blend",
+   "page": 82,
+   "statistic": "single",
+   "context": {
+    "test": "Bond ball mill",
+    "ore_type": "70/30 La Ye / Los Mangos blend (not Cordero)"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1700,
+   "unit": "USD/oz",
+   "quote": "Revenue is estimated based on a gold metal price of US$1,700/oz",
+   "page": 18,
+   "metal": "Au"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.75,
+   "unit": "USD/CAD",
+   "quote": "C$0.75/US$ exchange rate",
+   "page": 18,
+   "context": {
+    "pair": "as printed C$0.75/US$; USD per CAD implied by price conversion"
+   },
+   "review_note": "Report writes 'C$0.75/US$'; the 0.75 is taken as USD per CAD (CAD/USD would be ~1.33)."
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 55.9,
+   "unit": "MCAD",
+   "quote": "After-Tax NPV at 8% discount 8% C$ million 55.9",
+   "page": 19,
+   "currency": "CAD",
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 1289,
+   "unit": "CAD/oz",
+   "quote": "LOM average unit operating cash costs of C$1,289/oz Au",
+   "page": 18,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "currency": "CAD"
+  },
+  {
+   "parameter": "aisc",
+   "value": 1418,
+   "unit": "CAD/oz",
+   "quote": "All-in Sustaining Cost (AISC) of C$1,418/oz Au",
+   "page": 18,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "currency": "CAD"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "Ore from the underground mines is processed at the El Bagre Plant and TSF, located at the El Bagre Gold Mining Complex.",
+   "page": 25,
+   "context": {
+    "evidence": "existing operating complex, plant and TSF"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Equipment",
+   "value": 8436,
+   "quote": "Mine Equipment C$ 000 8,436",
+   "page": 163,
+   "l1": "mining",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Services and Infrastructure",
+   "value": 5347,
+   "quote": "Mine Services and Infrastructure C$ 000 5,347",
+   "page": 163,
+   "l1": "onsite_infra",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TSF Stage 3 Expansion",
+   "value": 648,
+   "quote": "TSF Stage 3 Expansion C$ 000 648",
+   "page": 163,
+   "l1": "tailings_water",
+   "review_note": "Sustaining subtotal not stated separately (report: LOM capital C$15.63M excluding closure).",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "El Limon Mill Re-start",
+   "value": 1200,
+   "quote": "El Limon Mill Re-start C$ 000 1,200",
+   "page": 163,
+   "l1": "process",
+   "l2": "general",
+   "is_total": true,
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Reclamation and Closure",
+   "value": 1457,
+   "quote": "Reclamation and Closure C$ 000 1,457",
+   "page": 163,
+   "is_total": true,
+   "currency": "CAD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining (per t milled)",
+   "value": 154.4,
+   "quote": "Underground Mining: C$154.40",
+   "page": 18,
+   "l1": "mining",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (per t milled)",
+   "value": 58.25,
+   "quote": "Processing: C$58.25",
+   "page": 18,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A (per t milled)",
+   "value": 23.29,
+   "quote": "G&A: C$23.29",
+   "page": 18,
+   "l1": "ga",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A Indirect Costs (per t milled)",
+   "value": 8.67,
+   "quote": "G&A Indirect Costs: C$8.67",
+   "page": 18,
+   "l1": "ga",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total (per t milled)",
+   "value": 244.61,
+   "quote": "Total: C$244.61",
+   "page": 18,
+   "is_total": true,
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining",
+   "value": 102.9,
+   "quote": "Underground Mining C$ millions 102.9",
+   "page": 164,
+   "l1": "mining",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 38.8,
+   "quote": "Processing C$ millions 38.8",
+   "page": 164,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 15.5,
+   "quote": "G&A C$ millions 15.5",
+   "page": 164,
+   "l1": "ga",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A Indirect costs",
+   "value": 5.8,
+   "quote": "G&A Indirect costs C$ millions 5.8",
+   "page": 164,
+   "l1": "ga",
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 163.0,
+   "quote": "Total Operating Cost C$ millions 163.0",
+   "page": 164,
+   "is_total": true,
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total"
+  }
+ ]
+}

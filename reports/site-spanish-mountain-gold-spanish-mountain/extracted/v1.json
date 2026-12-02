@@ -1,0 +1,423 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Spanish Mountain",
+  "title": "Spanish Mountain Gold NI 43-101 Technical Report based on 2019 Preliminary Economic Assessment, Likely, British Columbia, Canada",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2019-10-10",
+  "effective_date_quote": "Effective Date for Mineral Resources: October 10, 2019",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Canada",
+  "region": "British Columbia",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "CAD",
+  "cost_base_year": 2019,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ball_mill",
+   "flotation",
+   "gravity",
+   "regrind",
+   "cil",
+   "cyanide_detox",
+   "conc_thickener",
+   "tails_thickener"
+  ],
+  "quote": "Grinding from a P80 of 12 mm to P80 of 180 μm is carried out by ball mill in a closed circuit with a cyclone. The grinding circuit can process a nominal 10,000 tpd at 453 tph and 92% availability and 250% recirculating load. The ball mill is 16.5 feet diameter x 30 feet length mill with 3,700 kW motor. Flotation 17.3.2 Cyclone overflow from the grinding circuit is pumped to a flotation conditioning tank. Potassium amyl xanthate (PAX) is used as a general-purpose flotation collector. Methyl isobutyl carbinol (MIBC) is used as a frother. Rougher flotation is carried out in nine conventional 40 m3 mechanical cells, each using forced-air. Rougher flotation tails are pumped to the tailings thickener. Rougher concentrate gravity flows to cleaner and recleaner flotation where Carboxymethylcellulose (CMC) is used to depress organic carbon. Recleaner concentrate is pumped to a concentrate thickener. Cleaner and recleaner tails gravity flow to a semi-batch gravity centrifugal concentrator. Gravity tails are pumped to the tailings thickener. Gravity concentrate is transported to the concentrate thickener. Thickener overflow gravity flows to a tank where it is recycled for plant use. Thickener underflow is pumped at 40% solids to a 200 kW vertical regrind mill. Regrind product at approximately P80 35 µm is pumped to the CIL for leaching. CIL 17.3.3 Leach feed from the regrind mill is first pumped to a CIL feed sampler, and then slurry is contacted with carbon using six CIL tanks operating in series accounting to a total of 48 hours of residence time. Sodium cyanide and lime slurry is added to CIL Tanks 1 and 3. Carbon concentrations of 20 g/L are required in all tanks. Barren carbon enters the adsorption circuit at CIL Tank 6 and moves countercurrent to the slurry flow using interstage screens and pumps from downstream to upstream tanks. The countercurrent process is repeated until the carbon becomes loaded and reaches CIL Tank 1. Carbon is then moved to a loaded carbon recovery screen. The loaded carbon is washed with water and pumped to the desorption area. Underflow from the loaded carbon recovery screen is returned to CIL Tank 1. The slurry from CIL Tank 6 flows by gravity to a carbon safety screen to recover any carbon in the event of damage to the CIL Tank 6 interstage screen. Recovered carbon is collected in a bin for manual transfer. Underflow from the carbon safety screen gravitates to a cyanide destruction tank.",
+  "page": 183
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 10000,
+   "unit": "t/d",
+   "quote": "Plant Daily Throughput tpd 10,000",
+   "page": 181,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 91,
+   "unit": "%",
+   "quote": "results in an overall gold recovery of 91%",
+   "page": 23,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 27,
+   "unit": "%",
+   "quote": "Overall silver recovery is an estimated 27%.",
+   "page": 23,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.0,
+   "unit": "g/t",
+   "quote": "Gold Grade 1.00 g/t",
+   "page": 23,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.74,
+   "unit": "g/t",
+   "quote": "Silver Grade 0.74 g/t",
+   "page": 23,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 12.2,
+   "unit": "kWh/t",
+   "quote": "Bond work index kWh/t 12.2",
+   "page": 181,
+   "statistic": "design",
+   "context": {
+    "test": "Bond ball mill, design value"
+   }
+  },
+  {
+   "parameter": "cwi",
+   "value": 9.5,
+   "unit": "kWh/t",
+   "quote": "Crusher Work Index kWh/t 9.5",
+   "page": 181,
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 184,
+   "unit": "µm",
+   "quote": "Mill Product Particle Size P80 µm 184",
+   "page": 181,
+   "statistic": "design"
+  },
+  {
+   "parameter": "regrind_p80_um",
+   "value": 35,
+   "unit": "µm",
+   "quote": "Regrind Product P80 µm 35",
+   "page": 182,
+   "statistic": "design"
+  },
+  {
+   "parameter": "plant_availability",
+   "value": 92,
+   "unit": "%",
+   "quote": "Plant Availability % 92",
+   "page": 181,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1275,
+   "unit": "USD/oz",
+   "quote": "Gold price of US$1,275/oz.",
+   "page": 28,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 18,
+   "unit": "USD/oz",
+   "quote": "Silver price of US$18/oz.",
+   "page": 28,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 325,
+   "unit": "MCAD",
+   "quote": "$325 million NPV at 5% discount rate",
+   "page": 28,
+   "currency": "CAD",
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 21,
+   "unit": "%",
+   "quote": "21% IRR",
+   "page": 28
+  },
+  {
+   "parameter": "payback_years",
+   "value": 3.5,
+   "unit": "years",
+   "quote": "3.5-year payback on $364 million capital",
+   "page": 28
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 657,
+   "unit": "CAD/oz",
+   "quote": "Cash Cost $616 $657",
+   "page": 28,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "currency": "CAD"
+  },
+  {
+   "parameter": "aisc",
+   "value": 733,
+   "unit": "CAD/oz",
+   "quote": "All-in-Sustaining Cost (AISC) $692 $733",
+   "page": 28,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "currency": "CAD"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.75,
+   "unit": "USD/CAD",
+   "quote": "Exchange rate of US$0.75 to C$1.00.",
+   "page": 29,
+   "context": {
+    "pair": "USD per CAD"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "The power will be supplied by a new transmission line interconnecting the SMG site to BC Hydro’s power system.",
+   "page": 24,
+   "context": {
+    "evidence": "paved road access; new line to BC Hydro grid (length not stated)"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Overall Site",
+   "value": 6.7,
+   "quote": "Overall Site 6.7 Open Pit Mining",
+   "page": 27,
+   "l1": "onsite_infra",
+   "l2": "roads",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Open Pit Mining",
+   "value": 70.2,
+   "quote": "Open Pit Mining 70.2 Ore Handling",
+   "page": 27,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Ore Handling",
+   "value": 24.0,
+   "quote": "Ore Handling 24.0 Processing Plant",
+   "page": 27,
+   "l1": "process",
+   "l2": "comminution",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Processing Plant (including Ore Handling)",
+   "value": 53.4,
+   "quote": "Processing Plant (including Ore Handling) 53.4",
+   "page": 27,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "review_note": "Label says including Ore Handling but Ore Handling is listed as a separate line (24.0); lines sum to the stated direct subtotal."
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailing Storage Facility & Water Management",
+   "value": 46.7,
+   "quote": "Tailing Storage Facility & Water Management 46.7",
+   "page": 27,
+   "l1": "tailings_water",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Environmental",
+   "value": 12.0,
+   "quote": "Environmental 12.0 On-Site Infrastructure",
+   "page": 27,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "On-Site Infrastructure",
+   "value": 24.0,
+   "quote": "On-Site Infrastructure 24.0 Off-Site Infrastructure",
+   "page": 27,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Off-Site Infrastructure",
+   "value": 17.1,
+   "quote": "Off-Site Infrastructure 17.1 Direct Costs Sub-Total",
+   "page": 27,
+   "l1": "offsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Direct Costs Sub-Total",
+   "value": 254.1,
+   "quote": "Direct Costs Sub-Total 254.1",
+   "page": 27,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Indirects",
+   "value": 58.9,
+   "quote": "Project Indirects 58.9 Owner’s Costs",
+   "page": 27,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner’s Costs",
+   "value": 9.3,
+   "quote": "Owner’s Costs 9.3 Contingencies",
+   "page": 27,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingencies",
+   "value": 41.5,
+   "quote": "Contingencies 41.5 Indirect Costs Sub-Total",
+   "page": 27,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Indirect Costs Sub-Total",
+   "value": 109.7,
+   "quote": "Indirect Costs Sub-Total 109.7",
+   "page": 27,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Initial Capital Cost",
+   "value": 363.8,
+   "quote": "Total Initial Capital Cost 363.8",
+   "page": 27,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Sustaining Capital Cost",
+   "value": 57.8,
+   "quote": "Total Sustaining Capital Cost 57.8",
+   "page": 27,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining ($/t milled)",
+   "value": 10.73,
+   "quote": "Mining ($/t milled) $10.73",
+   "page": 28,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing ($/t milled)",
+   "value": 6.14,
+   "quote": "Processing ($/t milled) $6.14",
+   "page": 28,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Tailings ($/t milled)",
+   "value": 0.16,
+   "quote": "Tailings ($/t milled) $0.16",
+   "page": 28,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A ($/t milled)",
+   "value": 2.06,
+   "quote": "G&A ($/t milled) $2.06",
+   "page": 28,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total ($/t milled)",
+   "value": 19.1,
+   "quote": "Total ($/t milled) $19.10",
+   "page": 28,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining ($/t mined)",
+   "value": 2.48,
+   "quote": "Mining ($/t mined) $2.48",
+   "page": 28,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_mined"
+  }
+ ]
+}

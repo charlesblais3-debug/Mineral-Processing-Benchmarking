@@ -1,0 +1,639 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Black Pine",
+  "title": "Black Pine Project Feasibility Study, NI 43-101 Technical Report, Southern Idaho, USA",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2026-08-01",
+  "effective_date_quote": "The effective date of this report is August 1, 2026.",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "USA",
+  "region": "Idaho",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2026,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "heap_leach",
+   "adr",
+   "elution_ew"
+  ],
+  "quote": "The process selected for recovering gold from the Black Pine deposit is a conventional ROM heap leach. Ore will be mined by standard open pit mining methods from multiple pits. The ore will be truck-stacked on the heap leach pad as ROM ore directly, without crushing, agglomeration or conveyor stacking. Lime will be added directly to the haul trucks for pH control. The stacking rate will be in accordance with the mine plan. The ore placement rate will be equivalent to a Life of Mine (LOM) average of 74,200 tonnes per day. Gold in the stacked ore will be leached with a dilute cyanide solution using a drip irrigation system at application rates in the range of 15,000 to 18,000 gallons per minute. The leached gold will be recovered from solution using a carbon adsorption circuit as part of a fully conventional Adsorption, Desorption & Recovery (ADR) plant. The carbon adsorption circuit will consist of a conventional cascading-column configuration, with each column having an 8-tonne carbon capacity. The gold will be stripped from the carbon using a desorption process, followed by electrowinning to produce a precipitate sludge.",
+  "page": 35
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 74200,
+   "unit": "t/d",
+   "quote": "The ore placement rate will be equivalent to a Life of Mine (LOM) average of 74,200 tonnes per day.",
+   "page": 35,
+   "statistic": "lom_average",
+   "context": {
+    "phase": "ore placement on heap, LOM average"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 16,
+   "unit": "years",
+   "quote": "0.29 g/t Au over the 16 year mine life",
+   "page": 38
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.29,
+   "unit": "g/t",
+   "quote": "Total Ore (kt) 433,338 Gold Grade (g/t) 0.29",
+   "page": 38,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 70.2,
+   "unit": "%",
+   "quote": "Gold Recovery % 70.2%",
+   "page": 38,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3250,
+   "unit": "USD/oz",
+   "quote": "The economic analysis assumes a base-case gold price of $3,250 per troy ounce",
+   "page": 39,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 2396.566,
+   "unit": "MUSD",
+   "quote": "NPV @ 5% ($000) $2,928,582 $2,396,566",
+   "page": 39,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 60.5,
+   "unit": "%",
+   "quote": "an after-tax IRR of 60.5%, and an after-tax payback period of approximately 2.0 years",
+   "page": 39
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.0,
+   "unit": "years",
+   "quote": "an after-tax IRR of 60.5%, and an after-tax payback period of approximately 2.0 years",
+   "page": 39
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 1388,
+   "unit": "USD/oz",
+   "quote": "Cash costs are estimated to be $1,388/oz of payable gold",
+   "page": 40,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "aisc",
+   "value": 1566,
+   "unit": "USD/oz",
+   "quote": "AISC are estimated to be $1,566/oz of payable gold",
+   "page": 40,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "Grid electrical power is available from a transformer on a major power line about 10 km southeast of the Project",
+   "page": 26,
+   "context": {
+    "evidence": "grid power 10 km away; existing access road; substation upgrade only"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site General (Earthworks)",
+   "value": 16765,
+   "quote": "Site General (Earthworks) K USD $16,765",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "roads"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant (ADR, Refinery, Reagents)",
+   "value": 76123,
+   "quote": "Process Plant (ADR, Refinery, Reagents) K USD $76,123",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "recovery"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Power Systems",
+   "value": 7853,
+   "quote": "Power Systems K USD $7,853",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "power"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "ADR Bldg. & Ancil. (Warehouse, Maint, Admin, Fuel)",
+   "value": 33062,
+   "quote": "ADR Bldg. & Ancil. (Warehouse, Maint, Admin, Fuel) K USD $33,062",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "buildings"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Freight (Process Plant)",
+   "value": 5421,
+   "quote": "Freight (Process Plant) K USD $5,421",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "construction"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Sub-Total Direct Cost (Process Plant & Support)",
+   "value": 139225,
+   "quote": "Sub-Total Direct Cost (Process Plant & Support) K USD $139,225",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction Support (inc. Mobilization)",
+   "value": 4177,
+   "quote": "Construction Support (inc. Mobilization) K USD $4,177",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "construction"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Engineering, Procurement, & Const. Mgmt.",
+   "value": 19930,
+   "quote": "Engineering, Procurement, & Const. Mgmt. K USD $19,930",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "epcm"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Vendor Support",
+   "value": 2578,
+   "quote": "Vendor Support K USD $2,578",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "commissioning"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Spare Parts (Capital, Commissioning)",
+   "value": 2609,
+   "quote": "Spare Parts (Capital, Commissioning) K USD $2,609",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "first_fills_spares"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "First Fills (Process Plant)",
+   "value": 595,
+   "quote": "First Fills (Process Plant) K USD $595",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "first_fills_spares"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency (Process Plant)",
+   "value": 25367,
+   "quote": "Contingency (Process Plant) K USD $25,367",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Cost",
+   "value": 24367,
+   "quote": "Owner's Cost K USD $24,367",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "owners"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Sub-Total Indirect Cost (Process Plant & Support)",
+   "value": 79624,
+   "quote": "Sub-Total Indirect Cost (Process Plant & Support) K USD $79,624",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Heap Leach Facility Direct Cost (NewFields)",
+   "value": 69257,
+   "quote": "Heap Leach Facility Direct Cost (NewFields) K USD $69,257",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "recovery"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Heap Leach Facility Indirect Cost (NewFields)",
+   "value": 3905,
+   "quote": "Heap Leach Facility Indirect Cost (NewFields) K USD $3,905",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "recovery"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Heap Leach Facility Contingency (NewFields)",
+   "value": 13827,
+   "quote": "Heap Leach Facility Contingency (NewFields) K USD $13,827",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Sub-Total Heap Leach Facility",
+   "value": 86990,
+   "quote": "Sub-Total Heap Leach Facility K USD $86,990",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Stormwater Controls Direct Cost (NewFields)",
+   "value": 2036,
+   "quote": "Stormwater Controls Direct Cost (NewFields) K USD $2,036",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "tailings_water",
+   "l2": "water"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Stormwater Controls Indirect Cost (NewFields)",
+   "value": 121,
+   "quote": "Stormwater Controls Indirect Cost (NewFields) K USD $121",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "tailings_water",
+   "l2": "water"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Stormwater Controls Contingency (NewFields)",
+   "value": 379,
+   "quote": "Stormwater Controls Contingency (NewFields) K USD $379",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Sub-Total Stormwater Controls",
+   "value": 2535,
+   "quote": "Sub-Total Stormwater Controls K USD $2,535",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine Capital Equipment (AGP)",
+   "value": 37004,
+   "quote": "Mine Capital Equipment (AGP) K USD $37,004",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "equipment"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine Preproduction Costs (AGP)",
+   "value": 59382,
+   "quote": "Mine Preproduction Costs (AGP) K USD $59,382",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "pre_production"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining Capital Contingency (AGP)",
+   "value": 6612,
+   "quote": "Mining Capital Contingency (AGP) K USD $6,612",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Sub-Total Mine Capital",
+   "value": 102998,
+   "quote": "Sub-Total Mine Capital K USD $102,998",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TOTAL CAPITAL COST (initial)",
+   "value": 411370,
+   "quote": "TOTAL CAPITAL COST K USD $411,370",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Plant (ADR, Refinery, Reagents) sustaining",
+   "value": 1400,
+   "quote": "Process Plant (ADR, Refinery, Reagents) K USD $76,123 $1,400",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "recovery"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "ADR Bldg. & Ancil. sustaining",
+   "value": 2975,
+   "quote": "ADR Bldg. & Ancil. (Warehouse, Maint, Admin, Fuel) K USD $33,062 $2,975",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "buildings"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Owner's Cost sustaining",
+   "value": 3600,
+   "quote": "Owner's Cost K USD $24,367 $3,600",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "owners"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Heap Leach Facility Direct Cost sustaining",
+   "value": 109146,
+   "quote": "Heap Leach Facility Direct Cost (NewFields) K USD $69,257 $109,146",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "recovery"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Heap Leach Facility Indirect Cost sustaining",
+   "value": 6295,
+   "quote": "Heap Leach Facility Indirect Cost (NewFields) K USD $3,905 $6,295",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "recovery"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Heap Leach Facility Contingency sustaining",
+   "value": 24795,
+   "quote": "Heap Leach Facility Contingency (NewFields) K USD $13,827 $24,795",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Stormwater Controls Direct Cost sustaining",
+   "value": 18299,
+   "quote": "Stormwater Controls Direct Cost (NewFields) K USD $2,036 $18,299",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "tailings_water",
+   "l2": "water"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Stormwater Controls Indirect Cost sustaining",
+   "value": 1131,
+   "quote": "Stormwater Controls Indirect Cost (NewFields) K USD $121 $1,131",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "tailings_water",
+   "l2": "water"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Stormwater Controls Contingency sustaining",
+   "value": 4326,
+   "quote": "Stormwater Controls Contingency (NewFields) K USD $379 $4,326",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Capital Equipment sustaining",
+   "value": 46199,
+   "quote": "Mine Capital Equipment (AGP) K USD $37,004 $46,199",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "equipment"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Preproduction Costs sustaining",
+   "value": 35857,
+   "quote": "Mine Preproduction Costs (AGP) K USD $59,382 $35,857",
+   "page": 37,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "pre_production"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Sub-Total Closure",
+   "value": 160100,
+   "quote": "Sub-Total Closure K USD - $160,100",
+   "page": 37,
+   "is_total": true,
+   "multiplier": "k",
+   "currency": "USD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Costs",
+   "value": 6.08,
+   "quote": "Mining Costs $2,635,819 $6.08 $928.74",
+   "page": 38,
+   "l1": "mining",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process Plant",
+   "value": 2.07,
+   "quote": "Process Plant $898,622 $2.07 $316.63",
+   "page": 38,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 0.8,
+   "quote": "G&A $347,100 $0.80 $122.30",
+   "page": 38,
+   "l1": "ga",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Refining",
+   "value": 0.02,
+   "quote": "Refining $10,653 $0.02 $3.75",
+   "page": 38,
+   "l1": "offsite",
+   "l2": "tc_rc",
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TOTAL OPERATING COST",
+   "value": 8.98,
+   "quote": "TOTAL OPERATING COST $3,892,193 $8.98 $1,371.43",
+   "page": 38,
+   "is_total": true,
+   "multiplier": "",
+   "currency": "USD",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}

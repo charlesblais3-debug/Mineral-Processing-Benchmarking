@@ -1,0 +1,366 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Blackwater",
+  "title": "Blackwater Gold Mine, British Columbia, NI 43-101 Technical Report on 2024 Expansion Study",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2024-02-21",
+  "effective_date_quote": "Report effective date: 21 February, 2024.",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Canada",
+  "region": "British Columbia",
+  "mine_type": "open_pit",
+  "project_status": "construction",
+  "currency": "CAD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "gravity",
+   "cil",
+   "cyanide_detox"
+  ],
+  "quote": "The process plant consists of a crushing circuit, milling, gravity, pre-oxidation, leach, and carbon- in-leach (CIL) circuit, cyanide detox, and an elution plant.",
+  "page": 43
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 20,
+   "unit": "Mt/a",
+   "quote": "Average throughput capacity Mtpa 12 18 20",
+   "page": 52,
+   "statistic": "lom_average",
+   "context": {
+    "phase": "LOM average (Phase 1 6 Mt/a, Phase 2 15 Mt/a, Phase 3 25 Mt/a)"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.75,
+   "unit": "g/t",
+   "quote": "Gold grade g/t 1.29 0.91 0.75",
+   "page": 52,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 5.78,
+   "unit": "g/t",
+   "quote": "Silver grade g/t 7.75 5.92 5.78",
+   "page": 52,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 93,
+   "unit": "%",
+   "quote": "Gold recoveries % 93 93 93",
+   "page": 52,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 19.1,
+   "unit": "kWh/t",
+   "quote": "Bond ball mill work index (BWi) – design (75th percentile) kWh/t 19.1",
+   "page": 225,
+   "statistic": "p75",
+   "context": {
+    "test": "Bond ball mill (design, 75th percentile)"
+   }
+  },
+  {
+   "parameter": "cwi",
+   "value": 15.1,
+   "unit": "kWh/t",
+   "quote": "Bond crusher work index (CWi) – design (75th percentile) kWh/t 15.1",
+   "page": 225,
+   "statistic": "p75"
+  },
+  {
+   "parameter": "ai",
+   "value": 0.168,
+   "unit": "g",
+   "quote": "Abrasion index (Ai) – average g 0.168",
+   "page": 225,
+   "statistic": "mean"
+  },
+  {
+   "parameter": "axb",
+   "value": 29.1,
+   "unit": "",
+   "quote": "SMC Axb (75th percentile) kWh/t 29.1",
+   "page": 225,
+   "statistic": "p75",
+   "context": {
+    "test": "SMC"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 150,
+   "unit": "µm",
+   "quote": "Cyclone overflow size, P80 µm 150",
+   "page": 225,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1800,
+   "unit": "USD/oz",
+   "quote": "reverts to long-term pricing of US$1,800/oz Au from Year 5 onwards",
+   "page": 47,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 23,
+   "unit": "USD/oz",
+   "quote": "The long-term guidance silver price used in the economic analysis is US$23/oz.",
+   "page": 47,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.74,
+   "unit": "USD/CAD",
+   "quote": "C$/US$ foreign exchange rate C$:US$ 0.74 0.74 0.74 0.74 0.74",
+   "page": 254,
+   "context": {
+    "pair": "USD per CAD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 3250,
+   "unit": "MCAD",
+   "quote": "The after-tax NPV is C$3.25 B, using a 5% discount rate.",
+   "page": 51,
+   "currency": "CAD",
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 645,
+   "unit": "USD/oz",
+   "quote": "Cash costs 5 US$/oz 456 577 645",
+   "page": 52,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "aisc",
+   "value": 781,
+   "unit": "USD/oz",
+   "quote": "All-in sustaining costs 6 US$/oz 615 712 781",
+   "page": 52,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 93.5,
+   "unit": "%",
+   "quote": "Average annual gold production Au oz 463,000 478,000 438,000",
+   "page": 52,
+   "metal": "Au",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Au 438,000 oz/a x US$1,800 = 788 vs Ag 2,376,000 oz/a x US$23 = 54.6 (US$M/a), LOM average annual production x long-term prices; Au share 93.5%"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 6.5,
+   "unit": "%",
+   "quote": "Average annual silver production Ag oz 1,944,000 2,165,000 2,376,000",
+   "page": 52,
+   "metal": "Ag",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Ag 2,376,000 oz/a x US$23 = 54.6 vs Au 438,000 oz/a x US$1,800 = 788 (US$M/a); Ag share 6.5%"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "Phase 1 (existing): 6 Mt/a;",
+   "page": 43,
+   "context": {
+    "evidence": "Phase 1 plant already built; expansion of existing mine"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Mining",
+   "value": 285,
+   "quote": "Growth capital cost estimate Mining 285",
+   "page": 48,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Process",
+   "value": 981,
+   "quote": "Process 981",
+   "page": 48,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "process"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "TSF and water management",
+   "value": 97,
+   "quote": "TSF and water management 97",
+   "page": 48,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Infrastructure",
+   "value": 17,
+   "quote": "Infrastructure 17",
+   "page": 48,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "onsite_infra"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Owners",
+   "value": 118,
+   "quote": "Owners 118",
+   "page": 48,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "owners"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Growth capital subtotal",
+   "value": 1497,
+   "quote": "Subtotal 1,497",
+   "page": 48,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "is_total": true,
+   "review_note": "Growth capital includes deferred initial capital; Phase 1 (C$730-750M) treated as sunk and excluded"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining (sustaining)",
+   "value": 724,
+   "quote": "Sustaining capital cost estimate Mining 724",
+   "page": 48,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TSF and water management (sustaining)",
+   "value": 281,
+   "quote": "TSF and water management 281",
+   "page": 48,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Owners (sustaining)",
+   "value": 117,
+   "quote": "Owners 117",
+   "page": 48,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "owners"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining capital subtotal",
+   "value": 1122,
+   "quote": "Subtotal 1,122",
+   "page": 48,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure costs (net of salvage value)",
+   "value": 250,
+   "quote": "Closure costs (net of salvage value) 250",
+   "page": 50,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 2.57,
+   "quote": "Mining $/t mined 2.46 2.15 2.78 n/a 2.57",
+   "page": 49,
+   "basis_unit": "per_t_mined",
+   "l1": "mining",
+   "multiplier": "",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Process",
+   "value": 9.88,
+   "quote": "Process $/t milled 10.51 10.06 9.80 9.83 9.88",
+   "page": 49,
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "currency": "CAD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 2.67,
+   "quote": "G&A $/t milled 5.30 3.43 2.41 1.90 2.67",
+   "page": 49,
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "multiplier": "",
+   "currency": "CAD"
+  }
+ ]
+}

@@ -1,0 +1,540 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Rajapalot",
+  "title": "NI 43-101 Technical Report on a Preliminary Economic Assessment of the Rajapalot Gold-Cobalt Project, Finland",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2023-12-19",
+  "effective_date_quote": "Effective Date: 19 December 2023",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Co"
+  ],
+  "country": "Finland",
+  "region": "Lapland",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2023,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ball_mill",
+   "gravity",
+   "ilr",
+   "cil",
+   "elution_ew",
+   "cyanide_detox",
+   "flotation",
+   "conc_thickener",
+   "conc_filter"
+  ],
+  "quote": "The crushed plant feed is ground in a single stage ball mill to a P80 of 70-75 µm. A split of the cyclone classification underflow will report to a gravity and intensive leach circuit before electrowinning. The grinding circuit cyclone overflow is transferred to the gold leaching circuit. Following thickening, cyanide leaching is undertaken in a Carbon-in-Leach (CIL) process with one leaching tank and six CIL tanks. The loaded carbon is transferred to acid wash and stripping before electrowinning. The stripped carbon is regenerated for the CIL process. Electrowinning for the intensive leach solution and stripped carbon eluate is completed in separate electrowinning circuits. After electrowinning, the gold sludge is filtered, dried and smelted into gold doré bars. The CIL circuit tailings is detoxified by destruction of cyanide and pumped to either flotation (gold-cobalt) or backfill feed tank (gold-only). For gold-cobalt feed, the target of flotation is to produce a marketable cobalt concentrate. Flotation is completed in a rougher circuit and the rougher concentrate is cleaned twice to produce the final cobalt concentrate. The flotation product is thickened and filtered before it is transported from site.",
+  "page": 239
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 3600,
+   "unit": "t/d",
+   "quote": "Processing Capacity tpd 3,600",
+   "page": 242,
+   "statistic": "design"
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.2,
+   "unit": "Mt/a",
+   "quote": "Annual Tonnage ktpa 1,200",
+   "page": 242,
+   "statistic": "design"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 9,
+   "unit": "years",
+   "quote": "The Project operating life of 9 years",
+   "page": 16
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 4.0,
+   "unit": "g/t",
+   "quote": "Design Feed Grades Au g/t 4.0 Assumed",
+   "page": 242,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 660,
+   "unit": "ppm",
+   "quote": "Co ppm 660 Assumed",
+   "page": 242,
+   "metal": "Co",
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 95,
+   "unit": "%",
+   "quote": "The estimated overall gold recovery of the process is 95% as doré",
+   "page": 242,
+   "metal": "Au",
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 87.6,
+   "unit": "%",
+   "quote": "cobalt concentrate: with Co recovery of 87.6%",
+   "page": 15,
+   "metal": "Co",
+   "statistic": "design",
+   "context": {
+    "to_product": "cobalt concentrate"
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 14.0,
+   "unit": "kWh/t",
+   "quote": "Ball Mill Work Index; 14.0 kWh/t",
+   "page": 112,
+   "statistic": "single",
+   "context": {
+    "test": "Bond ball mill",
+    "closing_screen_um": 106,
+    "n_samples": 1,
+    "ore_type": "Raja-South Palokas"
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 14.1,
+   "unit": "kWh/t",
+   "quote": "Ball Mill Work Index: 14.1 kWh/t",
+   "page": 112,
+   "statistic": "single",
+   "context": {
+    "test": "Bond ball mill",
+    "closing_screen_um": 106,
+    "n_samples": 1,
+    "ore_type": "Palokas"
+   }
+  },
+  {
+   "parameter": "bwi_rod",
+   "value": 9.65,
+   "unit": "kWh/t",
+   "quote": "Rod Mill Work Index: 9.65 kWh/t",
+   "page": 112,
+   "statistic": "single",
+   "context": {
+    "test": "Bond rod mill",
+    "closing_screen_um": 850,
+    "n_samples": 1,
+    "ore_type": "Raja-South Palokas"
+   }
+  },
+  {
+   "parameter": "bwi_rod",
+   "value": 12.9,
+   "unit": "kWh/t",
+   "quote": "Rod Mill Work Index: 12.9 kWh/t",
+   "page": 112,
+   "statistic": "single",
+   "context": {
+    "test": "Bond rod mill",
+    "closing_screen_um": 850,
+    "n_samples": 1,
+    "ore_type": "Palokas"
+   }
+  },
+  {
+   "parameter": "ai",
+   "value": 0.295,
+   "unit": "g",
+   "quote": "Bond Abrasion Index: 0.295",
+   "page": 112,
+   "statistic": "single",
+   "context": {
+    "ore_type": "Palokas"
+   }
+  },
+  {
+   "parameter": "plant_availability",
+   "value": 91.3,
+   "unit": "%",
+   "quote": "Grinding and Gravity Concentration % (h/a) 91.3 (8,000)",
+   "page": 242,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1700,
+   "unit": "USD/oz",
+   "quote": "Gold: USD1,700/oz",
+   "page": 15,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 60000,
+   "unit": "USD/t",
+   "quote": "Cobalt: USD60,000/t",
+   "page": 15,
+   "metal": "Co"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 211,
+   "unit": "MUSD",
+   "quote": "NPV (5%) USD M 271 211",
+   "page": 16,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 26.5,
+   "unit": "%",
+   "quote": "IRR (%) 30.2% 26.5%",
+   "page": 16
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.9,
+   "unit": "years",
+   "quote": "Undiscounted Payback (year) 2.8 2.9",
+   "page": 16
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 670,
+   "unit": "USD/oz",
+   "quote": "C1 cash cost of USD670/oz Au",
+   "page": 311,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "aisc",
+   "value": 824,
+   "unit": "USD/oz",
+   "quote": "All-in Sustaining Cost (AISC) of USD824/oz Au",
+   "page": 311,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 92.2,
+   "unit": "%",
+   "quote": "gold accounting for 92.2% of net revenue, with cobalt contributing 7.8%",
+   "page": 311,
+   "metal": "Au",
+   "context": {
+    "basis": "NSR"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 7.8,
+   "unit": "%",
+   "quote": "gold accounting for 92.2% of net revenue, with cobalt contributing 7.8%",
+   "page": 311,
+   "metal": "Co",
+   "context": {
+    "basis": "NSR"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "New connecting infrastructure consists of a power line and water discharge line.",
+   "page": 251,
+   "context": {
+    "evidence": "3 km road to highway; 28 km 110 kV line to grid substation"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Underground Mine",
+   "value": 3.9,
+   "quote": "Underground Mine USD M 3.9 57.2 61.1",
+   "page": 297,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Capitalised Mine Operating Costs",
+   "value": 10.5,
+   "quote": "Capitalised Mine Operating Costs USD M 10.5",
+   "page": 297,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Facilities",
+   "value": 125.5,
+   "quote": "Process Facilities USD M 125.5 13.7 139.3",
+   "page": 297,
+   "l1": "process",
+   "l2": "general",
+   "review_note": "Table 21-3 describes this scope as process facilities and surface infrastructure (Sweco).",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Backfill Plant",
+   "value": 10.8,
+   "quote": "Backfill Plant USD M 10.8 10.8 21.7",
+   "page": 297,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Residue / Tailings Management",
+   "value": 11.1,
+   "quote": "Residue / Tailings Management USD M 11.1 7.4 18.5",
+   "page": 297,
+   "l1": "tailings_water",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 29.5,
+   "quote": "Contingency USD M 29.5 2.2 31.7",
+   "page": 297,
+   "l1": "contingency",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Capital Expenditure (project/initial)",
+   "value": 191.4,
+   "quote": "Total Capital Expenditure USD M 191.4 99.7 291.1",
+   "page": 297,
+   "is_total": true,
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground Mine (sustaining)",
+   "value": 57.2,
+   "quote": "Underground Mine USD M 3.9 57.2 61.1",
+   "page": 297,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process Facilities (sustaining)",
+   "value": 13.7,
+   "quote": "Process Facilities USD M 125.5 13.7 139.3",
+   "page": 297,
+   "l1": "process",
+   "l2": "general",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Backfill Plant (sustaining)",
+   "value": 10.8,
+   "quote": "Backfill Plant USD M 10.8 10.8 21.7",
+   "page": 297,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Residue / Tailings Management (sustaining)",
+   "value": 7.4,
+   "quote": "Residue / Tailings Management USD M 11.1 7.4 18.5",
+   "page": 297,
+   "l1": "tailings_water",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency (sustaining)",
+   "value": 2.2,
+   "quote": "Contingency USD M 29.5 2.2 31.7",
+   "page": 297,
+   "l1": "contingency",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Capital Expenditure (sustaining column)",
+   "value": 99.7,
+   "quote": "Total Capital Expenditure USD M 191.4 99.7 291.1",
+   "page": 297,
+   "is_total": true,
+   "partial_breakdown": true,
+   "review_note": "Report's sustaining column total (99.7) includes closure of 8.4 listed separately; lines above sum to 91.3.",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure",
+   "value": 8.4,
+   "quote": "Closure USD M 8.4 8.4",
+   "page": 297,
+   "is_total": true,
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (including backfill)",
+   "value": 353.0,
+   "quote": "Mining (including backfill) 353.0 34.9 62%",
+   "page": 15,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (including TSF)",
+   "value": 170.6,
+   "quote": "Processing (including TSF) 170.6 16.9 30%",
+   "page": 15,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 40.5,
+   "quote": "G&A 40.5 4.0 7%",
+   "page": 15,
+   "l1": "ga",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 1.9,
+   "quote": "Royalties 1.9 0.2 0%",
+   "page": 15,
+   "l1": "royalties_taxes",
+   "review_note": "Included in the report's stated total (Table 1-4 'including royalty').",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 566.0,
+   "quote": "Total 566.0 55.9",
+   "page": 15,
+   "is_total": true,
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (including backfill) per t mill feed",
+   "value": 34.9,
+   "quote": "Mining (including backfill) 353.0 34.9 62%",
+   "page": 15,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (including TSF) per t mill feed",
+   "value": 16.9,
+   "quote": "Processing (including TSF) 170.6 16.9 30%",
+   "page": 15,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A per t mill feed",
+   "value": 4.0,
+   "quote": "G&A 40.5 4.0 7%",
+   "page": 15,
+   "l1": "ga",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties per t mill feed",
+   "value": 0.2,
+   "quote": "Royalties 1.9 0.2 0%",
+   "page": 15,
+   "l1": "royalties_taxes",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total per t mill feed",
+   "value": 55.9,
+   "quote": "Total 566.0 55.9",
+   "page": 15,
+   "is_total": true,
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  }
+ ]
+}

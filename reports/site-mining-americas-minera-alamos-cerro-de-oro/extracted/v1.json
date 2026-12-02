@@ -1,0 +1,473 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Cerro de Oro",
+  "title": "NI 43-101 Technical Report Preliminary Economic Assessment and Mineral Resource Estimate for the Cerro de Oro Project, Zacatecas State, Mexico",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2022-09-28",
+  "effective_date_quote": "Effective Date: September 28, 2022",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Mexico",
+  "region": "Zacatecas",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "secondary_crush",
+   "heap_leach"
+  ],
+  "quote": "Processing facilities will include two-stage crushing of high-grade material (currently estimated at 30%–35% of total mined mineralization), a heap leach pad, solution ponds and carbon column recovery of gold from pregnant leach solution.",
+  "page": 25
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 7.0,
+   "unit": "Mt/a",
+   "quote": "Overall plant design was based on a nominal 7,000,000 t/a of mineralized material placed on the leach pad",
+   "page": 25,
+   "statistic": "design"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 8.2,
+   "unit": "years",
+   "quote": "The model assumes an 8.2-year mine life",
+   "page": 20
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.37,
+   "unit": "g/t",
+   "quote": "Total Material to Leach Pads Mt 59.3 Gold Grade g/t 0.37",
+   "page": 21,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 68,
+   "unit": "%",
+   "quote": "Overall life-of-mine (LOM) average gold recovery of 68%",
+   "page": 19,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1600,
+   "unit": "USD/oz",
+   "quote": "Using a gold price of $1,600/oz",
+   "page": 19,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 150.5,
+   "unit": "MUSD",
+   "quote": "5%—$150.5 million",
+   "page": 20,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 111,
+   "unit": "%",
+   "quote": "the Project returns an internal rate of return (IRR) of 111%",
+   "page": 20
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "Crushing plant operations have an allowance for a grid connected load of approximately 1.5 MW to power all major equipment unit operations.",
+   "page": 25,
+   "context": {
+    "evidence": "existing roads, nearby town and grid for crushing; heap leach powered by diesel"
+   },
+   "review_note": "No explicit year-round road statement; classed connected from existing roads, nearby town housing and nearby grid line. Leach plant power is diesel-generated."
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Preproduction technical work and engineering",
+   "value": 1500000,
+   "quote": "(geo tech drilling, etc.) 1,500,000 1,500,000 3,000,000",
+   "page": 147,
+   "l1": "indirects",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure and Misc. Construction (excl. crushing)",
+   "value": 3000000,
+   "quote": "Infrastructure and Misc. Construction (excl. crushing) 3,000,000",
+   "page": 147,
+   "l1": "onsite_infra",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant",
+   "value": 3400000,
+   "quote": "Process Plant 3,400,000",
+   "page": 147,
+   "l1": "process",
+   "l2": "recovery",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pad construction",
+   "value": 7000000,
+   "quote": "Pad construction 7,000,000 13,200,000 20,200,000",
+   "page": 147,
+   "l1": "process",
+   "l2": "recovery",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pond construction",
+   "value": 2700000,
+   "quote": "Pond construction 2,700,000",
+   "page": 147,
+   "l1": "process",
+   "l2": "recovery",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Crushing and Stacking Refurbishment",
+   "value": 2000000,
+   "quote": "Crushing and Stacking Refurbishment 2,000,000",
+   "page": 147,
+   "l1": "process",
+   "l2": "comminution",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Substation, Miscellaneous Power",
+   "value": 2000000,
+   "quote": "Substation, Miscellaneous Power 2,000,000",
+   "page": 147,
+   "l1": "onsite_infra",
+   "l2": "power",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency (30%)",
+   "value": 6480000,
+   "quote": "Contingency (30%) 6,480,000",
+   "page": 147,
+   "l1": "contingency",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Project (initial)",
+   "value": 28080000,
+   "quote": "Total Project 28,080,000 14,700,000 42,780,000",
+   "page": 147,
+   "is_total": true,
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Preproduction technical work and engineering (sustaining)",
+   "value": 1500000,
+   "quote": "(geo tech drilling, etc.) 1,500,000 1,500,000 3,000,000",
+   "page": 147,
+   "l1": "indirects",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Pad construction (sustaining)",
+   "value": 13200000,
+   "quote": "Pad construction 7,000,000 13,200,000 20,200,000",
+   "page": 147,
+   "l1": "process",
+   "l2": "recovery",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Project (sustaining)",
+   "value": 14700000,
+   "quote": "Total Project 28,080,000 14,700,000 42,780,000",
+   "page": 147,
+   "is_total": true,
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open Pit Mining (per t mineralized)",
+   "value": 2.9,
+   "quote": "Open Pit Mining3 20,300,000 2.90 2.23",
+   "page": 153,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Crushing (per t mineralized)",
+   "value": 0.52,
+   "quote": "Crushing4 3,658,000 0.52 0.40",
+   "page": 153,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (per t mineralized)",
+   "value": 2.29,
+   "quote": "Processing 16,038,000 2.29 1.76",
+   "page": 153,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A (per t mineralized)",
+   "value": 0.32,
+   "quote": "G&A 2,259,000 0.32 0.25",
+   "page": 153,
+   "l1": "ga",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Contingency (20%) (per t mineralized)",
+   "value": 0.63,
+   "quote": "Contingency (20%)5 4,391,000 0.63 0.48",
+   "page": 153,
+   "l1": "other",
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "All-in OPEX (per t mineralized)",
+   "value": 6.66,
+   "quote": "All-in OPEX 45,646,000 6.66 5.13",
+   "page": 153,
+   "is_total": true,
+   "currency": "USD",
+   "basis_unit": "per_t_milled",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open Pit Mining (per t mined)",
+   "value": 2.23,
+   "quote": "Open Pit Mining3 20,300,000 2.90 2.23",
+   "page": 153,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "per_t_mined",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Crushing (per t mined)",
+   "value": 0.4,
+   "quote": "Crushing4 3,658,000 0.52 0.40",
+   "page": 153,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "USD",
+   "basis_unit": "per_t_mined",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (per t mined)",
+   "value": 1.76,
+   "quote": "Processing 16,038,000 2.29 1.76",
+   "page": 153,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "USD",
+   "basis_unit": "per_t_mined",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A (per t mined)",
+   "value": 0.25,
+   "quote": "G&A 2,259,000 0.32 0.25",
+   "page": 153,
+   "l1": "ga",
+   "currency": "USD",
+   "basis_unit": "per_t_mined",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Contingency (20%) (per t mined)",
+   "value": 0.48,
+   "quote": "Contingency (20%)5 4,391,000 0.63 0.48",
+   "page": 153,
+   "l1": "other",
+   "currency": "USD",
+   "basis_unit": "per_t_mined",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "All-in OPEX (per t mined)",
+   "value": 5.13,
+   "quote": "All-in OPEX 45,646,000 6.66 5.13",
+   "page": 153,
+   "is_total": true,
+   "currency": "USD",
+   "basis_unit": "per_t_mined",
+   "multiplier": ""
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Waste Mining (Total)",
+   "value": 35.8,
+   "quote": "Waste Mining (Total) $ million 35.8",
+   "page": 21,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "review_note": "LOM $ million per Table 1-6 (unit printed only on first row); stated total lists no contingency line."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mineral Mining (Total)",
+   "value": 118.6,
+   "quote": "Mineral Mining (Total) $ 118.6",
+   "page": 21,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "review_note": "LOM $ million per Table 1-6 (unit printed only on first row); stated total lists no contingency line."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Additional Haulage (LOM)",
+   "value": 17.8,
+   "quote": "Additional Haulage (LOM) $ 17.8",
+   "page": 21,
+   "l1": "mining",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "review_note": "LOM $ million per Table 1-6 (unit printed only on first row); stated total lists no contingency line."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Crushing (Total)",
+   "value": 31.0,
+   "quote": "Crushing (Total) $ 31.0",
+   "page": 21,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "review_note": "LOM $ million per Table 1-6 (unit printed only on first row); stated total lists no contingency line."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (Total)",
+   "value": 173.1,
+   "quote": "Processing (Total) $ 173.1",
+   "page": 21,
+   "l1": "processing",
+   "l2": "other",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "review_note": "LOM $ million per Table 1-6 (unit printed only on first row); stated total lists no contingency line."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General and Administration (Total)",
+   "value": 19.0,
+   "quote": "General and Administration (Total) $ 19.0",
+   "page": 21,
+   "l1": "ga",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "review_note": "LOM $ million per Table 1-6 (unit printed only on first row); stated total lists no contingency line."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Doré Production, Refining, Selling (Total)",
+   "value": 6.2,
+   "quote": "Doré Production, Refining, Selling (Total) $ 6.2",
+   "page": 21,
+   "l1": "offsite",
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "review_note": "LOM $ million per Table 1-6 (unit printed only on first row); stated total lists no contingency line."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cost",
+   "value": 401.5,
+   "quote": "Total Operating Cost $ 401.5",
+   "page": 21,
+   "is_total": true,
+   "currency": "USD",
+   "basis_unit": "total",
+   "multiplier": "M",
+   "review_note": "LOM $ million per Table 1-6 (unit printed only on first row); stated total lists no contingency line."
+  }
+ ]
+}

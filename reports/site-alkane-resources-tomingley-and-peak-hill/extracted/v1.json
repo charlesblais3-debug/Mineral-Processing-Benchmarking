@@ -1,0 +1,257 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Tomingley and Peak Hill",
+  "title": "Tomingley and Peak Hill Gold Projects, NSW, Australia Technical Report for NI 43-101",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2025-06-06",
+  "effective_date_quote": "Effective Date 6 June 2025",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "Australia",
+  "region": "New South Wales",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "operating",
+  "currency": "AUD",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "secondary_crush",
+   "ball_mill",
+   "gravity",
+   "cil"
+  ],
+  "quote": "The existing flowsheet utilised a two stage crush (Primary Jaw, secondary cone) before feeding into a ball mill with a standard cyclone/gravity arrangement into a CIL circuit.",
+  "page": 23
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.1,
+   "unit": "Mt/a",
+   "quote": "Sufficient site infrastructure has been constructed to process ore at 1.1 Mtpa.",
+   "page": 153,
+   "context": {
+    "phase": "current operation"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 106,
+   "unit": "µm",
+   "quote": "The ball mill discharge would feed into the cyclone to split at a P80 of 106um",
+   "page": 96,
+   "statistic": "design"
+  },
+  {
+   "parameter": "regrind_p80_um",
+   "value": 12,
+   "unit": "µm",
+   "quote": "while the concentrate is ground down to a P80 of 12 µm via ISAMill",
+   "page": 97,
+   "statistic": "design"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "This layout and construction of this surface infrastructure will support the processing ore at 1.1 Mtpa.",
+   "page": 153,
+   "context": {
+    "evidence": "operating mine with existing plant and infrastructure"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "UG Equipment Purchases Growth",
+   "value": 16138,
+   "quote": "UG Equipment Purchases Growth 16,138",
+   "page": 177,
+   "l1": "mining",
+   "currency": "AUD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "TOG Underground Capital Development",
+   "value": 2173,
+   "quote": "TOG Underground Capital Development 2,173",
+   "page": 177,
+   "l1": "mining",
+   "review_note": "Capital development line listed separately from the 'Sustaining Capital' lines; classed non-sustaining by exclusion.",
+   "currency": "AUD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "TOG Mine Development",
+   "value": 560,
+   "quote": "TOG Mine Development 560",
+   "page": 177,
+   "l1": "mining",
+   "review_note": "Classed non-sustaining by exclusion from the sustaining lines.",
+   "currency": "AUD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Roswell Underground Capital Development",
+   "value": 13026,
+   "quote": "Roswell Underground Capital Development 13,026",
+   "page": 177,
+   "l1": "mining",
+   "review_note": "Classed non-sustaining by exclusion from the sustaining lines.",
+   "currency": "AUD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Roswell Mine Development",
+   "value": 3479,
+   "quote": "Roswell Mine Development 3,479",
+   "page": 177,
+   "l1": "mining",
+   "review_note": "Classed non-sustaining by exclusion from the sustaining lines.",
+   "currency": "AUD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "TGEP Project Development",
+   "value": 63595,
+   "quote": "TGEP Project Development 63,595",
+   "page": 177,
+   "l1": "other",
+   "review_note": "Tomingley Gold Extension Project development; FY2025 budget. Report states total FY2025 capex incl. sustaining A$125.7M.",
+   "currency": "AUD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Pre-production Capital",
+   "value": 6481,
+   "quote": "Pre-production Capital 6,481",
+   "page": 177,
+   "l1": "mining",
+   "currency": "AUD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "SAR Drive and drilling",
+   "value": 1000,
+   "quote": "SAR Drive and drilling 1,000",
+   "page": 177,
+   "l1": "mining",
+   "currency": "AUD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TOG Underground Sustaining Capital",
+   "value": 8884,
+   "quote": "TOG Underground Sustaining Capital 8,884",
+   "page": 177,
+   "l1": "mining",
+   "review_note": "FY2025 budget only; sustaining total not stated separately.",
+   "currency": "AUD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Roswell Underground Sustaining Capital",
+   "value": 10384,
+   "quote": "Roswell Underground Sustaining Capital 10,384",
+   "page": 177,
+   "l1": "mining",
+   "review_note": "FY2025 budget only; sustaining total not stated separately.",
+   "currency": "AUD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Production",
+   "value": 26154,
+   "quote": "Production 26,154 536",
+   "page": 177,
+   "l1": "mining",
+   "currency": "AUD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Development",
+   "value": 19030,
+   "quote": "Development 19,030 390",
+   "page": 177,
+   "l1": "mining",
+   "currency": "AUD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "UG Services and Maintenance",
+   "value": 14547,
+   "quote": "UG Services and Maintenance 14,547 298",
+   "page": 177,
+   "l1": "mining",
+   "currency": "AUD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Technical Services",
+   "value": 16742,
+   "quote": "Technical Services 16,742 343",
+   "page": 177,
+   "l1": "other",
+   "currency": "AUD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total operating costs FY2024",
+   "value": 76473,
+   "quote": "Total 76,473 1,568",
+   "page": 177,
+   "is_total": true,
+   "review_note": "Tomingley FY2024 actual-based operating costs (A$76.5M, gold with silver by-product), underground-dominated; no processing/G&A split given.",
+   "currency": "AUD",
+   "basis_unit": "total",
+   "multiplier": "k"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total operating costs per oz Au",
+   "value": 1568,
+   "quote": "which equates to a cost of A$1,568/oz Au",
+   "page": 177,
+   "is_total": true,
+   "currency": "AUD",
+   "basis_unit": "per_oz_payable",
+   "multiplier": ""
+  }
+ ]
+}
