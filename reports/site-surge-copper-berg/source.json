@@ -1,0 +1,19 @@
+{
+  "url": "https://surgecopper.com/site/assets/files/6250/berg_copper_project_ni_43-101_technical_report_and_pfs_final_1.pdf",
+  "source": "agent_search",
+  "issuer": "Surge Copper",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "project": "Berg",
+  "commodity": "Cu",
+  "report_id": "site-surge-copper-berg",
+  "sha256": "db142799b44b817cbc924422918d6c0c32a8ad839fa3e1d0f8ea39ad0c34bc27",
+  "bytes": 91196832,
+  "format": "pdf",
+  "pages": 386,
+  "parsed_on": "2026-12-02"
+}

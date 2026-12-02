@@ -1,0 +1,19 @@
+{
+  "url": "https://lithiumionic.com/_resources/reports/NI-43-101-Technical-Report-FS-Bandeira-Oct-31-FINAL.pdf",
+  "source": "agent_search",
+  "issuer": "Lithium Ionic",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "project": "Bandeira",
+  "commodity": "Li",
+  "report_id": "site-lithium-ionic-bandeira",
+  "sha256": "d59ce5e9c95f20f9994bb579be246b2581cfe0d337da7b39393fe0158cddf7e1",
+  "bytes": 40277178,
+  "format": "pdf",
+  "pages": 453,
+  "parsed_on": "2026-12-02"
+}

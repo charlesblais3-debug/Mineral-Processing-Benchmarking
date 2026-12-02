@@ -1,0 +1,19 @@
+{
+  "url": "https://announcements.asx.com.au/asxpdf/20221116/pdf/45hn4m3d99sfkn.pdf",
+  "source": "agent_search",
+  "issuer": "Genmin Ltd",
+  "cik": "",
+  "form": "",
+  "exhibit": "",
+  "filed": "",
+  "standard": "JORC",
+  "study_level": "PFS",
+  "project": "Baniaka",
+  "commodity": "Fe",
+  "report_id": "site-genmin-ltd-baniaka",
+  "sha256": "b7d3a47da41969bc36eca2e0298fb532f5c139cfb7b82d9b8394483f6b5cb16a",
+  "bytes": 5442559,
+  "format": "pdf",
+  "pages": 80,
+  "parsed_on": "2026-12-02"
+}
