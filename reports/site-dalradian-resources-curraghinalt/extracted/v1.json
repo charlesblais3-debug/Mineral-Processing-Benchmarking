@@ -1,0 +1,622 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Curraghinalt",
+  "title": "NI 43-101 Feasibility Study Technical Report on the Curraghinalt Gold Project, Northern Ireland",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2016-12-12",
+  "effective_date_quote": "EFFECTIVE DATE: DECEMBER 12, 2016",
+  "primary_commodity": "Au",
+  "by_products": [
+   "Ag"
+  ],
+  "country": "United Kingdom",
+  "region": "Northern Ireland",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2016,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "sag_mill",
+   "flotation",
+   "regrind",
+   "cil",
+   "elution_ew"
+  ],
+  "quote": "Run of Mine ore will be fed through a jaw crusher and stored in a covered stockpile, prior to being fed into the grinding circuit. The grinding circuit will consist of a SAG mill operating in closed circuit with a hydrocyclone cluster. Material from the crushed ore stockpile will be fed to the SAG mill via the SAG mill feed conveyor. The grinding circuit will operate at a nominal throughput of 68 tonnes per hour (t/h) (fresh feed), and produce a final particle size P80 of 240 µm. Cyclone underflow will be fed to a rougher flotation circuit where standard flotation reagents will be added to produce a flotation concentrate. The concentrate will then be thickened and fed to a small regrind mill where it will be reground to a particle size of P80 of 50 µm. The regrind product will be pumped to the Carbon in Leach (CIL) circuit, designed to provide 48-hours of residence time. As the slurry flows through the CIL tanks, it will be leached and the dissolved gold and silver will be adsorbed onto activated carbon. Activated carbon will be moved to a standard washing and stripping stage to produce a gold-rich solution, referred to as a pregnant solution. Pregnant solution from the strip circuit will be pumped to the refinery for electrowinning to produce a gold sludge.",
+  "page": 30
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 1500,
+   "unit": "t/d",
+   "quote": "The process plant is designed to process 1,500 t/d, or 511,000 tonnes per year",
+   "page": 30,
+   "statistic": "design"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 94.3,
+   "unit": "%",
+   "quote": "weighted average gold recovery was estimated at 94.3%",
+   "page": 30,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 8.54,
+   "unit": "g/t",
+   "quote": "The average mined grades for the 11-year mine life are 8.54 g/t gold, 3.94 g/t silver",
+   "page": 273,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 3.94,
+   "unit": "g/t",
+   "quote": "The average mined grades for the 11-year mine life are 8.54 g/t gold, 3.94 g/t silver",
+   "page": 273,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 13.7,
+   "unit": "kWh/t",
+   "quote": "Bond Ball Mill Work Index kWh/t 13.7",
+   "page": 145,
+   "statistic": "design",
+   "context": {
+    "test": "Bond ball mill, single composite BL0075 (Base Met 2016)",
+    "n_samples": 1
+   }
+  },
+  {
+   "parameter": "ai",
+   "value": 0.137,
+   "unit": "g",
+   "quote": "Bond Abrasion Index g 0.137",
+   "page": 145,
+   "statistic": "design"
+  },
+  {
+   "parameter": "axb",
+   "value": 54.9,
+   "unit": "",
+   "quote": "SMC Axb 54.9",
+   "page": 145,
+   "statistic": "design",
+   "context": {
+    "test": "SMC, composite BL0075"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 240,
+   "unit": "µm",
+   "quote": "produce a final particle size P80 of 240 µm",
+   "page": 30,
+   "statistic": "design"
+  },
+  {
+   "parameter": "regrind_p80_um",
+   "value": 50,
+   "unit": "µm",
+   "quote": "reground to a particle size of P80 of 50 µm",
+   "page": 30,
+   "statistic": "design"
+  },
+  {
+   "parameter": "plant_availability",
+   "value": 92,
+   "unit": "%",
+   "quote": "at 92% overall plant availability",
+   "page": 30,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1250,
+   "unit": "USD/oz",
+   "quote": "Gold Price US$/oz 1,250",
+   "page": 39,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 17.0,
+   "unit": "USD/oz",
+   "quote": "Silver Price US$/oz 17.00",
+   "page": 39,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 301.3,
+   "unit": "MUSD",
+   "quote": "After-Tax NPV5% US$ M 301.3",
+   "page": 39,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 24.4,
+   "unit": "%",
+   "quote": "After-Tax IRR % 24.4",
+   "page": 39
+  },
+  {
+   "parameter": "payback_years",
+   "value": 4.0,
+   "unit": "years",
+   "quote": "After-Tax Payback years 4.0",
+   "page": 39
+  },
+  {
+   "parameter": "aisc",
+   "value": 674,
+   "unit": "USD/oz",
+   "quote": "LOM All-In Sustaining Cash Costs $/pay Oz 674",
+   "page": 415,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.75,
+   "unit": "USD/CAD",
+   "quote": "Exchange Rate US$:C$ 0.75",
+   "page": 39,
+   "context": {
+    "pair": "USD per CAD"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 1.2,
+   "unit": "USD/GBP",
+   "quote": "Exchange Rate US$:GBP 1.20",
+   "page": 39,
+   "context": {
+    "pair": "USD per GBP"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 99.65,
+   "unit": "%",
+   "quote": "Gold Sales 000 pay Au Oz 1,355",
+   "page": 415,
+   "metal": "Au",
+   "derived": true,
+   "context": {
+    "basis": "payable value",
+    "derived_note": "1,355 koz payable Au x US$1,250/oz = US$1,694M vs silver by-product credits US$6M"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 0.35,
+   "unit": "%",
+   "quote": "Silver By-Product Credits US$ M (6)",
+   "page": 415,
+   "metal": "Ag",
+   "derived": true,
+   "context": {
+    "basis": "payable value",
+    "derived_note": "Ag credits US$6M vs Au 1,355 koz x US$1,250/oz = US$1,694M"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "A 33 kV power transmission line connected to the national electricity grid;",
+   "page": 31,
+   "context": {
+    "evidence": "paved roads, 2 km access road, 33 kV line to national grid"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 45.9,
+   "quote": "Mining 45.9 142.6 188.5",
+   "page": 35,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site Development",
+   "value": 8.7,
+   "quote": "Site Development 8.7 2.0 10.7",
+   "page": 35,
+   "l1": "onsite_infra",
+   "l2": "roads",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Ore Crushing & Handling",
+   "value": 6.5,
+   "quote": "Ore Crushing & Handling 6.5 1.4 7.9",
+   "page": 35,
+   "l1": "process",
+   "l2": "comminution",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mineral Processing Plant",
+   "value": 36.9,
+   "quote": "Mineral Processing Plant 36.9 4.1 41.0",
+   "page": 35,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "On-Site Infrastructure",
+   "value": 28.9,
+   "quote": "On-Site Infrastructure 28.9",
+   "page": 35,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Off-Site Infrastructure",
+   "value": 4.9,
+   "quote": "Off-Site Infrastructure 4.9",
+   "page": 35,
+   "l1": "offsite_infra",
+   "l2": "power",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Dry Stack Facility",
+   "value": 1.4,
+   "quote": "Dry Stack Facility 1.4 2.6 4.0",
+   "page": 35,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Indirect Costs",
+   "value": 12.7,
+   "quote": "Project Indirect Costs 12.7 2.2 14.9",
+   "page": 36,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Engineering & Procurement",
+   "value": 7.8,
+   "quote": "Engineering & Procurement 7.8 - 7.8",
+   "page": 36,
+   "l1": "indirects",
+   "l2": "epcm",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners Costs",
+   "value": 13.2,
+   "quote": "Owners Costs 13.2 - 13.2",
+   "page": 36,
+   "l1": "owners",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Closure & Reclamation",
+   "value": 7.5,
+   "quote": "Closure & Reclamation 7.5 3.9 11.4",
+   "page": 36,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "review_note": "Pre-production column holds 7.5 closure assurance (C101); the sustaining/closure column nets it back out."
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal Pre-Contingency",
+   "value": 174.3,
+   "quote": "Subtotal Pre-Contingency 174.3 158.8 333.1",
+   "page": 36,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 17.6,
+   "quote": "Contingency 17.6 6.4 24.0",
+   "page": 36,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Capital Costs",
+   "value": 192.0,
+   "quote": "Total Capital Costs 192.0 165.1 357.1",
+   "page": 36,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "review_note": "Report text gives all capital in US$ (section 21); the capital profile figure labels its axis $CAD M."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining (sustaining/closure)",
+   "value": 142.6,
+   "quote": "Mining 45.9 142.6 188.5",
+   "page": 35,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Site Development (sustaining/closure)",
+   "value": 2.0,
+   "quote": "Site Development 8.7 2.0 10.7",
+   "page": 35,
+   "l1": "onsite_infra",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Ore Crushing & Handling (sustaining/closure)",
+   "value": 1.4,
+   "quote": "Ore Crushing & Handling 6.5 1.4 7.9",
+   "page": 35,
+   "l1": "process",
+   "l2": "comminution",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mineral Processing Plant (sustaining/closure)",
+   "value": 4.1,
+   "quote": "Mineral Processing Plant 36.9 4.1 41.0",
+   "page": 35,
+   "l1": "process",
+   "l2": "general",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Dry Stack Facility (sustaining/closure)",
+   "value": 2.6,
+   "quote": "Dry Stack Facility 1.4 2.6 4.0",
+   "page": 35,
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Project Indirect Costs (sustaining/closure)",
+   "value": 2.2,
+   "quote": "Project Indirect Costs 12.7 2.2 14.9",
+   "page": 36,
+   "l1": "indirects",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Closure & Reclamation (sustaining/closure)",
+   "value": 3.9,
+   "quote": "Closure & Reclamation 7.5 3.9 11.4",
+   "page": 36,
+   "l1": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Subtotal Pre-Contingency (sustaining/closure)",
+   "value": 158.8,
+   "quote": "Subtotal Pre-Contingency 174.3 158.8 333.1",
+   "page": 36,
+   "is_subtotal": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency (sustaining/closure)",
+   "value": 6.4,
+   "quote": "Contingency 17.6 6.4 24.0",
+   "page": 36,
+   "l1": "contingency",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Sustaining/Closure Capital",
+   "value": 165.1,
+   "quote": "Total Capital Costs 192.0 165.1 357.1",
+   "page": 36,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "review_note": "Report column combines sustaining and closure capital (closure net of salvage and assurance = 3.9 included)."
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Total closure",
+   "value": 15.3,
+   "quote": "Total 15.3 100",
+   "page": 36,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining",
+   "value": 84.44,
+   "quote": "Underground Mining 42.0 442.4 84.44",
+   "page": 38,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 27.83,
+   "quote": "Processing 13.8 145.8 27.83",
+   "page": 38,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 11.27,
+   "quote": "G&A 5.6 59.0 11.27",
+   "page": 38,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 123.54,
+   "quote": "Total Operating Costs 61.4 647.3 123.54",
+   "page": 38,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Underground Mining (LOM)",
+   "value": 442.4,
+   "quote": "Underground Mining 42.0 442.4 84.44",
+   "page": 38,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing (LOM)",
+   "value": 145.8,
+   "quote": "Processing 13.8 145.8 27.83",
+   "page": 38,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A (LOM)",
+   "value": 59.0,
+   "quote": "G&A 5.6 59.0 11.27",
+   "page": 38,
+   "l1": "ga",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs (LOM)",
+   "value": 647.3,
+   "quote": "Total Operating Costs 61.4 647.3 123.54",
+   "page": 38,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties (LOM)",
+   "value": 102,
+   "quote": "Total life of mine royalty payments are estimated to be US$102M",
+   "page": 420,
+   "l1": "royalties_taxes",
+   "outside_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  }
+ ]
+}

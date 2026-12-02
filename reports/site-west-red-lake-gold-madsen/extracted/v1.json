@@ -1,0 +1,299 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Madsen",
+  "title": "NI 43-101 Technical Report and Prefeasibility Study for the Madsen Mine, Ontario, Canada",
+  "standard": "NI 43-101",
+  "study_level": "PFS",
+  "effective_date": "2025-01-07",
+  "effective_date_quote": "Effective Date of the Report: January 07, 2025",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Canada",
+  "region": "Ontario",
+  "mine_type": "underground",
+  "project_status": "construction",
+  "currency": "CAD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "gravity",
+   "cip",
+   "elution_ew",
+   "cyanide_detox"
+  ],
+  "quote": "At steady state operation, an average of 800 tpd of material will be processed in a plant that consists of primary crushing, followed by grinding to 80% passing 75 µm using a semi-autogenous grinding (SAG) mill and ball mill. Gravity concentration will recover gold from the SAG screen undersize and ball mill discharge. Cyclone overflow will be thickened to 50% solids in a pre-leach thickener, then pre-aerated with oxygen followed by a 24-hour cyanide leach at a cyanide concentration of 150- 170 ppm and a pH of 11.0 in five leach tanks. Gold in solution will then be recovered via carbon- in-pulp (CIP) adsorption in six CIP tanks with a residence time of five hours, followed by acid wash, elution, and refining to produce gold dore on site. After cyanide destruction, the CIP tailings will be pumped to the TMF initially.",
+  "page": 277
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 800,
+   "unit": "t/d",
+   "quote": "Daily Throughput t/d 800 Client - SRK Mine Plan",
+   "page": 278,
+   "statistic": "design"
+  },
+  {
+   "parameter": "plant_availability",
+   "value": 95,
+   "unit": "%",
+   "quote": "Process Plant Availability % 95 Client Plant Operating",
+   "page": 278,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 8.16,
+   "unit": "g/t",
+   "quote": "LOM Average Grade g/t 8.16",
+   "page": 278,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 95.7,
+   "unit": "%",
+   "quote": "The average recovery over the life of the mine is 95.7%.",
+   "page": 341,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "cwi",
+   "value": 13.2,
+   "unit": "kWh/t",
+   "quote": "Bond Crushing Work Index kWh/t 13.2 BaseMet (2018)",
+   "page": 278,
+   "statistic": "design"
+  },
+  {
+   "parameter": "ai",
+   "value": 0.24,
+   "unit": "g",
+   "quote": "Bond Abrasion Index g 0.24",
+   "page": 278,
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 75,
+   "unit": "µm",
+   "quote": "Grinding Product, P80 µm 75",
+   "page": 278,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2340,
+   "unit": "USD/oz",
+   "quote": "The average gold price over the life of the mine is US$2,340/oz.",
+   "page": 341,
+   "metal": "Au",
+   "context": {
+    "basis": "LOM average of consensus forecast; long-term US$2,213/oz from 2028"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 1.4,
+   "unit": "CAD/USD",
+   "quote": "A fixed exchange rate between Canadian dollars to United States dollars of C$1.40:US$1.00 was used.",
+   "page": 340,
+   "context": {
+    "pair": "CAD per USD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 315,
+   "unit": "MCAD",
+   "quote": "resulting in an NPV at 5% of C$315M",
+   "page": 36,
+   "currency": "CAD",
+   "context": {
+    "discount_rate_pct": 5
+   },
+   "review_note": "No taxes payable (tax pools), so pre-tax equals post-tax; economics exclude restart capital incurred in 2024, so NPV/IRR/payback are not comparable with new-build studies"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The Madsen Mine is a mature site with an existing underground mine, mineral processing facilities, a shaft, two portals",
+   "page": 34,
+   "context": {
+    "evidence": "restart of previously producing mine with existing plant and infrastructure"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Capital Development",
+   "value": 152.4,
+   "quote": "Capital Development 152.4",
+   "page": 36,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "ug_development",
+   "review_note": "Report gives LOM capital 2025-2033 of C$502.9M (incl. contingency and closure) without an initial/sustaining split; restart capital incurred in 2024 is excluded. Entered as sustaining (operating-mine capital); stated total includes closure 9.1"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "UG Mobile Equipment",
+   "value": 54.0,
+   "quote": "UG Mobile Equipment 54.0",
+   "page": 36,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "equipment"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Allocations to UG Capital",
+   "value": 88.5,
+   "quote": "Allocations to UG Capital 88.5",
+   "page": 36,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "UG Infrastructure",
+   "value": 123.1,
+   "quote": "UG Infrastructure 123.1",
+   "page": 36,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "infrastructure"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Surface Infrastructure",
+   "value": 18.4,
+   "quote": "Surface Infrastructure 18.4",
+   "page": 36,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Processing Capital",
+   "value": 0.1,
+   "quote": "Processing Capital 0.1",
+   "page": 36,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Water/Waste Management Capital",
+   "value": 12.0,
+   "quote": "Water/Waste Management Capital 12.0",
+   "page": 36,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency",
+   "value": 45.3,
+   "quote": "Contingency 45.3",
+   "page": 36,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure Costs",
+   "value": 9.1,
+   "quote": "Closure Costs 9.1",
+   "page": 36,
+   "is_total": true,
+   "multiplier": "M",
+   "currency": "CAD",
+   "basis_unit": "total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 212.93,
+   "quote": "Mining 388.1 212.93",
+   "page": 342,
+   "l1": "mining",
+   "multiplier": "",
+   "currency": "CAD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 75.25,
+   "quote": "Processing 137.1 75.25",
+   "page": 342,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "currency": "CAD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Water/Waste Management",
+   "value": 0.59,
+   "quote": "Water/Waste Management 1.1 0.59",
+   "page": 342,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "currency": "CAD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 33.9,
+   "quote": "G&A 61.8 33.90",
+   "page": 342,
+   "l1": "ga",
+   "multiplier": "",
+   "currency": "CAD",
+   "basis_unit": "per_t_milled"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total operating cost",
+   "value": 322.68,
+   "quote": "Total 588.1 322.68",
+   "page": 342,
+   "is_total": true,
+   "multiplier": "",
+   "currency": "CAD",
+   "basis_unit": "per_t_milled"
+  }
+ ]
+}
