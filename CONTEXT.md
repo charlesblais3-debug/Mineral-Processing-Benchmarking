@@ -20,7 +20,7 @@ What the user cares about (keep to these):
 - **528 projects from 561 reports** (latest report per project; older versions kept). By primary commodity: gold 264, copper 91, silver 45, lithium 34, nickel 30, iron ore 29, zinc/lead 20, PGM 15.
 - Site setting on every project but one (El Aouj East, a mining-only reserve statement): brownfield 289, connected greenfield 152, remote greenfield 86. 174 projects have a revenue split by metal.
 - `python -m pipeline audit` gives about 360 review notes, 320 derived values and 106 curve outliers. The outliers have been checked as they came in; nearly all have real causes (heap leach, autoclaves, ultra-deep or tiny mines, ore trucked to a distant mill).
-- The interface is published as a private claude.ai Artifact: https://claude.ai/artifact/XjdADKm1m9sSHy3VoFEdiv (republish the file `app/web/benchmark.html` to that URL after each rebuild). A duplicate at https://claude.ai/artifact/C8FN3vRbXm3hpM3JWtT1iH was published by mistake; it can be deleted if the user agrees.
+- The interface is published as a private claude.ai Artifact: https://claude.ai/artifact/XjdADKm1m9sSHy3VoFEdiv (republish the file `app/web/benchmark.html` to that URL after each rebuild).
 - Work happens on branch `claude/optimistic-mccarthy-a3e22z` of `charlesblais3-debug/Mineral-Processing-Benchmarking`. No pull request has been opened (do not open one unless asked).
 
 ## 3. How the data flows
