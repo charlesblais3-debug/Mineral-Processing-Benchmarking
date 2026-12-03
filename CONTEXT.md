@@ -17,8 +17,9 @@ What the user cares about (keep to these):
 
 ## 2. Current state (December 2026)
 
-- **530 projects from 563 reports** after batch 21; the exact counts are printed by the commands in section 9. By primary commodity: gold ~265, copper ~91, silver ~45, lithium 34, nickel 30, iron ore 29, zinc/lead ~20, PGM 15.
-- Every project has a **site setting** (brownfield ~290, connected greenfield ~150, remote greenfield ~85), and about 175 have a **revenue split by metal**.
+- **528 projects from 561 reports** (latest report per project; older versions kept). By primary commodity: gold 264, copper 91, silver 45, lithium 34, nickel 30, iron ore 29, zinc/lead 20, PGM 15.
+- Site setting on every project but one (El Aouj East, a mining-only reserve statement): brownfield 289, connected greenfield 152, remote greenfield 86. 174 projects have a revenue split by metal.
+- `python -m pipeline audit` gives about 360 review notes, 320 derived values and 106 curve outliers. The outliers have been checked as they came in; nearly all have real causes (heap leach, autoclaves, ultra-deep or tiny mines, ore trucked to a distant mill).
 - The interface is published as a private claude.ai Artifact: https://claude.ai/artifact/XjdADKm1m9sSHy3VoFEdiv (republish the file `app/web/benchmark.html` to that URL after each rebuild). A duplicate at https://claude.ai/artifact/C8FN3vRbXm3hpM3JWtT1iH was published by mistake; it can be deleted if the user agrees.
 - Work happens on branch `claude/optimistic-mccarthy-a3e22z` of `charlesblais3-debug/Mineral-Processing-Benchmarking`. No pull request has been opened (do not open one unless asked).
 
@@ -60,7 +61,7 @@ Important code:
 - **`partial_scope`:** a per-tonne line covering only part of its category (e.g. crushing alone, with the concentrator costed per tonne of concentrate) stays on record but is left out of benchmark sums. Added after Keliber showed a fake US$0.5/t process OPEX.
 - **Basis units:** `total`, `per_year`, `per_t_milled`, `per_t_mined`, `per_t_moved`, `per_oz_payable`, `per_lb_payable`, `per_t_concentrate`, `per_t_li_chemical`. Unit costs take no multiplier; imperial costs get `per_short_ton` / `per_long_ton`.
 - **Phases:** take the base case and the phase that matches the costs; never average. When throughput is given per phase, list the phase that matches the initial capital first (the exporter takes the first design throughput).
-- **Primary commodity:** the metal with the largest share of life-of-mine revenue; if the report reports in metal-equivalent terms, that metal; lead is never primary. Codes: Au, Cu, Ni, Fe, Ag, Zn (zinc/lead), Li, PGM. In December 2026, 11 projects were switched to follow their revenue split (KSM and Mount Milligan became gold, for example).
+- **Primary commodity:** the metal with the largest share of life-of-mine revenue; if the report reports in metal-equivalent terms, that metal; lead is never a code of its own: lead-dominant mines (Sorby Hills) use the zinc/lead code Zn. Codes: Au, Cu, Ni, Fe, Ag, Zn (zinc/lead), Li, PGM. In December 2026, 11 projects were switched to follow their revenue split (KSM and Mount Milligan became gold, for example).
 - **Revenue share (`revenue_share_pct`):** per metal, from a stated split, from stated LOM revenue by metal (derived), or from stated LOM payable production × base-case price (derived). Never from resources, metal-equivalent factors or outside prices. Without it, the exporter estimates shares from head grade × recovery × price and labels them as estimates.
 - **Site setting (`site_setting`):** brownfield (operating, restart, expansion, ore to an existing plant or site), remote greenfield (major off-site works: no year-round road, own power generation or a power line over ~50 km, new port / rail / slurry or water pipeline, access road over ~50 km), connected greenfield (year-round road and grid nearby). With a supporting quote and a short reason.
 - **Iron ore and lithium OPEX:** iron ore states OPEX per tonne of product; with a stated mass yield it is converted to per tonne milled. Lithium chemical plants use `per_t_li_chemical`.
@@ -116,5 +117,6 @@ python docs/agents/tools/have_projects.py | cut -f1 | sort | uniq -c
 ## 10. Open threads and ideas
 
 - **Coverage:** EDGAR is exhausted; growth now depends on company sites and ASX PDFs. Remaining named leads mostly exist only on SEDAR+ or mirrors (Bellevue, Windfall, Magino, Troilus, Cinovec, Citronen, Eagle's Nest, Mason and others). Newer versions we could not reach: Kiaka 2024 update, Sulphur Springs 2023/2025 DFS, Nifty 2024 PFS.
-- **Data gaps:** many projects lack a BWi, a process plant CAPEX split or a revenue split; about 350 values carry review notes; Bornite's US$28.6M process line looks low (possibly a plant shared with Arctic) and is flagged for review.
+- **Loader range:** `bwi_ball` must be 4-30 kWh/t, so very soft oxide ores (Kobada states 3.7) are dropped; consider lowering the floor in `config/parameters.yaml`.
+- **Data gaps:** many projects lack a BWi, a process plant CAPEX split or a revenue split; about 360 values carry review notes; Bornite's US$28.6M process line looks low (possibly a plant shared with Arctic) and is flagged for review.
 - **Ideas not yet built:** throughput-phase awareness in the exporter (pair initial CAPEX with the initial phase explicitly rather than by order); a flowsheet-family adjustment in Estimate like the site-setting one; the page is ~9 MB and growing (limit 16 MB), so the map geometry or data could move to a separate file if needed.

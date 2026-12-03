@@ -1,0 +1,575 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Shymanivske",
+  "title": "NI 43-101 Technical Report (Amended) Preliminary Economic Assessment of the Re-scoped Shymanivske Iron Ore Deposit",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2017-11-21",
+  "effective_date_quote": "EFFECTIVE DATE: NOVEMBER 21, 2017",
+  "primary_commodity": "Fe",
+  "by_products": [],
+  "country": "Ukraine",
+  "region": "Dnepropetrovsk",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2017,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "hpgr",
+   "ball_mill"
+  ],
+  "quote": "The reclaim conveyor feeds the HPGR circuit where the mineral is reduced to a P80 of 2.1 mm; ▪ The HPGR circuit was conceptualized to allow for a single unit to handle the duty required to produce 4.0 Mtpa of concentrate; ▪ Crushed material from the HPGR circuit is subjected to a stage of cobber magnetic separation wherein the magnetic fraction is recovered; ▪ The cobber magnetics are sent to a ball mill in closed circuit with screens and magnetic separators;",
+  "page": 36
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 14.3,
+   "unit": "Mt/a",
+   "quote": "Throughput (fresh feed) 14.3 Mtpa 1,818 tph 2,091 tph",
+   "page": 35,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 1 (4.1 Mtpa concentrate)"
+   }
+  },
+  {
+   "parameter": "throughput_mtpa",
+   "value": 28.7,
+   "unit": "Mt/a",
+   "quote": "and 28.7 Mtpa in Phase 2 of the Project.",
+   "page": 34,
+   "statistic": "design",
+   "context": {
+    "phase": "Phase 2 (8 Mtpa concentrate, from Year 5)"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 16.5,
+   "unit": "years",
+   "quote": "life was estimated at about 16.5 years",
+   "page": 34
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 31.4,
+   "unit": "%",
+   "quote": "LOM Head grade %Fe - % Femag 31.4% - 19.3%",
+   "page": 36,
+   "metal": "Fe",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 61.9,
+   "unit": "%",
+   "quote": "Concentrate Fe Rec % - Femag Rec % 61.9% - 93.0%",
+   "page": 35,
+   "metal": "Fe",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "magnetite concentrate (Fe recovery)"
+   }
+  },
+  {
+   "parameter": "mass_yield_pct",
+   "value": 28.3,
+   "unit": "%",
+   "quote": "Concentrate Wt Rec % 28.3%*",
+   "page": 35,
+   "statistic": "lom_average",
+   "context": {
+    "product": "magnetite concentrate"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 68.0,
+   "unit": "%",
+   "quote": "Concentrate Specifications (%) Fe = 68.0",
+   "page": 36,
+   "metal": "Fe",
+   "statistic": "design",
+   "context": {
+    "concentrate": "magnetite concentrate"
+   }
+  },
+  {
+   "parameter": "conc_silica_pct",
+   "value": 4.5,
+   "unit": "%",
+   "quote": "SiO2 = 4.5",
+   "page": 36,
+   "statistic": "design",
+   "context": {
+    "product": "magnetite concentrate"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 32,
+   "unit": "µm",
+   "quote": "is reduced to the final grind size of 32 µm",
+   "page": 36,
+   "statistic": "design"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 15.82,
+   "unit": "kWh/t",
+   "quote": "The average of the four tests performed on the head sample (15.82 kWh/t)",
+   "page": 196,
+   "statistic": "mean",
+   "context": {
+    "test": "Bond ball mill standard",
+    "n_samples": 4,
+    "ore_type": "head sample",
+    "lab": "ALS Ammtec and SGS Australia"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 108.73,
+   "unit": "USD/t",
+   "quote": "The PEA assumes a product selling price of $108.73/t of concentrate, CFR China.",
+   "page": 38,
+   "metal": "Fe",
+   "context": {
+    "note": "68% Fe concentrate, CFR China; FOB Port Yuzhny US$97.19/t"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 1442,
+   "unit": "MUSD",
+   "quote": "NPV (M$) Discounting Rate 0% 4,642 8% 1,807 10% 1,442",
+   "page": 43,
+   "context": {
+    "discount_rate_pct": 10
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 34.4,
+   "unit": "%",
+   "quote": "post-tax IRR of 34.4% and a $1.4 billion NPV at a 10% discount rate",
+   "page": 42
+  },
+  {
+   "parameter": "payback_years",
+   "value": 3.3,
+   "unit": "years",
+   "quote": "IRR = 34.4% Payback = 3.3 years",
+   "page": 43,
+   "context": {}
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "The Project area is serviced by existing powerlines, rail and ports.",
+   "page": 37,
+   "context": {
+    "evidence": "existing powerlines, rail, ports; 150 kV substation 30 km away; Kryvyi Rih iron ore district"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "0000 - Construction Indirects",
+   "value": 5.1,
+   "quote": "0000 - Construction Indirects 5.1",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "1000 - Mine Area",
+   "value": 22.2,
+   "quote": "1000 - Mine Area 22.2",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "2000 - Beneficiation Plant",
+   "value": 192.0,
+   "quote": "2000 - Beneficiation Plant 192.0",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "3000 - Tailings and Waste",
+   "value": 11.1,
+   "quote": "3000 - Tailings and Waste 11.1",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "5000 - Project Infrastructure",
+   "value": 44.1,
+   "quote": "5000 - Project Infrastructure 44.1",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Direct Costs",
+   "value": 274.5,
+   "quote": "Total Direct Costs 274.5",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Costs",
+   "value": 38.2,
+   "quote": "Owner's Costs 38.2",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Indirect Costs",
+   "value": 41.2,
+   "quote": "Project Indirect Costs 41.2",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 53.7,
+   "quote": "Contingency 53.7",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Project Capital Cost",
+   "value": 407.6,
+   "quote": "Total Project Capital Cost 407.6",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine Pre-Stripping (Capitalized from OPEX)",
+   "value": 13.9,
+   "quote": "Mine Pre-Stripping (Capitalized from OPEX) 13.9",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining Equipment Leasing Cost (Capitalized)",
+   "value": 30.0,
+   "quote": "Mining Equipment Leasing Cost (Capitalized) 30.0",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Pre-production Capital Cost",
+   "value": 451.5,
+   "quote": "Total Pre-production Capital Cost 451.5",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true,
+   "review_note": "Phase 1 only (4 Mtpa concentrate); Phase 2 expansion is recorded as growth"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Phase 2 - 1000 - Mine Area",
+   "value": 3.3,
+   "quote": "1000 - Mine Area 3.3",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Phase 2 - 2000 - Beneficiation Plant",
+   "value": 196.4,
+   "quote": "2000 - Beneficiation Plant 196.4",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Phase 2 - 3000 - Tailings and Waste",
+   "value": 3.2,
+   "quote": "3000 - Tailings and Waste 3.2",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Phase 2 - 5000 - Project Infrastructure",
+   "value": 24.0,
+   "quote": "5000 - Project Infrastructure 24.0",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Phase 2 - Total Direct Costs",
+   "value": 226.9,
+   "quote": "Total Direct Costs 226.9",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Phase 2 - Owner's Costs",
+   "value": 11.2,
+   "quote": "Owner's Costs 11.2",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Phase 2 - Project Indirect Costs",
+   "value": 33.6,
+   "quote": "Project Indirect Costs 33.6",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Phase 2 - Contingency",
+   "value": 43.7,
+   "quote": "Contingency 43.7",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Phase 2 - Total Project Capital Cost",
+   "value": 315.3,
+   "quote": "Total Project Capital Cost 315.3",
+   "page": 40,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Phase 2 - Mining Equipment",
+   "value": 49.0,
+   "quote": "Mining Equipment 49.0",
+   "page": 41,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Phase 2 Capital Cost",
+   "value": 364.3,
+   "quote": "Total Phase 2 Capital Cost 364.3",
+   "page": 41,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine equipment fleet additions and replacements",
+   "value": 119.5,
+   "quote": "Mine equipment fleet additions and replacements totalling $119.5M",
+   "page": 41,
+   "l1": "mining",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Facilities additions and improvements (incl. TSF dam phasing)",
+   "value": 112.1,
+   "quote": "totalling $112.1M",
+   "page": 41,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total sustaining capital",
+   "value": 231.6,
+   "quote": "Sustaining capital costs are estimated at $231.6M",
+   "page": 41,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure and rehabilitation",
+   "value": 27.9,
+   "quote": "totaling $27.9M, assumed to be disbursed in the final year of operations",
+   "page": 41,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 11.47,
+   "quote": "Mining 11.47",
+   "page": 41,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "review_note": "LOM average US$ per tonne of dry concentrate (Phases 1 and 2)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mineral Processing",
+   "value": 10.17,
+   "quote": "Mineral Processing 10.17",
+   "page": 41,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "review_note": "LOM average US$ per tonne of dry concentrate (Phases 1 and 2)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site Infrastructure",
+   "value": 0.68,
+   "quote": "Site Infrastructure 0.68",
+   "page": 41,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "review_note": "LOM average US$ per tonne of dry concentrate (Phases 1 and 2)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General Administration",
+   "value": 0.64,
+   "quote": "General Administration 0.64",
+   "page": 41,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "review_note": "LOM average US$ per tonne of dry concentrate (Phases 1 and 2)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Environmental and Tailings Management",
+   "value": 0.37,
+   "quote": "Environmental and Tailings Management 0.37",
+   "page": 41,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "review_note": "LOM average US$ per tonne of dry concentrate (Phases 1 and 2)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Rail Transportation and Port Services",
+   "value": 9.3,
+   "quote": "Rail Transportation and Port Services 9.30",
+   "page": 41,
+   "l1": "offsite",
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "review_note": "LOM average US$ per tonne of dry concentrate (Phases 1 and 2)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total",
+   "value": 32.63,
+   "quote": "Total 32.63",
+   "page": 41,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_concentrate",
+   "currency": "USD",
+   "review_note": "LOM average US$ per tonne of dry concentrate (Phases 1 and 2)"
+  }
+ ]
+}

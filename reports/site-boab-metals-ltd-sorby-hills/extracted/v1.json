@@ -3,13 +3,14 @@
  "report": {
   "project": "Sorby Hills",
   "title": "Sorby Hills Definitive Feasibility Study",
-  "standard": "NI 43-101",
+  "standard": "JORC",
   "study_level": "FS",
   "effective_date": "2023-01-19",
   "effective_date_quote": "19 January 2023",
-  "primary_commodity": "Ag",
+  "primary_commodity": "Zn",
   "by_products": [
-   "Pb"
+   "Pb",
+   "Ag"
   ],
   "country": "Australia",
   "region": "Western Australia",
@@ -17,7 +18,8 @@
   "project_status": "study",
   "currency": "AUD",
   "cost_base_year": 2023,
-  "effective_date_page": 1
+  "effective_date_page": 1,
+  "primary_commodity_note": "lead-silver mine: lead brings ~72% of revenue, so it sits in the zinc/lead group (code Zn); no zinc is payable"
  },
  "flowsheet": {
   "unit_ops": [
