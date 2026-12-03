@@ -1,0 +1,326 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Platosa",
+  "title": "Technical Report for the Platosa Polymetallic (Silver, Lead and Zinc) Mine, Mexico",
+  "standard": "NI 43-101",
+  "study_level": "operating",
+  "effective_date": "2021-03-31",
+  "effective_date_quote": "March 31, 2021",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Pb",
+   "Zn"
+  ],
+  "country": "Mexico",
+  "region": "Durango",
+  "mine_type": "underground",
+  "project_status": "operating",
+  "currency": "USD",
+  "cost_base_year": 2019,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ball_mill",
+   "flotation"
+  ],
+  "quote": "Ball mill product enters a lead conditioning tank where reagents (collector and frother) are added ahead of lead flotation",
+  "page": 115
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 650,
+   "unit": "t/d",
+   "quote": "The grinding capacity of the ball mill is 650 tonnes per day.",
+   "page": 82,
+   "statistic": "design",
+   "context": {
+    "phase": "Miguel Auza ball mill capacity"
+   }
+  },
+  {
+   "parameter": "throughput_tpd",
+   "value": 211,
+   "unit": "t/d",
+   "quote": "Daily Rate tpd 362 336 321 320 324 325 290 312 228 211 233",
+   "page": 115,
+   "statistic": "single",
+   "basis": "actual",
+   "context": {
+    "period": "2019 actual (Table 31)",
+    "phase": "2019 actual mill feed"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 490,
+   "unit": "g/t",
+   "quote": "Mill Head Silver Grade g/t 803 796 847 718 603 491 456 393 391 490 519",
+   "page": 115,
+   "metal": "Ag",
+   "statistic": "single",
+   "basis": "actual",
+   "context": {
+    "period": "2019 actual (Table 31)"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 4.75,
+   "unit": "%",
+   "quote": "Mill Head Lead Grade % 5.50 6.24 6.75 6.14 6.57 4.56 4.40 3.75 3.88 4.75 5.37",
+   "page": 115,
+   "metal": "Pb",
+   "statistic": "single",
+   "basis": "actual",
+   "context": {
+    "period": "2019 actual (Table 31)"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 6.82,
+   "unit": "%",
+   "quote": "Mill Head Zinc Grade % 5.12 9.17 11.83 8.00 8.90 7.20 5.70 5.30 5.42 6.82 6.57",
+   "page": 115,
+   "metal": "Zn",
+   "statistic": "single",
+   "basis": "actual",
+   "context": {
+    "period": "2019 actual (Table 31)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 89.9,
+   "unit": "%",
+   "quote": "Recovery Silver % 85 89 93 93 92 89 91 90 89.2 89.9 91.4",
+   "page": 115,
+   "metal": "Ag",
+   "statistic": "single",
+   "basis": "actual",
+   "context": {
+    "period": "2019 actual (Table 31)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 79.2,
+   "unit": "%",
+   "quote": "Recovery Lead % 68 76 82 79 82 78 82 81 79.4 79.2 83.7",
+   "page": 115,
+   "metal": "Pb",
+   "statistic": "single",
+   "basis": "actual",
+   "context": {
+    "period": "2019 actual (Table 31)"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 77.7,
+   "unit": "%",
+   "quote": "Recovery Zinc % 75 78 85 80 82 82 80 81 80.8 77.7 78.9",
+   "page": 115,
+   "metal": "Zn",
+   "statistic": "single",
+   "basis": "actual",
+   "context": {
+    "period": "2019 actual (Table 31)"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 45,
+   "unit": "µm",
+   "quote": "reduces the material to 80% passing 45 micrometres",
+   "page": 115,
+   "statistic": "design"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "Excellon is a producing issuer and the Platosa Mine is currently in production.",
+   "page": 132,
+   "context": {
+    "evidence": "operating mine and existing Miguel Auza mill"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining Cash Cost",
+   "value": 239,
+   "quote": "Mining Cash Cost (US$/tonne)* 213 209 209 195 239 236",
+   "page": 131,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "review_note": "2019 actual column of Table 34 (US$ per tonne of ore); royalties and inventory adjustments are included in Other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining – Personnel",
+   "value": 57,
+   "quote": "Personnel 61 53 46 36 57 59",
+   "page": 131,
+   "l1": "mining",
+   "l2": "labour",
+   "part_of": "Mining Cash Cost",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "review_note": "2019 actual column of Table 34 (US$ per tonne of ore); royalties and inventory adjustments are included in Other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining – Electricity",
+   "value": 85,
+   "quote": "Electricity 48 41 67 74 85 77",
+   "page": 131,
+   "l1": "mining",
+   "l2": "power",
+   "part_of": "Mining Cash Cost",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "review_note": "2019 actual column of Table 34 (US$ per tonne of ore); royalties and inventory adjustments are included in Other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining – Consumables",
+   "value": 34,
+   "quote": "Consumables 51 56 33 24 34 27",
+   "page": 131,
+   "l1": "mining",
+   "part_of": "Mining Cash Cost",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "review_note": "2019 actual column of Table 34 (US$ per tonne of ore); royalties and inventory adjustments are included in Other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining – Other (incl. hauling costs & royalties)",
+   "value": 38,
+   "quote": "Other (incl. hauling costs & royalties) † 32 39 44 44 38 39",
+   "page": 131,
+   "l1": "mining",
+   "part_of": "Mining Cash Cost",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "review_note": "2019 actual column of Table 34 (US$ per tonne of ore); royalties and inventory adjustments are included in Other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining – Administrative",
+   "value": 25,
+   "quote": "Administrative 22 20 19 18 25 34",
+   "page": 131,
+   "l1": "mining",
+   "part_of": "Mining Cash Cost",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "review_note": "2019 actual column of Table 34 (US$ per tonne of ore); royalties and inventory adjustments are included in Other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Milling Cash Cost",
+   "value": 60,
+   "quote": "Milling Cash Cost (US$/tonne)1 61 42 57 46 60 63",
+   "page": 131,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "review_note": "2019 actual column of Table 34 (US$ per tonne of ore); royalties and inventory adjustments are included in Other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Milling – Personnel",
+   "value": 16,
+   "quote": "Personnel 21 18 16 13 16 17",
+   "page": 131,
+   "l1": "processing",
+   "l2": "labour",
+   "part_of": "Milling Cash Cost",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "review_note": "2019 actual column of Table 34 (US$ per tonne of ore); royalties and inventory adjustments are included in Other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Milling – Electricity",
+   "value": 10,
+   "quote": "Electricity 7 5 7 8 10 8",
+   "page": 131,
+   "l1": "processing",
+   "l2": "power",
+   "part_of": "Milling Cash Cost",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "review_note": "2019 actual column of Table 34 (US$ per tonne of ore); royalties and inventory adjustments are included in Other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Milling – Consumables",
+   "value": 12,
+   "quote": "Consumables 12 12 11 12 12 15",
+   "page": 131,
+   "l1": "processing",
+   "part_of": "Milling Cash Cost",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "review_note": "2019 actual column of Table 34 (US$ per tonne of ore); royalties and inventory adjustments are included in Other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Milling – Other (incl. hauling costs & royalties)",
+   "value": 11,
+   "quote": "Other (incl. hauling costs & royalties) † 14 1 17 5 11 17",
+   "page": 131,
+   "l1": "processing",
+   "part_of": "Milling Cash Cost",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "review_note": "2019 actual column of Table 34 (US$ per tonne of ore); royalties and inventory adjustments are included in Other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Milling – Administrative",
+   "value": 12,
+   "quote": "Administrative 8 5 6 8 12 6",
+   "page": 131,
+   "l1": "ga",
+   "part_of": "Milling Cash Cost",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "review_note": "2019 actual column of Table 34 (US$ per tonne of ore); royalties and inventory adjustments are included in Other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Cash Cost",
+   "value": 300,
+   "quote": "Total Operating Cash Cost (US$/tonne)* 275 250 266 242 300 299**",
+   "page": 131,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD",
+   "review_note": "2019 actual column of Table 34 (US$ per tonne of ore); royalties and inventory adjustments are included in Other"
+  }
+ ]
+}

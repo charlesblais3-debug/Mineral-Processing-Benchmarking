@@ -1,0 +1,497 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Bethania",
+  "title": "Bethania Silver Project - NI 43-101 Technical Report (Amended and Restated Preliminary Economic Assessment)",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2023-09-26",
+  "effective_date_quote": "Effective Date: September 26, 2023",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Pb",
+   "Zn",
+   "Cu",
+   "Au"
+  ],
+  "country": "Peru",
+  "region": "Huancavelica",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "flotation",
+   "regrind",
+   "conc_thickener",
+   "conc_filter"
+  ],
+  "quote": "A single grinding and classification stage with flash flotation cell SK80. 3. One bulk flotation circuit. 4. One Lead / Copper separation flotation circuit. 5. One Zinc flotation circuit. 6. One Zinc regrinding circuit. 7. Thickening and filtration stages for lead and zinc concentrates.",
+  "page": 211
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 350,
+   "unit": "t/d",
+   "quote": "Overall Plant Feed, nominal tpd 350",
+   "page": 213,
+   "statistic": "design",
+   "context": {
+    "phase": "nominal (design 420 tpd)"
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 13.37,
+   "unit": "kWh/st",
+   "quote": "Composite – 2021 150 1.67 1697 115 13.37",
+   "page": 142,
+   "statistic": "single",
+   "context": {
+    "test": "Bond ball mill",
+    "closing_screen_um": 150,
+    "n_samples": 1,
+    "ore_type": "Santa Elena composite 2021"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 90,
+   "unit": "%",
+   "quote": "Pb Recovery % 90%",
+   "page": 274,
+   "metal": "Pb",
+   "context": {
+    "to_product": "Pb concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 81,
+   "unit": "%",
+   "quote": "Zn Recovery % 81%",
+   "page": 274,
+   "metal": "Zn",
+   "context": {
+    "to_product": "Zn concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 64,
+   "unit": "%",
+   "quote": "Cu Recovery % 64%",
+   "page": 274,
+   "metal": "Cu",
+   "context": {
+    "to_product": "Cu concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 80,
+   "unit": "%",
+   "quote": "Ag inc Pb % 80%",
+   "page": 274,
+   "metal": "Ag",
+   "context": {
+    "to_product": "Pb concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 11,
+   "unit": "%",
+   "quote": "Ag inc Cu % 11%",
+   "page": 274,
+   "metal": "Ag",
+   "context": {
+    "to_product": "Cu concentrate"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 25.4,
+   "unit": "USD/oz",
+   "quote": "Price Ag: 25.4 US$/oz",
+   "page": 275,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 0.9,
+   "unit": "USD/lb",
+   "quote": "Price Pb: 0.9 US$/lb",
+   "page": 275,
+   "metal": "Pb"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3.62,
+   "unit": "USD/lb",
+   "quote": "Price Cu: 3.62 US$/lb",
+   "page": 275,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.21,
+   "unit": "USD/lb",
+   "quote": "Price Zn: 1.21 US$/lb",
+   "page": 275,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1850,
+   "unit": "USD/oz",
+   "quote": "Price Au: 1,850 US$/oz",
+   "page": 275,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 54.7,
+   "unit": "MUSD",
+   "quote": "Base case ($25.40/oz silver price) After-Tax NPV (5%) of $54.7 million",
+   "page": 276,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 188,
+   "unit": "%",
+   "quote": "After-Tax NPV (5%) of $54.7 million and IRR of 188%.",
+   "page": 276
+  },
+  {
+   "parameter": "aisc",
+   "value": 12.15,
+   "unit": "USD/oz",
+   "quote": "$12.15/oz silver eq. over LOM",
+   "page": 276,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "AgEq"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 70.3,
+   "unit": "%",
+   "quote": "Silver mUSD 10,877.5 25,489.8 21,660.5 22,524.6 24,700.2 21,551.3 18,916.9 9,243.2 154,964.0",
+   "page": 282,
+   "metal": "Ag",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Table 22-7 LOM revenue (labelled mUSD, sums to total 220,521): Ag 154,964.0; Pb 33,800.9; Zn 23,847.5; Cu 5,037.5; Au 2,870.4"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 15.3,
+   "unit": "%",
+   "quote": "Lead mUSD 1,435.1 5,477.5 4,636.2 4,599.3 6,327.6 5,065.2 4,112.8 2,147.2 33,800.9",
+   "page": 282,
+   "metal": "Pb",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Table 22-7 LOM revenue (labelled mUSD, sums to total 220,521): Ag 154,964.0; Pb 33,800.9; Zn 23,847.5; Cu 5,037.5; Au 2,870.4"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 10.8,
+   "unit": "%",
+   "quote": "Zinc mUSD 1,397.3 2,883.7 3,504.8 3,465.4 3,841.5 4,088.1 3,292.7 1,374.0 23,847.5",
+   "page": 282,
+   "metal": "Zn",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Table 22-7 LOM revenue (labelled mUSD, sums to total 220,521): Ag 154,964.0; Pb 33,800.9; Zn 23,847.5; Cu 5,037.5; Au 2,870.4"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 2.3,
+   "unit": "%",
+   "quote": "Copper mUSD 275.5 684.1 755.0 863.8 880.2 832.6 522.7 223.5 5,037.5",
+   "page": 282,
+   "metal": "Cu",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Table 22-7 LOM revenue (labelled mUSD, sums to total 220,521): Ag 154,964.0; Pb 33,800.9; Zn 23,847.5; Cu 5,037.5; Au 2,870.4"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 1.3,
+   "unit": "%",
+   "quote": "Gold mUSD 96.5 337.5 398.4 440.6 529.4 503.2 346.9 218.0 2,870.4",
+   "page": 282,
+   "metal": "Au",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Table 22-7 LOM revenue (labelled mUSD, sums to total 220,521): Ag 154,964.0; Pb 33,800.9; Zn 23,847.5; Cu 5,037.5; Au 2,870.4"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The mine is in the process of rehabilitation",
+   "page": 54,
+   "context": {
+    "evidence": "existing Bethania mine being rehabilitated; historic toll milling"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine",
+   "value": 2.4,
+   "quote": "Mine $2.4M $2.7M $5.2M",
+   "page": 50,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant",
+   "value": 6.6,
+   "quote": "Process Plant $6.6M $0.0M $6.6M",
+   "page": 50,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings and Waste Rock Disposal",
+   "value": 3.2,
+   "quote": "Tailings and Waste Rock Disposal $3.2M $0.8M $4.0M",
+   "page": 50,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Surface Components",
+   "value": 1.3,
+   "quote": "Surface Components $1.3M $0.0M $1.3M",
+   "page": 50,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner’s Costs",
+   "value": 0.7,
+   "quote": "Owner’s Costs $0.7M $0.0M $0.7M",
+   "page": 50,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Capital Cost Pre-Contingency",
+   "value": 14.2,
+   "quote": "Total Capital Cost Pre - Contingency $14.2M $5.4M $19.6M",
+   "page": 50,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency Costs (25%)",
+   "value": 3.6,
+   "quote": "Contingency Costs (25%) $3.6M $1.4M $4.9M",
+   "page": 50,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Initial Capital Cost",
+   "value": 17.8,
+   "quote": "Total Initial Capital Cost $17.8M $6.8M $24.5M",
+   "page": 50,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine (sustaining)",
+   "value": 2.7,
+   "quote": "Mine $2.4M $2.7M $5.2M",
+   "page": 50,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings and Waste Rock Disposal (sustaining)",
+   "value": 0.8,
+   "quote": "Tailings and Waste Rock Disposal $3.2M $0.8M $4.0M",
+   "page": 50,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Closure",
+   "value": 1.9,
+   "quote": "Mine Closure $0.0M $1.9M $1.9M",
+   "page": 50,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "review_note": "Closure is included in the report's sustaining column total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Capital Cost Pre-Contingency (sustaining)",
+   "value": 5.4,
+   "quote": "Total Capital Cost Pre - Contingency $14.2M $5.4M $19.6M",
+   "page": 50,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency Costs (25%) (sustaining)",
+   "value": 1.4,
+   "quote": "Contingency Costs (25%) $3.6M $1.4M $4.9M",
+   "page": 50,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Sustaining Capital Cost",
+   "value": 6.8,
+   "quote": "Total Initial Capital Cost $17.8M $6.8M $24.5M",
+   "page": 50,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true,
+   "review_note": "Report labels the row 'Total Initial Capital Cost'; this is its Sustaining CAPEX column"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 36.67,
+   "quote": "Mining $31.4M 36.67",
+   "page": 51,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 25.72,
+   "quote": "Processing $20.6M 25.72",
+   "page": 51,
+   "l1": "processing",
+   "l2": "other",
+   "review_note": "Per-tonne figure appears to include the $1.4M third-party processing cost listed separately",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Tailings",
+   "value": 0.59,
+   "quote": "Tailings $0.5M 0.59",
+   "page": 51,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Onsite G&A",
+   "value": 16.49,
+   "quote": "Onsite G&A $14.1M 16.49",
+   "page": 51,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Operating Costs",
+   "value": 79.46,
+   "quote": "Total Operating Costs $68.1M 79.46",
+   "page": 51,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Treatment & Refining Charges",
+   "value": 39.54,
+   "quote": "Treatment & Refining Charges $33.9M 39.54",
+   "page": 51,
+   "l1": "offsite",
+   "outside_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Community Participation",
+   "value": 1.0,
+   "quote": "Community Participation $0.9M 1.00",
+   "page": 51,
+   "l1": "other",
+   "outside_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  }
+ ]
+}

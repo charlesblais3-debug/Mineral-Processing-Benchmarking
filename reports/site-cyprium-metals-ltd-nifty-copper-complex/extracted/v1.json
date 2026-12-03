@@ -1,0 +1,260 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Nifty Copper Complex",
+  "title": "Nifty Scoping Study Demonstrates Economic Viability of Large Surface Mine",
+  "standard": "JORC",
+  "study_level": "PEA",
+  "effective_date": "2024-05-23",
+  "effective_date_quote": "23 May 2024",
+  "primary_commodity": "Cu",
+  "by_products": [],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "ball_mill",
+   "flotation",
+   "conc_thickener",
+   "conc_filter"
+  ],
+  "quote": "Ball Mill 16.53 Upgrade to 4.5 mtpa Plant Reagent System 0.50 Upgrade to 4.5 mtpa Plant Float Cells 15.20 Upgrade to 4.5 mtpa Plant Thickener 4.81 Upgrade to 4.5 mtpa Plant Filter 4.68",
+  "page": 76
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 4.5,
+   "unit": "Mt/a",
+   "quote": "Truck-shovel surface mine generates approx. 4.5 mtpa ore feed per year",
+   "page": 1,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.86,
+   "unit": "%",
+   "quote": "Life of Mine (LOM) Head Grade Cu% 0.86",
+   "page": 72,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 8970,
+   "unit": "USD/t",
+   "quote": "Copper Price US$/t Cu 8,970",
+   "page": 13,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.69,
+   "unit": "USD/AUD",
+   "quote": "Exchange Rate A$:US$ 0.69",
+   "page": 13,
+   "context": {
+    "pair": "USD per AUD"
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 2.27,
+   "unit": "USD/lb",
+   "quote": "C1 Cost - Mining, Processing and Administration US$/lbCu 2.27",
+   "page": 72,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "C1 (mining, processing, administration) for the contract-mining case"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "The amount of pre-production capital expenditure is relatively modest as the Nifty mine is a brownfields site",
+   "page": 2,
+   "context": {
+    "evidence": "restart of existing plant and site infrastructure"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Refurbishment - Existing 2.8 mtpa plant",
+   "value": 35.51,
+   "quote": "Existing 2.8 mtpa plant 35.51",
+   "page": 76,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Upgrade - ROM",
+   "value": 2.63,
+   "quote": "ROM 2.63",
+   "page": 76,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "comminution"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Upgrade - Crusher",
+   "value": 34.22,
+   "quote": "Crusher 34.22",
+   "page": 76,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "comminution"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Upgrade - Primary Crushed Stockpile",
+   "value": 10.21,
+   "quote": "Primary Crushed Stockpile 10.21",
+   "page": 76,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "comminution"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Upgrade - Ball Mill",
+   "value": 16.53,
+   "quote": "Ball Mill 16.53",
+   "page": 76,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "comminution"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Upgrade - Reagent System",
+   "value": 0.5,
+   "quote": "Reagent System 0.50",
+   "page": 76,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Upgrade - Float Cells",
+   "value": 15.2,
+   "quote": "Float Cells 15.20",
+   "page": 76,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "recovery"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Upgrade - Thickener",
+   "value": 4.81,
+   "quote": "Thickener 4.81",
+   "page": 76,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "recovery"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Upgrade - Filter",
+   "value": 4.68,
+   "quote": "Filter 4.68",
+   "page": 76,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "recovery"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "EPCM and Contingency",
+   "value": 34.4,
+   "quote": "EPCM and Contingency 34.40",
+   "page": 76,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "epcm",
+   "review_note": "EPCM and contingency combined in one line."
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Non-Process Infrastructure Capital",
+   "value": 17,
+   "quote": "These works are estimated at A$17 million",
+   "page": 76,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "other"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total Capital (plant and NPI, contract mining case)",
+   "value": 175,
+   "quote": "Total Capital A$M 175",
+   "page": 72,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "partial_breakdown": true,
+   "review_note": "Brownfield restart/expansion of existing plant, so classed as growth. Stated total 175 is a rounded figure; Table 22 lines (158.69) + non-process infrastructure (17) = 175.69. Mining fleet capital (227) applies only to the owner-operator case and is not included. Table 22 total 158.69 not recorded as a line."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining cost - weight averaged (contract case)",
+   "value": 2.94,
+   "quote": "Mining Cost - Weight Averaged A$/t 2.94",
+   "page": 72,
+   "currency": "AUD",
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing cost - weight averaged",
+   "value": 21.83,
+   "quote": "Processing Cost - Weight Averaged A$/t 21.83",
+   "page": 72,
+   "currency": "AUD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other"
+  }
+ ]
+}

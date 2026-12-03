@@ -1,0 +1,625 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Schaft Creek",
+  "title": "Feasibility Study on the Schaft Creek Project, BC, Canada",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2013-01-23",
+  "effective_date_quote": "EFFECTIVE DATE: JANUARY 23, 2013",
+  "primary_commodity": "Cu",
+  "by_products": [
+   "Au",
+   "Mo",
+   "Ag"
+  ],
+  "country": "Canada",
+  "region": "British Columbia",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "CAD",
+  "cost_base_year": 2012,
+  "effective_date_page": 2
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_gyratory",
+   "sag_mill",
+   "ball_mill"
+  ],
+  "quote": "Two gyratory crushers, operating as the primary crushing units, will reduce the ROM particle size to approximately 80% passing 120 mm. The crushed ore will be conveyed to a stockpile with a live capacity of 120,000 t. The ore will then be reclaimed in two parallel lines to two SABC circuits",
+  "page": 360
+ },
+ "facts": [
+  {
+   "parameter": "throughput_tpd",
+   "value": 130000,
+   "unit": "t/d",
+   "quote": "feeding a 130,000 t/d conventional copper",
+   "page": 42,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.271,
+   "unit": "%",
+   "quote": "Copper (%) 0.271",
+   "page": 49,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.191,
+   "unit": "g/t",
+   "quote": "Gold (g/t) 0.191",
+   "page": 49,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.716,
+   "unit": "g/t",
+   "quote": "Silver (g/t) 1.716",
+   "page": 49,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.018,
+   "unit": "%",
+   "quote": "Molybdenum (%) 0.018",
+   "page": 49,
+   "metal": "Mo",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "plant_availability",
+   "value": 94,
+   "unit": "%",
+   "quote": "Plant Overall Availability % 94",
+   "page": 362,
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 150,
+   "unit": "µm",
+   "quote": "Secondary Grinding Product Size, P80 µm 150",
+   "page": 362,
+   "statistic": "design"
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 22.3,
+   "unit": "kWh/t",
+   "quote": "Bond Ball Mill Work Index (average) kWh/t 22.3",
+   "page": 362,
+   "statistic": "mean",
+   "context": {
+    "test": "Bond ball mill"
+   }
+  },
+  {
+   "parameter": "bwi_rod",
+   "value": 21.8,
+   "unit": "kWh/t",
+   "quote": "Bond Rod Mill Work Index (average) kWh/t 21.8",
+   "page": 362,
+   "statistic": "mean",
+   "context": {
+    "test": "Bond rod mill"
+   }
+  },
+  {
+   "parameter": "ai",
+   "value": 0.23,
+   "unit": "g",
+   "quote": "Bond Abrasion Index (average) g 0.230",
+   "page": 362,
+   "statistic": "mean"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 3.25,
+   "unit": "USD/lb",
+   "quote": "copper – US$3.25/lb",
+   "page": 49,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1445,
+   "unit": "USD/oz",
+   "quote": "gold – US$1,445/oz",
+   "page": 49,
+   "metal": "Au"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 27.74,
+   "unit": "USD/oz",
+   "quote": "silver – US$27.74/oz",
+   "page": 49,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 14.64,
+   "unit": "USD/lb",
+   "quote": "molybdenum – US$14.64/lb",
+   "page": 49,
+   "metal": "Mo"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 67,
+   "unit": "MCAD",
+   "quote": "Discounted Cash Flow NPV ($ million) at 8% 67",
+   "page": 527,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 8.3,
+   "unit": "%",
+   "quote": "IRR (%) 8.3",
+   "page": 527
+  },
+  {
+   "parameter": "payback_years",
+   "value": 6.8,
+   "unit": "years",
+   "quote": "Payback (years from start of mill operations) 6.8",
+   "page": 527
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 1.15,
+   "unit": "CAD/lb",
+   "quote": "Cash Cost/lb Cu $/lb 1.15",
+   "page": 523,
+   "metal": "Cu",
+   "statistic": "lom_average",
+   "review_note": "Pre-tax base case table; currency of '$/lb' assumed CAD like the rest of the model, but not stated beside the row."
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.97,
+   "unit": "USD/CAD",
+   "quote": "exchange rate – Cdn$1.00:US$0.97",
+   "page": 49,
+   "context": {
+    "pair": "USD per CAD"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 61.5,
+   "unit": "%",
+   "quote": "Copper ('000 lb) 4,875,000",
+   "page": 522,
+   "metal": "Cu",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Table 22.1 LOM metal production x base-case prices: Cu 4,875,000 klb x 3.25 = 15,844 US$M; Au 4,213 koz x 1,445 = 6,088; Ag 25,100 koz x 27.74 = 696; Mo 214,915 klb x 14.64 = 3,146; total 25,774"
+   },
+   "review_note": "Production is recovered metal (not stated as payable); share is indicative."
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 23.6,
+   "unit": "%",
+   "quote": "Gold ('000 oz) 4,213",
+   "page": 522,
+   "metal": "Au",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "4,213 koz x 1,445 = 6,088 US$M of 25,774 total (see Cu entry)"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 12.2,
+   "unit": "%",
+   "quote": "Molybdenum ('000 lb) 214,915",
+   "page": 522,
+   "metal": "Mo",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "214,915 klb x 14.64 = 3,146 US$M of 25,774 total (see Cu entry)"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 2.7,
+   "unit": "%",
+   "quote": "Silver ('000 oz) 25,100",
+   "page": 522,
+   "metal": "Ag",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "25,100 koz x 27.74 = 696 US$M of 25,774 total (see Cu entry)"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "quote": "access roads, including 40 km of new road, constructed north through the",
+   "page": 43,
+   "context": {
+    "evidence": "new 40 km road plus 65 km existing; grid ~90 km away; own airport"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Overall Site",
+   "value": 251.1,
+   "quote": "Overall Site 251.1",
+   "page": 474,
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "roads",
+   "part_of": "Direct Costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 483.5,
+   "quote": "Mining 483.5",
+   "page": 474,
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "equipment",
+   "part_of": "Direct Costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Primary Crushing",
+   "value": 179.6,
+   "quote": "Primary Crushing 179.6",
+   "page": 474,
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "comminution",
+   "part_of": "Direct Costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Grinding, Flotation and Regrind",
+   "value": 594.7,
+   "quote": "Grinding, Flotation and Regrind 594.7",
+   "page": 474,
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "part_of": "Direct Costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TSF",
+   "value": 212.2,
+   "quote": "TSF 212.2",
+   "page": 474,
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "tailings_water",
+   "l2": "tailings",
+   "part_of": "Direct Costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site Services and Site Utilities",
+   "value": 23.9,
+   "quote": "Site Services and Site Utilities 23.9",
+   "page": 474,
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "other",
+   "part_of": "Direct Costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Ancillary Buildings",
+   "value": 202.1,
+   "quote": "Ancillary Buildings 202.1",
+   "page": 474,
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "buildings",
+   "part_of": "Direct Costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Plant Mobile Fleet",
+   "value": 8.9,
+   "quote": "Plant Mobile Fleet 8.9",
+   "page": 474,
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general",
+   "part_of": "Direct Costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Temporary Services",
+   "value": 5.2,
+   "quote": "Temporary Services 5.2",
+   "page": 474,
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "construction",
+   "part_of": "Direct Costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Off-site Infrastructure and Facilities",
+   "value": 202.3,
+   "quote": "Off-site Infrastructure and Facilities 202.3",
+   "page": 474,
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "offsite_infra",
+   "l2": "other",
+   "part_of": "Direct Costs"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Direct Costs",
+   "value": 2163.5,
+   "quote": "Indirect Costs 2,163.5",
+   "page": 474,
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "other",
+   "review_note": "The table prints this subtotal under the heading 'Indirect Costs'; it equals the sum of the ten direct-cost lines above it, so it is the total direct costs."
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Indirects",
+   "value": 601.2,
+   "quote": "Project Indirects 601.2",
+   "page": 474,
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Costs",
+   "value": 118.0,
+   "quote": "Owner's Costs 118.0",
+   "page": 474,
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "owners"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingencies",
+   "value": 373.8,
+   "quote": "Contingencies 373.8",
+   "page": 474,
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total pre-production capital cost",
+   "value": 3256.6,
+   "quote": "Total 3,256.6",
+   "page": 474,
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "Closure and reclamation cost",
+   "value": 121,
+   "quote": "Closure and reclamation cost is estimated to be $121 million",
+   "page": 522,
+   "currency": "CAD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 6.83,
+   "quote": "Mining 6.83",
+   "page": 499,
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "mining",
+   "part_of": "Total Cost",
+   "review_note": "Includes pre-production operating cost; 6.56 $/t processed excluding it (per report note)."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 4.87,
+   "quote": "Processing 4.87",
+   "page": 499,
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Total Cost"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Tailings and Site Water Management",
+   "value": 0.22,
+   "quote": "Tailings and Site Water Management 0.22",
+   "page": 499,
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "tailings_water",
+   "part_of": "Total Cost"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Depot Services",
+   "value": 0.52,
+   "quote": "Depot Services 0.52",
+   "page": 499,
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "part_of": "Total Cost"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Surface Services",
+   "value": 0.34,
+   "quote": "Surface Services 0.34",
+   "page": 499,
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "part_of": "Total Cost"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 0.82,
+   "quote": "G&A 0.82",
+   "page": 499,
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "part_of": "Total Cost"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total Cost",
+   "value": 13.6,
+   "quote": "Total Cost 13.60",
+   "page": 499,
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing manpower",
+   "value": 0.351,
+   "quote": "Subtotal Manpower 155 16,661,000 0.351",
+   "page": 507,
+   "l2": "labour",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "part_of": "Processing"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing major consumables - metal",
+   "value": 2.158,
+   "quote": "Metal Consumables - 102,374,000 2.158",
+   "page": 507,
+   "l2": "media_liners",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "part_of": "Processing"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing major consumables - reagent",
+   "value": 0.586,
+   "quote": "Reagent Consumables - 27,812,000 0.586",
+   "page": 507,
+   "l2": "reagents",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "part_of": "Processing"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing maintenance supplies",
+   "value": 0.334,
+   "quote": "Maintenance Supplies - 15,832,000 0.334",
+   "page": 507,
+   "l2": "maintenance",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "part_of": "Processing"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing operating supplies",
+   "value": 0.041,
+   "quote": "Operating Supplies - 1,968,000 0.041",
+   "page": 507,
+   "l2": "maintenance",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "part_of": "Processing"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing power supply",
+   "value": 1.393,
+   "quote": "Power Supply - 66,102,000 1.393",
+   "page": 507,
+   "l2": "power",
+   "currency": "CAD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "part_of": "Processing"
+  }
+ ]
+}
