@@ -1,0 +1,431 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Rebecca-Roe",
+  "title": "Rebecca-Roe Gold Project Definitive Feasibility Study",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2025-10-28",
+  "effective_date_quote": "28 OCTOBER 2025",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2025,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "pebble_crush"
+  ],
+  "quote": "The Rebecca processing plant is a SABC (primary crushing, SAG mill, ball mill and pebble",
+  "page": 26
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 3.25,
+   "unit": "Mt/a",
+   "quote": "at a throughput rate of 3.25Mtpa",
+   "page": 26,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.4,
+   "unit": "g/t",
+   "quote": "Total - 26Mt at 1.4g/t for 1.2Moz",
+   "page": 1,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 91.5,
+   "unit": "%",
+   "quote": "Average metallurgical recovery of 91.5%",
+   "page": 1,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 75,
+   "unit": "µm",
+   "quote": "target P80 grind size of 75µm",
+   "page": 26,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 4500,
+   "unit": "AUD/oz",
+   "quote": "A gold price of A$4,500/oz has been assumed as the base case for the financial model",
+   "page": 31,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 692,
+   "unit": "MAUD",
+   "quote": "After-tax net present value (NPV5%) of A$692M",
+   "page": 1,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 34,
+   "unit": "%",
+   "quote": "Internal rate of return (IRR) after tax of 34%",
+   "page": 1
+  },
+  {
+   "parameter": "aisc",
+   "value": 2625,
+   "unit": "AUD/oz",
+   "quote": "AISC of A$2,625/oz",
+   "page": 1,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "quote": "An aerodrome will be established to service the Project.",
+   "page": 30,
+   "context": {
+    "evidence": "own hybrid power station, aerodrome, station tracks, 150 km from Kalgoorlie"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Open pit mining (P&E)",
+   "value": 13,
+   "quote": "Open pit mining 13",
+   "page": 31,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "equipment"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Underground mining (P&E)",
+   "value": 12,
+   "quote": "Underground mining 12",
+   "page": 31,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "equipment"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TSF",
+   "value": 18,
+   "quote": "TSF 18",
+   "page": 31,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "tailings_water",
+   "l2": "tailings"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Roads",
+   "value": 12,
+   "quote": "Roads 12",
+   "page": 31,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "roads"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Accommodation",
+   "value": 52,
+   "quote": "Accommodation 52",
+   "page": 31,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "camp"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process plant",
+   "value": 188,
+   "quote": "Process plant 188",
+   "page": 31,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Aerodrome",
+   "value": 15,
+   "quote": "Aerodrome 15",
+   "page": 31,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "other"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Vehicles",
+   "value": 5,
+   "quote": "Vehicles 5",
+   "page": 31,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "other"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Surface water, bore fields and pumping",
+   "value": 25,
+   "quote": "Surface water, bore fields and pumping 25",
+   "page": 31,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "tailings_water",
+   "l2": "water"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Plant & Equipment Capital",
+   "value": 340,
+   "quote": "Total Plant & Equipment Capital 340",
+   "page": 31,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "review_note": "Report labels this 'growth' capital but Rebecca-Roe is a new build, so treated as initial_capex. Excludes capitalised pre-production mining."
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Capitalised pre-production mining (growth capital - mine development)",
+   "value": 279,
+   "quote": "Growth capital - mine development A$M 279",
+   "page": 3,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "outside_total": true,
+   "l1": "mining",
+   "l2": "pre_production",
+   "review_note": "Table 1 lists mine development growth capital separately from plant & equipment; Table 17 shows capitalised pre-production OP 215 + UG 64."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Underground mining sustaining",
+   "value": 3,
+   "quote": "Underground mining 12 3",
+   "page": 31,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TSF sustaining",
+   "value": 29,
+   "quote": "TSF 18 29",
+   "page": 31,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Process plant sustaining",
+   "value": 8,
+   "quote": "Process plant 188 8",
+   "page": 31,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Communications sustaining",
+   "value": 2,
+   "quote": "Communications - 2",
+   "page": 31,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "other"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Plant & Equipment sustaining capital",
+   "value": 42,
+   "quote": "Total Plant & Equipment Capital 340 42",
+   "page": 31,
+   "currency": "AUD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total open pit mining cost",
+   "value": 1260,
+   "quote": "Total open pit mining cost 1,260",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "l1": "mining",
+   "part_of": "Total cash costs (open pit & underground)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total underground mining cost",
+   "value": 650,
+   "quote": "Total underground mining cost 650",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "l1": "mining",
+   "part_of": "Total cash costs (open pit & underground)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Ore rehandle / haulage cost",
+   "value": 116,
+   "quote": "Ore rehandle / haulage cost 116",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "l1": "mining",
+   "part_of": "Total cash costs (open pit & underground)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site administration cost",
+   "value": 112,
+   "quote": "Site administration cost 112",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "l1": "ga",
+   "part_of": "Total cash costs (open pit & underground)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing cost",
+   "value": 744,
+   "quote": "Processing cost 744",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Total cash costs (open pit & underground)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalty costs",
+   "value": 206,
+   "quote": "Royalty costs 206",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "l1": "royalties_taxes",
+   "part_of": "Total cash costs (open pit & underground)"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Total cash costs (open pit & underground)",
+   "value": 3088,
+   "quote": "Total cash costs (open pit & underground) 3,088",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "is_total": true,
+   "review_note": "Stated total includes royalties and the mining costs include capitalised pre-production (215 OP + 64 UG), which the report deducts to reach AISC."
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open pit mining per t moved",
+   "value": 7,
+   "quote": "Total open pit mining cost 1,260 $60 $7",
+   "page": 32,
+   "multiplier": "",
+   "basis_unit": "per_t_mined",
+   "currency": "AUD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Ore rehandle / haulage per t ore",
+   "value": 4,
+   "quote": "Ore rehandle / haulage cost 116 $4",
+   "page": 32,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site administration per t ore",
+   "value": 4,
+   "quote": "Site administration cost 112 $4",
+   "page": 32,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing cost per t ore",
+   "value": 28,
+   "quote": "Processing cost 744 $28",
+   "page": 32,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD",
+   "l1": "processing",
+   "l2": "other"
+  }
+ ]
+}

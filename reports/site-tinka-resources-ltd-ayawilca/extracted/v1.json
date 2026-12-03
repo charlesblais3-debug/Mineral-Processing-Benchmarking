@@ -1,0 +1,664 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Ayawilca",
+  "title": "NI 43-101 Technical Report on a Preliminary Economic Assessment of the Ayawilca Polymetallic Project, Peru",
+  "standard": "NI 43-101",
+  "study_level": "PEA",
+  "effective_date": "2024-02-28",
+  "effective_date_quote": "Effective Date: 28 February 2024",
+  "primary_commodity": "Zn",
+  "by_products": [
+   "Sn",
+   "Ag",
+   "Pb"
+  ],
+  "country": "Peru",
+  "region": "Pasco",
+  "mine_type": "underground",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2023,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "sag_mill",
+   "ball_mill",
+   "flotation",
+   "conc_thickener",
+   "conc_filter"
+  ],
+  "quote": "a conventional primary crushing, semi-autogenous grinding (“SAG”), secondary ball mill grinding, lead and silver flotation, zinc flotation, concentrate thickening and filtration.",
+  "page": 238
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 2.3,
+   "unit": "Mt/a",
+   "quote": "of-mine (“ROM”) production rate of 2.3 Mtpa.",
+   "page": 29,
+   "statistic": "design",
+   "context": {
+    "phase": "Zinc/Silver Zones 2.0 Mtpa + Tin Zone 0.3 Mtpa combined ROM rate"
+   }
+  },
+  {
+   "parameter": "throughput_tpd",
+   "value": 5500,
+   "unit": "t/d",
+   "quote": "Nominal plant capacity 5,500 t/d",
+   "page": 241,
+   "statistic": "design",
+   "context": {
+    "phase": "Zinc/Pb/Ag plant"
+   }
+  },
+  {
+   "parameter": "throughput_tpd",
+   "value": 850,
+   "unit": "t/d",
+   "quote": "Nominal plant capacity 850 t/d",
+   "page": 245,
+   "statistic": "design",
+   "context": {
+    "phase": "Tin plant"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 21,
+   "unit": "years",
+   "quote": "over a 21-year life of mine",
+   "page": 29,
+   "context": {}
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 5.02,
+   "unit": "%",
+   "quote": "41.2 million tonnes grading 5.02% Zn, 17.3 g/t Ag and 0.19% Pb",
+   "page": 29,
+   "metal": "Zn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 17.3,
+   "unit": "g/t",
+   "quote": "41.2 million tonnes grading 5.02% Zn, 17.3 g/t Ag and 0.19% Pb",
+   "page": 29,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.19,
+   "unit": "%",
+   "quote": "41.2 million tonnes grading 5.02% Zn, 17.3 g/t Ag and 0.19% Pb",
+   "page": 29,
+   "metal": "Pb",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.92,
+   "unit": "%",
+   "quote": "4.32 million tonnes grading 0.92% Sn",
+   "page": 29,
+   "metal": "Sn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 92.0,
+   "unit": "%",
+   "quote": "Zn recovery 92.0 87.0",
+   "page": 287,
+   "metal": "Zn",
+   "context": {
+    "ore_type": "Zinc Zone",
+    "to_product": "Zn concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 87.0,
+   "unit": "%",
+   "quote": "Zn recovery 92.0 87.0",
+   "page": 287,
+   "metal": "Zn",
+   "context": {
+    "ore_type": "Silver Zone",
+    "to_product": "Zn concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 70.0,
+   "unit": "%",
+   "quote": "Pb recovery 70.0 85.0",
+   "page": 287,
+   "metal": "Pb",
+   "context": {
+    "ore_type": "Zinc Zone",
+    "to_product": "Pb-Ag concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 85.0,
+   "unit": "%",
+   "quote": "Pb recovery 70.0 85.0",
+   "page": 287,
+   "metal": "Pb",
+   "context": {
+    "ore_type": "Silver Zone",
+    "to_product": "Pb-Ag concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 45.0,
+   "unit": "%",
+   "quote": "Ag recovery 45.0 85.0",
+   "page": 287,
+   "metal": "Ag",
+   "context": {
+    "ore_type": "Zinc Zone",
+    "to_product": "Pb-Ag concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 85.0,
+   "unit": "%",
+   "quote": "Ag recovery 45.0 85.0",
+   "page": 287,
+   "metal": "Ag",
+   "context": {
+    "ore_type": "Silver Zone",
+    "to_product": "Pb-Ag concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 90.0,
+   "unit": "%",
+   "quote": "Sn recovery - - 90.0 50.0",
+   "page": 287,
+   "metal": "Sn",
+   "context": {
+    "ore_type": "Tin Zone high-recovery (coarse)",
+    "to_product": "Sn concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 50.0,
+   "unit": "%",
+   "quote": "Sn recovery - - 90.0 50.0",
+   "page": 287,
+   "metal": "Sn",
+   "context": {
+    "ore_type": "Tin Zone low-recovery (fine)",
+    "to_product": "Sn concentrate"
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 13,
+   "unit": "kWh/t",
+   "quote": "Ball mill work index 13 kW-h/t Assumption",
+   "page": 241,
+   "statistic": "design",
+   "context": {
+    "test": "design assumption (not measured)",
+    "ore_type": "Zinc/Silver zone plant"
+   }
+  },
+  {
+   "parameter": "bwi_ball",
+   "value": 14,
+   "unit": "kWh/t",
+   "quote": "Ball mill work index 14 kW-h/t Assumption",
+   "page": 245,
+   "statistic": "design",
+   "context": {
+    "test": "design assumption (not measured)",
+    "ore_type": "Tin plant"
+   }
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 106,
+   "unit": "µm",
+   "quote": "Product particle size (P80) – Zinc Zone 106 µm",
+   "page": 241,
+   "statistic": "design",
+   "context": {}
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 65,
+   "unit": "µm",
+   "quote": "Product particle size (P80) – Silver Zone 65 µm",
+   "page": 241,
+   "statistic": "design",
+   "context": {}
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.3,
+   "unit": "USD/lb",
+   "quote": "US$1.30/lb Zn, US$11.00/lb tin, US$22/oz Ag, and US$1.00/lb Pb",
+   "page": 36,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 11.0,
+   "unit": "USD/lb",
+   "quote": "US$1.30/lb Zn, US$11.00/lb tin, US$22/oz Ag, and US$1.00/lb Pb",
+   "page": 36,
+   "metal": "Sn"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 22,
+   "unit": "USD/oz",
+   "quote": "US$1.30/lb Zn, US$11.00/lb tin, US$22/oz Ag, and US$1.00/lb Pb",
+   "page": 36,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1.0,
+   "unit": "USD/lb",
+   "quote": "US$1.30/lb Zn, US$11.00/lb tin, US$22/oz Ag, and US$1.00/lb Pb",
+   "page": 36,
+   "metal": "Pb"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 434,
+   "unit": "MUSD",
+   "quote": "The post-tax results are an NPV at 8% of US$434 M",
+   "page": 36,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 25.9,
+   "unit": "%",
+   "quote": "an IRR of 25.9%, an undiscounted payback period of 2.9 years",
+   "page": 36
+  },
+  {
+   "parameter": "payback_years",
+   "value": 2.9,
+   "unit": "years",
+   "quote": "an IRR of 25.9%, an undiscounted payback period of 2.9 years",
+   "page": 36,
+   "context": {}
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 0.55,
+   "unit": "USD/lb",
+   "quote": "Net Direct Cash Cost (C1) 1,929 0.55",
+   "page": 37,
+   "metal": "Zn",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "per lb payable Zn, net of Sn, Ag and Pb by-product credits"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 0.68,
+   "unit": "USD/lb",
+   "quote": "AISC 2,401 0.68",
+   "page": 37,
+   "metal": "Zn",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "per lb payable Zn, net of by-product credits"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 84.3,
+   "unit": "%",
+   "quote": "Zn US$ 000 4,584,621",
+   "page": 295,
+   "metal": "Zn",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Table 22-9 LOM gross revenue US$ 000: Zn 4,584,621; Sn 499,974; Ag 244,720; Pb 112,217; total 5,441,532"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 9.2,
+   "unit": "%",
+   "quote": "Sn US$ 000 499,974",
+   "page": 295,
+   "metal": "Sn",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Table 22-9 LOM gross revenue US$ 000: Zn 4,584,621; Sn 499,974; Ag 244,720; Pb 112,217; total 5,441,532"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 4.5,
+   "unit": "%",
+   "quote": "Ag US$ 000 244,720",
+   "page": 295,
+   "metal": "Ag",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Table 22-9 LOM gross revenue US$ 000: Zn 4,584,621; Sn 499,974; Ag 244,720; Pb 112,217; total 5,441,532"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 2.1,
+   "unit": "%",
+   "quote": "Pb US$ 000 112,217",
+   "page": 295,
+   "metal": "Pb",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Table 22-9 LOM gross revenue US$ 000: Zn 4,584,621; Sn 499,974; Ag 244,720; Pb 112,217; total 5,441,532"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "Ayawilca is now planned to become connected to the national electrical grid.",
+   "page": 30,
+   "context": {
+    "evidence": "grid substation 4.7 km away; Cerro de Pasco 40 km"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining & mine development",
+   "value": 56.6,
+   "quote": "Mining & mine development US$ M 56.6 226.3 282.9",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process plant – Zn/Ag/Pb",
+   "value": 89.4,
+   "quote": "Process plant – Zn/Ag/Pb US$ M 89.4 - 89.4",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process plant – Sn",
+   "value": 29.0,
+   "quote": "Process plant – Sn US$ M 29.0 - 29.0",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pastefill plant",
+   "value": 15.5,
+   "quote": "Pastefill plant US$ M 15.5 - 15.5",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings",
+   "value": 17.8,
+   "quote": "Tailings US$ M 17.8 46.0 63.7",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Other surface facilities",
+   "value": 52.4,
+   "quote": "Other surface facilities US$ M 52.4 - 52.4",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Subtotal",
+   "value": 261.7,
+   "quote": "Subtotal US$ M 261.7 272.2 534.0",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_subtotal": true,
+   "review_note": "Stated subtotal is 1.0 above the sum of the printed lines (260.7); report notes numbers may not add due to rounding"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Other indirects",
+   "value": 34.7,
+   "quote": "Other indirects US$ M 34.7 - 34.7",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner’s costs",
+   "value": 10.3,
+   "quote": "Owner’s costs US$ M 10.3 - 10.3",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 76.2,
+   "quote": "Contingency US$ M 76.2 40.8 117.0",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "TOTAL PROJECT (initial)",
+   "value": 381.8,
+   "quote": "TOTAL PROJECT US$ M 381.8 313.1 694.9",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true,
+   "review_note": "Stated total is 1.1 below the sum of printed lines (rounding per report note)"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mining & mine development (sustaining)",
+   "value": 226.3,
+   "quote": "Mining & mine development US$ M 56.6 226.3 282.9",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings (sustaining)",
+   "value": 46.0,
+   "quote": "Tailings US$ M 17.8 46.0 63.7",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "l1": "tailings_water"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Subtotal (sustaining)",
+   "value": 272.2,
+   "quote": "Subtotal US$ M 261.7 272.2 534.0",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Contingency (sustaining)",
+   "value": 40.8,
+   "quote": "Contingency US$ M 76.2 40.8 117.0",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "TOTAL PROJECT (sustaining)",
+   "value": 313.1,
+   "quote": "TOTAL PROJECT US$ M 381.8 313.1 694.9",
+   "page": 32,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD",
+   "is_total": true
+  },
+  {
+   "cost_type": "closure",
+   "raw_label": "CLOSURE COSTS",
+   "value": 19.5,
+   "quote": "CLOSURE COSTS US$ M 19.5",
+   "page": 32,
+   "is_total": true,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 13.15,
+   "quote": "Mining US$/t processed 13.15 13.15 13.15",
+   "page": 33,
+   "l1": "mining",
+   "review_note": "Weighted-average column (Zinc + Tin plants)",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Backfill",
+   "value": 3.72,
+   "quote": "Backfill US$/t processed 3.73 3.73 3.72",
+   "page": 33,
+   "l1": "mining",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Sub-total (Mining+Backfill)",
+   "value": 16.88,
+   "quote": "Sub-total (Mining+Backfill) US$/t processed 16.88 16.88 16.88",
+   "page": 33,
+   "is_subtotal": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 12.2,
+   "quote": "Processing US$/t processed 11.00 23.63 12.20",
+   "page": 33,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Tailings",
+   "value": 0.94,
+   "quote": "Tailings US$/t processed 0.94 0.94 0.94",
+   "page": 33,
+   "l1": "tailings_water",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 6.23,
+   "quote": "G&A US$/t processed 6.23 6.23 6.23",
+   "page": 33,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "TOTAL PROJECT (opex)",
+   "value": 36.25,
+   "quote": "TOTAL PROJECT US$/t processed 35.06 47.68 36.25",
+   "page": 33,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "USD"
+  }
+ ]
+}

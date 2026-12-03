@@ -1,0 +1,369 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Kiaka",
+  "title": "Kiaka Feasibility Delivers 4.5Moz Gold Ore Reserve, 18.5 Year Mine Life",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2022-08-03",
+  "effective_date_quote": "3 August 2022",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Burkina Faso",
+  "region": "Centre-Est",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2022,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_gyratory",
+   "sag_mill",
+   "ball_mill",
+   "cil"
+  ],
+  "quote": "conventional single stage gyratory crushing and SABC milling circuit followed by CIL",
+  "page": 8
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 7.0,
+   "unit": "Mt/a",
+   "quote": "The Kiaka process plant will have a nameplate throughput of 7.0Mtpa",
+   "page": 33,
+   "statistic": "design",
+   "context": {
+    "phase": "nameplate"
+   }
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.9,
+   "unit": "g/t",
+   "quote": "Probable Mineral Reserves 155Mt at 0.9 g/t for 4.5Moz gold",
+   "page": 3,
+   "metal": "Au",
+   "statistic": "lom_average",
+   "context": {
+    "statistic_note": "Probable Reserve grade, which is the mine plan feed"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 90,
+   "unit": "%",
+   "quote": "LOM Recoveries 90% recovering 4.1Moz gold",
+   "page": 3,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 100,
+   "unit": "µm",
+   "quote": "LOM gold recoveries of 90% at a nominal 100-micron grind size",
+   "page": 3,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 1750,
+   "unit": "USD/oz",
+   "quote": "based on a long term US$1,750/oz gold price",
+   "page": 41,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 856,
+   "unit": "MUSD",
+   "quote": "Post-tax NPV5% of US$856m",
+   "page": 4,
+   "context": {
+    "discount_rate_pct": 5
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 21.4,
+   "unit": "%",
+   "quote": "Post-tax IRR of 21.4%",
+   "page": 4
+  },
+  {
+   "parameter": "payback_years",
+   "value": 3.25,
+   "unit": "years",
+   "quote": "3.25 year pay back on pre-production capital",
+   "page": 4
+  },
+  {
+   "parameter": "aisc",
+   "value": 1052,
+   "unit": "USD/oz",
+   "quote": "Average All-in Sustaining Costs (AISC) of US$1,052/oz",
+   "page": 4,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.7,
+   "unit": "USD/AUD",
+   "quote": "USD: AUD FX rate of 0.70",
+   "page": 4,
+   "context": {
+    "pair": "USD per AUD"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "Power is to be supplied by connecting to the national electricity grid (SONABEL).",
+   "page": 38,
+   "context": {
+    "evidence": "national grid tee-off; road access 2 hours from Ouagadougou"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction distributables",
+   "value": 34.5,
+   "quote": "Construction distributables $34.5",
+   "page": 41,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "construction"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Treatment plant",
+   "value": 138.6,
+   "quote": "Treatment plant $138.6",
+   "page": 41,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Reagents and plant services",
+   "value": 34.2,
+   "quote": "Reagents and plant services $34.2",
+   "page": 41,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure",
+   "value": 102.5,
+   "quote": "Infrastructure $102.5",
+   "page": 41,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "other"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 8.6,
+   "quote": "Mining $8.6",
+   "page": 41,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "pre_production"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Management costs",
+   "value": 32.1,
+   "quote": "Management costs $32.1",
+   "page": 41,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "epcm"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Costs",
+   "value": 79.3,
+   "quote": "Owner’s Costs $79.3",
+   "page": 41,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "owners"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Pre-production Capital Cost",
+   "value": 429.8,
+   "quote": "Total Pre-production Capital Cost $429.8",
+   "page": 41,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "review_note": "Table 16 pre-production capital (US$430M headline). Table 15 development capital of US$472.4M also includes US$42M settled after first gold pour; not recorded."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital (LOM)",
+   "value": 173,
+   "quote": "Sustaining Capital $173",
+   "page": 40,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining Capital per t ore",
+   "value": 1.12,
+   "quote": "Sustaining Capital $173 $1.12",
+   "page": 40,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open Pit Mining",
+   "value": 1238,
+   "quote": "Open Pit Mining $1,238",
+   "page": 40,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Open Pit Mining per t ore",
+   "value": 8.0,
+   "quote": "Open Pit Mining $1,238 $8.00",
+   "page": 40,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 2036,
+   "quote": "Processing $2,036",
+   "page": 40,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing per t ore",
+   "value": 13.16,
+   "quote": "Processing $2,036 $13.16",
+   "page": 40,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administration",
+   "value": 381,
+   "quote": "General & Administration $381",
+   "page": 40,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "General & Administration per t ore",
+   "value": 2.46,
+   "quote": "General & Administration $381 $2.46",
+   "page": 40,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Refining Charges",
+   "value": 16,
+   "quote": "Refining Charges $16",
+   "page": 40,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "offsite",
+   "l2": "tc_rc",
+   "outside_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Refining Charges per t ore",
+   "value": 0.11,
+   "quote": "Refining Charges $16 $0.11",
+   "page": 40,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "offsite",
+   "l2": "tc_rc",
+   "outside_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 426,
+   "quote": "Royalties $426",
+   "page": 40,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "royalties_taxes",
+   "outside_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties per t ore",
+   "value": 2.76,
+   "quote": "Royalties $426 $2.76",
+   "page": 40,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "royalties_taxes",
+   "outside_total": true
+  }
+ ]
+}

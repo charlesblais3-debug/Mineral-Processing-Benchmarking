@@ -1,0 +1,359 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Davyhurst",
+  "title": "Ora Banda Completes Davyhurst DFS and Outlines Regional Growth Strategy",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2020-06-30",
+  "effective_date_quote": "30 June 2020",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2020,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "cip",
+   "gravity"
+  ],
+  "quote": "The existing Davyhurst plant will use conventional Carbon-in-Pulp (CIP) and gravity concentration",
+  "page": 27
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.2,
+   "unit": "Mt/a",
+   "quote": "Average annual mine production of 1.2 Mt/a is expected to be achieved in April 2021",
+   "page": 13,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 2.4,
+   "unit": "g/t",
+   "quote": "Gold head grade (LOM, Ore Reserve) g/t Au 2.4",
+   "page": 3,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 90.3,
+   "unit": "%",
+   "quote": "overall life of mine gold recovery will be 90.3% at a grind size",
+   "page": 29,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 106,
+   "unit": "µm",
+   "quote": "The nominal grind targets P80 at 106 µm",
+   "page": 28,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2100,
+   "unit": "AUD/oz",
+   "quote": "A$2,100/oz gold price",
+   "page": 1,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 137.4,
+   "unit": "MAUD",
+   "quote": "Post-tax NPV (6% discount rate) A$M 137.4",
+   "page": 3,
+   "context": {
+    "discount_rate_pct": 6
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 109.3,
+   "unit": "%",
+   "quote": "Post-tax IRR % 109.3",
+   "page": 3
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 1427,
+   "unit": "AUD/oz",
+   "quote": "Life of mine C1 costs of A$1,427/oz",
+   "page": 1,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "aisc",
+   "value": 1566,
+   "unit": "AUD/oz",
+   "quote": "Life of mine AISC of A$1,566/oz",
+   "page": 1,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "brownfield",
+   "unit": "enum",
+   "quote": "Davyhurst benefits from substantial pre-existing infrastructure, including a 1.2 Mt/a processing plant,",
+   "page": 3,
+   "context": {
+    "evidence": "restart of existing plant, camp, roads, mains power"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "growth",
+   "raw_label": "Processing plant – direct costs",
+   "value": 8.7,
+   "quote": "Processing plant – direct costs 8.7",
+   "page": 4,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general",
+   "part_of": "Development capital expenditure",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Processing plant – indirect costs",
+   "value": 2.6,
+   "quote": "Processing plant – indirect costs 2.6",
+   "page": 4,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "part_of": "Development capital expenditure",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Infrastructure",
+   "value": 10.4,
+   "quote": "site accommodation) 10.4",
+   "page": 4,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "part_of": "Development capital expenditure",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "First fills, spare parts",
+   "value": 2.1,
+   "quote": "First fills, spare parts 2.1",
+   "page": 4,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "first_fills_spares",
+   "part_of": "Development capital expenditure",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Development capital expenditure",
+   "value": 23.8,
+   "quote": "Development capital expenditure 23.8",
+   "page": 4,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "other",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Pre-production mining costs",
+   "value": 19.3,
+   "quote": "Pre-production mining costs 19.3",
+   "page": 4,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "pre_production",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Pre-production capital costs",
+   "value": 43.1,
+   "quote": "Pre-production capital costs 43.1",
+   "page": 4,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_subtotal": true,
+   "l1": "other",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Contingency (processing plant & infrastructure)",
+   "value": 2.0,
+   "quote": "Contingency (processing plant & infrastructure) 2.0",
+   "page": 4,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "contingency",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Total pre-production capital costs",
+   "value": 45.1,
+   "quote": "Total pre-production capital costs 45.1",
+   "page": 4,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "review_note": "Restart of existing plant (care and maintenance), so classed as growth not initial_capex. Table layout: Development capital expenditure 23.8 is the sum of the four plant/infrastructure lines above it; 43.1 = 23.8 + 19.3.",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Sustaining capital",
+   "value": 1,
+   "quote": "Sustaining capital 1",
+   "page": 4,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining (including road haulage & ROM loading)",
+   "value": 452,
+   "quote": "ROM loading) 452",
+   "page": 4,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "part_of": "Cash costs (C1)",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 123,
+   "quote": "Processing 123",
+   "page": 4,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Cash costs (C1)",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site General & Administration",
+   "value": 21,
+   "quote": "Site General & Administration 21",
+   "page": 4,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "ga",
+   "part_of": "Cash costs (C1)",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Cash costs (C1)",
+   "value": 596,
+   "quote": "Cash costs (C1) 596",
+   "page": 4,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true,
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties (at A$2,100/oz)",
+   "value": 22,
+   "quote": "Royalties (at A$2,100/oz) 22",
+   "page": 4,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "royalties_taxes",
+   "outside_total": true,
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining per t (LOM A$/t)",
+   "value": 74.0,
+   "quote": "ROM loading) 452 74.0",
+   "page": 4,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "mining",
+   "part_of": "Cash costs (C1) per t (LOM A$/t)",
+   "review_note": "LOM A$/t column; assumed per tonne of ore (596 M / 6.1 Mt reserve = 97.6)",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing per t (LOM A$/t)",
+   "value": 20.1,
+   "quote": "Processing 123 20.1",
+   "page": 4,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "Cash costs (C1) per t (LOM A$/t)",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site G&A per t (LOM A$/t)",
+   "value": 3.5,
+   "quote": "Site General & Administration 21 3.5",
+   "page": 4,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "part_of": "Cash costs (C1) per t (LOM A$/t)",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Cash costs (C1) per t (LOM A$/t)",
+   "value": 97.6,
+   "quote": "Cash costs (C1) 596 97.6",
+   "page": 4,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "is_total": true,
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties per t (LOM A$/t)",
+   "value": 3.6,
+   "quote": "Royalties (at A$2,100/oz) 22 3.6",
+   "page": 4,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "royalties_taxes",
+   "outside_total": true,
+   "currency": "AUD"
+  }
+ ]
+}

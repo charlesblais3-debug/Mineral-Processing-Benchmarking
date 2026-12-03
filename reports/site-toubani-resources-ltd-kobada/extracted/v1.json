@@ -1,0 +1,538 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Kobada",
+  "title": "Toubani Announces Positive Definitive Feasibility Study Confirming Kobada as a Highly Attractive Oxide Gold Project of Scale",
+  "standard": "JORC",
+  "study_level": "FS",
+  "effective_date": "2024-10-31",
+  "effective_date_quote": "ASX ANNOUNCEMENT 31 OCTOBER 2024",
+  "primary_commodity": "Au",
+  "by_products": [],
+  "country": "Mali",
+  "region": "Koulikoro",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "USD",
+  "cost_base_year": 2024,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "gravity",
+   "cil",
+   "elution_ew"
+  ],
+  "quote": "a dedicated gravity gold recovery circuit to produce gold doré, Carbon-in-leach (CIL), elution,",
+  "page": 20
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 6.0,
+   "unit": "Mt/a",
+   "quote": "designed for a nominal 6.0Mtpa rate",
+   "page": 11,
+   "statistic": "design"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 0.9,
+   "unit": "g/t",
+   "quote": "Grade2 g/t gold 0.90",
+   "page": 4,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 96,
+   "unit": "%",
+   "quote": "Process Recovery (LOM Average) 3 % 96",
+   "page": 4,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "plant_availability",
+   "value": 92.0,
+   "unit": "%",
+   "quote": "Plant Availability % 92.0",
+   "page": 40,
+   "statistic": "design"
+  },
+  {
+   "parameter": "cwi",
+   "value": 6.1,
+   "unit": "kWh/t",
+   "quote": "Crushing Work Index (CWi) - Design kWh/t 6.1",
+   "page": 40,
+   "statistic": "design"
+  },
+  {
+   "parameter": "ai",
+   "value": 0.116,
+   "unit": "g",
+   "quote": "Bond Abrasion Index (Ai) - Design 0.116",
+   "page": 40,
+   "statistic": "design"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 150,
+   "unit": "µm",
+   "quote": "Grind Size (P80) µm 150",
+   "page": 40,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2200,
+   "unit": "USD/oz",
+   "quote": "Gold price US$/oz 2,200",
+   "page": 6,
+   "metal": "Au"
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 635,
+   "unit": "MUSD",
+   "quote": "Post-Tax NPV8% US$M 635",
+   "page": 4,
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 58,
+   "unit": "%",
+   "quote": "Post-Tax IRR % 58",
+   "page": 4
+  },
+  {
+   "parameter": "payback_years",
+   "value": 1.5,
+   "unit": "years",
+   "quote": "Post-Tax Payback Yrs 1.5",
+   "page": 4
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 825,
+   "unit": "USD/oz",
+   "quote": "C1 Cash Costs US$/oz 825",
+   "page": 4,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "aisc",
+   "value": 1004,
+   "unit": "USD/oz",
+   "quote": "AISC US$/oz 1,004",
+   "page": 4,
+   "metal": "Au",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "quote": "Non processing Infrastructure - power facility, TSF, water management planning and infrastructure",
+   "page": 20,
+   "context": {
+    "evidence": "new power plant, raw water pipeline, camp, access road upgrade; remote Mali"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mobilisation",
+   "value": 1.7,
+   "quote": "Mobilisation 1.7",
+   "page": 59,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "part_of": "Mine Development"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Site Establishment",
+   "value": 5.1,
+   "quote": "Site Establishment 5.1",
+   "page": 59,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "part_of": "Mine Development"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Earthworks (clear/grub, topsoil, roads)",
+   "value": 1.5,
+   "quote": "Earthworks (clear/grub, topsoil, roads) 1.5",
+   "page": 59,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "roads",
+   "part_of": "Mine Development"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine Development",
+   "value": 8.3,
+   "quote": "Subtotal 8.3",
+   "page": 59,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "review_note": "Subtotal of the Mine Development block of Table 13.1, kept as a regular line (not is_subtotal) so that block totals add to the grand total."
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Construction Distributables",
+   "value": 29.8,
+   "quote": "Construction Distributables 29.8",
+   "page": 59,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "construction",
+   "part_of": "Process Plant"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Treatment Plant",
+   "value": 54.9,
+   "quote": "Treatment Plant 54.9",
+   "page": 59,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "part_of": "Process Plant"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Reagents & Plant Services",
+   "value": 17.5,
+   "quote": "Reagents & Plant Services 17.5",
+   "page": 59,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general",
+   "part_of": "Process Plant"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure",
+   "value": 38.9,
+   "quote": "Infrastructure 38.9",
+   "page": 59,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "onsite_infra",
+   "l2": "other",
+   "part_of": "Process Plant"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Management Costs (EPCM)",
+   "value": 17.3,
+   "quote": "Management Costs (EPCM) 17.3",
+   "page": 59,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "indirects",
+   "l2": "epcm",
+   "part_of": "Process Plant"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owner's Costs",
+   "value": 23.6,
+   "quote": "Owner's Costs 23.6",
+   "page": 59,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "owners",
+   "part_of": "Process Plant"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant",
+   "value": 181.9,
+   "quote": "Subtotal 181.9",
+   "page": 59,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "process",
+   "l2": "general",
+   "review_note": "Subtotal of the Process Plant block of Table 13.1 (includes infrastructure, EPCM and owner's costs)."
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 17.8,
+   "quote": "Contingency 17.8",
+   "page": 59,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "contingency"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Capitalised Operating Costs",
+   "value": 8.0,
+   "quote": "Capitalised Operating Costs 8.0",
+   "page": 59,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "l2": "pre_production"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Initial Development Capital",
+   "value": 215.9,
+   "quote": "Total Initial Development Capital 215.9",
+   "page": 59,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "growth",
+   "raw_label": "Growth Capital (Fresh Rock Process)",
+   "value": 70,
+   "quote": "Growth Capital (Fresh Rock Process) US$M 70",
+   "page": 4,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailing Storage Lifts",
+   "value": 15,
+   "quote": "Tailing Storage Lifts 15",
+   "page": 68,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "tailings_water",
+   "part_of": "Total Sustaining Capital"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Rehab",
+   "value": 33,
+   "quote": "Rehab 33",
+   "page": 68,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "other",
+   "part_of": "Total Sustaining Capital",
+   "review_note": "Rehabilitation is inside the stated sustaining total (Sustaining Capital inc. Rehab)."
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mob/Demob",
+   "value": 1,
+   "quote": "Mob/Demob 1",
+   "page": 68,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "other",
+   "part_of": "Total Sustaining Capital"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Civil Works",
+   "value": 2,
+   "quote": "Civil Works 2",
+   "page": 68,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "other",
+   "part_of": "Total Sustaining Capital"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Sustaining Capital",
+   "value": 51,
+   "quote": "Total Sustaining Capital 51",
+   "page": 68,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 680,
+   "quote": "Mining 680 456 12.6",
+   "page": 64,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "mining",
+   "part_of": "C1 Cash Cost"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining per t processed",
+   "value": 12.6,
+   "quote": "Mining 680 456 12.6",
+   "page": 64,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "mining",
+   "part_of": "C1 Cash Cost per t processed"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 447,
+   "quote": "Processing 447 299 8.3",
+   "page": 64,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "C1 Cash Cost"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing per t processed",
+   "value": 8.3,
+   "quote": "Processing 447 299 8.3",
+   "page": 64,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "processing",
+   "l2": "other",
+   "part_of": "C1 Cash Cost per t processed"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site G&A",
+   "value": 99,
+   "quote": "Site G&A 99 66 1.8",
+   "page": 64,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "ga",
+   "part_of": "C1 Cash Cost"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Site G&A per t processed",
+   "value": 1.8,
+   "quote": "Site G&A 99 66 1.8",
+   "page": 64,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "ga",
+   "part_of": "C1 Cash Cost per t processed"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Gold Refining Charges, Dore Transport and Insurance",
+   "value": 6,
+   "quote": "Insurance 6 4 0.1",
+   "page": 64,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "offsite",
+   "part_of": "C1 Cash Cost"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Gold Refining Charges, Dore Transport and Insurance per t processed",
+   "value": 0.1,
+   "quote": "Insurance 6 4 0.1",
+   "page": 64,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "offsite",
+   "part_of": "C1 Cash Cost per t processed"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "C1 Cash Cost",
+   "value": 1232,
+   "quote": "C1 Cash Cost 1,232 825 22.9",
+   "page": 64,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "C1 Cash Cost per t processed",
+   "value": 22.9,
+   "quote": "C1 Cash Cost 1,232 825 22.9",
+   "page": 64,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties & Revenue Linked Fees",
+   "value": 217,
+   "quote": "Royalties & Revenue Linked Fees 217 145 4.0",
+   "page": 64,
+   "currency": "USD",
+   "multiplier": "M",
+   "basis_unit": "total",
+   "l1": "royalties_taxes",
+   "outside_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties & Revenue Linked Fees per t processed",
+   "value": 4.0,
+   "quote": "Royalties & Revenue Linked Fees 217 145 4.0",
+   "page": 64,
+   "currency": "USD",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "l1": "royalties_taxes",
+   "outside_total": true
+  }
+ ]
+}

@@ -1,0 +1,437 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Sulphur Springs",
+  "title": "Sulphur Springs Feasibility Study (DFS) - Copper-Zinc Project",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2018-10-10",
+  "effective_date_quote": "10 October 2018",
+  "primary_commodity": "Zn",
+  "by_products": [
+   "Cu",
+   "Ag"
+  ],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "open_pit_and_underground",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2018,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "sag_mill",
+   "ball_mill",
+   "flotation",
+   "conc_thickener"
+  ],
+  "quote": "The grinding circuit will consist of a Semi Autogenous Grinding (SAG) mill in open circuit followed by a ball mill in closed circuit with hydro-cyclones.",
+  "page": 16
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 1.25,
+   "unit": "Mt/a",
+   "quote": "Nominal Throughput Mtpa 1.25",
+   "page": 24,
+   "statistic": "design"
+  },
+  {
+   "parameter": "lom_years",
+   "value": 10.3,
+   "unit": "years",
+   "quote": "LOM (Mining) Yrs 10.3",
+   "page": 24
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 3.61,
+   "unit": "%",
+   "quote": "Avg Zn Grade % 3.61%",
+   "page": 24,
+   "metal": "Zn",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 1.45,
+   "unit": "%",
+   "quote": "Avg. Copper Grade % 1.45%",
+   "page": 24,
+   "metal": "Cu",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 15.8,
+   "unit": "g/t",
+   "quote": "Avg. Silver Grade g/t 15.8",
+   "page": 24,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "grind_p80_um",
+   "value": 63,
+   "unit": "µm",
+   "quote": "All material will be processed at a grind size of P80 63 microns",
+   "page": 15,
+   "statistic": "design"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2650,
+   "unit": "USD/t",
+   "quote": "Avg. Zinc Price USD/t 2,650",
+   "page": 24,
+   "metal": "Zn"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 6300,
+   "unit": "USD/t",
+   "quote": "Avg. Copper Price USD/t 6,300",
+   "page": 24,
+   "metal": "Cu"
+  },
+  {
+   "parameter": "metal_price",
+   "value": 19.0,
+   "unit": "USD/oz",
+   "quote": "Avg. Silver Price USD/oz 19.0",
+   "page": 24,
+   "metal": "Ag"
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.72,
+   "unit": "USD/AUD",
+   "quote": "Avg. Exchange Rate AUD:USD 0.72",
+   "page": 24,
+   "context": {
+    "pair": "USD per AUD"
+   }
+  },
+  {
+   "parameter": "npv_after_tax",
+   "value": 310,
+   "unit": "MAUD",
+   "quote": "Post-tax NPV8% A$310 million",
+   "page": 4,
+   "currency": "AUD",
+   "context": {
+    "discount_rate_pct": 8
+   }
+  },
+  {
+   "parameter": "irr_after_tax",
+   "value": 39,
+   "unit": "%",
+   "quote": "Internal Post-tax Rate of Return (IRR) 39%",
+   "page": 4
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 48.7,
+   "unit": "%",
+   "quote": "Payable Zinc Metal kt 348 34",
+   "page": 24,
+   "metal": "Zn",
+   "derived": true,
+   "context": {
+    "basis": "payable value",
+    "derived_note": "Zn 348 kt x US$2,650/t = US$922M; Cu 146 kt x US$6,300/t = US$920M; Ag 2,640 koz x US$19.0/oz = US$50M; LOM payable metal (Table 14) x base-case prices (Table 14)"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 48.6,
+   "unit": "%",
+   "quote": "Payable Copper Metal kt 146 14",
+   "page": 24,
+   "metal": "Cu",
+   "derived": true,
+   "context": {
+    "basis": "payable value",
+    "derived_note": "Zn 348 kt x US$2,650/t = US$922M; Cu 146 kt x US$6,300/t = US$920M; Ag 2,640 koz x US$19.0/oz = US$50M; LOM payable metal (Table 14) x base-case prices (Table 14)"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 2.7,
+   "unit": "%",
+   "quote": "Payable Silver Metal koz 2,640 258",
+   "page": 24,
+   "metal": "Ag",
+   "derived": true,
+   "context": {
+    "basis": "payable value",
+    "derived_note": "Zn 348 kt x US$2,650/t = US$922M; Cu 146 kt x US$6,300/t = US$920M; Ag 2,640 koz x US$19.0/oz = US$50M; LOM payable metal (Table 14) x base-case prices (Table 14)"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_remote",
+   "unit": "enum",
+   "quote": "Power station",
+   "page": 9,
+   "context": {
+    "evidence": "own power station, accommodation village, 144 km from Port Hedland, 72 km haul road"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Treatment Plant",
+   "value": 49.7,
+   "quote": "Treatment Plant 49.7",
+   "page": 21,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Reagents and Plant Services",
+   "value": 17.0,
+   "quote": "Reagents and Plant Services 17.0",
+   "page": 21,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Infrastructure",
+   "value": 21.2,
+   "quote": "Infrastructure 21.2",
+   "page": 21,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mining",
+   "value": 1.7,
+   "quote": "Mining 1.7",
+   "page": 21,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "l1": "mining"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contractor and Construction Distributables",
+   "value": 16.7,
+   "quote": "Contractor and Construction Distributables 16.7",
+   "page": 21,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Sub Total (direct)",
+   "value": 106.3,
+   "quote": "Sub Total 106.3",
+   "page": 21,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Management Costs",
+   "value": 16.6,
+   "quote": "Management Costs 16.6",
+   "page": 21,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners Project Costs",
+   "value": 7.8,
+   "quote": "Owners Project Costs 7.8",
+   "page": 21,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Sub Total (before contingency)",
+   "value": 130.7,
+   "quote": "Sub Total 130.7",
+   "page": 21,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "is_subtotal": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Contingency",
+   "value": 15.3,
+   "quote": "Contingency 15.3",
+   "page": 21,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Total",
+   "value": 146.0,
+   "quote": "Project Total 146.0",
+   "page": 21,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "is_total": true
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Sulphur Springs Open Pit (other pre-production)",
+   "value": 20.9,
+   "quote": "Sulphur Springs Open Pit 20.9",
+   "page": 21,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "l1": "mining",
+   "outside_total": true,
+   "review_note": "Table 12 other pre-production capital, listed separately from the Table 11 Project Total"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Haul Road (other pre-production)",
+   "value": 2.3,
+   "quote": "Haul Road 2.3",
+   "page": 21,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "outside_total": true,
+   "review_note": "Table 12 other pre-production capital, listed separately from the Table 11 Project Total"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 41.1,
+   "quote": "Mining 515.5 41.1",
+   "page": 22,
+   "l1": "mining",
+   "review_note": "A$/t ore (LOM)",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 32.0,
+   "quote": "Processing 402.3 32.0",
+   "page": 22,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Road Maintenance",
+   "value": 2.4,
+   "quote": "Road Maintenance 30.8 2.4",
+   "page": 22,
+   "l1": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G and A",
+   "value": 3.8,
+   "quote": "G and A 47.6 3.8",
+   "page": 22,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Treatment & Refining",
+   "value": 21.4,
+   "quote": "Treatment & Refining 268.9 21.4",
+   "page": 22,
+   "l1": "offsite",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Shipping",
+   "value": 8.6,
+   "quote": "Shipping 108.3 8.6",
+   "page": 22,
+   "l1": "offsite",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Penalties",
+   "value": 1.4,
+   "quote": "Penalties 17.0 1.4",
+   "page": 22,
+   "l1": "offsite",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "C1",
+   "value": 110.7,
+   "quote": "C1 1,390.3 110.7",
+   "page": 22,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 10.9,
+   "quote": "Royalties 136.6 10.9",
+   "page": 22,
+   "l1": "royalties_taxes",
+   "outside_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  }
+ ]
+}

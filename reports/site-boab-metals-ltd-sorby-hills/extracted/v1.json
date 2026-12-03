@@ -1,0 +1,487 @@
+{
+ "extractor": "claude-code",
+ "report": {
+  "project": "Sorby Hills",
+  "title": "Sorby Hills Definitive Feasibility Study",
+  "standard": "NI 43-101",
+  "study_level": "FS",
+  "effective_date": "2023-01-19",
+  "effective_date_quote": "19 January 2023",
+  "primary_commodity": "Ag",
+  "by_products": [
+   "Pb"
+  ],
+  "country": "Australia",
+  "region": "Western Australia",
+  "mine_type": "open_pit",
+  "project_status": "study",
+  "currency": "AUD",
+  "cost_base_year": 2023,
+  "effective_date_page": 1
+ },
+ "flowsheet": {
+  "unit_ops": [
+   "primary_jaw",
+   "sag_mill",
+   "ball_mill",
+   "flotation"
+  ],
+  "quote": "The crushing plant consists of a single stage jaw crusher with a fully enclosed crushed ore surge bin ahead of the grinding circuit. The grinding circuit consists of a SAG-ball circuit operating in closed circuit with hydrocyclone classification.",
+  "page": 26
+ },
+ "facts": [
+  {
+   "parameter": "throughput_mtpa",
+   "value": 2.25,
+   "unit": "Mt/a",
+   "quote": "The plant capacity is 2.25 million tonnes per annum with the first year of operation at 1.5 million tonnes per annum",
+   "page": 39,
+   "statistic": "design",
+   "context": {
+    "phase": "full rate after first year (1.5 Mtpa in year 1)"
+   }
+  },
+  {
+   "parameter": "lom_years",
+   "value": 8.5,
+   "unit": "years",
+   "quote": "Life of Mine Years 8.5",
+   "page": 6
+  },
+  {
+   "parameter": "strip_ratio",
+   "value": 7.5,
+   "unit": "t:t",
+   "quote": "Strip Ratio Waste:Ore (t:t) 7.5",
+   "page": 6
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 3.4,
+   "unit": "%",
+   "quote": "Lead Grade % 3.4",
+   "page": 6,
+   "metal": "Pb",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "head_grade_lom",
+   "value": 39,
+   "unit": "g/t",
+   "quote": "Silver Grade g/t 39",
+   "page": 6,
+   "metal": "Ag",
+   "statistic": "lom_average"
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 91,
+   "unit": "%",
+   "quote": "Lead Recovery % 91%",
+   "page": 6,
+   "metal": "Pb",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Pb-Ag concentrate"
+   }
+  },
+  {
+   "parameter": "recovery_lom",
+   "value": 82,
+   "unit": "%",
+   "quote": "Silver Recovery % 82%",
+   "page": 6,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "to_product": "Pb-Ag concentrate"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 65.5,
+   "unit": "%",
+   "quote": "Avg Lead Grade % 65.5",
+   "page": 6,
+   "metal": "Pb",
+   "statistic": "lom_average",
+   "context": {
+    "concentrate": "Pb-Ag concentrate"
+   }
+  },
+  {
+   "parameter": "conc_grade",
+   "value": 665,
+   "unit": "g/t",
+   "quote": "Avg. Silver Grade g/t 665",
+   "page": 6,
+   "metal": "Ag",
+   "statistic": "lom_average",
+   "context": {
+    "concentrate": "Pb-Ag concentrate"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 2251,
+   "unit": "USD/t",
+   "quote": "Lead Price US$/t 2,259 2,268 2,269 2,254 2,251",
+   "page": 10,
+   "metal": "Pb",
+   "context": {
+    "note": "FY2027+ flat price (Bloomberg forward curve basis)"
+   }
+  },
+  {
+   "parameter": "metal_price",
+   "value": 27.5,
+   "unit": "USD/oz",
+   "quote": "Silver Price US$/oz 24.8 25.8 26.4 27.3 27.5",
+   "page": 10,
+   "metal": "Ag",
+   "context": {
+    "note": "FY2027+ flat price"
+   }
+  },
+  {
+   "parameter": "exchange_rate",
+   "value": 0.68,
+   "unit": "USD/AUD",
+   "quote": "Exchange Rate A$:US$ 0.70 0.70 0.70 0.69 0.68",
+   "page": 10,
+   "context": {
+    "pair": "USD per AUD (FY2027+)"
+   }
+  },
+  {
+   "parameter": "cash_cost",
+   "value": 0.39,
+   "unit": "USD/lb",
+   "quote": "C1 Costs 690 37.8 0.39",
+   "page": 11,
+   "metal": "Pb",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "C1 per lb payable Pb, net of silver credit"
+   }
+  },
+  {
+   "parameter": "aisc",
+   "value": 0.48,
+   "unit": "USD/lb",
+   "quote": "AISC 840 46.0 0.48",
+   "page": 11,
+   "metal": "Pb",
+   "statistic": "lom_average",
+   "context": {
+    "basis": "per lb payable Pb, net of silver credit"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 72.2,
+   "unit": "%",
+   "quote": "Lead Revenue A$M 1,790",
+   "page": 6,
+   "metal": "Pb",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Pb 1,790 / gross 2,481 A$M (Table 1)"
+   }
+  },
+  {
+   "parameter": "revenue_share_pct",
+   "value": 27.9,
+   "unit": "%",
+   "quote": "Silver Revenue A$M 692",
+   "page": 6,
+   "metal": "Ag",
+   "derived": true,
+   "context": {
+    "basis": "gross revenue",
+    "derived_note": "Ag 692 / gross 2,481 A$M (Table 1)"
+   }
+  },
+  {
+   "parameter": "site_setting",
+   "value": "greenfield_connected",
+   "unit": "enum",
+   "quote": "Horizon Power will supply hydro-power to Sorby Hills via a dedicated 33kV feeder and overhead powerline from the Kununurra substation to the Project",
+   "page": 32,
+   "context": {
+    "evidence": "sealed road access, grid hydro-power via feeder from Kununurra"
+   }
+  }
+ ],
+ "costs": [
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Early Works / Bulk Earthworks / Road Construction",
+   "value": 9.9,
+   "quote": "Early Works / Bulk Earthworks / Road Construction 9.9 15.7 25.6",
+   "page": 10,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Process Plant and Non-Plant Infrastructure (NPI)",
+   "value": 130.5,
+   "quote": "Process Plant and Non-Plant Infrastructure (NPI) 130.5",
+   "page": 10,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "l1": "process",
+   "l2": "general"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Tailings Storage and Evaporation Pond",
+   "value": 18.0,
+   "quote": "Tailings Storage and Evaporation Pond 18.0 1.9 19.9",
+   "page": 10,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Mine Water Settling Pond & Water Storage Facility",
+   "value": 12.4,
+   "quote": "Mine Water Settling Pond & Water Storage Facility 12.4 21.3 33.7",
+   "page": 10,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Accommodation refurbishment",
+   "value": 4.1,
+   "quote": "Accommodation refurbishment 4.1",
+   "page": 10,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Communications",
+   "value": 0.9,
+   "quote": "Communications 0.9",
+   "page": 10,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Concentrate Transport & Containers",
+   "value": 7.9,
+   "quote": "Concentrate Transport & Containers 7.9",
+   "page": 10,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Owners Cost",
+   "value": 25.3,
+   "quote": "Owners Cost 25.3 5.8 31.0",
+   "page": 10,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Project Development Contingency",
+   "value": 20.9,
+   "quote": "Project Development Contingency 20.9",
+   "page": 10,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Pre-Production Operating Costs",
+   "value": 14.6,
+   "quote": "Pre-Production Operating Costs 14.6",
+   "page": 10,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "review_note": "Pre-production opex is included in the report's stated total pre-production capital"
+  },
+  {
+   "cost_type": "initial_capex",
+   "raw_label": "Total Pre-production capital",
+   "value": 244.6,
+   "quote": "Total 244.6 55.2 299.8",
+   "page": 10,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "is_total": true
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Early Works / Bulk Earthworks / Road Construction (sustaining)",
+   "value": 15.7,
+   "quote": "Early Works / Bulk Earthworks / Road Construction 9.9 15.7 25.6",
+   "page": 10,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Tailings Storage and Evaporation Pond (sustaining)",
+   "value": 1.9,
+   "quote": "Tailings Storage and Evaporation Pond 18.0 1.9 19.9",
+   "page": 10,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Water Settling Pond & Water Storage Facility (sustaining)",
+   "value": 21.3,
+   "quote": "Mine Water Settling Pond & Water Storage Facility 12.4 21.3 33.7",
+   "page": 10,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Fuel Tanks",
+   "value": 1.3,
+   "quote": "Fuel Tanks - 1.3",
+   "page": 10,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Owners Cost (sustaining)",
+   "value": 5.8,
+   "quote": "Owners Cost 25.3 5.8 31.0",
+   "page": 10,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "l1": "indirects"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Mine Closure",
+   "value": 9.3,
+   "quote": "Mine Closure - 9.3",
+   "page": 10,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "review_note": "Closure is included in the report's sustaining column total"
+  },
+  {
+   "cost_type": "sustaining",
+   "raw_label": "Total Sustaining (incl. closure)",
+   "value": 55.2,
+   "quote": "Total 244.6 55.2 299.8",
+   "page": 10,
+   "multiplier": "M",
+   "basis_unit": "total",
+   "currency": "AUD",
+   "is_total": true
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Mining",
+   "value": 32.4,
+   "quote": "Mining 591 32.4 0.34",
+   "page": 11,
+   "l1": "mining",
+   "review_note": "A$/t ore processed (LOM)",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Processing",
+   "value": 21.4,
+   "quote": "Processing 391 21.4 0.22",
+   "page": 11,
+   "l1": "processing",
+   "l2": "other",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "G&A",
+   "value": 4.8,
+   "quote": "G&A 88 4.8 0.05",
+   "page": 11,
+   "l1": "ga",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Logistics",
+   "value": 6.6,
+   "quote": "Logistics 121 6.6 0.07",
+   "page": 11,
+   "l1": "offsite",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Lead Treatment",
+   "value": 8.7,
+   "quote": "Lead Treatment 159 8.7 0.09",
+   "page": 11,
+   "l1": "offsite",
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "C1 Costs (ex Credits)",
+   "value": 73.9,
+   "quote": "C1 Costs (ex Credits) 1,351 73.9 0.77",
+   "page": 11,
+   "is_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  },
+  {
+   "cost_type": "opex",
+   "raw_label": "Royalties",
+   "value": 5.2,
+   "quote": "Royalties 94 5.2 0.05",
+   "page": 11,
+   "l1": "royalties_taxes",
+   "outside_total": true,
+   "multiplier": "",
+   "basis_unit": "per_t_milled",
+   "currency": "AUD"
+  }
+ ]
+}
